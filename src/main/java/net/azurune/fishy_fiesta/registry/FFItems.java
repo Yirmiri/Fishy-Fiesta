@@ -1,0 +1,21 @@
+package net.azurune.fishy_fiesta.registry;
+
+import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.util.FFProperties;
+import net.minecraft.item.Item;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
+
+public class FFItems {
+    //FISH
+    public static final Item MACKEREL = register("mackerel", new Item(FFProperties.ItemP.MACKEREL));
+    public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
+
+    private static Item register(String id, Item item) {
+        return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);
+    }
+
+    public static void loadItems() {
+    }
+}
