@@ -19,6 +19,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_MACKEREL, "Cooked Mackerel");
 
         //ITEM GROUPS
-        build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
+        build.add("itemgroup.feesh", "Fishy Fiesta");
     }
 }
