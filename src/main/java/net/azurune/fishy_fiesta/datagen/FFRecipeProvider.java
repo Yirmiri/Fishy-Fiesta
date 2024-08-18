@@ -1,0 +1,38 @@
+package net.azurune.fishy_fiesta.datagen;
+
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
+
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.minecraft.data.server.recipe.RecipeExporter;
+import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
+import net.minecraft.item.ItemConvertible;
+import net.minecraft.recipe.Ingredient;
+import net.minecraft.recipe.book.RecipeCategory;
+import net.minecraft.registry.RegistryWrapper;
+
+import java.util.concurrent.CompletableFuture;
+
+public class FFRecipeProvider extends FabricRecipeProvider {
+    public FFRecipeProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> future) {
+        super(output, future);
+    }
+
+    @Override
+    public void generate(RecipeExporter exporter) {
+
+    }
+//yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
+    public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
+        return ShapedRecipeJsonBuilder.create(RecipeCategory.BUILDING_BLOCKS, output, 4)
+                .input('#', input)
+                .pattern("##")
+                .pattern("##");
+    }
+
+    public static ShapedRecipeJsonBuilder createTwoByTwoRecipe(ItemConvertible output, int count, Ingredient input) {
+        return ShapedRecipeJsonBuilder.create(RecipeCategory.BUILDING_BLOCKS, output, count)
+                .input('#', input)
+                .pattern("##")
+                .pattern("##");
+    }
+}
