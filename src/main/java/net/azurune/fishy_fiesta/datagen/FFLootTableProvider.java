@@ -24,6 +24,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         if(usedBlocks.contains(block)) {
             return;
         }
+
         super.addDrop(block, lootTable);
         usedBlocks.add(block);
     }

@@ -1,0 +1,23 @@
+package net.azurune.fishy_fiesta.registry;
+
+import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.entities.MackerelEntity;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityType;
+import net.minecraft.entity.SpawnGroup;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
+
+public class FFEntities {
+
+    public static final EntityType<MackerelEntity> MACKEREL = register("mackerel", EntityType.Builder.create(MackerelEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mackerel"));
+
+    private static <T extends Entity, E extends EntityType<T>> EntityType<T> register(String id, E entity) {
+        return Registry.register(Registries.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id), entity);
+    }
+
+    public static void loadEntities() {
+    }
+}

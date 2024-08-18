@@ -1,6 +1,5 @@
 package net.azurune.fishy_fiesta.datagen;
 
-import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
@@ -21,5 +20,6 @@ public class FFModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerator generator) {
         generator.register(FFItems.MACKEREL, Models.GENERATED);
         generator.register(FFItems.COOKED_MACKEREL, Models.GENERATED);
+        generator.register(FFItems.MACKEREL_BUCKET, Models.GENERATED);
     }
 }

@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta;
 
 import net.azurune.fishy_fiesta.registry.FFBlocks;
+import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItemGroups;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FFLootModifiers;
@@ -19,5 +20,6 @@ public class FishyFiesta implements ModInitializer {
 		FFBlocks.loadBlocks();
 		FFItemGroups.registerItemGroups();
 		FFLootModifiers.replaceLoot();
+		FFEntities.loadEntities();
 	}
 }

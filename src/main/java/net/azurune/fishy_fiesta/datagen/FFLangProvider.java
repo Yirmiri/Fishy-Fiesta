@@ -31,9 +31,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         translationBuilder.add(key, translation);
         usedTranslationKeys.add(key);
     }
+
     private void generate(TranslationBuilder translationBuilder, Block block, String translation) {
         generate(translationBuilder, block.getTranslationKey(), translation);
     }
+
     private void generate(TranslationBuilder translationBuilder, Item item, String translation) {
         generate(translationBuilder, item.getTranslationKey(), translation);
     }
@@ -53,11 +55,13 @@ public class FFLangProvider extends FabricLanguageProvider {
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
+
         for(Identifier id : FishyFiestaUtil.allItemIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.ITEM.get(id).getTranslationKey();
             if (usedTranslationKeys.contains(key)) {
                 continue;
             }
+
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
