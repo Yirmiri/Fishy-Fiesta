@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta;
+package net.azurune.fishy_fiesta.util;
 
 import net.minecraft.registry.Registries;
 import net.minecraft.util.Identifier;

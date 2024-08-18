@@ -1,8 +1,7 @@
 package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.FishyFiestaUtil;
-import net.azurune.fishy_fiesta.registry.FFItems;
+import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.block.Block;
@@ -15,7 +14,7 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
-import static net.azurune.fishy_fiesta.FishyFiestaUtil.toSentanceCase;
+import static net.azurune.fishy_fiesta.util.FishyFiestaUtil.toSentanceCase;
 
 public class FFLangProvider extends FabricLanguageProvider {
 
