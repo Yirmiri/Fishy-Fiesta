@@ -13,18 +13,13 @@ import net.minecraft.loot.operator.BoundedIntUnaryOperator;
 import net.minecraft.loot.provider.number.UniformLootNumberProvider;
 import net.minecraft.predicate.NumberRange;
 import net.minecraft.predicate.entity.LocationPredicate;
-import net.minecraft.registry.Registerable;
-import net.minecraft.registry.RegistryEntryLookup;
-import net.minecraft.registry.RegistryKeys;
+import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.registry.entry.RegistryEntryList;
+import net.minecraft.registry.tag.BiomeTags;
 import net.minecraft.util.Identifier;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
 public class FFLootModifiers {
-    public static Registerable<Biome> registerable;
-    public static RegistryEntryLookup<Biome> biome = registerable.getRegistryLookup(RegistryKeys.BIOME);
-
     //TABLE IDENTIFIERS
     public static final Identifier FISH = Identifier.ofVanilla("gameplay/fishing/fish");
     public static final Identifier JUNK = Identifier.ofVanilla("gameplay/fishing/junk");
@@ -50,7 +45,7 @@ public class FFLootModifiers {
 
     //BIOME CONDITIONS
     public static final LootCondition.Builder NEEDS_FOREST = LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
-            .biome(RegistryEntryList.of(biome.getOrThrow(BiomeKeys.FOREST))));
+            .biome(RegistryEntryList.of(BiomeKeys.FOREST))); //todo: they updated this crap and i cannot figure it out heccology 2
 
     public static void modifyLoot() {
         LootTableEvents.MODIFY.register((key, builder, source, manager) -> {

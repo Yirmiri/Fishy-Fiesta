@@ -15,6 +15,7 @@ public class FFItemGroups {
                     .icon(() -> new ItemStack(FFItems.MACKEREL)).entries((displayContext, entries) -> {
                         entries.add(FFItems.MACKEREL);
                         entries.add(FFItems.COOKED_MACKEREL);
+
                         entries.add(FFBlocks.COMMON_CRATE);
                         entries.add(FFBlocks.CRATE);
                         entries.add(FFBlocks.RARE_CRATE);

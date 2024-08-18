@@ -1,10 +1,15 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.minecraft.block.AbstractBlock;
+import net.minecraft.block.Block;
+import net.minecraft.block.Blocks;
 import net.minecraft.item.Item;
+import net.minecraft.sound.BlockSoundGroup;
 
 public class FFProperties {
     public static class BlockP {
-
+        //MISC
+        public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
     }
 
     public static class ItemP {
