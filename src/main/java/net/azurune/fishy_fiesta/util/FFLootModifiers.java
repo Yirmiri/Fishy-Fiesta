@@ -3,11 +3,11 @@ package net.azurune.fishy_fiesta.util;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.loot.LootPool;
+import net.minecraft.loot.LootTable;
 import net.minecraft.loot.condition.*;
 import net.minecraft.loot.entry.ItemEntry;
-import net.minecraft.loot.function.SetCountLootFunction;
+import net.minecraft.loot.entry.LootPoolEntry;
 import net.minecraft.loot.operator.BoundedIntUnaryOperator;
-import net.minecraft.loot.provider.number.UniformLootNumberProvider;
 import net.minecraft.predicate.NumberRange;
 import net.minecraft.predicate.entity.LocationPredicate;
 import net.minecraft.registry.RegistryKeys;
@@ -19,6 +19,10 @@ import net.minecraft.loot.condition.LootCondition;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
 public class FFLootModifiers {
     //TABLE IDENTIFIERS
     public static final Identifier FISH = Identifier.ofVanilla("gameplay/fishing/fish");
@@ -26,12 +30,12 @@ public class FFLootModifiers {
     public static final Identifier TREASURE = Identifier.ofVanilla("gameplay/fishing/treasure");
 
     //WEIGHTS
-    private static final float VERY_COMMON = 0.60F; //60% chance
-    private static final float COMMON = 0.45F; //45% chance
-    private static final float UNCOMMON = 0.25F; //25% chance
-    private static final float RARE = 0.15F; //15% chance
-    private static final float VERY_RARE = 0.7F; //7% chance
-    private static final float ULTRA_RARE = 0.2F; //2% chance
+    private static final int VERY_COMMON = 60; //60% chance
+    private static final int COMMON = 45; //45% chance
+    private static final int UNCOMMON = 25; //25% chance
+    private static final int RARE = 15; //15% chance
+    private static final int VERY_RARE = 7; //7% chance
+    private static final int ULTRA_RARE = 2; //2% chance
 
     //QUALITY (luck makes higher quality items appear more and unluck doing the opposite, quality has 0 influence without the luck attribute)
     private static final int EXTREME_QUALITY = 6;
@@ -51,20 +55,26 @@ public class FFLootModifiers {
     public static final LootCondition.Builder ABOVE_DEEPSLATE = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.atLeast(0)));
     public static final LootCondition.Builder AT_DEEPSLATE = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.atMost(0)));
 
-//    public static void replaceLoot() {
-//        LootTableEvents.REPLACE.register((key, builder, source, manager) -> {
-//            RegistryWrapper.Impl<Biome> impl = manager.getWrapperOrThrow(RegistryKeys.BIOME);
-//            if (FISH.equals(key.getValue())) {
-//
-//                LootPool.Builder poolBuilder = LootPool.builder()
-//                        .conditionally(RandomChanceLootCondition.builder(UNCOMMON))
-//                        .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
-//                                .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST)))))
-//                        .with(ItemEntry.builder(FFItems.MACKEREL).quality(DECENT_QUALITY)
-//                                .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1, 1))).build());
-//
-//                builder.pool(poolBuilder.build());
-//            }
-//        });
-//    }
+    public static void replaceLoot() {
+        LootTableEvents.REPLACE.register((key, original, source, registries) -> {
+            RegistryWrapper.Impl<Biome> impl = registries.getWrapperOrThrow(RegistryKeys.BIOME);
+            if (FISH.equals(key.getValue())) {
+                LootPool.Builder lootPool = LootPool.builder()
+
+                //MACKEREL
+                .with(ItemEntry.builder(FFItems.MACKEREL).weight(COMMON).quality(DECENT_QUALITY)
+                        .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST))))).build());
+
+                return mergePools(original, lootPool.build());
+            }
+
+            return null;
+        });
+    }
+
+    private static LootTable mergePools(LootTable lootTable, LootPool lootPool) {
+        lootPool = LootPool.builder().with(lootTable.pools.getFirst().entries).with(lootPool.entries).build();
+        return LootTable.builder().pools(List.of(lootPool)).build();
+    }
 }

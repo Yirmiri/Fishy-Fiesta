@@ -22,7 +22,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     public void appendAxeMineable() {
         getOrCreateTagBuilder(BlockTags.AXE_MINEABLE)
-                .add(FFTags.BlockT.CRATES.id())
+                .addTag(FFTags.BlockT.CRATES)
         ;
     }
 
