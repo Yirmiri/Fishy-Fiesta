@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.datagen;
 
+import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.registry.RegistryWrapper;
@@ -13,6 +14,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
     @Override
     public void generateTranslations(RegistryWrapper.WrapperLookup lookup, TranslationBuilder build) {
+        //ITEMS
+        build.add(FFItems.MACKEREL, "Mackerel");
+        build.add(FFItems.COOKED_MACKEREL, "Cooked Mackerel");
 
         //ITEM GROUPS
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
