@@ -3,6 +3,7 @@ package net.azurune.fishy_fiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItemGroups;
 import net.azurune.fishy_fiesta.registry.FFItems;
+import net.azurune.fishy_fiesta.util.FFLootModifiers;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -17,5 +18,6 @@ public class FishyFiesta implements ModInitializer {
 		FFItems.loadItems();
 		FFBlocks.loadBlocks();
 		FFItemGroups.registerItemGroups();
+		FFLootModifiers.modifyLoot();
 	}
 }
