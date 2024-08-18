@@ -13,19 +13,19 @@ import net.minecraft.util.Identifier;
 public class FFBlocks {
 //    TODO: Change crate names
 //    TODO: Add custom block sounds for crates
-    public static final Block COMMON_CRATE = registerBlock("common_crate", new Block(AbstractBlock.Settings.copy(Blocks.JUNGLE_PLANKS)));
-    public static final Block CRATE = registerBlock("crate", new Block(AbstractBlock.Settings.copy(Blocks.OAK_PLANKS)));
-    public static final Block RARE_CRATE = registerBlock("rare_crate", new Block(AbstractBlock.Settings.copy(Blocks.SPRUCE_PLANKS)));
-    private static Block registerBlock(String name, Block block) {
-        registerBlockItem(name, new BlockItem(block, new Item.Settings()));
-        return Registry.register(Registries.BLOCK, Identifier.of(FishyFiesta.MOD_ID, name), block);
-    }
-    private static Block registerBlockNoItem(String name, Block block) {
-        return Registry.register(Registries.BLOCK, Identifier.of(FishyFiesta.MOD_ID, name), block);
+    public static final Block COMMON_CRATE = register("common_crate", new Block(AbstractBlock.Settings.copy(Blocks.JUNGLE_PLANKS)), true);
+    public static final Block CRATE = register("crate", new Block(AbstractBlock.Settings.copy(Blocks.OAK_PLANKS)), true);
+    public static final Block RARE_CRATE = register("rare_crate", new Block(AbstractBlock.Settings.copy(Blocks.SPRUCE_PLANKS)), true);
+
+    private static Block register(String id, Block block, boolean registerItem) {
+        if (registerItem) {
+            registerItem(id, new BlockItem(block, new Item.Settings()));
+        }
+        return Registry.register(Registries.BLOCK, Identifier.of(FishyFiesta.MOD_ID, id), block);
     }
 
-    private static void registerBlockItem(String name, Item item) {
-        Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, name), item);
+    private static void registerItem(String id, Item item) {
+        Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);
     }
 
     public static void loadBlocks() {
