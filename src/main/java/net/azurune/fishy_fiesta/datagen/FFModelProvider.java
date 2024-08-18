@@ -15,9 +15,6 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator generator) {
-        generator.registerSimpleCubeAll(FFBlocks.COMMON_CRATE);
-        generator.registerSimpleCubeAll(FFBlocks.CRATE);
-        generator.registerSimpleCubeAll(FFBlocks.RARE_CRATE);
     }
 
     @Override

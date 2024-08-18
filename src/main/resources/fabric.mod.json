@@ -18,6 +18,9 @@
 		"main": [
 			"net.azurune.fishy_fiesta.FishyFiesta"
 		],
+		"client": [
+			"net.azurune.fishy_fiesta.FishyFiestaClient"
+		],
 		"fabric-datagen": [
 			"net.azurune.fishy_fiesta.FishyFiestaDataGenerator"
 		]

@@ -1,0 +1,6 @@
+{
+  "parent": "fishy_fiesta:block/template_crate",
+  "textures": {
+    "texture": "fishy_fiesta:block/rare_crate"
+  }
+}
