@@ -1,4 +1,7 @@
 {
+  "block.fishy_fiesta.common_crate": "Common Crate",
+  "block.fishy_fiesta.crate": "Crate",
+  "block.fishy_fiesta.rare_crate": "Rare Crate",
   "item.fishy_fiesta.cooked_mackerel": "Cooked Mackerel",
   "item.fishy_fiesta.mackerel": "Mackerel",
   "itemgroup.feesh": "Fishy Fiesta"

@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.datagen;
 
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
@@ -14,7 +15,9 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator generator) {
-
+        generator.registerSimpleCubeAll(FFBlocks.COMMON_CRATE);
+        generator.registerSimpleCubeAll(FFBlocks.CRATE);
+        generator.registerSimpleCubeAll(FFBlocks.RARE_CRATE);
     }
 
     @Override

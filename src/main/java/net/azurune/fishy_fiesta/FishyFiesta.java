@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta;
 
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItemGroups;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.api.ModInitializer;
@@ -14,6 +15,7 @@ public class FishyFiesta implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		FFItems.loadItems();
+		FFBlocks.loadBlocks();
 		FFItemGroups.registerItemGroups();
 	}
 }
