@@ -3,16 +3,16 @@
 	"id": "fishy_fiesta",
 	"version": "${version}",
 	"name": "Fishy Fiesta",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "TFSIHSFISHIFSIHhis is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"Me!"
+		"Yirmiri, Hecco, and tellioari!"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "",
+		"sources": ""
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/fishy_fiesta/icon.png",
+	"license": "All Rights Reserved",
+	"icon": "icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
