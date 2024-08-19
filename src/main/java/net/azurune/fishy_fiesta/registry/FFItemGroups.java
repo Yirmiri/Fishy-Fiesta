@@ -16,9 +16,10 @@ public class FFItemGroups {
                         entries.add(FFItems.MACKEREL);
                         entries.add(FFItems.COOKED_MACKEREL);
 
-                        entries.add(FFBlocks.COMMON_CRATE);
+                        entries.add(FFBlocks.MOSSY_FISHING_CRATE);
+                        entries.add(FFBlocks.FISHING_CRATE);
+                        entries.add(FFBlocks.CHAINED_FISHING_CRATE);
                         entries.add(FFBlocks.CRATE);
-                        entries.add(FFBlocks.RARE_CRATE);
                     }).build());
     public static void registerItemGroups () {
 

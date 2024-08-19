@@ -1,0 +1,8 @@
+{
+  "crate_open": {
+    "subtitle": "subtitles.block.crate.open",
+    "sounds": [
+      "fishy_fiesta:crate/open1"
+    ]
+  }
+}

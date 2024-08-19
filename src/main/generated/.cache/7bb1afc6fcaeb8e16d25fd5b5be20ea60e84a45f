@@ -1,4 +1,5 @@
-// 1.21	2024-08-18T16:50:24.1416007	Fishy Fiesta/Block Loot Tables
-58b571d863d0a60020ef1d63be81ceb827d06815 data\fishy_fiesta\loot_table\blocks\common_crate.json
-ff7e0634d4e44c880e11ed93c2f4e2a59272d6a9 data\fishy_fiesta\loot_table\blocks\crate.json
-2ff5e4c0b624a83a87ed5a5c9b347f369de7ebd4 data\fishy_fiesta\loot_table\blocks\rare_crate.json
+// 1.21	2024-08-19T17:37:46.652174	Fishy Fiesta/Block Loot Tables
+eaf5ba7b238285c9fedc600694a4710d0cfe2b0a data/fishy_fiesta/loot_table/blocks/chained_fishing_crate.json
+ff7e0634d4e44c880e11ed93c2f4e2a59272d6a9 data/fishy_fiesta/loot_table/blocks/crate.json
+801f44e63bd0399d41c43ede63f791affd50c7c4 data/fishy_fiesta/loot_table/blocks/fishing_crate.json
+badf51d0103eb31ad24336fc6cbe726d67b2a64d data/fishy_fiesta/loot_table/blocks/mossy_fishing_crate.json

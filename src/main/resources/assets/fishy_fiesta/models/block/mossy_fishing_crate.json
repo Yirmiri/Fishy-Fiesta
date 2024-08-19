@@ -2,10 +2,10 @@
 	"credit": "Made with Blockbench by Hecco",
 	"parent": "minecraft:block/block",
 	"textures": {
-		"0": "fishy_fiesta:block/common_crate",
-		"1": "fishy_fiesta:block/common_crate_top",
+		"0": "fishy_fiesta:block/mossy_fishing_crate",
+		"1": "fishy_fiesta:block/mossy_fishing_crate_top",
 		"2": "fishy_fiesta:block/crate_top",
-		"particle": "fishy_fiesta:block/common_crate"
+		"particle": "fishy_fiesta:block/mossy_fishing_crate"
 	},
 	"elements": [
 		{

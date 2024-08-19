@@ -1,3 +1,3 @@
-// 1.21	2024-08-18T16:50:24.1286357	Fishy Fiesta/Tags for minecraft:block
-33992aef5502da9ee07ca5407645a60ca9df0c9b data\fishy_fiesta\tags\block\crates.json
-460bd20f7b085a370360148eff54629d3e3c7801 data\minecraft\tags\block\mineable\axe.json
+// 1.21	2024-08-19T17:37:46.649774	Fishy Fiesta/Tags for minecraft:block
+460bd20f7b085a370360148eff54629d3e3c7801 data/minecraft/tags/block/mineable/axe.json
+e12657a957961346cc8e82c91c9c88e2fbe3f08f data/fishy_fiesta/tags/block/crates.json

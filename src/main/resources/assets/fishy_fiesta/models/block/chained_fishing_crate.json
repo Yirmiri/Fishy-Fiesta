@@ -2,12 +2,12 @@
 	"credit": "Made with Blockbench by Hecco",
 	"parent": "minecraft:block/block",
 	"textures": {
-		"0": "fishy_fiesta:block/rare_crate",
-		"1": "fishy_fiesta:block/rare_crate_outer",
-		"2": "fishy_fiesta:block/rare_crate_chain",
-		"3": "fishy_fiesta:block/rare_crate_outer_top",
-		"4": "fishy_fiesta:block/rare_crate_top",
-		"particle": "fishy_fiesta:block/rare_crate"
+		"0": "fishy_fiesta:block/chained_fishing_crate",
+		"1": "fishy_fiesta:block/chained_fishing_crate_outer",
+		"2": "fishy_fiesta:block/chained_fishing_crate_chain",
+		"3": "fishy_fiesta:block/chained_fishing_crate_outer_top",
+		"4": "fishy_fiesta:block/chained_fishing_crate_top",
+		"particle": "fishy_fiesta:block/chained_fishing_crate"
 	},
 	"elements": [
 		{

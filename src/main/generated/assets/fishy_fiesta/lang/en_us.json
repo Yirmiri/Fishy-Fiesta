@@ -1,7 +1,8 @@
 {
-  "block.fishy_fiesta.common_crate": "Common Crate",
+  "block.fishy_fiesta.chained_fishing_crate": "Chained Fishing Crate",
   "block.fishy_fiesta.crate": "Crate",
-  "block.fishy_fiesta.rare_crate": "Rare Crate",
+  "block.fishy_fiesta.fishing_crate": "Fishing Crate",
+  "block.fishy_fiesta.mossy_fishing_crate": "Mossy Fishing Crate",
   "item.fishy_fiesta.cooked_mackerel": "Cooked Mackerel",
   "item.fishy_fiesta.mackerel": "Mackerel",
   "item.fishy_fiesta.mackerel_bucket": "Mackerel Bucket",

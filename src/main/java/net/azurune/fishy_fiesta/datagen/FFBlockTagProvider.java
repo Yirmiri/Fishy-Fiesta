@@ -28,9 +28,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     public void appendCrates() {
         getOrCreateTagBuilder(FFTags.BlockT.CRATES)
-                .add(FFBlocks.COMMON_CRATE)
-                .add(FFBlocks.CRATE)
-                .add(FFBlocks.RARE_CRATE)
+                .add(FFBlocks.MOSSY_FISHING_CRATE)
+                .add(FFBlocks.FISHING_CRATE)
+                .add(FFBlocks.CHAINED_FISHING_CRATE)
         ;
     }
 }

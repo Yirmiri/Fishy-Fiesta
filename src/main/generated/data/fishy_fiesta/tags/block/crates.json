@@ -1,7 +1,7 @@
 {
   "values": [
-    "fishy_fiesta:common_crate",
-    "fishy_fiesta:crate",
-    "fishy_fiesta:rare_crate"
+    "fishy_fiesta:mossy_fishing_crate",
+    "fishy_fiesta:fishing_crate",
+    "fishy_fiesta:chained_fishing_crate"
   ]
 }
