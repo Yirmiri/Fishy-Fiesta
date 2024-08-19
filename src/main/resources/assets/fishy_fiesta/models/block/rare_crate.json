@@ -1,6 +1,87 @@
 {
-  "parent": "fishy_fiesta:block/template_crate",
-  "textures": {
-    "texture": "fishy_fiesta:block/rare_crate"
-  }
+	"credit": "Made with Blockbench by Hecco",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"0": "fishy_fiesta:block/rare_crate",
+		"1": "fishy_fiesta:block/rare_crate_outer",
+		"2": "fishy_fiesta:block/rare_crate_chain",
+		"3": "fishy_fiesta:block/rare_crate_outer_top",
+		"4": "fishy_fiesta:block/rare_crate_top",
+		"particle": "fishy_fiesta:block/rare_crate"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#4"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#4"}
+			}
+		},
+		{
+			"from": [-0.5, -0.5, -0.5],
+			"to": [16.5, 16.5, 16.5],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#1"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#1"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#3"}
+			}
+		},
+		{
+			"from": [16.5, -0.5, -0.5],
+			"to": [-0.5, 16.5, 16.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [17, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#1"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#1"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#1"}
+			}
+		},
+		{
+			"from": [-1.5, -1.5, -0.45],
+			"to": [17.5, 17.5, -0.45],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 8, -0.45]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 0, 9.5], "texture": "#2"},
+				"south": {"uv": [9.5, 0, 0, 9.5], "rotation": 180, "texture": "#2"}
+			}
+		},
+		{
+			"from": [-1.5, -1.5, 16.45],
+			"to": [17.5, 17.5, 16.45],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 8, 16.45]},
+			"faces": {
+				"north": {"uv": [0, 0, 9.5, 9.5], "rotation": 180, "texture": "#2"},
+				"south": {"uv": [0, 0, 9.5, 9.5], "texture": "#2"}
+			}
+		},
+		{
+			"from": [-0.45, -1.5, -1.55],
+			"to": [-0.45, 17.5, 17.45],
+			"rotation": {"angle": -45, "axis": "x", "origin": [-0.45, 8, 7.95]},
+			"faces": {
+				"east": {"uv": [0, 9.5, 9.5, 0], "rotation": 270, "texture": "#2"},
+				"west": {"uv": [0, 9.5, 9.5, 0], "rotation": 270, "texture": "#2"}
+			}
+		},
+		{
+			"from": [16.45, -1.5, -1.55],
+			"to": [16.45, 17.5, 17.45],
+			"rotation": {"angle": -45, "axis": "x", "origin": [16.45, 8, 7.95]},
+			"faces": {
+				"east": {"uv": [0, 0, 9.5, 9.5], "rotation": 270, "texture": "#2"},
+				"west": {"uv": [0, 0, 9.5, 9.5], "rotation": 270, "texture": "#2"}
+			}
+		}
+	]
 }

@@ -9,5 +9,7 @@ public class FishyFiestaClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CRATE, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.COMMON_CRATE, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.RARE_CRATE, RenderLayer.getCutout());
     }
 }

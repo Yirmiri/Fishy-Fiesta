@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.block.CrateBlock;
+import net.azurune.fishy_fiesta.block.MiscCrateBlock;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -15,9 +16,9 @@ import net.minecraft.util.Identifier;
 public class FFBlocks {
     //CRATES
     //TODO: Improve names, add custom block sounds
-    public static final Block COMMON_CRATE = register("common_crate", new CrateBlock(FFProperties.BlockP.CRATE), true);
+    public static final Block COMMON_CRATE = register("common_crate", new MiscCrateBlock(FFProperties.BlockP.CRATE), true);
     public static final Block CRATE = register("crate", new CrateBlock(FFProperties.BlockP.CRATE), true);
-    public static final Block RARE_CRATE = register("rare_crate", new CrateBlock(FFProperties.BlockP.CRATE), true);
+    public static final Block RARE_CRATE = register("rare_crate", new MiscCrateBlock(FFProperties.BlockP.CRATE), true);
 
     private static Block register(String id, Block block, boolean registerItem) {
         if (registerItem) {
