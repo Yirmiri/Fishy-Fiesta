@@ -17,7 +17,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     @Override
     protected void configure(RegistryWrapper.WrapperLookup arg) {
         appendCrates();
+        appendPearlBlocks();
         appendAxeMineable();
+        appendPickaxeMineable();
     }
 
     public void appendAxeMineable() {
@@ -26,11 +28,26 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         ;
     }
 
-    public void appendCrates() {
-        getOrCreateTagBuilder(FFTags.BlockT.CRATES)
-                .add(FFBlocks.MOSSY_FISHING_CRATE)
-                .add(FFBlocks.FISHING_CRATE)
-                .add(FFBlocks.CHAINED_FISHING_CRATE)
+    public void appendPickaxeMineable() {
+        getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
+                .addTag(FFTags.BlockT.PEARL_BLOCKS)
         ;
+    }
+
+    public void appendPearlBlocks() {
+        getOrCreateTagBuilder(FFTags.BlockT.PEARL_BLOCKS)
+                .add(FFBlocks.SILVER_PEARL_BLOCK)
+                .add(FFBlocks.MURKY_PEARL_BLOCK)
+                .add(FFBlocks.ROSE_PEARL_BLOCK)
+        ;
+    }
+
+    public void appendCrates() {
+        for (String string : FFBlocks.CRATE_TYPES) {
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_fishing_crate"));
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get(string + "_fishing_crate"));
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_fishing_crate"));
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.CRATES.get(string + "_crate"));
+        }
     }
 }

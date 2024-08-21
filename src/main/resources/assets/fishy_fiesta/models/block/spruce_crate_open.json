@@ -1,0 +1,37 @@
+{
+	"credit": "Made with Blockbench by Hecco",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"0": "fishy_fiesta:block/spruce_crate_open_side",
+		"2": "fishy_fiesta:block/spruce_crate_top",
+		"3": "fishy_fiesta:block/spruce_crate_inside",
+		"4": "fishy_fiesta:block/spruce_crate_open_top",
+		"particle": "fishy_fiesta:block/spruce_crate_open_side"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#4"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#2"}
+			}
+		},
+		{
+			"from": [2, 16, 2],
+			"to": [14, 4, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, -8, 2]},
+			"faces": {
+				"north": {"uv": [2, 2, 14, 14], "texture": "#3"},
+				"east": {"uv": [2, 2, 14, 14], "texture": "#3"},
+				"south": {"uv": [2, 2, 14, 14], "texture": "#3"},
+				"west": {"uv": [2, 2, 14, 14], "texture": "#3"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#3"}
+			}
+		}
+	]
+}

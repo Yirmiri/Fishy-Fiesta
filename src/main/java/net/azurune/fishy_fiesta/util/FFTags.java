@@ -9,6 +9,7 @@ import net.minecraft.util.Identifier;
 public class FFTags {
     public static class BlockT {
         public static final TagKey<Block> CRATES = TagKey.of(RegistryKeys.BLOCK, Identifier.of(FishyFiesta.MOD_ID, "crates"));
+        public static final TagKey<Block> PEARL_BLOCKS = TagKey.of(RegistryKeys.BLOCK, Identifier.of(FishyFiesta.MOD_ID, "pearl_blocks"));
     }
 
     public static class ItemT {

@@ -46,11 +46,11 @@ public class CrateBlock extends Block {
         return super.onUse(state, world, pos, player, hit);
     }
 
-    public static void openCrate(World world, BlockPos pos) {
-        world.setBlockState(pos, FFBlocks.CRATE.getDefaultState());
+    public static void openCrate(World world, BlockPos pos, Block block) {
+        world.setBlockState(pos, FFBlocks.FISHING_CRATE_TO_CRATE.get(block).getDefaultState());
         world.playSound(null, pos, FFSounds.CRATE_OPEN, SoundCategory.BLOCKS, 1.0f, 0.8f + world.random.nextFloat() * 0.2f);
         for (int i = 0; i < 50 + world.random.nextBetween(0, 16); i++) {
-            world.addParticle(new BlockStateParticleEffect(ParticleTypes.BLOCK, FFBlocks.CRATE.getDefaultState()), (pos.getX() - 0.1) + (world.random.nextFloat() * 1.2), pos.getY() + (world.random.nextFloat() * 0.2)+ 1, (pos.getZ() - 0.1) + (world.random.nextFloat() * 1.2), (world.random.nextFloat() - 0.5) / 8, (world.random.nextFloat() - 0.3) / 4, (world.random.nextFloat() - 0.5) / 8);
+            world.addParticle(new BlockStateParticleEffect(ParticleTypes.BLOCK, block.getDefaultState()), (pos.getX() - 0.1) + (world.random.nextFloat() * 1.2), pos.getY() + (world.random.nextFloat() * 0.2)+ 1, (pos.getZ() - 0.1) + (world.random.nextFloat() * 1.2), (world.random.nextFloat() - 0.5) / 8, (world.random.nextFloat() - 0.3) / 4, (world.random.nextFloat() - 0.5) / 8);
         }
     }
 }

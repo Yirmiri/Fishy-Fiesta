@@ -1,7 +1,12 @@
 {
   "values": [
-    "fishy_fiesta:mossy_fishing_crate",
-    "fishy_fiesta:fishing_crate",
-    "fishy_fiesta:chained_fishing_crate"
+    "fishy_fiesta:mossy_oak_fishing_crate",
+    "fishy_fiesta:oak_fishing_crate",
+    "fishy_fiesta:chained_oak_fishing_crate",
+    "fishy_fiesta:oak_crate",
+    "fishy_fiesta:mossy_spruce_fishing_crate",
+    "fishy_fiesta:spruce_fishing_crate",
+    "fishy_fiesta:chained_spruce_fishing_crate",
+    "fishy_fiesta:spruce_crate"
   ]
 }

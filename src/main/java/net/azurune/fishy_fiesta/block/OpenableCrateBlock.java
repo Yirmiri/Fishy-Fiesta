@@ -27,7 +27,7 @@ public class OpenableCrateBlock extends Block {
     @Override
     protected ActionResult onUse(BlockState state, World world, BlockPos pos, PlayerEntity player, BlockHitResult hit) {
         if (player.getStackInHand(player.getActiveHand()).getItem() instanceof AxeItem) {
-            CrateBlock.openCrate(world, pos);
+            CrateBlock.openCrate(world, pos, this.asBlock());
             if (world.getServer() != null) {
                 LootTable lootTable = world.getServer().getReloadableRegistries().getLootTable(LOOT_TABLE);
                 LootContextParameterSet lootParams = (new LootContextParameterSet.Builder(world.getServer().getOverworld())).add(LootContextParameters.ORIGIN, pos.toCenterPos()).add(LootContextParameters.TOOL, ItemStack.EMPTY).add(LootContextParameters.BLOCK_STATE, this.getDefaultState()).build(LootContextTypes.BLOCK);

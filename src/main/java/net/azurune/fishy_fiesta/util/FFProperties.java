@@ -10,6 +10,8 @@ public class FFProperties {
     public static class BlockP {
         //MISC
         public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
+
+        public static final AbstractBlock.Settings PEARL_BLOCK = AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK);
     }
 
     public static class ItemP {

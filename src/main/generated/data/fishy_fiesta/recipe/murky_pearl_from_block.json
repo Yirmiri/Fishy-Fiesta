@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "murky_pearl",
+  "ingredients": [
+    {
+      "item": "fishy_fiesta:murky_pearl_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "fishy_fiesta:murky_pearl"
+  }
+}
