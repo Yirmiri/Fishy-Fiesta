@@ -49,6 +49,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         //ITEM GROUPS
         build.add("itemgroup.feesh", "Fishy Fiesta");
 
+        build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
+        build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
+        build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
             if(usedTranslationKeys.contains(key)) { continue; }

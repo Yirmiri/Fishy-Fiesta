@@ -1,0 +1,9 @@
+{
+  "asset_name": "rose_pearl",
+  "description": {
+    "color": "#ffa1a6",
+    "translate": "trim_material.fishy_fiesta.rose_pearl"
+  },
+  "ingredient": "fishy_fiesta:rose_pearl",
+  "item_model_index": 0.103
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "silver_pearl",
+  "description": {
+    "color": "#cbcbef",
+    "translate": "trim_material.fishy_fiesta.silver_pearl"
+  },
+  "ingredient": "fishy_fiesta:silver_pearl",
+  "item_model_index": 0.101
+}

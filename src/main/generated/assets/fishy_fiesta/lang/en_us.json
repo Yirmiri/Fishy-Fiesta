@@ -16,5 +16,8 @@
   "item.fishy_fiesta.murky_pearl": "Murky Pearl",
   "item.fishy_fiesta.rose_pearl": "Rose Pearl",
   "item.fishy_fiesta.silver_pearl": "Silver Pearl",
-  "itemgroup.feesh": "Fishy Fiesta"
+  "itemgroup.feesh": "Fishy Fiesta",
+  "trim_material.fishy_fiesta.silver_murky": "Murky Material",
+  "trim_material.fishy_fiesta.silver_pearl": "Silver Material",
+  "trim_material.fishy_fiesta.silver_rose": "Rose Material"
 }

@@ -17,11 +17,20 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     @Override
     protected void configure(RegistryWrapper.WrapperLookup arg) {
         appendFishes();
+        appendTrimMaterials();
     }
 
     public void appendFishes() {
         getOrCreateTagBuilder(ItemTags.FISHES)
                 .add(FFItems.MACKEREL)
+        ;
+    }
+
+    public void appendTrimMaterials() {
+        getOrCreateTagBuilder(ItemTags.TRIM_MATERIALS)
+                .add(FFItems.SILVER_PEARL)
+                .add(FFItems.MURKY_PEARL)
+                .add(FFItems.ROSE_PEARL)
         ;
     }
 }

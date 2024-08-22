@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "trims/items/leggings_trim",
+        "trims/items/chestplate_trim",
+        "trims/items/helmet_trim",
+        "trims/items/boots_trim"
+      ],
+      "palette_key": "trims/color_palettes/trim_palette",
+      "permutations": {
+        "silver_pearl": "fishy_fiesta:trims/color_palettes/silver_pearl",
+        "murky_pearl": "fishy_fiesta:trims/color_palettes/murky_pearl",
+        "rose_pearl": "fishy_fiesta:trims/color_palettes/rose_pearl"
+      }
+    }
+  ]
+}

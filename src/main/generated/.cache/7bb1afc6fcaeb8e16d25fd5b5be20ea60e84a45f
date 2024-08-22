@@ -1,4 +1,4 @@
-// 1.21	2024-08-21T18:44:24.422504	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-08-21T19:41:05.235452	Fishy Fiesta/Block Loot Tables
 94edb2974442d2215420980650108eb27d9c7f99 data/fishy_fiesta/loot_table/blocks/mossy_oak_fishing_crate.json
 e7d5901c132d6060c4bb1a92b78a0b8c293e7d85 data/fishy_fiesta/loot_table/blocks/chained_oak_fishing_crate.json
 d55db9fab992f2ca8e175cfb107690fc8b9e6a64 data/fishy_fiesta/loot_table/blocks/spruce_fishing_crate.json
@@ -7,6 +7,6 @@ d55db9fab992f2ca8e175cfb107690fc8b9e6a64 data/fishy_fiesta/loot_table/blocks/spr
 eccf542c8df5d4df3cbcf573502b362b53f1e5a7 data/fishy_fiesta/loot_table/blocks/spruce_crate.json
 bd4ea02def288d145393f9e20a42bc14926c3e16 data/fishy_fiesta/loot_table/blocks/oak_crate.json
 c75db60447d593957aa55a80c2f80c593c908f0d data/fishy_fiesta/loot_table/blocks/mossy_spruce_fishing_crate.json
-2cc4e46601042e5486424f67ff5d0a9a8f96895d data/fishy_fiesta/loot_table/blocks/oak_fishing_crate.json
 155662f401f10f857319fe5613a99577c0e616d9 data/fishy_fiesta/loot_table/blocks/silver_pearl_block.json
+2cc4e46601042e5486424f67ff5d0a9a8f96895d data/fishy_fiesta/loot_table/blocks/oak_fishing_crate.json
 52fb1dfce2b5f5f7c86d8d9766abd6f4b8c1f9c0 data/fishy_fiesta/loot_table/blocks/murky_pearl_block.json
