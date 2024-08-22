@@ -5,6 +5,7 @@ import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.sound.BlockSoundGroup;
+import net.minecraft.util.Rarity;
 
 public class FFProperties {
     public static class BlockP {
@@ -15,6 +16,11 @@ public class FFProperties {
     }
 
     public static class ItemP {
+        //GENERIC
+        public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
+        public static final Item.Settings GENERIC_RARE = new Item.Settings().rarity(Rarity.RARE);
+        public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
+
         //FISH
         public static final Item.Settings MACKEREL = new Item.Settings().food(FFFoods.MACKEREL);
         public static final Item.Settings COOKED_MACKEREL = new Item.Settings().food(FFFoods.COOKED_MACKEREL);

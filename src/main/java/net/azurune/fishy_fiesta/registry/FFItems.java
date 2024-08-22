@@ -16,9 +16,9 @@ public class FFItems {
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, FFProperties.ItemP.MACKEREL));
 
-    public static final Item SILVER_PEARL = register("silver_pearl", new Item(new Item.Settings()));
-    public static final Item MURKY_PEARL = register("murky_pearl", new Item(new Item.Settings()));
-    public static final Item ROSE_PEARL = register("rose_pearl", new Item(new Item.Settings()));
+    public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
+    public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_RARE));
+    public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
 
     private static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);
