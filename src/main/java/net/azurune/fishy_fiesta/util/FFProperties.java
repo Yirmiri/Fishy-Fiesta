@@ -18,6 +18,7 @@ public class FFProperties {
 
     public static class ItemP {
         //GENERIC
+        public static final Item.Settings GENERIC = new Item.Settings();
         public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
         public static final Item.Settings GENERIC_RARE = new Item.Settings().rarity(Rarity.RARE);
         public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
