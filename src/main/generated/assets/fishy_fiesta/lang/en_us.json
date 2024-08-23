@@ -3,11 +3,14 @@
   "block.fishy_fiesta.chained_spruce_fishing_crate": "Chained Spruce Fishing Crate",
   "block.fishy_fiesta.mossy_oak_fishing_crate": "Mossy Oak Fishing Crate",
   "block.fishy_fiesta.mossy_spruce_fishing_crate": "Mossy Spruce Fishing Crate",
-  "block.fishy_fiesta.murky_pearl_block": "Murky Pearl Block",
+  "block.fishy_fiesta.murky_pearl_block": "Block of Murky Pearls",
+  "block.fishy_fiesta.murky_pearl_lantern": "Murky Pearl Lantern",
   "block.fishy_fiesta.oak_crate": "Oak Crate",
   "block.fishy_fiesta.oak_fishing_crate": "Oak Fishing Crate",
-  "block.fishy_fiesta.rose_pearl_block": "Rose Pearl Block",
-  "block.fishy_fiesta.silver_pearl_block": "Silver Pearl Block",
+  "block.fishy_fiesta.rose_pearl_block": "Block of Rose Pearls",
+  "block.fishy_fiesta.rose_pearl_lantern": "Rose Pearl Lantern",
+  "block.fishy_fiesta.silver_pearl_block": "Block of Silver Pearls",
+  "block.fishy_fiesta.silver_pearl_lantern": "Silver Pearl Lantern",
   "block.fishy_fiesta.spruce_crate": "Spruce Crate",
   "block.fishy_fiesta.spruce_fishing_crate": "Spruce Fishing Crate",
   "item.fishy_fiesta.cooked_mackerel": "Cooked Mackerel",
@@ -17,7 +20,7 @@
   "item.fishy_fiesta.rose_pearl": "Rose Pearl",
   "item.fishy_fiesta.silver_pearl": "Silver Pearl",
   "itemgroup.feesh": "Fishy Fiesta",
-  "trim_material.fishy_fiesta.silver_murky": "Murky Material",
-  "trim_material.fishy_fiesta.silver_pearl": "Silver Material",
-  "trim_material.fishy_fiesta.silver_rose": "Rose Material"
+  "trim_material.fishy_fiesta.murky_pearl": "Murky Material",
+  "trim_material.fishy_fiesta.rose_pearl": "Rose Material",
+  "trim_material.fishy_fiesta.silver_pearl": "Silver Material"
 }

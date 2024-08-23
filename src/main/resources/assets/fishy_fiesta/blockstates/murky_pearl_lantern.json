@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern"
+    },
+    "facing=down": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "fishy_fiesta:block/murky_pearl_lantern",
+      "x": 90,
+      "y": -90
+    }
+  }
+}

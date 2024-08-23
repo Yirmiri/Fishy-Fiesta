@@ -3,6 +3,7 @@ package net.azurune.fishy_fiesta.registry;
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.block.CrateBlock;
 import net.azurune.fishy_fiesta.block.OpenableCrateBlock;
+import net.azurune.fishy_fiesta.block.PearlLanternBlock;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -37,6 +38,10 @@ public class FFBlocks {
     public static final Block SILVER_PEARL_BLOCK = register("silver_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.WHITE)), true);
     public static final Block MURKY_PEARL_BLOCK = register("murky_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.DARK_AQUA)), true);
     public static final Block ROSE_PEARL_BLOCK = register("rose_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.RAW_IRON_PINK)), true);
+
+    public static final Block SILVER_PEARL_LANTERN = register("silver_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
+    public static final Block MURKY_PEARL_LANTERN = register("murky_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
+    public static final Block ROSE_PEARL_LANTERN = register("rose_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
 
     public static void registerCrates() {
         CRATE_TYPES.add("oak");

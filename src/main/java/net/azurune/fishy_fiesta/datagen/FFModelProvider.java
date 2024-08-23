@@ -28,5 +28,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.SILVER_PEARL, Models.GENERATED);
         generator.register(FFItems.MURKY_PEARL, Models.GENERATED);
         generator.register(FFItems.ROSE_PEARL, Models.GENERATED);
+        generator.register(FFBlocks.SILVER_PEARL_LANTERN.asItem(), Models.GENERATED);
+        generator.register(FFBlocks.MURKY_PEARL_LANTERN.asItem(), Models.GENERATED);
+        generator.register(FFBlocks.ROSE_PEARL_LANTERN.asItem(), Models.GENERATED);
     }
 }

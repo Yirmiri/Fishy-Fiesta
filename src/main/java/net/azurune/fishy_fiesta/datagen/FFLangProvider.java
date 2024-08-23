@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
@@ -52,6 +53,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+
+        generate(build, FFBlocks.SILVER_PEARL_BLOCK, "Block of Silver Pearls");
+        generate(build, FFBlocks.MURKY_PEARL_BLOCK, "Block of Murky Pearls");
+        generate(build, FFBlocks.ROSE_PEARL_BLOCK, "Block of Rose Pearls");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();

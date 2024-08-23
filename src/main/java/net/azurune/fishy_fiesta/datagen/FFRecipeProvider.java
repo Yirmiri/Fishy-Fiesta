@@ -7,7 +7,9 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.data.server.recipe.RecipeExporter;
 import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemConvertible;
+import net.minecraft.item.Items;
 import net.minecraft.recipe.*;
 import net.minecraft.recipe.book.RecipeCategory;
 import net.minecraft.registry.RegistryWrapper;
@@ -33,6 +35,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerReversibleCompactingRecipes(exporter, RecipeCategory.MISC, FFItems.SILVER_PEARL, RecipeCategory.DECORATIONS, FFBlocks.SILVER_PEARL_BLOCK, "silver_pearl_block", "silver_pearl_block", "silver_pearl_from_block", "silver_pearl");
         offerReversibleCompactingRecipes(exporter, RecipeCategory.MISC, FFItems.MURKY_PEARL, RecipeCategory.DECORATIONS, FFBlocks.MURKY_PEARL_BLOCK, "murky_pearl_block", "murky_pearl_block", "murky_pearl_from_block", "murky_pearl");
         offerReversibleCompactingRecipes(exporter, RecipeCategory.MISC, FFItems.ROSE_PEARL, RecipeCategory.DECORATIONS, FFBlocks.ROSE_PEARL_BLOCK, "rose_pearl_block", "rose_pearl_block", "rose_pearl_from_block", "rose_pearl");
+
+        offerPearlLanternRecipe(FFBlocks.SILVER_PEARL_LANTERN, FFItems.SILVER_PEARL);
+        offerPearlLanternRecipe(FFBlocks.MURKY_PEARL_LANTERN, FFItems.MURKY_PEARL);
+        offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN, FFItems.ROSE_PEARL);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -47,5 +53,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .input('#', input)
                 .pattern("##")
                 .pattern("##");
+    }
+
+    public void offerPearlLanternRecipe(ItemConvertible output, Item input) {
+        ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, output, 1)
+                .pattern(" P ")
+                .pattern("P#P")
+                .pattern(" # ")
+                .input('P', input)
+                .input('#', Items.IRON_INGOT);
     }
 }

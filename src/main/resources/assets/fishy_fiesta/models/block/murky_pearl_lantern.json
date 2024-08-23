@@ -3,7 +3,7 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"1": "fishy_fiesta:block/murky_pearl_lantern",
-		"particle": "fishy_fiesta:block/murky_pearl_lantern_particle"
+		"particle": "fishy_fiesta:item/murky_pearl_lantern"
 	},
 	"elements": [
 		{
