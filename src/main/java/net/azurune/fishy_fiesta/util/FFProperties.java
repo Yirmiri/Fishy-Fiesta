@@ -26,5 +26,6 @@ public class FFProperties {
         //FISH
         public static final Item.Settings MACKEREL = new Item.Settings().food(FFFoods.MACKEREL);
         public static final Item.Settings COOKED_MACKEREL = new Item.Settings().food(FFFoods.COOKED_MACKEREL);
+
     }
 }

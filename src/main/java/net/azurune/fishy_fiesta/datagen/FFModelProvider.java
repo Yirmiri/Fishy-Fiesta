@@ -18,6 +18,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.registerSimpleCubeAll(FFBlocks.SILVER_PEARL_BLOCK);
         generator.registerSimpleCubeAll(FFBlocks.MURKY_PEARL_BLOCK);
         generator.registerSimpleCubeAll(FFBlocks.ROSE_PEARL_BLOCK);
+
+        generator.registerCoral(FFBlocks.CORALS.get("sun_coral"), FFBlocks.CORALS.get("dead_sun_coral"), FFBlocks.CORALS.get("sun_coral_block"), FFBlocks.CORALS.get("dead_sun_coral_block"), FFBlocks.CORALS.get("sun_coral_fan"), FFBlocks.CORALS.get("dead_sun_coral_fan"), FFBlocks.CORALS.get("sun_coral_wall_fan"), FFBlocks.CORALS.get("dead_sun_coral_wall_fan"));
+        generator.registerCoral(FFBlocks.CORALS.get("hammer_coral"), FFBlocks.CORALS.get("dead_hammer_coral"), FFBlocks.CORALS.get("hammer_coral_block"), FFBlocks.CORALS.get("dead_hammer_coral_block"), FFBlocks.CORALS.get("hammer_coral_fan"), FFBlocks.CORALS.get("dead_hammer_coral_fan"), FFBlocks.CORALS.get("hammer_coral_wall_fan"), FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"));
     }
 
     @Override

@@ -21,6 +21,18 @@ public class FishyFiestaClient implements ClientModInitializer {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.SILVER_PEARL_LANTERN, RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.MURKY_PEARL_LANTERN, RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.ROSE_PEARL_LANTERN, RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral_wall_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral_wall_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_wall_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"), RenderLayer.getCutout());
         }
     }
 }

@@ -17,6 +17,19 @@ public class FFItemGroups {
                     .icon(() -> new ItemStack(FFItems.MACKEREL)).entries((displayContext, entries) -> {
                         entries.add(FFItems.MACKEREL);
                         entries.add(FFItems.COOKED_MACKEREL);
+                        entries.add(FFBlocks.CORALS.get("sun_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("sun_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
+                        entries.add(FFBlocks.CORALS.get("dead_sun_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_sun_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_sun_coral_fan"));
+
+                        entries.add(FFBlocks.CORALS.get("hammer_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("hammer_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("hammer_coral_fan"));
+                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_hammer_coral_fan"));
 
                         for (String string : FFBlocks.CRATE_TYPES) {
                             entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_fishing_crate"));
