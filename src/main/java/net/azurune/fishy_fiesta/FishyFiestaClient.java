@@ -14,6 +14,7 @@ import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
 
 @Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
@@ -50,6 +51,7 @@ public class FishyFiestaClient implements ClientModInitializer {
 
             EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
         }
     }
 }

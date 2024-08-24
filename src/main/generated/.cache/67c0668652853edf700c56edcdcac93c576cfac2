@@ -1,4 +1,4 @@
-// 1.21	2024-08-24T01:04:14.7100478	Fishy Fiesta/Model Definitions
+// 1.21	2024-08-24T01:38:17.1730468	Fishy Fiesta/Model Definitions
 b4e22fcc04cff1390dbda737360ef81f1cd95256 assets\fishy_fiesta\models\item\silver_pearl_block.json
 fc20500e6c78d30a138f203b233551eb2a188828 assets\fishy_fiesta\models\block\sun_coral.json
 cfb265e0e0184ac158f299bea8ac6d5b9aee05f3 assets\fishy_fiesta\models\block\dead_hammer_coral_fan.json
@@ -7,6 +7,7 @@ cf16ca968800cc9931cd7a73d66f6c70b2de487a assets\fishy_fiesta\models\block\hammer
 43e57cc7aeeb71e123a2ec15d9b6fd89da8e4824 assets\fishy_fiesta\blockstates\silver_pearl_block.json
 790a1ab8b2151b912596cafcec7af243c6446e33 assets\fishy_fiesta\models\item\rose_pearl.json
 1a073a6d12a4c272c98babaf55a5d0d06320718e assets\fishy_fiesta\models\item\dead_hammer_coral_wall_fan.json
+3b4721ad40f437dbbdb2a03db781c9045871833e assets\fishy_fiesta\models\item\goldfish.json
 104b1e4c3ed801b1a5a10a9974ab107b0c7661cc assets\fishy_fiesta\blockstates\sun_coral_block.json
 8272e65e8313c97f93c475b1c2598b8e82f1d43c assets\fishy_fiesta\models\item\murky_pearl.json
 7704dfad5567d01621312171c759810ecd54bbd0 assets\fishy_fiesta\models\item\sun_coral.json
@@ -24,6 +25,7 @@ ae74e902ce563f292ad217caf24b2869b6d6dae6 assets\fishy_fiesta\models\block\silver
 182af284a4ce707a44aac4876ac1c5b42b3a1211 assets\fishy_fiesta\models\item\mackerel_bucket.json
 239ca0f7eb801489bbb4f2d861fb4aca78a66b13 assets\fishy_fiesta\models\block\dead_hammer_coral_wall_fan.json
 e4b572f81d02478a02c269de29fc9efc478233ce assets\fishy_fiesta\blockstates\dead_sun_coral.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\fishy_fiesta\models\item\goldfish_spawn_egg.json
 1cc75a4aed1ab75886bdc6b78d6b0599f0c221bc assets\fishy_fiesta\models\item\rose_pearl_block.json
 6424ca29e71e1ca509576aa7e6a61bc9036707f4 assets\fishy_fiesta\models\item\sun_coral_wall_fan.json
 feb0051188af967d187fe7abe1b338aceb74c381 assets\fishy_fiesta\blockstates\dead_hammer_coral_wall_fan.json

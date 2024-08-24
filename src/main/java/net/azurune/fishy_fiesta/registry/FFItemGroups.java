@@ -42,6 +42,7 @@ public class FFItemGroups {
                             entries.add(FFBlocks.CRATES.get(string + "_crate"));
                         }
 
+                        entries.add(FFItems.EMPTY_BOTTLE);
                         entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
 
                         entries.add(FFItems.SILVER_PEARL);
