@@ -58,9 +58,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFBlocks.MURKY_PEARL_BLOCK, "Block of Murky Pearls");
         generate(build, FFBlocks.ROSE_PEARL_BLOCK, "Block of Rose Pearls");
 
+        generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
+
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
-            if(usedTranslationKeys.contains(key)) { continue; }
+            if (usedTranslationKeys.contains(key)) { continue; }
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
