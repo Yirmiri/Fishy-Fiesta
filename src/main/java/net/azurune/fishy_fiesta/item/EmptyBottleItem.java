@@ -35,6 +35,9 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
 
         user.incrementStat(Stats.USED.getOrCreateStat(this));
         itemStack.decrementUnlessCreative(1, user);
+        if (!world.isClient && user instanceof PlayerEntity player) {
+            player.getItemCooldownManager().set(this, 8);
+        }
         return TypedActionResult.success(itemStack, world.isClient());
     }
 
