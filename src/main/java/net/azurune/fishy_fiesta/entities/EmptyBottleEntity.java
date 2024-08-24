@@ -12,6 +12,7 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.particle.ItemStackParticleEffect;
 import net.minecraft.particle.ParticleEffect;
 import net.minecraft.particle.ParticleTypes;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.hit.EntityHitResult;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.world.World;
@@ -37,7 +38,7 @@ public class EmptyBottleEntity extends ThrownItemEntity {
     private ParticleEffect getParticleParameters() {
         ItemStack itemStack = this.getStack();
         return (!itemStack.isEmpty() && !itemStack.isOf(this.getDefaultItem())
-                ? new ItemStackParticleEffect(ParticleTypes.ITEM, itemStack) : ParticleTypes.ITEM_SNOWBALL);
+                ? new ItemStackParticleEffect(ParticleTypes.ITEM, itemStack) : ParticleTypes.CRIT);
     }
 
     @Override
@@ -63,6 +64,7 @@ public class EmptyBottleEntity extends ThrownItemEntity {
     protected void onCollision(HitResult hitResult) {
         super.onCollision(hitResult);
         if (!this.getWorld().isClient) {
+            this.playSound(SoundEvents.BLOCK_GLASS_BREAK, 0.8F, -0.5F);
             this.getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
             this.discard();
         }

@@ -3,7 +3,6 @@ package net.azurune.fishy_fiesta.item;
 import net.azurune.fishy_fiesta.entities.EmptyBottleEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.ProjectileEntity;
-import net.minecraft.entity.projectile.thrown.SnowballEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ProjectileItem;
