@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
+import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
@@ -41,18 +42,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(translationBuilder, item.getTranslationKey(), translation);
     }
 
-    private void generateRaw(TranslationBuilder translationBuilder, String key, String translation) {
-        translationBuilder.add(key, translation);
-    }
-
     @Override
     public void generateTranslations(RegistryWrapper.WrapperLookup lookup, TranslationBuilder build) {
         //ITEM GROUPS
-        build.add("itemgroup.feesh", "Fishy Fiesta");
+        generate(build, "itemgroup.feesh", "Fishy Fiesta");
 
-        build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
-        build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
-        build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+        generate(build, FFItems.MACKEREL_BUCKET, "Bucket of Mackerel");
+        generate(build, FFItems.GOLDFISH_BUCKET, "Bucket of Goldfish");
+
+        generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
+        generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
+        generate(build, "trim_material.fishy_fiesta.rose_pearl", "Rose Material");
 
         generate(build, FFBlocks.SILVER_PEARL_BLOCK, "Block of Silver Pearls");
         generate(build, FFBlocks.MURKY_PEARL_BLOCK, "Block of Murky Pearls");
