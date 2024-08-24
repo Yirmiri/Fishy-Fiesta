@@ -122,5 +122,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
         build.add("bottle_message.fishy_fiesta.msg44", "Snow Pig by Uraneptus is the best mod ever, go download");
         build.add("bottle_message.fishy_fiesta.msg45", "Guess we doin quotes now");
+        build.add("bottle_message.fishy_fiesta.msg46", "Also try Bountiful Fares!");
+        build.add("bottle_message.fishy_fiesta.msg47", "Also try Excessive Building!");
+        build.add("bottle_message.fishy_fiesta.msg48", "Also try Urban Decor!");
+        build.add("bottle_message.fishy_fiesta.msg49", "Also try Fishy Fiesta!");
     }
 }
