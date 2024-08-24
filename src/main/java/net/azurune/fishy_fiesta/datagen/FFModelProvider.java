@@ -6,7 +6,11 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.data.client.BlockStateModelGenerator;
 import net.minecraft.data.client.ItemModelGenerator;
+import net.minecraft.data.client.Model;
 import net.minecraft.data.client.Models;
+import net.minecraft.util.Identifier;
+
+import java.util.Optional;
 
 public class FFModelProvider extends FabricModelProvider {
     public FFModelProvider(FabricDataOutput output) {
@@ -34,5 +38,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFBlocks.SILVER_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFBlocks.MURKY_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFBlocks.ROSE_PEARL_LANTERN.asItem(), Models.GENERATED);
+        generator.register(FFItems.MACKEREL_SPAWN_EGG, new Model(Optional.of(Identifier.of("item/template_spawn_egg")), Optional.empty()));
     }
 }

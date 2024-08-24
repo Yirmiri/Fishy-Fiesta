@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:air"
+          "name": "fishy_fiesta:puffer_block"
         }
       ],
       "rolls": 1.0

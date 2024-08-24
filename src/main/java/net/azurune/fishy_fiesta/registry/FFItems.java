@@ -6,6 +6,7 @@ import net.minecraft.block.Block;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.EntityBucketItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.SpawnEggItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.SoundEvents;
@@ -19,6 +20,7 @@ public class FFItems {
     public static final Map<String, Item> CORAL_ITEMS = new HashMap<>();
 
     //FISH
+    public static final Item MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", new SpawnEggItem(FFEntities.MACKEREL, 0x5ba799, 0x2d7997, new Item.Settings()));
     public static final Item MACKEREL = register("mackerel", new Item(FFProperties.ItemP.MACKEREL));
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, FFProperties.ItemP.MACKEREL));

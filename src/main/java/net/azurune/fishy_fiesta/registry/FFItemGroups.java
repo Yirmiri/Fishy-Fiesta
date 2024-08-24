@@ -15,6 +15,7 @@ public class FFItemGroups {
     public static ItemGroup FEESH = Registry.register(Registries.ITEM_GROUP, Identifier.of(FishyFiesta.MOD_ID, "feesh"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.feesh"))
                     .icon(() -> new ItemStack(FFItems.MACKEREL)).entries((displayContext, entries) -> {
+                        entries.add(FFItems.MACKEREL_SPAWN_EGG);
                         entries.add(FFItems.MACKEREL);
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));

@@ -1,16 +1,21 @@
 package net.azurune.fishy_fiesta;
 
-import net.azurune.fishy_fiesta.block.CrateBlock;
-import net.azurune.fishy_fiesta.block.OpenableCrateBlock;
+import net.azurune.fishy_fiesta.entities.model.MackerelEntityModel;
+import net.azurune.fishy_fiesta.entities.renderer.MackerelEntityRenderer;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
-import net.azurune.fishy_fiesta.registry.FFLootTables;
-import net.azurune.fishy_fiesta.util.FFProperties;
+import net.azurune.fishy_fiesta.registry.FFEntities;
+import net.azurune.fishy_fiesta.registry.FFModelLayers;
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
-import net.minecraft.block.Block;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
 
+@Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
+    private static boolean isModelLayerRegistered = false;
     @Override
     public void onInitializeClient() {
         for (String string : FFBlocks.CRATE_TYPES) {
@@ -34,6 +39,12 @@ public class FishyFiestaClient implements ClientModInitializer {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_wall_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"), RenderLayer.getCutout());
+            if (!isModelLayerRegistered) {
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.LAYER, MackerelEntityModel::getTexturedModelData);
+                isModelLayerRegistered = true;
+            }
+            EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
+
         }
     }
 }
