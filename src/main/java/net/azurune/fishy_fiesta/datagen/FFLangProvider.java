@@ -76,6 +76,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         }
 
         //MESSAGES (IN BOTTLES)
+        build.add("bottle_message.fishy_fiesta.msg0", "I forgot this message so now I'll share with the world that I forgot this message");
         build.add("bottle_message.fishy_fiesta.msg1", "You know what that means, FISH");
         build.add("bottle_message.fishy_fiesta.msg2", "So pick up your brush, and paint, the world, §4RED");
         build.add("bottle_message.fishy_fiesta.msg3", "We are gonna need a bigger rod");
