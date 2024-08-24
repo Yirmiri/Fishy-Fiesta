@@ -1,6 +1,8 @@
 package net.azurune.fishy_fiesta;
 
+import net.azurune.fishy_fiesta.entities.model.GoldfishEntityModel;
 import net.azurune.fishy_fiesta.entities.model.MackerelEntityModel;
+import net.azurune.fishy_fiesta.entities.renderer.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.renderer.MackerelEntityRenderer;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFEntities;
@@ -40,10 +42,12 @@ public class FishyFiestaClient implements ClientModInitializer {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_wall_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"), RenderLayer.getCutout());
             if (!isModelLayerRegistered) {
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.LAYER, MackerelEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
             EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
 
         }
     }

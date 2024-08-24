@@ -18,7 +18,7 @@ public class MackerelEntityRenderer extends MobEntityRenderer<MackerelEntity, Ma
     private static final Identifier TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/mackerel.png");
 
     public MackerelEntityRenderer(EntityRendererFactory.Context context) {
-        super(context, new MackerelEntityModel<>(context.getPart(FFModelLayers.LAYER)), 0.3F);
+        super(context, new MackerelEntityModel<>(context.getPart(FFModelLayers.MACKEREL)), 0.3F);
     }
 
     @Override

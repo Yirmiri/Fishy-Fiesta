@@ -19,17 +19,6 @@ public class MackerelEntityModel<T extends MackerelEntity> extends EntityModel<T
         this.tailFin = root.getChild("tail_fin");
     }
 
-//    public static TexturedModelData getTexturedModelData() {
-//        ModelData modelData = new ModelData();
-//        ModelPartData modelPartData = modelData.getRoot();
-//        modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-1.0F, -4.0F, -9.0F, 2.0F, 4.0F, 10.0F), ModelTransform.pivot(0.0F, 2.0F, 4.0F));
-//        modelPartData.addChild("top_fin", ModelPartBuilder.create().uv(24, -4).cuboid(0.0F, -2.0F, -3.0F, 0.0F, 2.0F, 4.0F), ModelTransform.pivot(0.0F, -2.0F, 1.0F));
-//        modelPartData.addChild("tail_fin", ModelPartBuilder.create().uv(24, 1).cuboid(0.0F, -2.0F, 0.0F, 0.0F, 4.0F, 3.0F), ModelTransform.pivot(0.0F, 0.0F, 5.0F));
-//        modelPartData.addChild("left_fin", ModelPartBuilder.create().uv(24, 0).cuboid(0.0F, 0.0F, -1.0F, 0.0F, 2.0F, 2.0F), ModelTransform.of(1.0F, 0.0F, 0.0F, 0.0F, 0.0F, -0.5236F));
-//        modelPartData.addChild("right_fin", ModelPartBuilder.create().uv(24, 0).mirrored().cuboid(0.0F, 0.0F, -1.0F, 0.0F, 2.0F, 2.0F), ModelTransform.of(-1.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.5236F));
-//        return TexturedModelData.of(modelData, 32, 32);
-//    }
-
     public static TexturedModelData getTexturedModelData() {
         ModelData modelData = new ModelData();
         ModelPartData modelPartData = modelData.getRoot();

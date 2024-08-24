@@ -15,7 +15,7 @@ public class MackerelEntity extends SchoolingFishEntity {
     }
 
     public int getMaxGroupSize() {
-        return 5;
+        return 10;
     }
 
     public ItemStack getBucketItem() {

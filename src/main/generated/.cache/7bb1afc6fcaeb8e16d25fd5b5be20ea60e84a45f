@@ -1,8 +1,8 @@
-// 1.21	2024-08-23T19:42:27.303851	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-08-23T23:14:50.812458	Fishy Fiesta/Block Loot Tables
 a52711d514cc4c191597bdcac5f39808fc985d75 data/fishy_fiesta/loot_table/blocks/sun_coral_fan.json
 56e0b827144a3415b02ae5aa769410807ed008f7 data/fishy_fiesta/loot_table/blocks/rose_pearl_block.json
-1473a90a33fc698b12e60918d92c48e51516a8ad data/fishy_fiesta/loot_table/blocks/dead_sun_coral_block.json
 bd4ea02def288d145393f9e20a42bc14926c3e16 data/fishy_fiesta/loot_table/blocks/oak_crate.json
+1473a90a33fc698b12e60918d92c48e51516a8ad data/fishy_fiesta/loot_table/blocks/dead_sun_coral_block.json
 4beb6630e87f25adaa5875ced629d9090b4d5bb8 data/fishy_fiesta/loot_table/blocks/dead_hammer_coral_fan.json
 cf2dd99aec8ad06c1a2d29d97c29ec7a5cc5ae45 data/fishy_fiesta/loot_table/blocks/sun_coral.json
 d8cfcf575fd37de8bf9faf91c240f20a7abf3a3b data/fishy_fiesta/loot_table/blocks/dead_sun_coral_fan.json
@@ -11,8 +11,8 @@ d8cfcf575fd37de8bf9faf91c240f20a7abf3a3b data/fishy_fiesta/loot_table/blocks/dea
 51bff31f73d531935d66c28dbf3f706799a7d858 data/fishy_fiesta/loot_table/blocks/dead_hammer_coral_block.json
 88b6b15325d256d2e4a5c226e302315b8b9b0b6f data/fishy_fiesta/loot_table/blocks/hammer_coral.json
 a52711d514cc4c191597bdcac5f39808fc985d75 data/minecraft/loot_table/blocks/fire_coral_fan.json
-98370337fdaf6909a230ffc78870ba55db16ec10 data/fishy_fiesta/loot_table/blocks/hammer_coral_block.json
 3a2a5b06e748825c65d44455d077a83e09c171b6 data/fishy_fiesta/loot_table/blocks/puffer_block.json
+98370337fdaf6909a230ffc78870ba55db16ec10 data/fishy_fiesta/loot_table/blocks/hammer_coral_block.json
 e7d5901c132d6060c4bb1a92b78a0b8c293e7d85 data/fishy_fiesta/loot_table/blocks/chained_oak_fishing_crate.json
 5ab223bf05c324adf282c9820b18ee6e3e4b5d3e data/fishy_fiesta/loot_table/blocks/silver_pearl_lantern.json
 6422aec01ce2aa8fe08505f0f3670a7717d46d74 data/fishy_fiesta/loot_table/blocks/chained_spruce_fishing_crate.json

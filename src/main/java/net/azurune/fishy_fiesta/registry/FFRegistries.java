@@ -10,5 +10,6 @@ public class FFRegistries {
 
     private static void registerAttributes() {
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL, MackerelEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.GOLDFISH, MackerelEntity.createFishAttributes());
     }
 }
