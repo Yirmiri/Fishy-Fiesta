@@ -41,14 +41,15 @@ public class FishyFiestaClient implements ClientModInitializer {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_wall_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"), RenderLayer.getCutout());
+
             if (!isModelLayerRegistered) {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
+
             EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
-
         }
     }
 }

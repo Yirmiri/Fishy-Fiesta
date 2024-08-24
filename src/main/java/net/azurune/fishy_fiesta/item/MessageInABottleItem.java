@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.item;
 
+import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.advancement.criterion.Criteria;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.entity.LivingEntity;
@@ -9,6 +10,7 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemUsage;
+import net.minecraft.item.Items;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.stat.Stats;
@@ -37,7 +39,19 @@ public class MessageInABottleItem extends Item {
         }
 
         stack.decrementUnlessCreative(1, user);
-        return stack;
+
+        if (stack.isEmpty()) {
+            return new ItemStack(FFItems.EMPTY_BOTTLE);
+        } else {
+            if (user instanceof PlayerEntity playerEntity && !playerEntity.isInCreativeMode()) {
+                ItemStack itemStack = new ItemStack(FFItems.EMPTY_BOTTLE);
+                if (!playerEntity.getInventory().insertStack(itemStack)) {
+                    playerEntity.dropItem(itemStack, false);
+                }
+            }
+
+            return stack;
+        }
     }
 
     @Override

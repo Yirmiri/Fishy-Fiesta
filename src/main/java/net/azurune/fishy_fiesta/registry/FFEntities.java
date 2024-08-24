@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.entities.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.MackerelEntity;
 import net.minecraft.entity.Entity;
@@ -17,6 +18,9 @@ public class FFEntities {
 
     public static final EntityType<GoldfishEntity> GOLDFISH = register("goldfish", EntityType.Builder.create(GoldfishEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(1F, 0.8F).build("goldfish"));
+
+    public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
+            .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));
 
     private static <T extends Entity, E extends EntityType<T>> EntityType<T> register(String id, E entity) {
         return Registry.register(Registries.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id), entity);
