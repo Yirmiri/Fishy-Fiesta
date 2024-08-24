@@ -75,6 +75,13 @@ public class FFLangProvider extends FabricLanguageProvider {
             build.add(key, toSentanceCase(id.getPath()));
         }
 
+        //SOUNDS
+        build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");
+
+        //DAMAGE
+        build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
+        build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");
+
         //MESSAGES (IN BOTTLES)
         build.add("bottle_message.fishy_fiesta.msg", "This message will never show up in game");
         build.add("bottle_message.fishy_fiesta.msg0", "I forgot this message so now I'll share with the world that I forgot this message");
@@ -138,5 +145,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg58", "There aren’t any cheese and crackers in jail, gromit");
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
         build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
+        build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
     }
 }

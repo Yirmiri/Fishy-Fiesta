@@ -1,11 +1,14 @@
 package net.azurune.fishy_fiesta.entities;
 
+import net.azurune.fishy_fiesta.registry.FFDamageTypes;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityStatuses;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.damage.DamageSource;
+import net.minecraft.entity.damage.DamageSources;
 import net.minecraft.entity.projectile.thrown.ThrownItemEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -35,29 +38,23 @@ public class EmptyBottleEntity extends ThrownItemEntity {
         return FFItems.EMPTY_BOTTLE;
     }
 
-    private ParticleEffect getParticleParameters() {
-        ItemStack itemStack = this.getStack();
-        return (!itemStack.isEmpty() && !itemStack.isOf(this.getDefaultItem())
-                ? new ItemStackParticleEffect(ParticleTypes.ITEM, itemStack) : ParticleTypes.CRIT);
-    }
-
     @Override
     public void handleStatus(byte status) {
         if (status == EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES) {
-            ParticleEffect particleEffect = this.getParticleParameters();
-
             for (int i = 0; i < 8; i++) {
-                this.getWorld().addParticle(particleEffect, this.getX(), this.getY(), this.getZ(), 0.0, 0.0, 0.0);
+                getWorld().addParticle(new ItemStackParticleEffect(ParticleTypes.ITEM, this.getStack()), getX(), getY(), getZ(),
+                        (random.nextFloat() - 0.5) * 0.08, (random.nextFloat() - 0.5) * 0.08, (random.nextFloat() - 0.5) * 0.08);
             }
         }
     }
 
     @Override
     protected void onEntityHit(EntityHitResult entityHitResult) {
-        super.onEntityHit(entityHitResult);
         Entity entity = entityHitResult.getEntity();
+        DamageSource bottleDamage = FFDamageTypes.of(entity.getWorld(), FFDamageTypes.BOTTLE);
+        super.onEntityHit(entityHitResult);
         int i = entity instanceof LivingEntity ? 4 : 0;
-        entity.damage(this.getDamageSources().thrown(this, this.getOwner()), (float)i);
+        entity.damage(bottleDamage, (float)i);
     }
 
     @Override

@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.util;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
+import net.minecraft.entity.damage.DamageType;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;

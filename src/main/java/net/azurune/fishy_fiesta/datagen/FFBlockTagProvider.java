@@ -41,7 +41,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     public void appendBeaconBaseBlocks() {
         getOrCreateTagBuilder(BlockTags.BEACON_BASE_BLOCKS)
-                .add(FFBlocks.ROSE_PEARL_BLOCK);
+                .addTag(FFTags.BlockT.PEARL_BLOCKS);
     }
 
     public void appendPearlBlocks() {
