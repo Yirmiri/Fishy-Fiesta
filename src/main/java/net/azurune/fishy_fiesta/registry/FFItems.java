@@ -31,8 +31,8 @@ public class FFItems {
     public static final Item GOLDFISH_BUCKET = register("goldfish_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
 
     //INGREDIENTS
-    public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
-    public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_RARE));
+    public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
 
     //MISC
