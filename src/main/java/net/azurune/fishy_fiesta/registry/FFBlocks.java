@@ -13,6 +13,7 @@ import net.minecraft.item.VerticallyAttachableBlockItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.Rarity;
 import net.minecraft.util.math.Direction;
 
 import java.util.ArrayList;
@@ -29,7 +30,7 @@ public class FFBlocks {
     public static final Map<String, Block> CORALS = new HashMap<>();
 
 //    PUFFER BLOCKS
-    public static final Block PUFFER_BLOCK = register("puffer_block", new PufferBlockBlock(AbstractBlock.Settings.create().nonOpaque().mapColor(MapColor.YELLOW).strength(0.25F, 2F).sounds(FFSounds.PUFFER_BLOCK)), true);
+    public static final Block PUFFER_BLOCK = register("puffer_block", new PufferBlockBlock(AbstractBlock.Settings.create().nonOpaque().mapColor(MapColor.YELLOW).strength(0.25F, 2F).sounds(FFSounds.PUFFER_BLOCK)), new Item.Settings().rarity(Rarity.EPIC));
 
 
     //CRATES
@@ -46,8 +47,8 @@ public class FFBlocks {
     public static final Block MURKY_PEARL_BLOCK = register("murky_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.DARK_AQUA)), true);
     public static final Block ROSE_PEARL_BLOCK = register("rose_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.RAW_IRON_PINK)), true);
 
-    public static final Block SILVER_PEARL_LANTERN = register("silver_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_UNCOMMON);
-    public static final Block MURKY_PEARL_LANTERN = register("murky_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_RARE);
+    public static final Block SILVER_PEARL_LANTERN = register("silver_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC);
+    public static final Block MURKY_PEARL_LANTERN = register("murky_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_UNCOMMON);
     public static final Block ROSE_PEARL_LANTERN = register("rose_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_EPIC);
 
     public static void registerMiscBlocks() {
