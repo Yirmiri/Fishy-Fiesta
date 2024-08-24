@@ -27,14 +27,11 @@ public class MessageInABottleItem extends Item {
 
     @Override
     public ItemStack finishUsing(ItemStack stack, World world, LivingEntity user) {
-        if (user instanceof ServerPlayerEntity serverPlayerEntity) {
-            Criteria.CONSUME_ITEM.trigger(serverPlayerEntity, stack);
-            serverPlayerEntity.incrementStat(Stats.USED.getOrCreateStat(this));
-        }
-
-        if (!world.isClient && user instanceof PlayerEntity player) {
+        if (!world.isClient && user instanceof ServerPlayerEntity player) {
+            Criteria.CONSUME_ITEM.trigger(player, stack);
+            player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
-            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(52)), true);
+            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(59)), true);
             player.getItemCooldownManager().set(this, 20);
         }
 

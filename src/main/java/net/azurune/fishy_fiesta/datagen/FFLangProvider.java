@@ -76,6 +76,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         }
 
         //MESSAGES (IN BOTTLES)
+        build.add("bottle_message.fishy_fiesta.msg", "This message will never show up in game");
         build.add("bottle_message.fishy_fiesta.msg0", "I forgot this message so now I'll share with the world that I forgot this message");
         build.add("bottle_message.fishy_fiesta.msg1", "You know what that means, FISH");
         build.add("bottle_message.fishy_fiesta.msg2", "So pick up your brush, and paint, the world, §4RED");
@@ -115,7 +116,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg36", "All gamblers quit before their big win");
         build.add("bottle_message.fishy_fiesta.msg37", "Guess we doin circles now");
         build.add("bottle_message.fishy_fiesta.msg38", "Were it so easy...");
-        build.add("bottle_message.fishy_fiesta.msg39", "Wake up and … smell the ashes.");
+        build.add("bottle_message.fishy_fiesta.msg39", "Wake up and… smell the ashes.");
         build.add("bottle_message.fishy_fiesta.msg40", "A Journey's End");
         build.add("bottle_message.fishy_fiesta.msg41", "Be ready for Freddy");
         build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
@@ -129,5 +130,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg50", "One man's trash is another man's treasure");
         build.add("bottle_message.fishy_fiesta.msg51", "It's only been a week, but it feels like a year");
         build.add("bottle_message.fishy_fiesta.msg52", "You are no god, but i shall feed on your essence regardless");
+        build.add("bottle_message.fishy_fiesta.msg53", "Just give me one more day...");
+        build.add("bottle_message.fishy_fiesta.msg54", "me ung gaga");
+        build.add("bottle_message.fishy_fiesta.msg55", "If I am what I eat, then I truly am an innocent man");
+        build.add("bottle_message.fishy_fiesta.msg56", "Psst, inside sources indicate that Aurynium will release 2055");
+        build.add("bottle_message.fishy_fiesta.msg57", "My life is my job and im not getting bread from it this is ridiculous!");
+        build.add("bottle_message.fishy_fiesta.msg58", "There aren’t any cheese and crackers in jail, gromit");
+        build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
     }
 }
