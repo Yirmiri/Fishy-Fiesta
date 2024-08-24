@@ -24,6 +24,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendCorals();
         appendCoralPlants();
         appendWallCorals();
+        appendBeaconBaseBlocks();
     }
 
     public void appendAxeMineable() {
@@ -36,6 +37,11 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .addTag(FFTags.BlockT.PEARL_BLOCKS)
         ;
+    }
+
+    public void appendBeaconBaseBlocks() {
+        getOrCreateTagBuilder(BlockTags.BEACON_BASE_BLOCKS)
+                .add(FFBlocks.ROSE_PEARL_BLOCK);
     }
 
     public void appendPearlBlocks() {
