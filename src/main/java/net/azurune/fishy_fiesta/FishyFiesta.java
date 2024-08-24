@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta;
 
 import net.azurune.fishy_fiesta.registry.*;
 import net.azurune.fishy_fiesta.util.FFLootModifiers;
+import net.azurune.fishy_fiesta.worldgen.FFEntitySpawns;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -21,5 +22,6 @@ public class FishyFiesta implements ModInitializer {
 		FFSounds.loadSounds();
 		FFRegistries.loadModMiscs();
 		FFBlockEntities.loadBlockEntities();
+		FFEntitySpawns.loadSpawns();
 	}
 }
