@@ -93,15 +93,15 @@ public class PearlLanternBlock extends BlockWithEntity implements Waterloggable 
     public static void lightLevelFromMoonPhase(World world, BlockState state, BlockPos pos) {
         if (world.getDimension().hasSkyLight()) {
             switch (world.getMoonPhase()) {
-                case 0 -> world.setBlockState(pos, state.with(LUMINANCE, 14)); //full moon
-                case 1, 7 -> world.setBlockState(pos, state.with(LUMINANCE, 12));
-                case 2, 6 -> world.setBlockState(pos, state.with(LUMINANCE, 10));
-                case 3, 5 -> world.setBlockState(pos, state.with(LUMINANCE, 8));
-                case 4 -> world.setBlockState(pos, state.with(LUMINANCE, 6)); //new moon
-                default -> world.setBlockState(pos, state.with(LUMINANCE, 7)); //fallback
+                case 0 -> world.setBlockState(pos, state.with(LUMINANCE, 15)); //full moon
+                case 1, 7 -> world.setBlockState(pos, state.with(LUMINANCE, 13));
+                case 2, 6 -> world.setBlockState(pos, state.with(LUMINANCE, 11));
+                case 3, 5 -> world.setBlockState(pos, state.with(LUMINANCE, 9));
+                case 4 -> world.setBlockState(pos, state.with(LUMINANCE, 7)); //new moon
+                default -> world.setBlockState(pos, state.with(LUMINANCE, 8)); //fallback
             }
         } else {
-            world.setBlockState(pos, state.with(LUMINANCE, 7));
+            world.setBlockState(pos, state.with(LUMINANCE, 8));
         }
     }
 
