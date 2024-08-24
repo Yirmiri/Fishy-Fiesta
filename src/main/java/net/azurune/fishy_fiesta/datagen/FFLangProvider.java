@@ -128,5 +128,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg49", "Also try Fishy Fiesta!");
         build.add("bottle_message.fishy_fiesta.msg50", "One man's trash is another man's treasure");
         build.add("bottle_message.fishy_fiesta.msg51", "It's only been a week, but it feels like a year");
+        build.add("bottle_message.fishy_fiesta.msg52", "You are no god, but i shall feed on your essence regardless");
     }
 }

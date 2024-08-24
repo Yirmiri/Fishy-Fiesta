@@ -10,5 +10,5 @@ public class FFFoods {
     public static final FoodComponent MACKEREL = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
     public static final FoodComponent COOKED_MACKEREL = new FoodComponent.Builder().nutrition(5).saturationModifier(6.0F).build();
 
-    public static final FoodComponent GOLDFISH = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+    public static final FoodComponent GOLDFISH = new FoodComponent.Builder().nutrition(6).saturationModifier(1.2F).build();
 }
