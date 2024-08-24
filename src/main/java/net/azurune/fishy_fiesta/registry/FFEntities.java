@@ -16,7 +16,7 @@ public class FFEntities {
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mackerel"));
 
     public static final EntityType<GoldfishEntity> GOLDFISH = register("goldfish", EntityType.Builder.create(GoldfishEntity::new, SpawnGroup.WATER_AMBIENT)
-            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("goldfish"));
+            .maxTrackingRange(4).dimensions(1F, 0.8F).build("goldfish"));
 
     private static <T extends Entity, E extends EntityType<T>> EntityType<T> register(String id, E entity) {
         return Registry.register(Registries.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id), entity);
