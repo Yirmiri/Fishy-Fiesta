@@ -6,7 +6,6 @@ import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
 import net.minecraft.loot.condition.*;
 import net.minecraft.loot.entry.ItemEntry;
-import net.minecraft.loot.entry.LootPoolEntry;
 import net.minecraft.loot.operator.BoundedIntUnaryOperator;
 import net.minecraft.predicate.NumberRange;
 import net.minecraft.predicate.entity.LocationPredicate;
@@ -19,8 +18,6 @@ import net.minecraft.loot.condition.LootCondition;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
-import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 public class FFLootModifiers {
@@ -60,12 +57,19 @@ public class FFLootModifiers {
             RegistryWrapper.Impl<Biome> impl = registries.getWrapperOrThrow(RegistryKeys.BIOME);
             if (FISH.equals(key.getValue())) {
                 LootPool.Builder lootPool = LootPool.builder()
-
                 //MACKEREL
-                .with(ItemEntry.builder(FFItems.MACKEREL).weight(COMMON).quality(DECENT_QUALITY)
+                .with(ItemEntry.builder(FFItems.MACKEREL).weight(COMMON).quality(GENERIC)
                         .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                 .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST))))).build());
+                return mergePools(original, lootPool.build());
+            }
 
+            if (FISH.equals(key.getValue())) {
+                LootPool.Builder lootPool = LootPool.builder()
+                        //GOLDFISH
+                        .with(ItemEntry.builder(FFItems.GOLDFISH).weight(COMMON).quality(DECENT_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build());
                 return mergePools(original, lootPool.build());
             }
 
