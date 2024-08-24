@@ -25,9 +25,10 @@ public class FFItems {
     public static final Item MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", new SpawnEggItem(FFEntities.MACKEREL, 0x5ba799, 0x2d7997, new Item.Settings()));
     public static final Item MACKEREL = register("mackerel", new Item(FFProperties.ItemP.MACKEREL));
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
-    public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, FFProperties.ItemP.MACKEREL));
-    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff7216, 0xffe645, new Item.Settings()));
+    public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
+    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff5507, 0xff8e0b, new Item.Settings()));
     public static final Item GOLDFISH = register("goldfish", new Item(FFProperties.ItemP.GOLDFISH));
+    public static final Item GOLDFISH_BUCKET = register("goldfish_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
 
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));

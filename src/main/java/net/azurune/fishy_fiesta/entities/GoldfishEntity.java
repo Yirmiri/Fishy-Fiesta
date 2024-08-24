@@ -19,7 +19,7 @@ public class GoldfishEntity extends SchoolingFishEntity {
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.MACKEREL_BUCKET);
+        return new ItemStack(FFItems.GOLDFISH_BUCKET);
     }
 
     protected SoundEvent getAmbientSound() {
