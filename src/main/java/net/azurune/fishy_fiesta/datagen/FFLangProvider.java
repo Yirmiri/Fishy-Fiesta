@@ -113,7 +113,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg34", "Finish The Fight");
         build.add("bottle_message.fishy_fiesta.msg35", "One Final Effort");
         build.add("bottle_message.fishy_fiesta.msg36", "All gamblers quit before their big win");
-        build.add("bottle_message.fishy_fiesta.msg37", "I guess we doing circles now");
+        build.add("bottle_message.fishy_fiesta.msg37", "Guess we doin circles now");
         build.add("bottle_message.fishy_fiesta.msg38", "Were it so easy...");
         build.add("bottle_message.fishy_fiesta.msg39", "Wake up and … smell the ashes.");
         build.add("bottle_message.fishy_fiesta.msg40", "A Journey's End");
@@ -121,5 +121,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
         build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
         build.add("bottle_message.fishy_fiesta.msg44", "Snow Pig by Uraneptus is the best mod ever, go download");
+        build.add("bottle_message.fishy_fiesta.msg45", "Guess we doin quotes now");
     }
 }
