@@ -1,8 +1,11 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.azurune.fishy_fiesta.block.PearlLanternBlock;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
+import net.minecraft.block.MapColor;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.Item;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Rarity;
@@ -13,7 +16,8 @@ public class FFProperties {
         public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
 
         public static final AbstractBlock.Settings PEARL_BLOCK = AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK);
-        public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.copy(Blocks.LANTERN);
+        public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.create().mapColor(MapColor.IRON_GRAY).solid().requiresTool().strength(3.5F).sounds(BlockSoundGroup.LANTERN).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)
+                .luminance(PearlLanternBlock.STATE_TO_LUMINANCE);
     }
 
     public static class ItemP {

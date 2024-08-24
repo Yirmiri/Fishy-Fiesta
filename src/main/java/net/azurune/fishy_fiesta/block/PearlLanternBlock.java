@@ -1,15 +1,19 @@
 package net.azurune.fishy_fiesta.block;
 
-import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.ShapeContext;
-import net.minecraft.block.Waterloggable;
+import com.mojang.serialization.MapCodec;
+import net.azurune.fishy_fiesta.block.entity.PearlLanternBlockEntity;
+import net.azurune.fishy_fiesta.registry.FFBlockEntities;
+import net.minecraft.block.*;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.entity.BlockEntityTicker;
+import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.fluid.FluidState;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.ItemPlacementContext;
 import net.minecraft.state.StateManager;
 import net.minecraft.state.property.BooleanProperty;
 import net.minecraft.state.property.DirectionProperty;
+import net.minecraft.state.property.IntProperty;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.function.BooleanBiFunction;
 import net.minecraft.util.math.BlockPos;
@@ -17,16 +21,29 @@ import net.minecraft.util.math.Direction;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.util.shape.VoxelShapes;
 import net.minecraft.world.BlockView;
+import net.minecraft.world.World;
 import net.minecraft.world.WorldAccess;
+import net.minecraft.world.dimension.DimensionType;
+import net.minecraft.world.dimension.DimensionTypes;
+import org.jetbrains.annotations.Nullable;
 
-import java.util.stream.Stream;
+import java.util.function.ToIntFunction;
 
-public class PearlLanternBlock extends Block implements Waterloggable {
+public class PearlLanternBlock extends BlockWithEntity implements Waterloggable {
+    public static final MapCodec<PearlLanternBlock> CODEC = createCodec(PearlLanternBlock::new);
+    public static final IntProperty LUMINANCE = IntProperty.of("luminance", 0, 15);
+    public static final ToIntFunction<BlockState> STATE_TO_LUMINANCE = state -> state.get(LUMINANCE);
     public static final DirectionProperty FACING = Properties.FACING;
     public static final BooleanProperty WATERLOGGED = Properties.WATERLOGGED;
+
     public PearlLanternBlock(Settings settings) {
         super(settings);
         this.setDefaultState(this.getStateManager().getDefaultState().with(FACING, Direction.UP).with(WATERLOGGED, false));
+    }
+
+    @Override
+    protected MapCodec<? extends BlockWithEntity> getCodec() {
+        return CODEC;
     }
 
     @Override
@@ -59,7 +76,37 @@ public class PearlLanternBlock extends Block implements Waterloggable {
 
     @Override
     protected void appendProperties(StateManager.Builder<Block, BlockState> builder) {
-        builder.add(FACING, WATERLOGGED);
+        builder.add(FACING, WATERLOGGED, LUMINANCE);
         super.appendProperties(builder);
+    }
+
+    @Nullable
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
+        return validateTicker(type, FFBlockEntities.PEARL_LANTERN, PearlLanternBlockEntity::tick);
+    }
+
+    @Nullable @Override
+    public BlockEntity createBlockEntity(BlockPos pos, BlockState state) {
+        return new PearlLanternBlockEntity(pos, state);
+    }
+
+    public static void lightLevelFromMoonPhase(World world, BlockState state, BlockPos pos) {
+        if (world.getDimension().hasSkyLight()) {
+            switch (world.getMoonPhase()) {
+                case 0 -> world.setBlockState(pos, state.with(LUMINANCE, 14)); //full moon
+                case 1, 7 -> world.setBlockState(pos, state.with(LUMINANCE, 12));
+                case 2, 6 -> world.setBlockState(pos, state.with(LUMINANCE, 10));
+                case 3, 5 -> world.setBlockState(pos, state.with(LUMINANCE, 8));
+                case 4 -> world.setBlockState(pos, state.with(LUMINANCE, 6)); //new moon
+                default -> world.setBlockState(pos, state.with(LUMINANCE, 7)); //fallback
+            }
+        } else {
+            world.setBlockState(pos, state.with(LUMINANCE, 7));
+        }
+    }
+
+    @Override
+    public BlockRenderType getRenderType(BlockState state) {
+        return BlockRenderType.MODEL;
     }
 }
