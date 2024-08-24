@@ -137,5 +137,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg57", "My life is my job and im not getting bread from it this is ridiculous!");
         build.add("bottle_message.fishy_fiesta.msg58", "There aren’t any cheese and crackers in jail, gromit");
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
+        build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
     }
 }

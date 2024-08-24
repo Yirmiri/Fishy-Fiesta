@@ -24,12 +24,12 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
     public TypedActionResult<ItemStack> use(World world, PlayerEntity user, Hand hand) {
         ItemStack itemStack = user.getStackInHand(hand);
         world.playSound(null, user.getX(), user.getY(), user.getZ(),
-                SoundEvents.ENTITY_SNOWBALL_THROW, SoundCategory.NEUTRAL, 0.5F, 0.4F / (world.getRandom().nextFloat() * 0.4F + 0.8F));
+                SoundEvents.ENTITY_SNOWBALL_THROW, SoundCategory.NEUTRAL, 0.5F, 0.4F / (world.random.nextFloat() * 0.4F + 0.8F));
 
         if (!world.isClient) {
             EmptyBottleEntity emptyBottleEntity = new EmptyBottleEntity(world, user);
             emptyBottleEntity.setItem(itemStack);
-            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.66F, 1.0F);
+            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 1.0F);
             world.spawnEntity(emptyBottleEntity);
         }
 

@@ -2,15 +2,11 @@ package net.azurune.fishy_fiesta.item;
 
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.advancement.criterion.Criteria;
-import net.minecraft.component.DataComponentTypes;
 import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.effect.StatusEffectInstance;
-import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemUsage;
-import net.minecraft.item.Items;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.stat.Stats;
@@ -31,7 +27,7 @@ public class MessageInABottleItem extends Item {
             Criteria.CONSUME_ITEM.trigger(player, stack);
             player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
-            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(59)), true);
+            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(60)), true);
             player.getItemCooldownManager().set(this, 20);
         }
 
