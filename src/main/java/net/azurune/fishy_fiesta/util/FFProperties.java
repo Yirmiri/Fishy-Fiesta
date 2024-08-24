@@ -16,8 +16,7 @@ public class FFProperties {
         public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
 
         public static final AbstractBlock.Settings PEARL_BLOCK = AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK);
-        public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.create().mapColor(MapColor.IRON_GRAY).solid().requiresTool().strength(3.5F).sounds(BlockSoundGroup.LANTERN).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)
-                .luminance(PearlLanternBlock.STATE_TO_LUMINANCE);
+        public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.create().mapColor(MapColor.IRON_GRAY).solid().requiresTool().strength(3.5F).sounds(BlockSoundGroup.LANTERN).nonOpaque().pistonBehavior(PistonBehavior.DESTROY).luminance(PearlLanternBlock.STATE_TO_LUMINANCE);
     }
 
     public static class ItemP {
@@ -26,6 +25,9 @@ public class FFProperties {
         public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
         public static final Item.Settings GENERIC_RARE = new Item.Settings().rarity(Rarity.RARE);
         public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
+
+        //MISC
+        public static final Item.Settings MESSAGE_IN_A_BOTTLE = new Item.Settings().rarity(Rarity.UNCOMMON).food(FFFoods.NOTHING);
 
         //FISH
         public static final Item.Settings MACKEREL = new Item.Settings().food(FFFoods.MACKEREL);

@@ -3,6 +3,9 @@ package net.azurune.fishy_fiesta.util;
 import net.minecraft.component.type.FoodComponent;
 
 public class FFFoods {
+    //MISC
+    public static final FoodComponent NOTHING = new FoodComponent.Builder().build();
+
     //FISH
     public static final FoodComponent MACKEREL = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
     public static final FoodComponent COOKED_MACKEREL = new FoodComponent.Builder().nutrition(5).saturationModifier(6.0F).build();

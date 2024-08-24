@@ -56,7 +56,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
     }
 
     public void offerPearlLanternRecipe(ItemConvertible output, Item input) {
-        ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, output, 1)
+        ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, output, 4)
                 .pattern(" P ")
                 .pattern("P#P")
                 .pattern(" # ")

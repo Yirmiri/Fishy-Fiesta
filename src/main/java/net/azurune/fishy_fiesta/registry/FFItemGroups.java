@@ -19,6 +19,7 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_SPAWN_EGG);
                         entries.add(FFItems.MACKEREL_BUCKET);
+
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
@@ -39,6 +40,8 @@ public class FFItemGroups {
                             entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_fishing_crate"));
                             entries.add(FFBlocks.CRATES.get(string + "_crate"));
                         }
+
+                        entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
 
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);

@@ -74,5 +74,49 @@ public class FFLangProvider extends FabricLanguageProvider {
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
+
+        //MESSAGES (IN BOTTLES)
+        build.add("bottle_message.fishy_fiesta.msg1", "You know what that means, FISH");
+        build.add("bottle_message.fishy_fiesta.msg2", "So pick up your brush, and paint, the world, §4RED");
+        build.add("bottle_message.fishy_fiesta.msg3", "We are gonna need a bigger rod");
+        build.add("bottle_message.fishy_fiesta.msg4", "IT'S ME");
+        build.add("bottle_message.fishy_fiesta.msg5", "We are gonna need a bigger rod");
+        build.add("bottle_message.fishy_fiesta.msg6", "According to all known laws of aviation...");
+        build.add("bottle_message.fishy_fiesta.msg7", "This sentence is FALSE!");
+        build.add("bottle_message.fishy_fiesta.msg8", "Tell em to make it count");
+        build.add("bottle_message.fishy_fiesta.msg9", "The bears told me to.");
+        build.add("bottle_message.fishy_fiesta.msg10", "You're gonna need a bigger ukulele");
+        build.add("bottle_message.fishy_fiesta.msg11", "The factory must grow!");
+        build.add("bottle_message.fishy_fiesta.msg12", "Still waiting on HeccoLib");
+        build.add("bottle_message.fishy_fiesta.msg13", "§4Collect my pages");
+        build.add("bottle_message.fishy_fiesta.msg14", "Go go gadget kill everyone I win");
+        build.add("bottle_message.fishy_fiesta.msg15", "It has been weeks and still no sign of size 2");
+        build.add("bottle_message.fishy_fiesta.msg16", "A chair is a piece of furniture with a raised surface supported by legs.");
+        build.add("bottle_message.fishy_fiesta.msg17", "The juice makes you see faster");
+        build.add("bottle_message.fishy_fiesta.msg18", "If you can read this, please help. I've been stranded on an island off the shore for weeks now... (1/7)");
+        build.add("bottle_message.fishy_fiesta.msg19", "...so I set sail with a months work of cooked fish, but the waves sank my ship before I could find anything. (3/7)");
+        build.add("bottle_message.fishy_fiesta.msg20", "...Set sail towards the big dipper, you will find... (6/7)");
+        build.add("bottle_message.fishy_fiesta.msg21", "-2055 42 7009");
+        build.add("bottle_message.fishy_fiesta.msg22", "appledog at 23 62 255");
+        build.add("bottle_message.fishy_fiesta.msg23", "Use your ability and find size 2");
+        build.add("bottle_message.fishy_fiesta.msg24", "Did you know squids live between 1 and 3 years?");
+        build.add("bottle_message.fishy_fiesta.msg25", "Say, you're good at murder. Could you - ow - murder this bird for me?");
+        build.add("bottle_message.fishy_fiesta.msg26", "This is the part where he kills you!");
+        build.add("bottle_message.fishy_fiesta.msg27", "Shoutout to Jeff");
+        build.add("bottle_message.fishy_fiesta.msg28", "I'm gonna get my engineers to invent a combustible lemon that'll burn your house down!");
+        build.add("bottle_message.fishy_fiesta.msg29", "Gamers, please open your rockstar energy drinks and let's freaking game");
+        build.add("bottle_message.fishy_fiesta.msg30", "Welcome back gamer"); //redeyevain.com reference v_v
+        build.add("bottle_message.fishy_fiesta.msg31", "https://discord.gg/jmHpajd");
+        build.add("bottle_message.fishy_fiesta.msg32", "You're the moron they built to make me an idiot");
+        build.add("bottle_message.fishy_fiesta.msg33", "Sir, I need a weapon");
+        build.add("bottle_message.fishy_fiesta.msg34", "Finish The Fight");
+        build.add("bottle_message.fishy_fiesta.msg35", "One Final Effort");
+        build.add("bottle_message.fishy_fiesta.msg36", "All gamblers quit before their big win");
+        build.add("bottle_message.fishy_fiesta.msg37", "I guess we doing circles now");
+        build.add("bottle_message.fishy_fiesta.msg38", "Were it so easy...");
+        build.add("bottle_message.fishy_fiesta.msg39", "Wake up and … smell the ashes.");
+        build.add("bottle_message.fishy_fiesta.msg40", "A Journey's End");
+        build.add("bottle_message.fishy_fiesta.msg41", "Be ready for Freddy");
+        build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
     }
 }

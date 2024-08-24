@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.item.MessageInABottleItem;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.block.Block;
 import net.minecraft.fluid.Fluids;
@@ -25,9 +26,13 @@ public class FFItems {
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, FFProperties.ItemP.MACKEREL));
 
+    //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_RARE));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
+
+    //MISC
+    public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

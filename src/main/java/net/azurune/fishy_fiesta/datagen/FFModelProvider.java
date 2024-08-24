@@ -39,5 +39,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFBlocks.MURKY_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFBlocks.ROSE_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFItems.MACKEREL_SPAWN_EGG, new Model(Optional.of(Identifier.of("item/template_spawn_egg")), Optional.empty()));
+        generator.register(FFItems.MESSAGE_IN_A_BOTTLE, Models.GENERATED);
     }
 }
