@@ -15,13 +15,17 @@ public class GoldfishEntityModel<T extends GoldfishEntity> extends EntityModel<T
     private final ModelPart tail;
     private final ModelPart tailFin;
     private final ModelPart rightFin;
+    private final ModelPart rightSmallFin;
     private final ModelPart leftFin;
+    private final ModelPart leftSmallFin;
     public GoldfishEntityModel(ModelPart root) {
         this.root = root;
         this.tail = root.getChild("tail");
         this.tailFin = root.getChild("tail").getChild("tail_fin");
         this.rightFin = root.getChild("right_fin");
+        this.rightSmallFin = root.getChild("right_small_fin");
         this.leftFin = root.getChild("left_fin");
+        this.leftSmallFin = root.getChild("left_small_fin");
     }
 
     public static TexturedModelData getTexturedModelData() {
@@ -66,8 +70,11 @@ public class GoldfishEntityModel<T extends GoldfishEntity> extends EntityModel<T
         this.tail.yaw = -f * 0.2F * MathHelper.sin(0.4F * animationProgress);
         this.tailFin.yaw = -f * 0.45F * MathHelper.sin(0.4F * animationProgress);
 
-        this.rightFin.roll = -f * 0.2F * MathHelper.sin(0.2F * animationProgress) + 0.7854F;
-        this.leftFin.roll = -f * 0.2F * MathHelper.sin(0.2F * animationProgress) - 0.7854F;
+        this.rightFin.roll = -f * 0.3F * MathHelper.sin(0.1F * animationProgress) + 0.7854F;
+        this.leftFin.roll = -f * 0.3F * -MathHelper.sin(0.1F * animationProgress) - 0.7854F;
+
+        this.rightSmallFin.roll = -f * 0.2F * MathHelper.sin(0.1F * animationProgress + 0.5f) + 0.7854F;
+        this.leftSmallFin.roll = -f * 0.3F * -MathHelper.sin(0.1F * animationProgress + 0.5f) - 0.7854F;
     }
 
     @Override

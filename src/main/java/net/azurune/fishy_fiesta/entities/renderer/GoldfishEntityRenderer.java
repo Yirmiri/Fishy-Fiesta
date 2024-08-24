@@ -28,6 +28,7 @@ public class GoldfishEntityRenderer extends MobEntityRenderer<GoldfishEntity, Go
     protected void setupTransforms(GoldfishEntity goldfishEntity, MatrixStack matrixStack, float f, float g, float h, float i) {
         super.setupTransforms(goldfishEntity, matrixStack, f, g, h, i);
         float j = 4.3F * MathHelper.sin(0.4F * f);
+        matrixStack.translate(0, 0.38f, 0);
         matrixStack.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(j));
         if (!goldfishEntity.isTouchingWater()) {
             matrixStack.translate(0.1F, 0.1F, -0.1F);
