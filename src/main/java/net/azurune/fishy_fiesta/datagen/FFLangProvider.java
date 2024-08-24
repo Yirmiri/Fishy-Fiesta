@@ -118,5 +118,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg40", "A Journey's End");
         build.add("bottle_message.fishy_fiesta.msg41", "Be ready for Freddy");
         build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
+        build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
     }
 }
