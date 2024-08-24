@@ -32,7 +32,7 @@ public class MessageInABottleItem extends Item {
 
         if (!world.isClient && user instanceof PlayerEntity player) {
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
-            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(43)), true);
+            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(44)), true);
             player.getItemCooldownManager().set(this, 20);
         }
 

@@ -120,5 +120,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg41", "Be ready for Freddy");
         build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
         build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
+        build.add("bottle_message.fishy_fiesta.msg44", "Snow Pig by Uraneptus is the best mod ever, go download");
     }
 }
