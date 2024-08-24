@@ -21,6 +21,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void addDrop(Block block, LootTable.Builder lootTable) {
+//        TODO: add silk touch for coral blocks
         if(usedBlocks.contains(block)) {
             return;
         }

@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.block.CrateBlock;
 import net.azurune.fishy_fiesta.block.OpenableCrateBlock;
 import net.azurune.fishy_fiesta.block.PearlLanternBlock;
+import net.azurune.fishy_fiesta.block.PufferBlockBlock;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
@@ -26,6 +27,11 @@ public class FFBlocks {
     public static final Map<Block, Block> FISHING_CRATE_TO_CRATE = new HashMap<>();
 
     public static final Map<String, Block> CORALS = new HashMap<>();
+
+//    PUFFER BLOCKS
+    public static final Block PUFFER_BLOCK = register("puffer_block", new PufferBlockBlock(AbstractBlock.Settings.create().nonOpaque().mapColor(MapColor.YELLOW).strength(0.25F, 2F).sounds(FFSounds.PUFFER_BLOCK)), true);
+
+
     //CRATES
     //TODO: Improve names, add custom block sounds
 ////    Mossy Fishing Crate

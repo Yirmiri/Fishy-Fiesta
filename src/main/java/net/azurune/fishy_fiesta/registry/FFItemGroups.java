@@ -46,6 +46,8 @@ public class FFItemGroups {
                         entries.add(FFItems.ROSE_PEARL);
                         entries.add(FFBlocks.ROSE_PEARL_BLOCK);
                         entries.add(FFBlocks.ROSE_PEARL_LANTERN);
+
+                        entries.add(FFBlocks.PUFFER_BLOCK);
                     }).build());
     public static void registerItemGroups () {
 
