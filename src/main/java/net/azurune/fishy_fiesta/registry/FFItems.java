@@ -4,7 +4,6 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.item.EmptyBottleItem;
 import net.azurune.fishy_fiesta.item.MessageInABottleItem;
 import net.azurune.fishy_fiesta.util.FFProperties;
-import net.minecraft.block.Block;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.EntityBucketItem;
 import net.minecraft.item.Item;

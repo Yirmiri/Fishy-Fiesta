@@ -27,7 +27,8 @@ public class FFLootModifiers {
     public static final Identifier TREASURE = Identifier.ofVanilla("gameplay/fishing/treasure");
 
     //WEIGHTS
-    private static final int VERY_COMMON = 60; //60% chance
+    private static final int ULTRA_COMMON = 60; //60% chance
+    private static final int VERY_COMMON = 53; //53% chance
     private static final int COMMON = 45; //45% chance
     private static final int UNCOMMON = 25; //25% chance
     private static final int RARE = 15; //15% chance
@@ -58,7 +59,7 @@ public class FFLootModifiers {
             if (FISH.equals(key.getValue())) {
                 LootPool.Builder lootPool = LootPool.builder()
                 //MACKEREL
-                .with(ItemEntry.builder(FFItems.MACKEREL).weight(COMMON).quality(GENERIC)
+                .with(ItemEntry.builder(FFItems.MACKEREL).weight(VERY_COMMON).quality(GENERIC)
                         .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                 .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST))))).build());
                 return mergePools(original, lootPool.build());
@@ -68,6 +69,15 @@ public class FFLootModifiers {
                 LootPool.Builder lootPool = LootPool.builder()
                         //GOLDFISH
                         .with(ItemEntry.builder(FFItems.GOLDFISH).weight(COMMON).quality(DECENT_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build());
+                return mergePools(original, lootPool.build());
+            }
+
+            if (FISH.equals(key.getValue())) {
+                LootPool.Builder lootPool = LootPool.builder()
+                        //JUNE SUCKER
+                        .with(ItemEntry.builder(FFItems.JUNE_SUCKER).weight(VERY_COMMON).quality(GENERIC)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build());
                 return mergePools(original, lootPool.build());

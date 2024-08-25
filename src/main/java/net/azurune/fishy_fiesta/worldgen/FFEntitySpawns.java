@@ -21,5 +21,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.includeByKey(BiomeKeys.RIVER),
                 SpawnGroup.WATER_AMBIENT, FFEntities.GOLDFISH, 2, 1, 1);
         SpawnRestriction.register(FFEntities.GOLDFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //JUNE SUCKER
+        BiomeModifications.addSpawn(BiomeSelectors.includeByKey(BiomeKeys.RIVER),
+                SpawnGroup.WATER_AMBIENT, FFEntities.JUNE_SUCKER, 4, 2, 4);
+        SpawnRestriction.register(FFEntities.JUNE_SUCKER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }
