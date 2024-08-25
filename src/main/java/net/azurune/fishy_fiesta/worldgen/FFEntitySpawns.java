@@ -14,7 +14,7 @@ public class FFEntitySpawns {
     public static void loadSpawns() {
         //MACKEREL
         BiomeModifications.addSpawn(BiomeSelectors.includeByKey(BiomeKeys.FOREST),
-                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 4, 2, 4);
+                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 3, 2, 4);
         SpawnRestriction.register(FFEntities.MACKEREL, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //GOLDFISH
