@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta.entities;
+package net.azurune.fishy_fiesta.entities.june_sucker;
 
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.entity.EntityType;
@@ -9,32 +9,32 @@ import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.world.World;
 
-public class GoldfishEntity extends SchoolingFishEntity {
-    public GoldfishEntity(EntityType<? extends GoldfishEntity> entityType, World world) {
+public class JuneSuckerEntity extends SchoolingFishEntity {
+    public JuneSuckerEntity(EntityType<? extends JuneSuckerEntity> entityType, World world) {
         super(entityType, world);
     }
 
     public int getMaxGroupSize() {
-        return 3;
+        return 5;
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.GOLDFISH_BUCKET);
+        return new ItemStack(FFItems.MACKEREL_BUCKET);
     }
 
     protected SoundEvent getAmbientSound() {
-        return SoundEvents.ENTITY_SALMON_AMBIENT;
+        return SoundEvents.ENTITY_COD_AMBIENT;
     }
 
     protected SoundEvent getDeathSound() {
-        return SoundEvents.ENTITY_SALMON_DEATH;
+        return SoundEvents.ENTITY_COD_DEATH;
     }
 
     protected SoundEvent getHurtSound(DamageSource source) {
-        return SoundEvents.ENTITY_SALMON_HURT;
+        return SoundEvents.ENTITY_COD_HURT;
     }
 
     protected SoundEvent getFlopSound() {
-        return SoundEvents.ENTITY_SALMON_FLOP;
+        return SoundEvents.ENTITY_COD_FLOP;
     }
 }

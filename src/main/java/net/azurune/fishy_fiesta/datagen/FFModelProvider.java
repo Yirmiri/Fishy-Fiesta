@@ -36,6 +36,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.GOLDFISH_SPAWN_EGG, new Model(Optional.of(Identifier.of("item/template_spawn_egg")), Optional.empty()));
         generator.register(FFItems.GOLDFISH, Models.GENERATED);
         generator.register(FFItems.GOLDFISH_BUCKET, Models.GENERATED);
+        generator.register(FFItems.JUNE_SUCKER_SPAWN_EGG, new Model(Optional.of(Identifier.of("item/template_spawn_egg")), Optional.empty()));
+        generator.register(FFItems.JUNE_SUCKER, Models.GENERATED);
+        generator.register(FFItems.JUNE_SUCKER_BUCKET, Models.GENERATED);
         generator.register(FFItems.SILVER_PEARL, Models.GENERATED);
         generator.register(FFItems.MURKY_PEARL, Models.GENERATED);
         generator.register(FFItems.ROSE_PEARL, Models.GENERATED);

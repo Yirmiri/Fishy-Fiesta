@@ -50,6 +50,7 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         generate(build, FFItems.MACKEREL_BUCKET, "Bucket of Mackerel");
         generate(build, FFItems.GOLDFISH_BUCKET, "Bucket of Goldfish");
+        generate(build, FFItems.JUNE_SUCKER_BUCKET, "Bucket of June Sucker");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -63,6 +64,7 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
         generate(build, "entity.fishy_fiesta.goldfish", "Goldfish");
+        generate(build, "entity.fishy_fiesta.june_sucker", "June Sucker");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();

@@ -1,6 +1,5 @@
-package net.azurune.fishy_fiesta.entities.model;
+package net.azurune.fishy_fiesta.entities.goldfish;
 
-import net.azurune.fishy_fiesta.entities.GoldfishEntity;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.model.*;

@@ -1,8 +1,6 @@
-package net.azurune.fishy_fiesta.entities.renderer;
+package net.azurune.fishy_fiesta.entities.goldfish;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.entities.GoldfishEntity;
-import net.azurune.fishy_fiesta.entities.model.GoldfishEntityModel;
 import net.azurune.fishy_fiesta.registry.FFModelLayers;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;

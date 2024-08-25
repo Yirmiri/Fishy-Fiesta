@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta.entities;
+package net.azurune.fishy_fiesta.entities.mackerel;
 
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.entity.EntityType;

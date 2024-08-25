@@ -1,6 +1,6 @@
 package net.azurune.fishy_fiesta.item;
 
-import net.azurune.fishy_fiesta.entities.EmptyBottleEntity;
+import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.ProjectileEntity;
 import net.minecraft.item.Item;

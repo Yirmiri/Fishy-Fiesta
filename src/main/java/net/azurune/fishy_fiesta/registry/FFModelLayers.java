@@ -7,4 +7,5 @@ import net.minecraft.util.Identifier;
 public class FFModelLayers {
     public static final EntityModelLayer MACKEREL = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "mackerel"), "main");
     public static final EntityModelLayer GOLDFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "goldfish"), "main");
+    public static final EntityModelLayer JUNE_SUCKER = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "june_sucker"), "main");
 }

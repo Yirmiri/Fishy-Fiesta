@@ -35,5 +35,8 @@ public class FFProperties {
 
         public static final Item.Settings GOLDFISH = new Item.Settings().food(FFFoods.GOLDFISH);
 
+        public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
+
+
     }
 }
