@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
+import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -59,6 +60,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFBlocks.ROSE_PEARL_BLOCK, "Block of Rose Pearls");
 
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
+
+        generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
+        generate(build, "entity.fishy_fiesta.goldfish", "Goldfish");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
