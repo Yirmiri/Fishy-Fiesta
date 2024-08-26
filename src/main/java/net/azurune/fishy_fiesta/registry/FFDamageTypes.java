@@ -10,6 +10,7 @@ import net.minecraft.world.World;
 
 public class FFDamageTypes {
     public static final RegistryKey<DamageType> BOTTLE = RegistryKey.of(RegistryKeys.DAMAGE_TYPE, Identifier.of(FishyFiesta.MOD_ID, "bottle"));
+    public static final RegistryKey<DamageType> SWORDFISH = RegistryKey.of(RegistryKeys.DAMAGE_TYPE, Identifier.of(FishyFiesta.MOD_ID, "swordfish"));
 
     public static DamageSource of(World world, RegistryKey<DamageType> key) {
         return new DamageSource(world.getRegistryManager().get(RegistryKeys.DAMAGE_TYPE).entryOf(key));

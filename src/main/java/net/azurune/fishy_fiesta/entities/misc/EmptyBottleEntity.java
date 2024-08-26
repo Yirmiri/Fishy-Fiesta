@@ -39,7 +39,7 @@ public class EmptyBottleEntity extends ThrownItemEntity {
     public void handleStatus(byte status) {
         if (status == EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES) {
             for (int i = 0; i < 8; i++) {
-                getWorld().addParticle(new ItemStackParticleEffect(ParticleTypes.ITEM, this.getStack()), getX(), getY(), getZ(),
+                getWorld().addParticle(new ItemStackParticleEffect(ParticleTypes.ITEM, getStack()), getX(), getY(), getZ(),
                         (random.nextFloat() - 0.5) * 0.08, (random.nextFloat() - 0.5) * 0.08, (random.nextFloat() - 0.5) * 0.08);
             }
         }
@@ -57,10 +57,10 @@ public class EmptyBottleEntity extends ThrownItemEntity {
     @Override
     protected void onCollision(HitResult hitResult) {
         super.onCollision(hitResult);
-        if (!this.getWorld().isClient) {
-            this.playSound(SoundEvents.BLOCK_GLASS_BREAK, 0.8F, -0.5F);
-            this.getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
-            this.discard();
+        if (!getWorld().isClient) {
+            playSound(SoundEvents.BLOCK_GLASS_BREAK, 0.8F, -0.5F);
+            getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
+            discard();
         }
     }
 }

@@ -29,14 +29,14 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
         if (!world.isClient) {
             EmptyBottleEntity emptyBottleEntity = new EmptyBottleEntity(world, user);
             emptyBottleEntity.setItem(itemStack);
-            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 1.0F);
+            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 1.5F);
             world.spawnEntity(emptyBottleEntity);
         }
 
         user.incrementStat(Stats.USED.getOrCreateStat(this));
         itemStack.decrementUnlessCreative(1, user);
         if (!world.isClient && user instanceof PlayerEntity player) {
-            player.getItemCooldownManager().set(this, 8);
+            player.getItemCooldownManager().set(this, 10);
         }
         return TypedActionResult.success(itemStack, world.isClient());
     }

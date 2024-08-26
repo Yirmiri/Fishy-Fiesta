@@ -2,7 +2,6 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
-import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -72,6 +71,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.june_sucker", "June Sucker");
         generate(build, "entity.fishy_fiesta.shrimp", "Shrimp");
         generate(build, "entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
+        generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
+        generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -96,6 +97,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
         build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");
+        build.add("death.attack.fishy_fiesta.swordfish", "%1$s was stabbed in the chest by a Swordfish");
+        build.add("death.attack.fishy_fiesta.swordfish.player", "%1$s was stabbed in the chest by a Swordfish thrown by %2$s");
 
         //MESSAGES (IN BOTTLES)
         build.add("bottle_message.fishy_fiesta.msg", "This message will never show up in game");

@@ -1,4 +1,4 @@
-// 1.21	2024-08-26T11:19:58.3110428	Fishy Fiesta/Model Definitions
+// 1.21	2024-08-26T15:06:36.8384999	Fishy Fiesta/Model Definitions
 b4e22fcc04cff1390dbda737360ef81f1cd95256 assets\fishy_fiesta\models\item\silver_pearl_block.json
 fc20500e6c78d30a138f203b233551eb2a188828 assets\fishy_fiesta\models\block\sun_coral.json
 cfb265e0e0184ac158f299bea8ac6d5b9aee05f3 assets\fishy_fiesta\models\block\dead_hammer_coral_fan.json
@@ -69,6 +69,7 @@ a44c5bef19e17b3d909bac3867f92de35d7f28bb assets\fishy_fiesta\models\item\dead_su
 73e7918e41c75eb78ded7b0bf59f85c2a2065f3b assets\fishy_fiesta\models\item\june_sucker.json
 18c95bcb4804491a36da43ebce3fb7bf75ee56fb assets\fishy_fiesta\blockstates\sun_coral_fan.json
 3543bcd811f6e823d1cb350a73a1479446b430ba assets\fishy_fiesta\models\block\sun_coral_wall_fan.json
+73d7a1eaf8809ff769cd3c318dc9acb8d60d2d50 assets\fishy_fiesta\models\item\swordfish.json
 beae9e3aa0ff5691f94b420543cf343b32d1c4ad assets\fishy_fiesta\models\item\murky_pearl_lantern.json
 3606846dda4368a6568aed1ee86c133683a78f71 assets\fishy_fiesta\models\item\dead_hammer_coral_block.json
 3bd920b3dd37aa91c334a951beb01500645a12c9 assets\fishy_fiesta\models\item\dead_sun_coral_wall_fan.json

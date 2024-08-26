@@ -3,6 +3,7 @@ package net.azurune.fishy_fiesta.registry;
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.item.EmptyBottleItem;
 import net.azurune.fishy_fiesta.item.MessageInABottleItem;
+import net.azurune.fishy_fiesta.item.SwordfishItem;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.EntityBucketItem;
@@ -50,6 +51,7 @@ public class FFItems {
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
 
     //MISC
+    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC));
     public static final Item EMPTY_BOTTLE = register("empty_bottle", new EmptyBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
 
