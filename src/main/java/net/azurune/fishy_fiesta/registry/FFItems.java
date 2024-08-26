@@ -34,6 +34,9 @@ public class FFItems {
     public static final Item JUNE_SUCKER = register("june_sucker", new Item(FFProperties.ItemP.JUNE_SUCKER));
     public static final Item JUNE_SUCKER_BUCKET = register("june_sucker_bucket", new EntityBucketItem(FFEntities.JUNE_SUCKER, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
 
+    public static final Item SHRIMP_SPAWN_EGG = register("shrimp_spawn_egg", new SpawnEggItem(FFEntities.SHRIMP, 0xa78070, 0xdd5143, new Item.Settings()));
+    public static final Item SHRIMP = register("shrimp", new Item(FFProperties.ItemP.SHRIMP));
+    public static final Item SHRIMP_BUCKET = register("shrimp_bucket", new EntityBucketItem(FFEntities.SHRIMP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));

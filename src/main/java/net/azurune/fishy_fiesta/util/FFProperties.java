@@ -37,6 +37,8 @@ public class FFProperties {
 
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
 
+        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
+
 
     }
 }

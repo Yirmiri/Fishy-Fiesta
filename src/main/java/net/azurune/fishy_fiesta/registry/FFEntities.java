@@ -5,6 +5,7 @@ import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntity;
+import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
@@ -22,6 +23,9 @@ public class FFEntities {
 
     public static final EntityType<JuneSuckerEntity> JUNE_SUCKER = register("june_sucker", EntityType.Builder.create(JuneSuckerEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("june_sucker"));
+
+    public static final EntityType<ShrimpEntity> SHRIMP = register("shrimp", EntityType.Builder.create(ShrimpEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(10).dimensions(0.4F, 0.2F).build("shrimp"));
 
     public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));

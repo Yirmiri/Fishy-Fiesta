@@ -7,6 +7,7 @@ import net.minecraft.entity.passive.SchoolingFishEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
+import net.minecraft.util.math.random.Random;
 import net.minecraft.world.World;
 
 public class GoldfishEntity extends SchoolingFishEntity {
@@ -15,7 +16,7 @@ public class GoldfishEntity extends SchoolingFishEntity {
     }
 
     public int getMaxGroupSize() {
-        return 3;
+        return 2;
     }
 
     public ItemStack getBucketItem() {
@@ -36,5 +37,19 @@ public class GoldfishEntity extends SchoolingFishEntity {
 
     protected SoundEvent getFlopSound() {
         return SoundEvents.ENTITY_SALMON_FLOP;
+    }
+
+    @Override
+    public void tickMovement() {
+        if (Random.create().nextFloat() < 0.02f) {
+            verticalCollision = true;
+        }
+        super.tickMovement();
+        verticalCollision = false;
+    }
+
+    @Override
+    public int getMaxAir() {
+        return 800;
     }
 }
