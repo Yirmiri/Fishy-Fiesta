@@ -25,6 +25,8 @@ public class FFProperties {
         public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
         public static final Item.Settings GENERIC_RARE = new Item.Settings().rarity(Rarity.RARE);
         public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
+        public static final Item.Settings UNSTACKABLE = new Item.Settings().maxCount(1);
+        public static final Item.Settings QUARTER_COUNT = new Item.Settings().maxCount(16);
 
         //MISC
         public static final Item.Settings MESSAGE_IN_A_BOTTLE = new Item.Settings().rarity(Rarity.UNCOMMON).food(FFFoods.NOTHING);
@@ -36,8 +38,10 @@ public class FFProperties {
         public static final Item.Settings GOLDFISH = new Item.Settings().food(FFFoods.GOLDFISH);
 
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
+        public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
         public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
+        public static final Item.Settings COOKED_SHRIMP = new Item.Settings().food(FFFoods.COOKED_SHRIMP);
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 

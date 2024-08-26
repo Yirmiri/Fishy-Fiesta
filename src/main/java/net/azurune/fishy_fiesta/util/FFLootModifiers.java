@@ -71,6 +71,14 @@ public class FFLootModifiers {
                         .with(ItemEntry.builder(FFItems.JUNE_SUCKER).weight(COMMON).quality(GENERIC)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build())
+                        //SHRIMP
+                        .with(ItemEntry.builder(FFItems.SHRIMP).weight(COMMON).quality(GENERIC)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.OCEAN), impl.getOrThrow(BiomeKeys.COLD_OCEAN),
+                                                impl.getOrThrow(BiomeKeys.DEEP_COLD_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_OCEAN),
+                                                impl.getOrThrow(BiomeKeys.WARM_OCEAN), impl.getOrThrow(BiomeKeys.FROZEN_OCEAN),
+                                                impl.getOrThrow(BiomeKeys.DEEP_FROZEN_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_LUKEWARM_OCEAN),
+                                                impl.getOrThrow(BiomeKeys.LUKEWARM_OCEAN))))).build()) //no tags :cry:
 
                         ;
                 return mergePools(original, lootPool.build());

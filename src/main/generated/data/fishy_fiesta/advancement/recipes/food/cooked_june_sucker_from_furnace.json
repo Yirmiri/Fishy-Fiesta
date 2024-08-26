@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_june_sucker": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:june_sucker"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_june_sucker_from_furnace"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_june_sucker"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_june_sucker_from_furnace"
+    ]
+  }
+}

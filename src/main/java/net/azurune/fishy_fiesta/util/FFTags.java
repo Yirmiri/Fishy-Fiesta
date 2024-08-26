@@ -6,6 +6,7 @@ import net.minecraft.entity.damage.DamageType;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
+import net.minecraft.world.biome.Biome;
 
 public class FFTags {
     public static class BlockT {
@@ -15,5 +16,13 @@ public class FFTags {
 
     public static class ItemT {
 
+    }
+
+    public static class BiomeT {
+        public static final TagKey<Biome> MACKEREL_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mackerel_spawns_in"));
+        public static final TagKey<Biome> GOLDFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "goldfish_spawns_in"));
+        public static final TagKey<Biome> JUNE_SUCKER_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "june_sucker_spawns_in"));
+        public static final TagKey<Biome> SHRIMP_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "shrimp_spawns_in"));
+        public static final TagKey<Biome> SACABAMBASPIS_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "sacabambaspis_spawns_in"));
     }
 }

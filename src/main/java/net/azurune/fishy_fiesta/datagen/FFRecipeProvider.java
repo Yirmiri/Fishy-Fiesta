@@ -39,6 +39,24 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerPearlLanternRecipe(FFBlocks.SILVER_PEARL_LANTERN, FFItems.SILVER_PEARL);
         offerPearlLanternRecipe(FFBlocks.MURKY_PEARL_LANTERN, FFItems.MURKY_PEARL);
         offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN, FFItems.ROSE_PEARL);
+
+        offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
+                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
+                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
+                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0F);
+
+        offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
+                FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
+                FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
+                FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0F);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {

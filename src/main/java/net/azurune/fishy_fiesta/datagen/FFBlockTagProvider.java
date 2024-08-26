@@ -15,7 +15,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     }
 
     @Override
-    protected void configure(RegistryWrapper.WrapperLookup arg) {
+    protected void configure(RegistryWrapper.WrapperLookup lookup) {
         appendCrates();
         appendPearlBlocks();
         appendAxeMineable();
