@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.loot.LootPool;
@@ -79,6 +80,17 @@ public class FFLootModifiers {
                                                 impl.getOrThrow(BiomeKeys.WARM_OCEAN), impl.getOrThrow(BiomeKeys.FROZEN_OCEAN),
                                                 impl.getOrThrow(BiomeKeys.DEEP_FROZEN_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_LUKEWARM_OCEAN),
                                                 impl.getOrThrow(BiomeKeys.LUKEWARM_OCEAN))))).build()) //no tags :cry:
+
+                        ;
+                return mergePools(original, lootPool.build());
+            }
+
+            if (TREASURE.equals(key.getValue())) {
+                LootPool.Builder lootPool = LootPool.builder()
+                        //MESSAGE IN A BOTTLE
+                        .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).quality(GENERIC).build())
+                        //MOSSY OAK CRATE //todo: when biome crates are added, add a blacklist of biomes this shouldnt spawn in || ALSO add crate catcher functionality
+                        .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_fishing_crate")).quality(DECENT_QUALITY).build())
 
                         ;
                 return mergePools(original, lootPool.build());

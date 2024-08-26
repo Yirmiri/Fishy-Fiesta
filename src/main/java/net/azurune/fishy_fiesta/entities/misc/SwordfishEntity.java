@@ -46,10 +46,18 @@ public class SwordfishEntity extends ThrownItemEntity {
 //    }
 
     @Override
+    protected void onCollision(HitResult hitResult) {
+        super.onCollision(hitResult);
+        if (!getWorld().isClient) {
+            getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
+        }
+    }
+
+    @Override
     protected void onEntityHit(EntityHitResult hitResult) {
         Entity entity = hitResult.getEntity();
         DamageSource swordfishDamage = FFDamageTypes.of(entity.getWorld(), FFDamageTypes.SWORDFISH);
-        playSound(SoundEvents.ITEM_TRIDENT_HIT, 1.0F, 0.0F);
+        playSound(SoundEvents.ITEM_TRIDENT_HIT, 1.0F, 1.0F);
         super.onEntityHit(hitResult);
         int i = entity instanceof LivingEntity ? 6 : 0;
         entity.damage(swordfishDamage, (float)i);
@@ -59,18 +67,10 @@ public class SwordfishEntity extends ThrownItemEntity {
     }
 
     @Override
-    protected void onCollision(HitResult hitResult) {
-        super.onCollision(hitResult);
-        if (!getWorld().isClient) {
-            getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
-        }
-    }
-
-    @Override
     protected void onBlockHit(BlockHitResult hitResult) {
         super.onBlockHit(hitResult);
-        playSound(SoundEvents.ITEM_TRIDENT_HIT_GROUND, 1.0F, 0.0F);
-        if (Math.random() < 0.5) { //50% chance to drop
+        playSound(SoundEvents.ITEM_TRIDENT_HIT_GROUND, 1.0F, 1.0F);
+        if (Math.random() < 0.44) { //44% chance to drop
             dropItem(FFItems.SWORDFISH);
         }
         discard();

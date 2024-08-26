@@ -91,6 +91,13 @@ public class FFLangProvider extends FabricLanguageProvider {
             build.add(key, toSentanceCase(id.getPath()));
         }
 
+        //ENCHANTMENTS
+        build.add("enchantment.fishy_fiesta.crate_catcher", "Crate Catcher");
+
+        //TOOLTIPS
+        build.add("tooltip.item.when_impact", "When Hitting a Block:");
+        build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
+
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");
 

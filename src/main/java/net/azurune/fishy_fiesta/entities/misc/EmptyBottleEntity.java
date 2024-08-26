@@ -46,15 +46,6 @@ public class EmptyBottleEntity extends ThrownItemEntity {
     }
 
     @Override
-    protected void onEntityHit(EntityHitResult entityHitResult) {
-        Entity entity = entityHitResult.getEntity();
-        DamageSource bottleDamage = FFDamageTypes.of(entity.getWorld(), FFDamageTypes.BOTTLE);
-        super.onEntityHit(entityHitResult);
-        int i = entity instanceof LivingEntity ? 4 : 0;
-        entity.damage(bottleDamage, (float)i);
-    }
-
-    @Override
     protected void onCollision(HitResult hitResult) {
         super.onCollision(hitResult);
         if (!getWorld().isClient) {
@@ -62,5 +53,14 @@ public class EmptyBottleEntity extends ThrownItemEntity {
             getWorld().sendEntityStatus(this, EntityStatuses.PLAY_DEATH_SOUND_OR_ADD_PROJECTILE_HIT_PARTICLES);
             discard();
         }
+    }
+
+    @Override
+    protected void onEntityHit(EntityHitResult entityHitResult) {
+        Entity entity = entityHitResult.getEntity();
+        DamageSource bottleDamage = FFDamageTypes.of(entity.getWorld(), FFDamageTypes.BOTTLE);
+        super.onEntityHit(entityHitResult);
+        int i = entity instanceof LivingEntity ? 4 : 0;
+        entity.damage(bottleDamage, (float)i);
     }
 }

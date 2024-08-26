@@ -138,6 +138,8 @@
   "item.minecraft.tropical_fish.weight": "7lbs",
   "itemgroup.feesh": "Fishy Fiesta",
   "sounds.fishy_fiesta.puffer_block.burp": "Puffer Block Burps",
+  "tooltip.item.swordfish_chance_to_drop": "Has a 44% chance to drop",
+  "tooltip.item.when_impact": "When Hitting a Block:",
   "trim_material.fishy_fiesta.murky_pearl": "Murky Material",
   "trim_material.fishy_fiesta.rose_pearl": "Rose Material",
   "trim_material.fishy_fiesta.silver_pearl": "Silver Material",
