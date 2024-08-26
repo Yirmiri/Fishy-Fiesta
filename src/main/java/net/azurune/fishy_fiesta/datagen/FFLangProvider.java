@@ -20,6 +20,9 @@ import java.util.concurrent.CompletableFuture;
 import static net.azurune.fishy_fiesta.util.FishyFiestaUtil.toSentanceCase;
 
 public class FFLangProvider extends FabricLanguageProvider {
+    public static final String ID = "minecraft.";
+    public static final String MOD_ID = "fishy_fiesta.";
+    public static final String YT_ID = "yapping_tooltips.";
 
     Set<String> usedTranslationKeys = new HashSet<>();
 
@@ -158,5 +161,34 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
         build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
         build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
+
+        //FISH WEIGHTS
+        build.add("item." + ID + "cod.weight", "12lbs");
+        build.add("item." + ID + "salmon.weight", "9lbs");
+        build.add("item." + ID + "pufferfish.weight", "20lbs");
+        build.add("item." + ID + "tropical_fish.weight", "7lbs");
+        build.add("item." + MOD_ID + "mackerel.weight", "1lbs");
+        build.add("item." + MOD_ID + "goldfish.weight", "60lbs"); //based off the real fat goldfish weight
+        build.add("item." + MOD_ID + "june_sucker.weight", "5lbs");
+        build.add("item." + MOD_ID + "sacabambaspis.weight", "27lbs"); //idk if this is accurate smh
+
+        //YAPPING TOOLTIPS COMPAT
+        build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
+        build.add(YT_ID + "item." + MOD_ID + "mackerel.desc", "A common size 1 fish found in forest lakes");
+        build.add(YT_ID + "item." + MOD_ID + "cooked_mackerel.desc", "A small searing piece of delicious meat");
+        build.add(YT_ID + "item." + MOD_ID + "goldfish_spawn_egg.desc", "A large size 1 fish that lives in rivers");
+        build.add(YT_ID + "item." + MOD_ID + "goldfish.desc", "The snack that smiles back!");
+        build.add(YT_ID + "item." + MOD_ID + "june_sucker_spawn_egg.desc", "A size 1 fish that lives in rivers");
+        build.add(YT_ID + "item." + MOD_ID + "june_sucker.desc", "A common size 1 fish that is nearing extinction");
+        build.add(YT_ID + "item." + MOD_ID + "cooked_june_sucker.desc", "A small searing piece of delicious meat");
+        build.add(YT_ID + "item." + MOD_ID + "shrimp_spawn_egg.desc", "A size 1 critter that lives in most oceans");
+        build.add(YT_ID + "item." + MOD_ID + "shrimp.desc", "$6 DOLLAR SHRIMP SPECIAL!");
+        build.add(YT_ID + "item." + MOD_ID + "cooked_shrimp.desc", "$12 DOLLAR SHRIMP SPECIAL!");
+        build.add(YT_ID + "item." + MOD_ID + "sacabambaspis_spawn_egg.desc", "A size 1 fish that lives in ancient waters");
+        build.add(YT_ID + "item." + MOD_ID + "sacabambaspis.desc", "An ancient size 1 fish- tastes rather strange");
+        build.add(YT_ID + "item." + MOD_ID + "empty_bottle.desc", "A fragile bottle that can be thrown");
+        build.add(YT_ID + "item." + MOD_ID + "message_in_a_bottle.desc", "Can be opened for a random message");
+        build.add(YT_ID + "block." + MOD_ID + "puffer_block.desc", "A size 0.5 fish, can be fed carrots");
+        //todo coral, crates, and pearl stuff
     }
 }

@@ -3,6 +3,7 @@ package net.azurune.fishy_fiesta.util;
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
 import net.minecraft.entity.damage.DamageType;
+import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
@@ -15,7 +16,7 @@ public class FFTags {
     }
 
     public static class ItemT {
-
+        public static final TagKey<Item> WEIGHTED_FISH = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "weighted_fish"));
     }
 
     public static class BiomeT {

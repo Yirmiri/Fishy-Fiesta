@@ -1,8 +1,10 @@
 package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.registry.FFItems;
+import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.ItemTags;
 
@@ -18,12 +20,15 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     protected void configure(RegistryWrapper.WrapperLookup arg) {
         appendFishes();
         appendTrimMaterials();
+        appendWeightedFish();
     }
 
     public void appendFishes() {
         getOrCreateTagBuilder(ItemTags.FISHES)
                 .add(FFItems.MACKEREL)
                 .add(FFItems.GOLDFISH)
+                .add(FFItems.JUNE_SUCKER)
+                .add(FFItems.SACABAMBASPIS)
         ;
     }
 
@@ -32,6 +37,19 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_PEARL)
                 .add(FFItems.MURKY_PEARL)
                 .add(FFItems.ROSE_PEARL)
+        ;
+    }
+
+    public void appendWeightedFish() {
+        getOrCreateTagBuilder(FFTags.ItemT.WEIGHTED_FISH)
+                .add(Items.COD)
+                .add(Items.SALMON)
+                .add(Items.PUFFERFISH)
+                .add(Items.TROPICAL_FISH)
+                .add(FFItems.MACKEREL)
+                .add(FFItems.JUNE_SUCKER)
+                .add(FFItems.SACABAMBASPIS)
+                .add(FFItems.GOLDFISH)
         ;
     }
 }
