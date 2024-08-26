@@ -39,6 +39,9 @@ public class FFProperties {
 
         public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
 
+        public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
+
+
 
     }
 }

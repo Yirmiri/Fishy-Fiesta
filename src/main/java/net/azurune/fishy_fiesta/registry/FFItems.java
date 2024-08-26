@@ -37,6 +37,12 @@ public class FFItems {
     public static final Item SHRIMP_SPAWN_EGG = register("shrimp_spawn_egg", new SpawnEggItem(FFEntities.SHRIMP, 0xa78070, 0xdd5143, new Item.Settings()));
     public static final Item SHRIMP = register("shrimp", new Item(FFProperties.ItemP.SHRIMP));
     public static final Item SHRIMP_BUCKET = register("shrimp_bucket", new EntityBucketItem(FFEntities.SHRIMP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
+
+    public static final Item SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", new SpawnEggItem(FFEntities.SACABAMBASPIS, 0x888072, 0x888072, new Item.Settings()));
+    public static final Item SACABAMBASPIS = register("sacabambaspis", new Item(FFProperties.ItemP.SACABAMBASPIS));
+    public static final Item SACABAMBASPIS_BUCKET = register("sacabambaspis_bucket", new EntityBucketItem(FFEntities.SACABAMBASPIS, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, new Item.Settings()));
+
+
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));

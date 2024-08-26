@@ -15,19 +15,22 @@ public class FFItemGroups {
     public static ItemGroup FEESH = Registry.register(Registries.ITEM_GROUP, Identifier.of(FishyFiesta.MOD_ID, "feesh"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.feesh"))
                     .icon(() -> new ItemStack(FFItems.MACKEREL)).entries((displayContext, entries) -> {
+                        entries.add(FFItems.MACKEREL_SPAWN_EGG);
                         entries.add(FFItems.MACKEREL);
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_BUCKET);
-                        entries.add(FFItems.MACKEREL_SPAWN_EGG);
+                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
                         entries.add(FFItems.GOLDFISH);
                         entries.add(FFItems.GOLDFISH_BUCKET);
-                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
+                        entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
                         entries.add(FFItems.JUNE_SUCKER);
                         entries.add(FFItems.JUNE_SUCKER_BUCKET);
-                        entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
+                        entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
+                        entries.add(FFItems.SACABAMBASPIS);
+                        entries.add(FFItems.SACABAMBASPIS_BUCKET);
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));

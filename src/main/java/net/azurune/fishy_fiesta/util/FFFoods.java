@@ -14,6 +14,6 @@ public class FFFoods {
 
     public static final FoodComponent JUNE_SUCKER = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
 
-    public static final FoodComponent SHRIMP = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
-
+    public static final FoodComponent SHRIMP = new FoodComponent.Builder().nutrition(2).saturationModifier(0.2F).snack().build();
+    public static final FoodComponent SACABAMBASPIS = new FoodComponent.Builder().nutrition(2).saturationModifier(0.8F).build();
 }

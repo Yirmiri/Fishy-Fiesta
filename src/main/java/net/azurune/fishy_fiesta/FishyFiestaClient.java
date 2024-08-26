@@ -6,6 +6,8 @@ import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityModel;
 import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityRenderer;
+import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityModel;
+import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityModel;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityRenderer;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
@@ -52,6 +54,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.JUNE_SUCKER, JuneSuckerEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SHRIMP, ShrimpEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -59,6 +62,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
         }
     }
