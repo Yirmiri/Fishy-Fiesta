@@ -59,6 +59,7 @@ public class FFItemGroups {
                             entries.add(FFBlocks.CRATES.get(string + "_crate"));
                         }
 
+                        entries.add(FFItems.NETHERITE_FISHING_ROD);
                         entries.add(FFItems.SWORDFISH);
 
                         entries.add(FFItems.EMPTY_BOTTLE);

@@ -25,6 +25,7 @@ public class FFProperties {
         public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
         public static final Item.Settings GENERIC_RARE = new Item.Settings().rarity(Rarity.RARE);
         public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
+        public static final Item.Settings NETHERITE_FISHING_ROD = new Item.Settings().maxCount(1).fireproof().maxDamage(128);
         public static final Item.Settings UNSTACKABLE = new Item.Settings().maxCount(1);
         public static final Item.Settings QUARTER_COUNT = new Item.Settings().maxCount(16);
 

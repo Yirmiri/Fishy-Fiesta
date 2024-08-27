@@ -20,6 +20,7 @@ import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.render.entity.FishingBobberEntityRenderer;
 import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
 
 @Environment(EnvType.CLIENT)
@@ -65,6 +66,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
+            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
         }
     }
 }

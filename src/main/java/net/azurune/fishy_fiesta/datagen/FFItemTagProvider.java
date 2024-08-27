@@ -21,6 +21,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendFishes();
         appendTrimMaterials();
         appendWeightedFish();
+        appendFishingEnchantable();
     }
 
     public void appendFishes() {
@@ -29,6 +30,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.GOLDFISH)
                 .add(FFItems.JUNE_SUCKER)
                 .add(FFItems.SACABAMBASPIS)
+        ;
+    }
+
+    public void appendFishingEnchantable() {
+        getOrCreateTagBuilder(ItemTags.FISHING_ENCHANTABLE)
+                .add(FFItems.NETHERITE_FISHING_ROD)
         ;
     }
 

@@ -5,6 +5,7 @@ import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntity;
+import net.azurune.fishy_fiesta.entities.misc.LavaFishingBobberEntity;
 import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntity;
@@ -37,6 +38,9 @@ public class FFEntities {
 
     public static final EntityType<SwordfishEntity> SWORDFISH = register("swordfish", EntityType.Builder.<SwordfishEntity>create(SwordfishEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("swordfish"));
+
+    public static final EntityType<LavaFishingBobberEntity> LAVA_FISHING_BOBBER = register("lava_fishing_bobber", EntityType.Builder.<LavaFishingBobberEntity>create(LavaFishingBobberEntity::new, SpawnGroup.MISC)
+            .maxTrackingRange(4).trackingTickInterval(5).dimensions(0.25F, 0.25F).disableSaving().disableSummon().makeFireImmune().build("lava_fishing_bobber"));
 
     private static <T extends Entity, E extends EntityType<T>> EntityType<T> register(String id, E entity) {
         return Registry.register(Registries.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id), entity);
