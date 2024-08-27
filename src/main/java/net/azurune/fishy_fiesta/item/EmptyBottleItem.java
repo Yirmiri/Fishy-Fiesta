@@ -29,7 +29,7 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
         if (!world.isClient) {
             EmptyBottleEntity emptyBottleEntity = new EmptyBottleEntity(world, user);
             emptyBottleEntity.setItem(itemStack);
-            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 1.5F);
+            emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 3.0F);
             world.spawnEntity(emptyBottleEntity);
         }
 
