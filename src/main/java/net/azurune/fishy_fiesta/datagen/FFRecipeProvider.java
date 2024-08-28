@@ -41,13 +41,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN, FFItems.ROSE_PEARL);
 
         offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0.35F);
 
         offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0.35F);
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0F);
 
         offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
                 FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0.35F);

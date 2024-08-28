@@ -42,9 +42,10 @@ public class FFProperties {
         public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
         public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
-        public static final Item.Settings COOKED_SHRIMP = new Item.Settings().food(FFFoods.COOKED_SHRIMP);
+        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP);
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
+        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA);
 
 
 

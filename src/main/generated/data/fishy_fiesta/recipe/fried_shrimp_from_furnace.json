@@ -1,12 +1,12 @@
 {
-  "type": "minecraft:smoking",
+  "type": "minecraft:smelting",
   "category": "food",
-  "cookingtime": 100,
+  "cookingtime": 200,
   "experience": 0.35,
   "ingredient": {
     "item": "fishy_fiesta:shrimp"
   },
   "result": {
-    "id": "fishy_fiesta:cooked_shrimp"
+    "id": "fishy_fiesta:fried_shrimp"
   }
 }

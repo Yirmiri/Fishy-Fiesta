@@ -1,9 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
-import net.minecraft.client.render.RenderLayer;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.Registries;
@@ -31,12 +29,16 @@ public class FFItemGroups {
 
                         entries.add(FFItems.SHRIMP_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP);
-                        entries.add(FFItems.COOKED_SHRIMP);
+                        entries.add(FFItems.FRIED_SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
 
                         entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
                         entries.add(FFItems.SACABAMBASPIS);
                         entries.add(FFItems.SACABAMBASPIS_BUCKET);
+
+                        entries.add(FFItems.TETRA_SPAWN_EGG);
+                        entries.add(FFItems.TETRA);
+                        entries.add(FFItems.TETRA_BUCKET);
 
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));

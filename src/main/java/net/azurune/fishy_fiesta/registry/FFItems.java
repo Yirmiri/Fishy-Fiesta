@@ -39,12 +39,17 @@ public class FFItems {
 
     public static final Item SHRIMP_SPAWN_EGG = register("shrimp_spawn_egg", new SpawnEggItem(FFEntities.SHRIMP, 0xa78070, 0xdd5143, new Item.Settings()));
     public static final Item SHRIMP = register("shrimp", new Item(FFProperties.ItemP.SHRIMP));
-    public static final Item COOKED_SHRIMP = register("cooked_shrimp", new Item(FFProperties.ItemP.COOKED_SHRIMP));
+    public static final Item FRIED_SHRIMP = register("fried_shrimp", new Item(FFProperties.ItemP.FRIED_SHRIMP));
     public static final Item SHRIMP_BUCKET = register("shrimp_bucket", new EntityBucketItem(FFEntities.SHRIMP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     public static final Item SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", new SpawnEggItem(FFEntities.SACABAMBASPIS, 0x888072, 0x888072, new Item.Settings()));
     public static final Item SACABAMBASPIS = register("sacabambaspis", new Item(FFProperties.ItemP.SACABAMBASPIS));
     public static final Item SACABAMBASPIS_BUCKET = register("sacabambaspis_bucket", new EntityBucketItem(FFEntities.SACABAMBASPIS, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
+    public static final Item TETRA_SPAWN_EGG = register("tetra_spawn_egg", new SpawnEggItem(FFEntities.TETRA, 0x0d91c9, 0xb54459, new Item.Settings()));
+    public static final Item TETRA = register("tetra", new Item(FFProperties.ItemP.TETRA));
+    public static final Item TETRA_BUCKET = register("tetra_bucket", new EntityBucketItem(FFEntities.TETRA, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
 
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));

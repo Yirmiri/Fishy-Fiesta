@@ -9,6 +9,7 @@ import net.azurune.fishy_fiesta.entities.misc.LavaFishingBobberEntity;
 import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntity;
+import net.azurune.fishy_fiesta.entities.tetra.TetraEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
@@ -32,6 +33,9 @@ public class FFEntities {
 
     public static final EntityType<SacabambaspisEntity> SACABAMBASPIS = register("sacabambaspis", EntityType.Builder.create(SacabambaspisEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("sacabambaspis"));
+
+    public static final EntityType<TetraEntity> TETRA = register("tetra", EntityType.Builder.create(TetraEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.3F, 0.2F).build("tetra"));
 
     public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));

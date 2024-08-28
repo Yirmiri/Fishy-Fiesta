@@ -19,5 +19,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SHRIMP, ShrimpEntity.createFishAttributes().add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1));
         FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.TETRA, SacabambaspisEntity.createFishAttributes());
     }
 }

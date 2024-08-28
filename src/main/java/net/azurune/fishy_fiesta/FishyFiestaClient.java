@@ -11,6 +11,8 @@ import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityModel;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityModel;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityRenderer;
+import net.azurune.fishy_fiesta.entities.tetra.TetraEntityModel;
+import net.azurune.fishy_fiesta.entities.tetra.TetraEntityRenderer;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFModelLayers;
@@ -60,6 +62,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.JUNE_SUCKER, JuneSuckerEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SHRIMP, ShrimpEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -67,11 +70,12 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
-            if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL &&)) {
+            if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1)) {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
             } else {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             }
+            EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
             EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);

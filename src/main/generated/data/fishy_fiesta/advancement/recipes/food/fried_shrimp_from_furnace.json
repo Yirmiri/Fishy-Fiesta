@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:cooked_shrimp_from_smoker"
+        "recipe": "minecraft:fried_shrimp_from_furnace"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:cooked_shrimp_from_smoker"
+      "minecraft:fried_shrimp_from_furnace"
     ]
   }
 }
