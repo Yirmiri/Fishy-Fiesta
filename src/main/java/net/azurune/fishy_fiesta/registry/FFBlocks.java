@@ -79,7 +79,7 @@ public class FFBlocks {
     }
 
     //CRATES
-    //TODO: Improve names, add custom block sounds
+    //TODO: Add custom block sounds
 ////    Mossy Fishing Crate
 //    public static final Block MOSSY_FISHING_CRATE = register("mossy_fishing_crate", new OpenableCrateBlock(FFLootTables.COMMON_CRATE, FFProperties.BlockP.CRATE), true);
 ////    Fishing Crate

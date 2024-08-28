@@ -28,8 +28,7 @@ public class FFItems {
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
-    //    TODO: Redo goldfish spawn egg colors
-    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff5507, 0xff8e0b, new Item.Settings()));
+    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff8900, 0xff6600, new Item.Settings()));
     public static final Item GOLDFISH = register("goldfish", new Item(FFProperties.ItemP.GOLDFISH));
     public static final Item GOLDFISH_BUCKET = register("goldfish_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
