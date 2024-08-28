@@ -6,6 +6,7 @@ import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityModel;
 import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityRenderer;
+import net.azurune.fishy_fiesta.entities.sacabambaspis.EvilSacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityModel;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityModel;
@@ -22,6 +23,9 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.entity.FishingBobberEntityRenderer;
 import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
+import net.minecraft.util.math.random.Random;
+
+import java.util.Calendar;
 
 @Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
@@ -63,7 +67,11 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
+            if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL &&)) {
+                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
+            } else {
+                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
+            }
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
             EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
