@@ -78,6 +78,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
 
+        //ENCHANTMENTS
+        build.add("enchantment.fishy_fiesta.plundering", "Plundering");
+
         generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
@@ -107,9 +110,6 @@ public class FFLangProvider extends FabricLanguageProvider {
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
-
-        //ENCHANTMENTS
-        build.add("enchantment.fishy_fiesta.crate_catcher", "Plundering");
 
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");

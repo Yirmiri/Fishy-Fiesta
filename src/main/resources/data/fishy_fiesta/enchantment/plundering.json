@@ -1,9 +1,8 @@
 {
   "anvil_cost": 4,
   "description": {
-    "translate": "enchantment.fishy_fiesta.crate_catcher"
+    "translate": "enchantment.fishy_fiesta.plundering"
   },
-  "exclusive_set": "#minecraft:exclusive_set/crate_catcher",
   "max_cost": {
     "base": 65,
     "per_level_above_first": 9

@@ -7,7 +7,7 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.util.Identifier;
 
 public class FFEnchantments {
-    public static final RegistryKey<Enchantment> CRATE_CATCHER = of("crate_catcher");
+    public static final RegistryKey<Enchantment> PLUNDERING = of("plundering");
 
     private static RegistryKey<Enchantment> of(String id) {
         return RegistryKey.of(RegistryKeys.ENCHANTMENT, Identifier.of(FishyFiesta.MOD_ID, id));
