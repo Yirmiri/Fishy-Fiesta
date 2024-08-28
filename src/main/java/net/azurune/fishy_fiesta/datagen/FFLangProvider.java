@@ -188,6 +188,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
         build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
         build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
+        build.add("bottle_message.fishy_fiesta.msg62", "Fish mod names isn't so easy");
 
         //FISH WEIGHTS
         build.add("item." + ID + "cod.weight", "12lbs");
