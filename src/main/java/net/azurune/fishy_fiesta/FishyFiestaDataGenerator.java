@@ -17,5 +17,6 @@ public class FishyFiestaDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(FFRecipeProvider::new);
 		pack.addProvider(FFBiomeTagProvider::new);
 		pack.addProvider(FFEntityLootTableProvider::new);
+		pack.addProvider(FFEntityTagProvider::new);
 	}
 }

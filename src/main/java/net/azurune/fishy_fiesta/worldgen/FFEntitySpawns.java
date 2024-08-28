@@ -57,7 +57,7 @@ public class FFEntitySpawns {
 
         //MOSSFIN
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MOSSFIN_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 15, 4, 8);
+                SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 16, 4, 8);
         SpawnRestriction.register(FFEntities.MOSSFIN, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

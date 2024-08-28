@@ -3,6 +3,7 @@ package net.azurune.fishy_fiesta.util;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
+import net.minecraft.item.Items;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
 import net.minecraft.loot.condition.*;
@@ -95,6 +96,10 @@ public class FFLootModifiers {
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.SWAMP), impl.getOrThrow(BiomeKeys.MANGROVE_SWAMP),
                                                 impl.getOrThrow(BiomeKeys.JUNGLE), impl.getOrThrow(BiomeKeys.BAMBOO_JUNGLE),
                                                 impl.getOrThrow(BiomeKeys.SPARSE_JUNGLE))))).build())
+                        //COMMON TROPICAL FISH
+                        .with(ItemEntry.builder(Items.TROPICAL_FISH).weight(COMMON).quality(NO_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.LUSH_CAVES))))).build())
                         //MOSSFIN
                         .with(ItemEntry.builder(FFItems.MOSSFIN).weight(COMMON).quality(NO_QUALITY)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()

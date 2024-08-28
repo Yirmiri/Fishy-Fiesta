@@ -192,11 +192,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + ID + "tropical_fish.weight", "7lbs");
         build.add("item." + MOD_ID + "mackerel.weight", "4lbs");
         build.add("item." + MOD_ID + "goldfish.weight", "60lbs"); //based off the real fat goldfish weight
-        build.add("item." + MOD_ID + "june_sucker.weight", "6lbs");
+        build.add("item." + MOD_ID + "june_sucker.weight", "7lbs");
         build.add("item." + MOD_ID + "sacabambaspis.weight", "27lbs"); //idk if this is accurate smh
         build.add("item." + MOD_ID + "tetra.weight", "1lbs");
         build.add("item." + MOD_ID + "red_snapper.weight", "28lbs");
         build.add("item." + MOD_ID + "crownfish.weight", "17lbs");
+        build.add("item." + MOD_ID + "mossfin.weight", "3lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
