@@ -1,9 +1,9 @@
-// 1.21	2024-08-28T02:55:15.0439307	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-08-28T04:08:21.3342563	Fishy Fiesta/Block Loot Tables
 fa863c646e7c22a0c755abfe16fddc175efe1dc7 data\fishy_fiesta\loot_table\blocks\murky_pearl_lantern.json
 51bff31f73d531935d66c28dbf3f706799a7d858 data\fishy_fiesta\loot_table\blocks\dead_hammer_coral_block.json
 3a2a5b06e748825c65d44455d077a83e09c171b6 data\fishy_fiesta\loot_table\blocks\puffer_block.json
-4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\minecraft\loot_table\blocks\dead_fire_coral_fan.json
 4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\fishy_fiesta\loot_table\blocks\dead_hammer_coral_fan.json
+4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\minecraft\loot_table\blocks\dead_fire_coral_fan.json
 155662f401f10f857319fe5613a99577c0e616d9 data\fishy_fiesta\loot_table\blocks\silver_pearl_block.json
 86835fa418310ff36c2f9e39d7fee163ac74e735 data\fishy_fiesta\loot_table\blocks\rose_pearl_lantern.json
 eccf542c8df5d4df3cbcf573502b362b53f1e5a7 data\fishy_fiesta\loot_table\blocks\spruce_crate.json

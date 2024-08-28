@@ -218,7 +218,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(YT_ID + "item." + MOD_ID + "cooked_red_snapper.desc", "A searing piece of delicious meat");
         build.add(YT_ID + "item." + MOD_ID + "tetra_spawn_egg.desc", "A size 1 fish, can barely breathe outside of water");
         build.add(YT_ID + "item." + MOD_ID + "tetra.desc", "A small common size 1 fish, a pathetic creature that isn't even worth eating");
-        build.add(YT_ID + "item." + MOD_ID + "crownfish_spawn_egg.desc", "A rare size 1 fish that lives in caverns, prefers to swim alone");
+        build.add(YT_ID + "item." + MOD_ID + "crownfish_spawn_egg.desc", "A stubborn size 1 fish that swims alone in deep caves");
         build.add(YT_ID + "item." + MOD_ID + "crownfish.desc", "A snack fit for a queen!");
         //todo coral, crates, and pearl stuff
     }

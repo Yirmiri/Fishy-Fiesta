@@ -7,13 +7,15 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 public class FishyFiestaDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator generator) {
-		generator.createPack().addProvider(FFBlockTagProvider::new);
-		generator.createPack().addProvider(FFItemTagProvider::new);
-		generator.createPack().addProvider(FFLangProvider::new);
-		generator.createPack().addProvider(FFLootTableProvider::new);
-		generator.createPack().addProvider(FFModelProvider::new);
-		generator.createPack().addProvider(FFRecipeProvider::new);
-		generator.createPack().addProvider(FFBiomeTagProvider::new);
-		//generator.createPack().addProvider(FFEntityLootTableGenerator::new); torturueure
+		FabricDataGenerator.Pack pack = generator.createPack();
+
+		pack.addProvider(FFBlockTagProvider::new);
+		pack.addProvider(FFItemTagProvider::new);
+		pack.addProvider(FFLangProvider::new);
+		pack.addProvider(FFLootTableProvider::new);
+		pack.addProvider(FFModelProvider::new);
+		pack.addProvider(FFRecipeProvider::new);
+		pack.addProvider(FFBiomeTagProvider::new);
+		pack.addProvider(FFEntityLootTableProvider::new);
 	}
 }

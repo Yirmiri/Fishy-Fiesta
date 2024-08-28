@@ -2,40 +2,53 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItems;
-import net.minecraft.data.server.loottable.EntityLootTableGenerator;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.SimpleFabricLootTableProvider;
 import net.minecraft.item.Items;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
+import net.minecraft.loot.condition.EntityPropertiesLootCondition;
 import net.minecraft.loot.condition.RandomChanceLootCondition;
+import net.minecraft.loot.context.LootContext;
+import net.minecraft.loot.context.LootContextTypes;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.function.FurnaceSmeltLootFunction;
 import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
+import net.minecraft.predicate.entity.EntityFlagsPredicate;
+import net.minecraft.predicate.entity.EntityPredicate;
+import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryWrapper;
-import net.minecraft.resource.featuretoggle.FeatureFlags;
 
-public class FFEntityLootTableGenerator extends EntityLootTableGenerator {
-    public FFEntityLootTableGenerator(RegistryWrapper.WrapperLookup lookup) {
-        super(FeatureFlags.FEATURE_MANAGER.getFeatureSet(), lookup);
+import java.util.concurrent.CompletableFuture;
+import java.util.function.BiConsumer;
+
+public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
+    public FFEntityLootTableProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> future) {
+        super(output, future, LootContextTypes.ENTITY);
     }
 
     @Override
-    public void generate() {
+    public void accept(BiConsumer<RegistryKey<LootTable>, LootTable.Builder> builder) {
         //MACKEREL
-        register(FFEntities.MACKEREL, LootTable.builder()
-            .pool(LootPool.builder()
-                .rolls(ConstantLootNumberProvider.create(1.0F))
-                .with(ItemEntry.builder(FFItems.MACKEREL).apply(FurnaceSmeltLootFunction.builder().conditionally(this.createSmeltLootCondition())))
-            )
-            .pool(LootPool.builder()
-                .rolls(ConstantLootNumberProvider.create(1.0F))
-                .with(ItemEntry.builder(Items.BONE_MEAL))
-                .conditionally(RandomChanceLootCondition.builder(0.05F))
-            ));
-        //JUNE SUCKER
-        register(FFEntities.JUNE_SUCKER, LootTable.builder()
+        builder.accept(FFEntities.MACKEREL.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.JUNE_SUCKER).apply(FurnaceSmeltLootFunction.builder().conditionally(this.createSmeltLootCondition())))
+                        .with(ItemEntry.builder(FFItems.MACKEREL).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
+                )
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(Items.BONE_MEAL))
+                        .conditionally(RandomChanceLootCondition.builder(0.05F))
+                ));
+        //JUNE SUCKER
+        builder.accept(FFEntities.JUNE_SUCKER.getLootTableId(), LootTable.builder()
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(FFItems.JUNE_SUCKER).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
                 )
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
@@ -43,7 +56,7 @@ public class FFEntityLootTableGenerator extends EntityLootTableGenerator {
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
         //GOLDFISH
-        register(FFEntities.GOLDFISH, LootTable.builder()
+        builder.accept(FFEntities.GOLDFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.GOLDFISH))
@@ -58,13 +71,15 @@ public class FFEntityLootTableGenerator extends EntityLootTableGenerator {
                         .conditionally(RandomChanceLootCondition.builder(0.1F))
                 ));
         //SHRIMP
-        register(FFEntities.SHRIMP, LootTable.builder()
+        builder.accept(FFEntities.SHRIMP.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.SHRIMP).apply(FurnaceSmeltLootFunction.builder().conditionally(this.createSmeltLootCondition())))
+                        .with(ItemEntry.builder(FFItems.SHRIMP).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
                 ));
         //SACABAMBASPIS
-        register(FFEntities.SACABAMBASPIS, LootTable.builder()
+        builder.accept(FFEntities.SACABAMBASPIS.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.SACABAMBASPIS))
@@ -75,10 +90,12 @@ public class FFEntityLootTableGenerator extends EntityLootTableGenerator {
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
         //RED SNAPPER
-        register(FFEntities.RED_SNAPPER, LootTable.builder()
+        builder.accept(FFEntities.RED_SNAPPER.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.RED_SNAPPER).apply(FurnaceSmeltLootFunction.builder().conditionally(this.createSmeltLootCondition())))
+                        .with(ItemEntry.builder(FFItems.RED_SNAPPER).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
                 )
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
@@ -86,13 +103,13 @@ public class FFEntityLootTableGenerator extends EntityLootTableGenerator {
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
         //TETRA
-        register(FFEntities.TETRA, LootTable.builder()
+        builder.accept(FFEntities.TETRA.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.TETRA))
                 ));
         //CROWNFISH
-        register(FFEntities.CROWNFISH, LootTable.builder()
+        builder.accept(FFEntities.CROWNFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.CROWNFISH))

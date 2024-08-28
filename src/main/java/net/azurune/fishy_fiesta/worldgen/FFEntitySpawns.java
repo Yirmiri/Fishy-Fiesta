@@ -51,7 +51,7 @@ public class FFEntitySpawns {
         SpawnRestriction.register(FFEntities.RED_SNAPPER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //CROWNFISH
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.CROWNFISH_SPAWNS_IN),
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
                 SpawnGroup.WATER_AMBIENT, FFEntities.CROWNFISH, 2, 1, 1);
         SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, CrownfishEntity::canSpawn);
     }

@@ -25,7 +25,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendMackerelSpawnsIn();
         appendRedSnapperSpawnsIn();
         appendTetraSpawnsIn();
-        appendCrownfishSpawnsIn();
+        //appendCrownfishSpawnsIn();
     }
 
     public void appendMackerelSpawnsIn() {
@@ -34,11 +34,11 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         ;
     }
 
-    public void appendCrownfishSpawnsIn() {
-        getOrCreateTagBuilder(FFTags.BiomeT.CROWNFISH_SPAWNS_IN)
-                .addTag(BiomeTags.IS_OVERWORLD)
-        ;
-    }
+//    public void appendCrownfishSpawnsIn() {
+//        getOrCreateTagBuilder(FFTags.BiomeT.CROWNFISH_SPAWNS_IN)
+//                .addTag(BiomeTags.IS_OVERWORLD)
+//        ;
+//    }
 
     public void appendGoldfishSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
