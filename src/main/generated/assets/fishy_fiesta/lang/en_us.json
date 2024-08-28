@@ -97,7 +97,7 @@
   "death.attack.fishy_fiesta.bottle.player": "%2$s filled %1$s with broken glass shards",
   "death.attack.fishy_fiesta.swordfish": "%1$s was stabbed in the chest by a Swordfish",
   "death.attack.fishy_fiesta.swordfish.player": "%1$s was stabbed in the chest by a Swordfish thrown by %2$s",
-  "enchantment.fishy_fiesta.crate_catcher": "Plundering",
+  "enchantment.fishy_fiesta.plundering": "Plundering",
   "entity.fishy_fiesta.crownfish": "Crownfish",
   "entity.fishy_fiesta.glass_bottle": "Glass Bottle",
   "entity.fishy_fiesta.goldfish": "Goldfish",

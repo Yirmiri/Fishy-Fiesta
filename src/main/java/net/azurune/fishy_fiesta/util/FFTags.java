@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.util;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
+import net.minecraft.entity.EntityType;
 import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
@@ -33,6 +34,6 @@ public class FFTags {
     }
 
     public static class EntityT {
-
+        public static final TagKey<EntityType<?>> MOD_FISH = TagKey.of(RegistryKeys.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, "mod_fish"));
     }
 }

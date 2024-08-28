@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.registry.FFEntities;
+import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.registry.RegistryWrapper;
@@ -19,15 +20,15 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         appendAxolotlHuntTargets();
         appendImpactProjectile();
         appendFallDamageImmune();
+        appendModFish();
     }
 
-    public void appendAquatic() {
-        getOrCreateTagBuilder(EntityTypeTags.AQUATIC)
+    public void appendModFish() {
+        getOrCreateTagBuilder(FFTags.EntityT.MOD_FISH)
                 .add(FFEntities.MACKEREL)
                 .add(FFEntities.GOLDFISH)
                 .add(FFEntities.JUNE_SUCKER)
                 .add(FFEntities.SACABAMBASPIS)
-                .add(FFEntities.SHRIMP)
                 .add(FFEntities.TETRA)
                 .add(FFEntities.RED_SNAPPER)
                 .add(FFEntities.CROWNFISH)
@@ -36,18 +37,17 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         ;
     }
 
+    public void appendAquatic() {
+        getOrCreateTagBuilder(EntityTypeTags.AQUATIC)
+                .addTag(FFTags.EntityT.MOD_FISH)
+                .add(FFEntities.SHRIMP)
+        ;
+    }
+
     public void appendAxolotlHuntTargets() {
         getOrCreateTagBuilder(EntityTypeTags.AXOLOTL_HUNT_TARGETS)
-                .add(FFEntities.MACKEREL)
-                .add(FFEntities.GOLDFISH)
-                .add(FFEntities.JUNE_SUCKER)
-                .add(FFEntities.SACABAMBASPIS)
+                .addTag(FFTags.EntityT.MOD_FISH)
                 .add(FFEntities.SHRIMP)
-                .add(FFEntities.TETRA)
-                .add(FFEntities.RED_SNAPPER)
-                .add(FFEntities.CROWNFISH)
-                .add(FFEntities.MOSSFIN)
-                .add(FFEntities.RAINBOW_TROUT)
         ;
     }
 
