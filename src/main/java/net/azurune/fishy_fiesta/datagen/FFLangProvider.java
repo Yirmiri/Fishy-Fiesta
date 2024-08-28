@@ -55,7 +55,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.JUNE_SUCKER_BUCKET, "Bucket of June Sucker");
         generate(build, FFItems.SHRIMP_BUCKET, "Bucket of Shrimp");
         generate(build, FFItems.SACABAMBASPIS_BUCKET, "Bucket of Sacabambaspis");
-        generate(build, FFItems.TETRA, "Bucket of Tetra");
+        generate(build, FFItems.TETRA_BUCKET, "Bucket of Tetra");
+        generate(build, FFItems.RED_SNAPPER_BUCKET, "Bucket of Red Snapper");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -73,6 +74,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.shrimp", "Shrimp");
         generate(build, "entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
         generate(build, "entity.fishy_fiesta.tetra", "Tetra");
+        generate(build, "entity.fishy_fiesta.red_snapper", "Red Snapper");
         generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
 

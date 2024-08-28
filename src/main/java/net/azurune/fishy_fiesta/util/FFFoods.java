@@ -20,4 +20,7 @@ public class FFFoods {
 
     public static final FoodComponent SACABAMBASPIS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
     public static final FoodComponent TETRA = new FoodComponent.Builder().nutrition(0).saturationModifier(0).snack().build();
+    public static final FoodComponent RED_SNAPPER = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+    public static final FoodComponent COOKED_RED_SNAPPER = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+
 }

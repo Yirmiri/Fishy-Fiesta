@@ -27,7 +27,8 @@ public class FFItems {
     public static final Item MACKEREL = register("mackerel", new Item(FFProperties.ItemP.MACKEREL));
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
-//    TODO: Redo goldfish spawn egg colors
+
+    //    TODO: Redo goldfish spawn egg colors
     public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff5507, 0xff8e0b, new Item.Settings()));
     public static final Item GOLDFISH = register("goldfish", new Item(FFProperties.ItemP.GOLDFISH));
     public static final Item GOLDFISH_BUCKET = register("goldfish_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
@@ -50,6 +51,10 @@ public class FFItems {
     public static final Item TETRA = register("tetra", new Item(FFProperties.ItemP.TETRA));
     public static final Item TETRA_BUCKET = register("tetra_bucket", new EntityBucketItem(FFEntities.TETRA, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item RED_SNAPPER_SPAWN_EGG = register("red_snapper_spawn_egg", new SpawnEggItem(FFEntities.RED_SNAPPER, 0xc34a4a, 0xfd948e, new Item.Settings()));
+    public static final Item RED_SNAPPER = register("red_snapper", new Item(FFProperties.ItemP.RED_SNAPPER));
+    public static final Item COOKED_RED_SNAPPER = register("cooked_red_snapper", new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
+    public static final Item RED_SNAPPER_BUCKET = register("red_snapper_bucket", new EntityBucketItem(FFEntities.RED_SNAPPER, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));

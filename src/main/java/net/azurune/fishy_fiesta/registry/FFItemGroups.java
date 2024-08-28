@@ -40,6 +40,11 @@ public class FFItemGroups {
                         entries.add(FFItems.TETRA);
                         entries.add(FFItems.TETRA_BUCKET);
 
+                        entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
+                        entries.add(FFItems.RED_SNAPPER);
+                        entries.add(FFItems.COOKED_RED_SNAPPER);
+                        entries.add(FFItems.RED_SNAPPER_BUCKET);
+
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));

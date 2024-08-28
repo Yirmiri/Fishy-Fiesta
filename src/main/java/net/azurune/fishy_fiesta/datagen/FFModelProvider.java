@@ -51,6 +51,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.TETRA_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.TETRA, Models.GENERATED);
         generator.register(FFItems.TETRA_BUCKET, Models.GENERATED);
+        generator.register(FFItems.RED_SNAPPER_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.RED_SNAPPER, Models.GENERATED);
+        generator.register(FFItems.COOKED_RED_SNAPPER, Models.GENERATED);
+        generator.register(FFItems.RED_SNAPPER_BUCKET, Models.GENERATED);
         generator.register(FFItems.SILVER_PEARL, Models.GENERATED);
         generator.register(FFItems.MURKY_PEARL, Models.GENERATED);
         generator.register(FFItems.ROSE_PEARL, Models.GENERATED);

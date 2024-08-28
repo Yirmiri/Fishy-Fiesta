@@ -23,7 +23,7 @@ public class ShrimpEntity extends SchoolingFishEntity {
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.MACKEREL_BUCKET);
+        return new ItemStack(FFItems.SHRIMP_BUCKET);
     }
 
     protected SoundEvent getAmbientSound() {

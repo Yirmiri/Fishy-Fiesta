@@ -6,6 +6,9 @@ import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityModel;
 import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityRenderer;
+import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntity;
+import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntityModel;
+import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntityRenderer;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.EvilSacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityModel;
 import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityRenderer;
@@ -63,6 +66,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SHRIMP, ShrimpEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -76,6 +80,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             }
             EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
             EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);

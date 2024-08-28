@@ -19,7 +19,7 @@ public class JuneSuckerEntity extends SchoolingFishEntity {
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.MACKEREL_BUCKET);
+        return new ItemStack(FFItems.JUNE_SUCKER_BUCKET);
     }
 
     protected SoundEvent getAmbientSound() {

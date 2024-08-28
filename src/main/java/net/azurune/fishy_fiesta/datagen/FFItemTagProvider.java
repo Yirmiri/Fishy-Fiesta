@@ -30,6 +30,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.GOLDFISH)
                 .add(FFItems.JUNE_SUCKER)
                 .add(FFItems.SACABAMBASPIS)
+                .add(FFItems.SHRIMP)
+                .add(FFItems.TETRA)
+                .add(FFItems.RED_SNAPPER)
         ;
     }
 

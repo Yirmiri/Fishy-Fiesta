@@ -19,7 +19,7 @@ public class TetraEntity extends SchoolingFishEntity {
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.MACKEREL_BUCKET);
+        return new ItemStack(FFItems.TETRA_BUCKET);
     }
 
     protected SoundEvent getAmbientSound() {
@@ -48,5 +48,10 @@ public class TetraEntity extends SchoolingFishEntity {
 
         super.tickMovement();
         this.velocityDirty = true;
+    }
+
+    @Override
+    public int getMaxAir() {
+        return 100;
     }
 }
