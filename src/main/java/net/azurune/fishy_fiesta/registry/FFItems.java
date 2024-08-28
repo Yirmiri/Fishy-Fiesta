@@ -68,7 +68,6 @@ public class FFItems {
     public static final Item COOKED_RAINBOW_TROUT = register("cooked_rainbow_trout", new Item(FFProperties.ItemP.COOKED_RAINBOW_TROUT));
     public static final Item RAINBOW_TROUT_BUCKET = register("rainbow_trout_bucket", new EntityBucketItem(FFEntities.RAINBOW_TROUT, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
-
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
