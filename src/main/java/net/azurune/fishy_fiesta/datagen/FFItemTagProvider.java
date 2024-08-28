@@ -37,6 +37,25 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.RED_SNAPPER)
                 .add(FFItems.CROWNFISH)
                 .add(FFItems.MOSSFIN)
+                .add(FFItems.RAINBOW_TROUT)
+        ;
+    }
+
+    public void appendWeightedFish() {
+        getOrCreateTagBuilder(FFTags.ItemT.WEIGHTED_FISH)
+                .add(Items.COD)
+                .add(Items.SALMON)
+                .add(Items.PUFFERFISH)
+                .add(Items.TROPICAL_FISH)
+                .add(FFItems.MACKEREL)
+                .add(FFItems.JUNE_SUCKER)
+                .add(FFItems.SACABAMBASPIS)
+                .add(FFItems.GOLDFISH)
+                .add(FFItems.TETRA)
+                .add(FFItems.RED_SNAPPER)
+                .add(FFItems.CROWNFISH)
+                .add(FFItems.MOSSFIN)
+                .add(FFItems.RAINBOW_TROUT)
         ;
     }
 
@@ -63,23 +82,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_PEARL)
                 .add(FFItems.MURKY_PEARL)
                 .add(FFItems.ROSE_PEARL)
-        ;
-    }
-
-    public void appendWeightedFish() {
-        getOrCreateTagBuilder(FFTags.ItemT.WEIGHTED_FISH)
-                .add(Items.COD)
-                .add(Items.SALMON)
-                .add(Items.PUFFERFISH)
-                .add(Items.TROPICAL_FISH)
-                .add(FFItems.MACKEREL)
-                .add(FFItems.JUNE_SUCKER)
-                .add(FFItems.SACABAMBASPIS)
-                .add(FFItems.GOLDFISH)
-                .add(FFItems.TETRA)
-                .add(FFItems.RED_SNAPPER)
-                .add(FFItems.CROWNFISH)
-                .add(FFItems.MOSSFIN)
         ;
     }
 }

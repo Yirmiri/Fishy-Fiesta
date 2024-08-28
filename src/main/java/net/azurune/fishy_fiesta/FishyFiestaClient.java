@@ -10,6 +10,8 @@ import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.EvilSacabambaspisEntityRenderer;
@@ -72,6 +74,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MOSSFIN, MossfinEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -92,6 +95,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.CROWNFISH, CrownfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.MOSSFIN, MossfinEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT, RainbowTroutEntityRenderer::new);
         }
     }
 }

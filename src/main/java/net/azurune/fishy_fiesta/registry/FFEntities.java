@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
+import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
@@ -48,6 +49,9 @@ public class FFEntities {
 
     public static final EntityType<MossfinEntity> MOSSFIN = register("mossfin", EntityType.Builder.create(MossfinEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mossfin"));
+
+    public static final EntityType<RainbowTroutEntity> RAINBOW_TROUT = register("rainbow_trout", EntityType.Builder.create(RainbowTroutEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("rainbow_trout"));
 
     public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));

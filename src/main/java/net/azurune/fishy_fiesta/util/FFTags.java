@@ -2,7 +2,6 @@ package net.azurune.fishy_fiesta.util;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
-import net.minecraft.entity.damage.DamageType;
 import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
@@ -30,5 +29,10 @@ public class FFTags {
         public static final TagKey<Biome> TETRA_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "tetra_spawns_in"));
         public static final TagKey<Biome> CROWNFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "crownfish_spawns_in"));
         public static final TagKey<Biome> MOSSFIN_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mossfin_spawns_in"));
+        public static final TagKey<Biome> RAINBOW_TROUT_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "rainbow_trout_spawns_in"));
+    }
+
+    public static class EntityT {
+
     }
 }

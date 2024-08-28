@@ -18,6 +18,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         appendAquatic();
         appendAxolotlHuntTargets();
         appendImpactProjectile();
+        appendFallDamageImmune();
     }
 
     public void appendAquatic() {
@@ -31,6 +32,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.RED_SNAPPER)
                 .add(FFEntities.CROWNFISH)
                 .add(FFEntities.MOSSFIN)
+                .add(FFEntities.RAINBOW_TROUT)
         ;
     }
 
@@ -44,6 +46,13 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.TETRA)
                 .add(FFEntities.RED_SNAPPER)
                 .add(FFEntities.CROWNFISH)
+                .add(FFEntities.MOSSFIN)
+                .add(FFEntities.RAINBOW_TROUT)
+        ;
+    }
+
+    public void appendFallDamageImmune() {
+        getOrCreateTagBuilder(EntityTypeTags.FALL_DAMAGE_IMMUNE)
                 .add(FFEntities.MOSSFIN)
         ;
     }

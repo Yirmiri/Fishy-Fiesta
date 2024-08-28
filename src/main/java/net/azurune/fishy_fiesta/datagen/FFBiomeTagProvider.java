@@ -26,11 +26,19 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendRedSnapperSpawnsIn();
         appendTetraSpawnsIn();
         appendMossfinSpawnsIn();
+        appendRainbowTroutSpawnsIn();
     }
 
     public void appendMackerelSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(BiomeKeys.FOREST)
+        ;
+    }
+
+    public void appendRainbowTroutSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
+                .add(BiomeKeys.RIVER)
+                .add(BiomeKeys.FROZEN_RIVER)
         ;
     }
 

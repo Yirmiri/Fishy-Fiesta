@@ -9,8 +9,6 @@ import net.minecraft.entity.SpawnGroup;
 import net.minecraft.entity.SpawnLocationTypes;
 import net.minecraft.entity.SpawnRestriction;
 import net.minecraft.entity.mob.WaterCreatureEntity;
-import net.minecraft.predicate.NumberRange;
-import net.minecraft.predicate.entity.LocationPredicate;
 import net.minecraft.world.Heightmap;
 
 public class FFEntitySpawns {
@@ -22,12 +20,12 @@ public class FFEntitySpawns {
 
         //GOLDFISH
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.GOLDFISH, 2, 1, 1);
+                SpawnGroup.WATER_AMBIENT, FFEntities.GOLDFISH, 3, 1, 1);
         SpawnRestriction.register(FFEntities.GOLDFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //JUNE SUCKER
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.JUNE_SUCKER_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.JUNE_SUCKER, 4, 2, 4);
+                SpawnGroup.WATER_AMBIENT, FFEntities.JUNE_SUCKER, 6, 4, 8);
         SpawnRestriction.register(FFEntities.JUNE_SUCKER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //SHRIMP
@@ -59,5 +57,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MOSSFIN_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 16, 4, 8);
         SpawnRestriction.register(FFEntities.MOSSFIN, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //RAINBOW TROUT
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.RAINBOW_TROUT, 6, 4, 6);
+        SpawnRestriction.register(FFEntities.RAINBOW_TROUT, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

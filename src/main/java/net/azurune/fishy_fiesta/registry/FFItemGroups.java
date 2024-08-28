@@ -23,6 +23,11 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_JUNE_SUCKER);
                         entries.add(FFItems.JUNE_SUCKER_BUCKET);
 
+                        entries.add(FFItems.RAINBOW_TROUT_SPAWN_EGG);
+                        entries.add(FFItems.RAINBOW_TROUT);
+                        entries.add(FFItems.COOKED_RAINBOW_TROUT);
+                        entries.add(FFItems.RAINBOW_TROUT_BUCKET);
+
                         entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
                         entries.add(FFItems.RED_SNAPPER);
                         entries.add(FFItems.COOKED_RED_SNAPPER);

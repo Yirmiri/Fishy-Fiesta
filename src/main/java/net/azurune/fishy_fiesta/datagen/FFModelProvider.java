@@ -71,5 +71,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.MOSSFIN_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.MOSSFIN, Models.GENERATED);
         generator.register(FFItems.MOSSFIN_BUCKET, Models.GENERATED);
+        generator.register(FFItems.RAINBOW_TROUT_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.RAINBOW_TROUT, Models.GENERATED);
+        generator.register(FFItems.COOKED_RAINBOW_TROUT, Models.GENERATED);
+        generator.register(FFItems.RAINBOW_TROUT_BUCKET, Models.GENERATED);
     }
 }

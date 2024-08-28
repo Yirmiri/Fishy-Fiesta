@@ -28,4 +28,7 @@ public class FFFoods {
     public static final FoodComponent CROWNFISH = new FoodComponent.Builder().nutrition(7).saturationModifier(4.20F).build();
 
     public static final FoodComponent MOSSFIN = new FoodComponent.Builder().nutrition(-2).saturationModifier(0.0F).snack().build();
+
+    public static final FoodComponent RAINBOW_TROUT = new FoodComponent.Builder().nutrition(3).saturationModifier(0.75F).build();
+    public static final FoodComponent COOKED_RAINBOW_TROUT = new FoodComponent.Builder().nutrition(6).saturationModifier(4.0F).build();
 }

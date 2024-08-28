@@ -42,12 +42,12 @@ public class FFProperties {
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
         public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
-        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
-        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP);
+        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP).maxCount(96);
+        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP).maxCount(96);
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 
-        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA);
+        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(96);
 
         public static final Item.Settings RED_SNAPPER = new Item.Settings().food(FFFoods.RED_SNAPPER);
         public static final Item.Settings COOKED_RED_SNAPPER = new Item.Settings().food(FFFoods.COOKED_RED_SNAPPER);
@@ -55,5 +55,8 @@ public class FFProperties {
         public static final Item.Settings CROWNFISH = new Item.Settings().food(FFFoods.CROWNFISH).rarity(Rarity.UNCOMMON);
 
         public static final Item.Settings MOSSFIN = new Item.Settings().food(FFFoods.MOSSFIN);
+
+        public static final Item.Settings RAINBOW_TROUT = new Item.Settings().food(FFFoods.RAINBOW_TROUT);
+        public static final Item.Settings COOKED_RAINBOW_TROUT = new Item.Settings().food(FFFoods.COOKED_RAINBOW_TROUT);
     }
 }

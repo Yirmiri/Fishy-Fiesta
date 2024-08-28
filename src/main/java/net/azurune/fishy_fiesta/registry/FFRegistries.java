@@ -32,5 +32,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.TETRA, SacabambaspisEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 2.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1.0F));
         FabricDefaultAttributeRegistry.register(FFEntities.CROWNFISH, GoldfishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.4F).add(EntityAttributes.GENERIC_ARMOR, 4.0f));
         FabricDefaultAttributeRegistry.register(FFEntities.MOSSFIN, MossfinEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT, MossfinEntity.createFishAttributes());
     }
 }
