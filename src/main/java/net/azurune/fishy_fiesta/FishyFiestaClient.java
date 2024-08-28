@@ -8,6 +8,8 @@ import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRender
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.EvilSacabambaspisEntityRenderer;
@@ -69,9 +71,19 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MOSSFIN, MossfinEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
+            if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1)) {
+                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
+            } else {
+                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
+            }
+
+            EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
+            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
@@ -79,14 +91,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.CROWNFISH, CrownfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
-            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
-            if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1)) {
-                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
-            } else {
-                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
-            }
+            EntityRendererRegistry.register(FFEntities.MOSSFIN, MossfinEntityRenderer::new);
         }
     }
 }

@@ -54,5 +54,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
                 SpawnGroup.WATER_AMBIENT, FFEntities.CROWNFISH, 2, 1, 1);
         SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, CrownfishEntity::canSpawn);
+
+        //MOSSFIN
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MOSSFIN_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 15, 4, 8);
+        SpawnRestriction.register(FFEntities.MOSSFIN, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

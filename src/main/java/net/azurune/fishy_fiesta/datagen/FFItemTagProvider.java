@@ -22,6 +22,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimMaterials();
         appendWeightedFish();
         appendFishingEnchantable();
+        appendMossfinFoods();
+        appendAxolotlFood();
     }
 
     public void appendFishes() {
@@ -34,6 +36,18 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.TETRA)
                 .add(FFItems.RED_SNAPPER)
                 .add(FFItems.CROWNFISH)
+        ;
+    }
+
+    public void appendMossfinFoods() {
+        getOrCreateTagBuilder(FFTags.ItemT.MOSSFIN_FOODS)
+                .add(FFItems.CLUMP_OF_MOSS)
+        ;
+    }
+
+    public void appendAxolotlFood() {
+        getOrCreateTagBuilder(ItemTags.AXOLOTL_FOOD)
+                .add(FFItems.MOSSFIN_BUCKET)
         ;
     }
 

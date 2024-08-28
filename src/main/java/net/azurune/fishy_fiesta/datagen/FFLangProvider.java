@@ -58,6 +58,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.TETRA_BUCKET, "Bucket of Tetra");
         generate(build, FFItems.RED_SNAPPER_BUCKET, "Bucket of Red Snapper");
         generate(build, FFItems.CROWNFISH_BUCKET, "Bucket of Crownfish");
+        generate(build, FFItems.MOSSFIN_BUCKET, "Bucket of Mossfin");
 
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
         generate(build, FFItems.JUNE_SUCKER, "Raw June Sucker");
@@ -84,6 +85,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.tetra", "Tetra");
         generate(build, "entity.fishy_fiesta.red_snapper", "Red Snapper");
         generate(build, "entity.fishy_fiesta.crownfish", "Crownfish");
+        generate(build, "entity.fishy_fiesta.mossfin", "Mossfin");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -220,6 +222,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(YT_ID + "item." + MOD_ID + "tetra.desc", "A small common size 1 fish, a pathetic creature that isn't even worth eating");
         build.add(YT_ID + "item." + MOD_ID + "crownfish_spawn_egg.desc", "A stubborn size 1 fish that swims alone in deep caves");
         build.add(YT_ID + "item." + MOD_ID + "crownfish.desc", "A snack fit for a queen!");
+        build.add(YT_ID + "item." + MOD_ID + "clump_of_moss.desc", "A disgusting clump of moss which can be fed to Mossfins");
         //todo coral, crates, and pearl stuff
     }
 }

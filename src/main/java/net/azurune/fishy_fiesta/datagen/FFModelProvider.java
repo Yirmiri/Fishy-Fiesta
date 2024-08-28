@@ -67,5 +67,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.CROWNFISH_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.CROWNFISH, Models.GENERATED);
         generator.register(FFItems.CROWNFISH_BUCKET, Models.GENERATED);
+        generator.register(FFItems.CLUMP_OF_MOSS, Models.GENERATED);
+        generator.register(FFItems.MOSSFIN_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.MOSSFIN, Models.GENERATED);
+        generator.register(FFItems.MOSSFIN_BUCKET, Models.GENERATED);
     }
 }

@@ -65,7 +65,7 @@ public class FFLootModifiers {
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST))))).build())
                         //GOLDFISH
-                        .with(ItemEntry.builder(FFItems.GOLDFISH).weight(SLIGHTLY_COMMON).quality(DECENT_QUALITY)
+                        .with(ItemEntry.builder(FFItems.GOLDFISH).weight(SLIGHTLY_COMMON).quality(NO_QUALITY)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build())
                         //JUNE SUCKER
@@ -95,6 +95,10 @@ public class FFLootModifiers {
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.SWAMP), impl.getOrThrow(BiomeKeys.MANGROVE_SWAMP),
                                                 impl.getOrThrow(BiomeKeys.JUNGLE), impl.getOrThrow(BiomeKeys.BAMBOO_JUNGLE),
                                                 impl.getOrThrow(BiomeKeys.SPARSE_JUNGLE))))).build())
+                        //MOSSFIN
+                        .with(ItemEntry.builder(FFItems.MOSSFIN).weight(COMMON).quality(NO_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.LUSH_CAVES))))).build())
 
                         ;
                 return mergePools(original, lootPool.build());

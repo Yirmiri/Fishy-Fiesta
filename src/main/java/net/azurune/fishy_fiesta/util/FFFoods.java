@@ -20,10 +20,12 @@ public class FFFoods {
 
     public static final FoodComponent SACABAMBASPIS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
 
-    public static final FoodComponent TETRA = new FoodComponent.Builder().nutrition(1).saturationModifier(0).snack().build();
+    public static final FoodComponent TETRA = new FoodComponent.Builder().nutrition(1).saturationModifier(0.0F).snack().build();
 
     public static final FoodComponent RED_SNAPPER = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
     public static final FoodComponent COOKED_RED_SNAPPER = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
 
     public static final FoodComponent CROWNFISH = new FoodComponent.Builder().nutrition(7).saturationModifier(4.20F).build();
+
+    public static final FoodComponent MOSSFIN = new FoodComponent.Builder().nutrition(-2).saturationModifier(0.0F).snack().build();
 }

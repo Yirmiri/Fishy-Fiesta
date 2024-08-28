@@ -36,6 +36,14 @@ public class FFItemGroups {
                         entries.add(FFItems.TETRA);
                         entries.add(FFItems.TETRA_BUCKET);
 
+                        entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
+                        entries.add(FFItems.SACABAMBASPIS);
+                        entries.add(FFItems.SACABAMBASPIS_BUCKET);
+
+                        entries.add(FFItems.MOSSFIN_SPAWN_EGG);
+                        entries.add(FFItems.MOSSFIN);
+                        entries.add(FFItems.MOSSFIN_BUCKET);
+
                         entries.add(FFItems.CROWNFISH_SPAWN_EGG);
                         entries.add(FFItems.CROWNFISH);
                         entries.add(FFItems.CROWNFISH_BUCKET);
@@ -44,10 +52,6 @@ public class FFItemGroups {
                         entries.add(FFItems.SHRIMP);
                         entries.add(FFItems.FRIED_SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
-
-                        entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
-                        entries.add(FFItems.SACABAMBASPIS);
-                        entries.add(FFItems.SACABAMBASPIS_BUCKET);
 
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
@@ -76,6 +80,7 @@ public class FFItemGroups {
                         entries.add(FFItems.EMPTY_BOTTLE);
                         entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
 
+                        entries.add(FFItems.CLUMP_OF_MOSS);
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);
                         entries.add(FFBlocks.SILVER_PEARL_LANTERN);

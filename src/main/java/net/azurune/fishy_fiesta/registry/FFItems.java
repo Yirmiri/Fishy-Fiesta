@@ -60,14 +60,19 @@ public class FFItems {
     public static final Item CROWNFISH = register("crownfish", new Item(FFProperties.ItemP.CROWNFISH));
     public static final Item CROWNFISH_BUCKET = register("crownfish_bucket", new EntityBucketItem(FFEntities.CROWNFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
 
+    public static final Item MOSSFIN_SPAWN_EGG = register("mossfin_spawn_egg", new SpawnEggItem(FFEntities.MOSSFIN, 0x6a8230, 0xf19645, new Item.Settings()));
+    public static final Item MOSSFIN = register("mossfin", new Item(FFProperties.ItemP.MOSSFIN));
+    public static final Item MOSSFIN_BUCKET = register("mossfin_bucket", new EntityBucketItem(FFEntities.MOSSFIN, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
+    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
 
     //MISC
     public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
-    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC));
+    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
     public static final Item EMPTY_BOTTLE = register("empty_bottle", new EmptyBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
 

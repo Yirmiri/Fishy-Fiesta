@@ -53,5 +53,7 @@ public class FFProperties {
         public static final Item.Settings COOKED_RED_SNAPPER = new Item.Settings().food(FFFoods.COOKED_RED_SNAPPER);
 
         public static final Item.Settings CROWNFISH = new Item.Settings().food(FFFoods.CROWNFISH).rarity(Rarity.UNCOMMON);
+
+        public static final Item.Settings MOSSFIN = new Item.Settings().food(FFFoods.MOSSFIN);
     }
 }
