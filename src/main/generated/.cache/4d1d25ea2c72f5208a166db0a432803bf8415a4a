@@ -1,5 +1,5 @@
-// 1.21	2024-08-28T00:23:55.621572	Fishy Fiesta/Tags for minecraft:item
-95ccba0bac7d9116d91b0972e2dfa2c5861c5632 data/minecraft/tags/item/enchantable/fishing.json
-d98b5768afd366703b68967a7360797b993770fb data/minecraft/tags/item/trim_materials.json
-8accfeeb2d9a05e90628e86f5dcc0684cffb8d10 data/fishy_fiesta/tags/item/weighted_fish.json
-b93c4f0bc660eff6da78654ce3390ccceab267f9 data/minecraft/tags/item/fishes.json
+// 1.21	2024-08-28T02:55:15.042932	Fishy Fiesta/Tags for minecraft:item
+522d857ceb3e5a8ec410036228fa467d0a15083b data\minecraft\tags\item\fishes.json
+95ccba0bac7d9116d91b0972e2dfa2c5861c5632 data\minecraft\tags\item\enchantable\fishing.json
+d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json
+9d4a25e299a806a154fe7c2ebea57ef7908f88dd data\fishy_fiesta\tags\item\weighted_fish.json

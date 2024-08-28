@@ -12,4 +12,5 @@ public class FFModelLayers {
     public static final EntityModelLayer SACABAMBASPIS = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "sacabambaspis"), "main");
     public static final EntityModelLayer RED_SNAPPER = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "red_snapper"), "main");
     public static final EntityModelLayer TETRA = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "tetra"), "main");
+    public static final EntityModelLayer CROWNFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "crownfish"), "main");
 }

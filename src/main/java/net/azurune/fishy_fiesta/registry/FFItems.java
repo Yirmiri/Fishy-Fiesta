@@ -56,6 +56,10 @@ public class FFItems {
     public static final Item COOKED_RED_SNAPPER = register("cooked_red_snapper", new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
     public static final Item RED_SNAPPER_BUCKET = register("red_snapper_bucket", new EntityBucketItem(FFEntities.RED_SNAPPER, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item CROWNFISH_SPAWN_EGG = register("crownfish_spawn_egg", new SpawnEggItem(FFEntities.CROWNFISH, 0xc32d4a, 0x511644, new Item.Settings()));
+    public static final Item CROWNFISH = register("crownfish", new Item(FFProperties.ItemP.CROWNFISH));
+    public static final Item CROWNFISH_BUCKET = register("crownfish_bucket", new EntityBucketItem(FFEntities.CROWNFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
+
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));

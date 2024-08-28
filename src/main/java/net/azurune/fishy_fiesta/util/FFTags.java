@@ -25,5 +25,8 @@ public class FFTags {
         public static final TagKey<Biome> JUNE_SUCKER_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "june_sucker_spawns_in"));
         public static final TagKey<Biome> SHRIMP_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "shrimp_spawns_in"));
         public static final TagKey<Biome> SACABAMBASPIS_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "sacabambaspis_spawns_in"));
+        public static final TagKey<Biome> RED_SNAPPER_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "red_snapper_spawns_in"));
+        public static final TagKey<Biome> TETRA_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "tetra_spawns_in"));
+        public static final TagKey<Biome> CROWNFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "crownfish_spawns_in"));
     }
 }

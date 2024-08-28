@@ -18,14 +18,27 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_BUCKET);
 
-                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
-                        entries.add(FFItems.GOLDFISH);
-                        entries.add(FFItems.GOLDFISH_BUCKET);
-
                         entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
                         entries.add(FFItems.JUNE_SUCKER);
                         entries.add(FFItems.COOKED_JUNE_SUCKER);
                         entries.add(FFItems.JUNE_SUCKER_BUCKET);
+
+                        entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
+                        entries.add(FFItems.RED_SNAPPER);
+                        entries.add(FFItems.COOKED_RED_SNAPPER);
+                        entries.add(FFItems.RED_SNAPPER_BUCKET);
+
+                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
+                        entries.add(FFItems.GOLDFISH);
+                        entries.add(FFItems.GOLDFISH_BUCKET);
+
+                        entries.add(FFItems.TETRA_SPAWN_EGG);
+                        entries.add(FFItems.TETRA);
+                        entries.add(FFItems.TETRA_BUCKET);
+
+                        entries.add(FFItems.CROWNFISH_SPAWN_EGG);
+                        entries.add(FFItems.CROWNFISH);
+                        entries.add(FFItems.CROWNFISH_BUCKET);
 
                         entries.add(FFItems.SHRIMP_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP);
@@ -35,15 +48,6 @@ public class FFItemGroups {
                         entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
                         entries.add(FFItems.SACABAMBASPIS);
                         entries.add(FFItems.SACABAMBASPIS_BUCKET);
-
-                        entries.add(FFItems.TETRA_SPAWN_EGG);
-                        entries.add(FFItems.TETRA);
-                        entries.add(FFItems.TETRA_BUCKET);
-
-                        entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
-                        entries.add(FFItems.RED_SNAPPER);
-                        entries.add(FFItems.COOKED_RED_SNAPPER);
-                        entries.add(FFItems.RED_SNAPPER_BUCKET);
 
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));

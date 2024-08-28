@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.worldgen;
 
+import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
@@ -8,13 +9,15 @@ import net.minecraft.entity.SpawnGroup;
 import net.minecraft.entity.SpawnLocationTypes;
 import net.minecraft.entity.SpawnRestriction;
 import net.minecraft.entity.mob.WaterCreatureEntity;
+import net.minecraft.predicate.NumberRange;
+import net.minecraft.predicate.entity.LocationPredicate;
 import net.minecraft.world.Heightmap;
 
 public class FFEntitySpawns {
     public static void loadSpawns() {
         //MACKEREL
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 3, 2, 4);
+                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 2, 2, 4);
         SpawnRestriction.register(FFEntities.MACKEREL, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //GOLDFISH
@@ -29,12 +32,27 @@ public class FFEntitySpawns {
 
         //SHRIMP
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SHRIMP_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 10, 6, 12);
+                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 10, 8, 16);
         SpawnRestriction.register(FFEntities.SHRIMP, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //SACABAMBASPIS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.SACABAMBASPIS, 4, 2, 4);
         SpawnRestriction.register(FFEntities.SACABAMBASPIS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //TETRA
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TETRA_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.TETRA, 8, 8, 12);
+        SpawnRestriction.register(FFEntities.TETRA, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //RED SNAPPER
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.RED_SNAPPER, 10, 2, 4);
+        SpawnRestriction.register(FFEntities.RED_SNAPPER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //CROWNFISH
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.CROWNFISH_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.CROWNFISH, 2, 1, 1);
+        SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, CrownfishEntity::canSpawn);
     }
 }

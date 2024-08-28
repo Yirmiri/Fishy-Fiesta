@@ -1,21 +1,22 @@
 package net.azurune.fishy_fiesta;
 
-import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntityModel;
-import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntityModel;
-import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntityRenderer;
-import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityModel;
-import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntityRenderer;
-import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntityRenderer;
-import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntity;
-import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntityModel;
-import net.azurune.fishy_fiesta.entities.red_snapper.RedSnapperEntityRenderer;
-import net.azurune.fishy_fiesta.entities.sacabambaspis.EvilSacabambaspisEntityRenderer;
-import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityModel;
-import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntityRenderer;
-import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityModel;
-import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntityRenderer;
-import net.azurune.fishy_fiesta.entities.tetra.TetraEntityModel;
-import net.azurune.fishy_fiesta.entities.tetra.TetraEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.EvilSacabambaspisEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.tetra.TetraEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.tetra.TetraEntityRenderer;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFModelLayers;
@@ -67,6 +68,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -74,16 +76,17 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.CROWNFISH, CrownfishEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
+            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
             if (Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1)) {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
             } else {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             }
-            EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
-            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
         }
     }
 }

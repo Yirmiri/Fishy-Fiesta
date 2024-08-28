@@ -33,6 +33,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SHRIMP)
                 .add(FFItems.TETRA)
                 .add(FFItems.RED_SNAPPER)
+                .add(FFItems.CROWNFISH)
         ;
     }
 
@@ -60,6 +61,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.JUNE_SUCKER)
                 .add(FFItems.SACABAMBASPIS)
                 .add(FFItems.GOLDFISH)
+                .add(FFItems.TETRA)
+                .add(FFItems.RED_SNAPPER)
+                .add(FFItems.CROWNFISH)
         ;
     }
 }

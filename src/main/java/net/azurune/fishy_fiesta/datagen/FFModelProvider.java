@@ -64,5 +64,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.MESSAGE_IN_A_BOTTLE, Models.GENERATED);
         generator.register(FFItems.EMPTY_BOTTLE, Models.GENERATED);
         generator.register(FFItems.SWORDFISH, Models.GENERATED);
+        generator.register(FFItems.CROWNFISH_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.CROWNFISH, Models.GENERATED);
+        generator.register(FFItems.CROWNFISH_BUCKET, Models.GENERATED);
     }
 }
