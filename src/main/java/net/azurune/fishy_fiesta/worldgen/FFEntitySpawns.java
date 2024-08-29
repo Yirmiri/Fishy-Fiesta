@@ -30,7 +30,7 @@ public class FFEntitySpawns {
 
         //SHRIMP
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SHRIMP_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 10, 8, 16);
+                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 7, 8, 16);
         SpawnRestriction.register(FFEntities.SHRIMP, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //SACABAMBASPIS
