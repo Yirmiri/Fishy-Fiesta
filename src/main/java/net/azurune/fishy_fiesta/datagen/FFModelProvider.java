@@ -46,8 +46,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.FRIED_SHRIMP, Models.GENERATED);
         generator.register(FFItems.SHRIMP_BUCKET, Models.GENERATED);
         generator.register(FFItems.SACABAMBASPIS_SPAWN_EGG, SPAWN_EGG);
-        generator.register(FFItems.SACABAMBASPIS, Models.GENERATED);
-        generator.register(FFItems.SACABAMBASPIS_BUCKET, Models.GENERATED);
         generator.register(FFItems.TETRA_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.TETRA, Models.GENERATED);
         generator.register(FFItems.TETRA_BUCKET, Models.GENERATED);

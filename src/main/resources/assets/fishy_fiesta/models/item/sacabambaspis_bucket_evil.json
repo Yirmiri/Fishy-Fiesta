@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "fishy_fiesta:item/sacabambaspis_bucket"
+    "layer0": "fishy_fiesta:item/sacabambaspis_bucket_evil"
   }
 }
