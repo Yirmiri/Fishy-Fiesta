@@ -1,9 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
-import net.minecraft.client.render.RenderLayer;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.Registries;
@@ -20,23 +18,45 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_BUCKET);
 
-                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
-                        entries.add(FFItems.GOLDFISH);
-                        entries.add(FFItems.GOLDFISH_BUCKET);
-
                         entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
                         entries.add(FFItems.JUNE_SUCKER);
                         entries.add(FFItems.COOKED_JUNE_SUCKER);
                         entries.add(FFItems.JUNE_SUCKER_BUCKET);
 
-                        entries.add(FFItems.SHRIMP_SPAWN_EGG);
-                        entries.add(FFItems.SHRIMP);
-                        entries.add(FFItems.COOKED_SHRIMP);
-                        entries.add(FFItems.SHRIMP_BUCKET);
+                        entries.add(FFItems.RAINBOW_TROUT_SPAWN_EGG);
+                        entries.add(FFItems.RAINBOW_TROUT);
+                        entries.add(FFItems.COOKED_RAINBOW_TROUT);
+                        entries.add(FFItems.RAINBOW_TROUT_BUCKET);
+
+                        entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
+                        entries.add(FFItems.RED_SNAPPER);
+                        entries.add(FFItems.COOKED_RED_SNAPPER);
+                        entries.add(FFItems.RED_SNAPPER_BUCKET);
+
+                        entries.add(FFItems.GOLDFISH_SPAWN_EGG);
+                        entries.add(FFItems.GOLDFISH);
+                        entries.add(FFItems.GOLDFISH_BUCKET);
+
+                        entries.add(FFItems.TETRA_SPAWN_EGG);
+                        entries.add(FFItems.TETRA);
+                        entries.add(FFItems.TETRA_BUCKET);
 
                         entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
                         entries.add(FFItems.SACABAMBASPIS);
                         entries.add(FFItems.SACABAMBASPIS_BUCKET);
+
+                        entries.add(FFItems.MOSSFIN_SPAWN_EGG);
+                        entries.add(FFItems.MOSSFIN);
+                        entries.add(FFItems.MOSSFIN_BUCKET);
+
+                        entries.add(FFItems.CROWNFISH_SPAWN_EGG);
+                        entries.add(FFItems.CROWNFISH);
+                        entries.add(FFItems.CROWNFISH_BUCKET);
+
+                        entries.add(FFItems.SHRIMP_SPAWN_EGG);
+                        entries.add(FFItems.SHRIMP);
+                        entries.add(FFItems.FRIED_SHRIMP);
+                        entries.add(FFItems.SHRIMP_BUCKET);
 
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
@@ -65,6 +85,7 @@ public class FFItemGroups {
                         entries.add(FFItems.EMPTY_BOTTLE);
                         entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
 
+                        entries.add(FFItems.CLUMP_OF_MOSS);
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);
                         entries.add(FFBlocks.SILVER_PEARL_LANTERN);

@@ -27,6 +27,7 @@ public class FFProperties {
         public static final Item.Settings GENERIC_EPIC = new Item.Settings().rarity(Rarity.EPIC);
         public static final Item.Settings NETHERITE_FISHING_ROD = new Item.Settings().maxCount(1).fireproof().maxDamage(128);
         public static final Item.Settings UNSTACKABLE = new Item.Settings().maxCount(1);
+        public static final Item.Settings UNSTACKABLE_UNCOMMON = new Item.Settings().maxCount(1).rarity(Rarity.UNCOMMON);
         public static final Item.Settings QUARTER_COUNT = new Item.Settings().maxCount(16);
 
         //MISC
@@ -41,12 +42,21 @@ public class FFProperties {
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
         public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
-        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP);
-        public static final Item.Settings COOKED_SHRIMP = new Item.Settings().food(FFFoods.COOKED_SHRIMP);
+        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP).maxCount(96);
+        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP).maxCount(96);
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 
+        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(64);
 
+        public static final Item.Settings RED_SNAPPER = new Item.Settings().food(FFFoods.RED_SNAPPER);
+        public static final Item.Settings COOKED_RED_SNAPPER = new Item.Settings().food(FFFoods.COOKED_RED_SNAPPER);
 
+        public static final Item.Settings CROWNFISH = new Item.Settings().food(FFFoods.CROWNFISH).rarity(Rarity.UNCOMMON);
+
+        public static final Item.Settings MOSSFIN = new Item.Settings().food(FFFoods.MOSSFIN);
+
+        public static final Item.Settings RAINBOW_TROUT = new Item.Settings().food(FFFoods.RAINBOW_TROUT);
+        public static final Item.Settings COOKED_RAINBOW_TROUT = new Item.Settings().food(FFFoods.COOKED_RAINBOW_TROUT);
     }
 }

@@ -5,6 +5,7 @@ import net.minecraft.data.DataOutput;
 import net.minecraft.data.server.tag.TagProvider;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper;
+import net.minecraft.registry.tag.BiomeTags;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
@@ -22,11 +23,28 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendJuneSuckerSpawnsIn();
         appendSacabambaspisSpawnsIn();
         appendMackerelSpawnsIn();
+        appendRedSnapperSpawnsIn();
+        appendTetraSpawnsIn();
+        appendMossfinSpawnsIn();
+        appendRainbowTroutSpawnsIn();
     }
 
     public void appendMackerelSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(BiomeKeys.FOREST)
+        ;
+    }
+
+    public void appendRainbowTroutSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
+                .add(BiomeKeys.RIVER)
+                .add(BiomeKeys.FROZEN_RIVER)
+        ;
+    }
+
+    public void appendMossfinSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.MOSSFIN_SPAWNS_IN)
+                .add(BiomeKeys.LUSH_CAVES)
         ;
     }
 
@@ -39,6 +57,27 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
     public void appendJuneSuckerSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.JUNE_SUCKER_SPAWNS_IN)
                 .add(BiomeKeys.RIVER)
+                .add(BiomeKeys.WARM_OCEAN)
+        ;
+    }
+
+    public void appendTetraSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.TETRA_SPAWNS_IN)
+                .add(BiomeKeys.SWAMP)
+                .add(BiomeKeys.MANGROVE_SWAMP)
+                .add(BiomeKeys.JUNGLE)
+                .add(BiomeKeys.SPARSE_JUNGLE)
+                .add(BiomeKeys.BAMBOO_JUNGLE)
+        ;
+    }
+
+    public void appendRedSnapperSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN)
+                .add(BiomeKeys.SWAMP)
+                .add(BiomeKeys.MANGROVE_SWAMP)
+                .add(BiomeKeys.WARM_OCEAN)
+                .add(BiomeKeys.LUKEWARM_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
         ;
     }
 

@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.worldgen;
 
+import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
@@ -14,27 +15,52 @@ public class FFEntitySpawns {
     public static void loadSpawns() {
         //MACKEREL
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 3, 2, 4);
+                SpawnGroup.WATER_AMBIENT, FFEntities.MACKEREL, 2, 2, 4);
         SpawnRestriction.register(FFEntities.MACKEREL, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //GOLDFISH
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.GOLDFISH, 2, 1, 1);
+                SpawnGroup.WATER_AMBIENT, FFEntities.GOLDFISH, 3, 1, 1);
         SpawnRestriction.register(FFEntities.GOLDFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //JUNE SUCKER
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.JUNE_SUCKER_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.JUNE_SUCKER, 4, 2, 4);
+                SpawnGroup.WATER_AMBIENT, FFEntities.JUNE_SUCKER, 6, 4, 8);
         SpawnRestriction.register(FFEntities.JUNE_SUCKER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //SHRIMP
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SHRIMP_SPAWNS_IN),
-                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 10, 6, 12);
+                SpawnGroup.WATER_AMBIENT, FFEntities.SHRIMP, 7, 8, 16);
         SpawnRestriction.register(FFEntities.SHRIMP, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
         //SACABAMBASPIS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.SACABAMBASPIS, 4, 2, 4);
         SpawnRestriction.register(FFEntities.SACABAMBASPIS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //TETRA
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TETRA_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.TETRA, 8, 8, 12);
+        SpawnRestriction.register(FFEntities.TETRA, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //RED SNAPPER
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.RED_SNAPPER, 10, 2, 4);
+        SpawnRestriction.register(FFEntities.RED_SNAPPER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //CROWNFISH
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.WATER_AMBIENT, FFEntities.CROWNFISH, 2, 1, 1);
+        SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, CrownfishEntity::canSpawn);
+
+        //MOSSFIN
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MOSSFIN_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 16, 4, 8);
+        SpawnRestriction.register(FFEntities.MOSSFIN, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //RAINBOW TROUT
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.RAINBOW_TROUT, 6, 4, 6);
+        SpawnRestriction.register(FFEntities.RAINBOW_TROUT, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

@@ -1,14 +1,19 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.entities.june_sucker.JuneSuckerEntity;
+import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
+import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
+import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
+import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
-import net.azurune.fishy_fiesta.entities.goldfish.GoldfishEntity;
-import net.azurune.fishy_fiesta.entities.mackerel.MackerelEntity;
+import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
+import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
 import net.azurune.fishy_fiesta.entities.misc.LavaFishingBobberEntity;
 import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
-import net.azurune.fishy_fiesta.entities.sacabambaspis.SacabambaspisEntity;
-import net.azurune.fishy_fiesta.entities.shrimp.ShrimpEntity;
+import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
+import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
+import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
+import net.azurune.fishy_fiesta.entities.fish.tetra.TetraEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
@@ -32,6 +37,21 @@ public class FFEntities {
 
     public static final EntityType<SacabambaspisEntity> SACABAMBASPIS = register("sacabambaspis", EntityType.Builder.create(SacabambaspisEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("sacabambaspis"));
+
+    public static final EntityType<TetraEntity> TETRA = register("tetra", EntityType.Builder.create(TetraEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.3F, 0.2F).build("tetra"));
+
+    public static final EntityType<RedSnapperEntity> RED_SNAPPER = register("red_snapper", EntityType.Builder.create(RedSnapperEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("red_snapper"));
+
+    public static final EntityType<CrownfishEntity> CROWNFISH = register("crownfish", EntityType.Builder.create(CrownfishEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("crownfish"));
+
+    public static final EntityType<MossfinEntity> MOSSFIN = register("mossfin", EntityType.Builder.create(MossfinEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mossfin"));
+
+    public static final EntityType<RainbowTroutEntity> RAINBOW_TROUT = register("rainbow_trout", EntityType.Builder.create(RainbowTroutEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("rainbow_trout"));
 
     public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));

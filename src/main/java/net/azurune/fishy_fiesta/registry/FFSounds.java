@@ -21,8 +21,8 @@ public class FFSounds {
             PUFFER_BLOCK_HIT, PUFFER_BLOCK_WALK);
 
     private static SoundEvent registerSoundEvent(String id) {
-        Identifier identifier = Identifier.of(FishyFiesta.MOD_ID, id);
-        return Registry.register(Registries.SOUND_EVENT, identifier, SoundEvent.of(identifier));
+        Identifier mod_id = Identifier.of(FishyFiesta.MOD_ID, id);
+        return Registry.register(Registries.SOUND_EVENT, mod_id, SoundEvent.of(mod_id));
     }
 
     public static void loadSounds() {

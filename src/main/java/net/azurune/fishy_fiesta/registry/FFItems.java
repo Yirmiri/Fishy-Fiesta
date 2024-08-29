@@ -27,8 +27,8 @@ public class FFItems {
     public static final Item MACKEREL = register("mackerel", new Item(FFProperties.ItemP.MACKEREL));
     public static final Item COOKED_MACKEREL = register("cooked_mackerel", new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Item MACKEREL_BUCKET = register("mackerel_bucket", new EntityBucketItem(FFEntities.MACKEREL, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
-//    TODO: Redo goldfish spawn egg colors
-    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff5507, 0xff8e0b, new Item.Settings()));
+
+    public static final Item GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0xff8900, 0xff6600, new Item.Settings()));
     public static final Item GOLDFISH = register("goldfish", new Item(FFProperties.ItemP.GOLDFISH));
     public static final Item GOLDFISH_BUCKET = register("goldfish_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
@@ -39,21 +39,44 @@ public class FFItems {
 
     public static final Item SHRIMP_SPAWN_EGG = register("shrimp_spawn_egg", new SpawnEggItem(FFEntities.SHRIMP, 0xa78070, 0xdd5143, new Item.Settings()));
     public static final Item SHRIMP = register("shrimp", new Item(FFProperties.ItemP.SHRIMP));
-    public static final Item COOKED_SHRIMP = register("cooked_shrimp", new Item(FFProperties.ItemP.COOKED_SHRIMP));
+    public static final Item FRIED_SHRIMP = register("fried_shrimp", new Item(FFProperties.ItemP.FRIED_SHRIMP));
     public static final Item SHRIMP_BUCKET = register("shrimp_bucket", new EntityBucketItem(FFEntities.SHRIMP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     public static final Item SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", new SpawnEggItem(FFEntities.SACABAMBASPIS, 0x888072, 0x888072, new Item.Settings()));
     public static final Item SACABAMBASPIS = register("sacabambaspis", new Item(FFProperties.ItemP.SACABAMBASPIS));
     public static final Item SACABAMBASPIS_BUCKET = register("sacabambaspis_bucket", new EntityBucketItem(FFEntities.SACABAMBASPIS, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item TETRA_SPAWN_EGG = register("tetra_spawn_egg", new SpawnEggItem(FFEntities.TETRA, 0x0d91c9, 0xb54459, new Item.Settings()));
+    public static final Item TETRA = register("tetra", new Item(FFProperties.ItemP.TETRA));
+    public static final Item TETRA_BUCKET = register("tetra_bucket", new EntityBucketItem(FFEntities.TETRA, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
+    public static final Item RED_SNAPPER_SPAWN_EGG = register("red_snapper_spawn_egg", new SpawnEggItem(FFEntities.RED_SNAPPER, 0xc34a4a, 0xfd948e, new Item.Settings()));
+    public static final Item RED_SNAPPER = register("red_snapper", new Item(FFProperties.ItemP.RED_SNAPPER));
+    public static final Item COOKED_RED_SNAPPER = register("cooked_red_snapper", new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
+    public static final Item RED_SNAPPER_BUCKET = register("red_snapper_bucket", new EntityBucketItem(FFEntities.RED_SNAPPER, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
+    public static final Item CROWNFISH_SPAWN_EGG = register("crownfish_spawn_egg", new SpawnEggItem(FFEntities.CROWNFISH, 0xc32d4a, 0x511644, new Item.Settings()));
+    public static final Item CROWNFISH = register("crownfish", new Item(FFProperties.ItemP.CROWNFISH));
+    public static final Item CROWNFISH_BUCKET = register("crownfish_bucket", new EntityBucketItem(FFEntities.CROWNFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
+
+    public static final Item MOSSFIN_SPAWN_EGG = register("mossfin_spawn_egg", new SpawnEggItem(FFEntities.MOSSFIN, 0x6a8230, 0xf19645, new Item.Settings()));
+    public static final Item MOSSFIN = register("mossfin", new Item(FFProperties.ItemP.MOSSFIN));
+    public static final Item MOSSFIN_BUCKET = register("mossfin_bucket", new EntityBucketItem(FFEntities.MOSSFIN, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
+    public static final Item RAINBOW_TROUT_SPAWN_EGG = register("rainbow_trout_spawn_egg", new SpawnEggItem(FFEntities.RAINBOW_TROUT, 0xdb4a7a, 0x52632c, new Item.Settings()));
+    public static final Item RAINBOW_TROUT = register("rainbow_trout", new Item(FFProperties.ItemP.RAINBOW_TROUT));
+    public static final Item COOKED_RAINBOW_TROUT = register("cooked_rainbow_trout", new Item(FFProperties.ItemP.COOKED_RAINBOW_TROUT));
+    public static final Item RAINBOW_TROUT_BUCKET = register("rainbow_trout_bucket", new EntityBucketItem(FFEntities.RAINBOW_TROUT, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     //INGREDIENTS
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
+    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
 
     //MISC
     public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
-    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC));
+    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
     public static final Item EMPTY_BOTTLE = register("empty_bottle", new EmptyBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
 

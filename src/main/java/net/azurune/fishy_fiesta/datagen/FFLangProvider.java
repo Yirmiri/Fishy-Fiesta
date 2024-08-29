@@ -55,6 +55,18 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.JUNE_SUCKER_BUCKET, "Bucket of June Sucker");
         generate(build, FFItems.SHRIMP_BUCKET, "Bucket of Shrimp");
         generate(build, FFItems.SACABAMBASPIS_BUCKET, "Bucket of Sacabambaspis");
+        generate(build, FFItems.TETRA_BUCKET, "Bucket of Tetra");
+        generate(build, FFItems.RED_SNAPPER_BUCKET, "Bucket of Red Snapper");
+        generate(build, FFItems.CROWNFISH_BUCKET, "Bucket of Crownfish");
+        generate(build, FFItems.MOSSFIN_BUCKET, "Bucket of Mossfin");
+        generate(build, FFItems.RAINBOW_TROUT_BUCKET, "Bucket of Rainbow Trout");
+
+        //only if cooked variant is present
+        generate(build, FFItems.MACKEREL, "Raw Mackerel");
+        generate(build, FFItems.JUNE_SUCKER, "Raw June Sucker");
+        generate(build, FFItems.SHRIMP, "Raw Shrimp");
+        generate(build, FFItems.RED_SNAPPER, "Raw Red Snapper");
+        generate(build, FFItems.RAINBOW_TROUT, "Raw Rainbow Trout");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -66,13 +78,21 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
 
+        //ENCHANTMENTS
+        build.add("enchantment.fishy_fiesta.plundering", "Plundering");
+
+        generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
+        generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
         generate(build, "entity.fishy_fiesta.goldfish", "Goldfish");
         generate(build, "entity.fishy_fiesta.june_sucker", "June Sucker");
         generate(build, "entity.fishy_fiesta.shrimp", "Shrimp");
         generate(build, "entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
-        generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
-        generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
+        generate(build, "entity.fishy_fiesta.tetra", "Tetra");
+        generate(build, "entity.fishy_fiesta.red_snapper", "Red Snapper");
+        generate(build, "entity.fishy_fiesta.crownfish", "Crownfish");
+        generate(build, "entity.fishy_fiesta.mossfin", "Mossfin");
+        generate(build, "entity.fishy_fiesta.rainbow_trout", "Rainbow Trout");
 
         for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -90,9 +110,6 @@ public class FFLangProvider extends FabricLanguageProvider {
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
-
-        //ENCHANTMENTS
-        build.add("enchantment.fishy_fiesta.crate_catcher", "Crate Catcher");
 
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");
@@ -171,16 +188,22 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
         build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
         build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
+        build.add("bottle_message.fishy_fiesta.msg62", "Fish mod names isn't so easy");
 
         //FISH WEIGHTS
         build.add("item." + ID + "cod.weight", "12lbs");
         build.add("item." + ID + "salmon.weight", "9lbs");
         build.add("item." + ID + "pufferfish.weight", "20lbs");
         build.add("item." + ID + "tropical_fish.weight", "7lbs");
-        build.add("item." + MOD_ID + "mackerel.weight", "1lbs");
+        build.add("item." + MOD_ID + "mackerel.weight", "4lbs");
         build.add("item." + MOD_ID + "goldfish.weight", "60lbs"); //based off the real fat goldfish weight
-        build.add("item." + MOD_ID + "june_sucker.weight", "5lbs");
+        build.add("item." + MOD_ID + "june_sucker.weight", "7lbs");
         build.add("item." + MOD_ID + "sacabambaspis.weight", "27lbs"); //idk if this is accurate smh
+        build.add("item." + MOD_ID + "tetra.weight", "1lbs");
+        build.add("item." + MOD_ID + "red_snapper.weight", "28lbs");
+        build.add("item." + MOD_ID + "crownfish.weight", "17lbs");
+        build.add("item." + MOD_ID + "mossfin.weight", "3lbs");
+        build.add("item." + MOD_ID + "rainbow_trout.weight", "6lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
@@ -189,16 +212,27 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(YT_ID + "item." + MOD_ID + "goldfish_spawn_egg.desc", "A large size 1 fish that lives in rivers");
         build.add(YT_ID + "item." + MOD_ID + "goldfish.desc", "The snack that smiles back!");
         build.add(YT_ID + "item." + MOD_ID + "june_sucker_spawn_egg.desc", "A size 1 fish that lives in rivers");
-        build.add(YT_ID + "item." + MOD_ID + "june_sucker.desc", "A common size 1 fish that is nearing extinction");
+        build.add(YT_ID + "item." + MOD_ID + "june_sucker.desc", "A size 1 fish that is nearing extinction");
         build.add(YT_ID + "item." + MOD_ID + "cooked_june_sucker.desc", "A small searing piece of delicious meat");
         build.add(YT_ID + "item." + MOD_ID + "shrimp_spawn_egg.desc", "A size 1 critter that lives in most oceans");
-        build.add(YT_ID + "item." + MOD_ID + "shrimp.desc", "$6 DOLLAR SHRIMP SPECIAL!");
-        build.add(YT_ID + "item." + MOD_ID + "cooked_shrimp.desc", "$12 DOLLAR SHRIMP SPECIAL!");
+        build.add(YT_ID + "item." + MOD_ID + "shrimp.desc", "$6 DOLLAR SHRIMP SPECIAL");
+        build.add(YT_ID + "item." + MOD_ID + "fried_shrimp.desc", "$12 DOLLAR SHRIMP SPECIAL");
         build.add(YT_ID + "item." + MOD_ID + "sacabambaspis_spawn_egg.desc", "A size 1 fish that lives in ancient waters");
         build.add(YT_ID + "item." + MOD_ID + "sacabambaspis.desc", "An ancient size 1 fish- tastes rather strange");
         build.add(YT_ID + "item." + MOD_ID + "empty_bottle.desc", "A fragile bottle that can be thrown");
         build.add(YT_ID + "item." + MOD_ID + "message_in_a_bottle.desc", "Can be opened for a random message");
         build.add(YT_ID + "block." + MOD_ID + "puffer_block.desc", "A size 0.5 fish, can be fed carrots");
+        build.add(YT_ID + "item." + MOD_ID + "red_snapper_spawn_egg.desc", "A size 1 fish that lives in warm waters");
+        build.add(YT_ID + "item." + MOD_ID + "red_snapper.desc", "A common size 1 fish found in warm waters");
+        build.add(YT_ID + "item." + MOD_ID + "cooked_red_snapper.desc", "A searing piece of delicious meat");
+        build.add(YT_ID + "item." + MOD_ID + "tetra_spawn_egg.desc", "A size 1 fish, can barely breathe outside of water");
+        build.add(YT_ID + "item." + MOD_ID + "tetra.desc", "A small common size 1 fish, a pathetic creature that isn't even worth eating");
+        build.add(YT_ID + "item." + MOD_ID + "crownfish_spawn_egg.desc", "A stubborn size 1 fish that swims alone in deep caves");
+        build.add(YT_ID + "item." + MOD_ID + "crownfish.desc", "A snack fit for a queen!");
+        build.add(YT_ID + "item." + MOD_ID + "clump_of_moss.desc", "A disgusting clump of moss which can be fed to Mossfins");
+        build.add(YT_ID + "item." + MOD_ID + "rainbow_trout_spawn_egg.desc", "A size 1 fish that lives in all kinds of rivers");
+        build.add(YT_ID + "item." + MOD_ID + "rainbow_trout.desc", "A size 1 fish that is made up of many colors, hence it's name");
+        build.add(YT_ID + "item." + MOD_ID + "cooked_rainbow_trout.desc", "A searing piece of not-so-colorful anymore meat");
         //todo coral, crates, and pearl stuff
     }
 }

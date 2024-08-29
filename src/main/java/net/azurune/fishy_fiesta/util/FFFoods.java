@@ -12,11 +12,23 @@ public class FFFoods {
 
     public static final FoodComponent GOLDFISH = new FoodComponent.Builder().nutrition(6).saturationModifier(1.6F).build();
 
-    public static final FoodComponent JUNE_SUCKER = new FoodComponent.Builder().nutrition(3).saturationModifier(0.3F).build();
-    public static final FoodComponent COOKED_JUNE_SUCKER = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
+    public static final FoodComponent JUNE_SUCKER = new FoodComponent.Builder().nutrition(2).saturationModifier(0.9F).build();
+    public static final FoodComponent COOKED_JUNE_SUCKER = new FoodComponent.Builder().nutrition(3).saturationModifier(6.9F).build();
 
     public static final FoodComponent SHRIMP = new FoodComponent.Builder().nutrition(2).saturationModifier(0.2F).snack().build();
-    public static final FoodComponent COOKED_SHRIMP = new FoodComponent.Builder().nutrition(4).saturationModifier(2.2F).snack().build();
+    public static final FoodComponent FRIED_SHRIMP = new FoodComponent.Builder().nutrition(4).saturationModifier(2.2F).snack().build();
 
     public static final FoodComponent SACABAMBASPIS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+
+    public static final FoodComponent TETRA = new FoodComponent.Builder().nutrition(1).saturationModifier(0.0F).snack().build();
+
+    public static final FoodComponent RED_SNAPPER = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+    public static final FoodComponent COOKED_RED_SNAPPER = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
+
+    public static final FoodComponent CROWNFISH = new FoodComponent.Builder().nutrition(7).saturationModifier(4.20F).build();
+
+    public static final FoodComponent MOSSFIN = new FoodComponent.Builder().nutrition(-2).saturationModifier(0.0F).snack().build();
+
+    public static final FoodComponent RAINBOW_TROUT = new FoodComponent.Builder().nutrition(3).saturationModifier(0.75F).build();
+    public static final FoodComponent COOKED_RAINBOW_TROUT = new FoodComponent.Builder().nutrition(6).saturationModifier(4.0F).build();
 }

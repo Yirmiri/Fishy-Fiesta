@@ -68,7 +68,7 @@ public class FFBlocks {
         FFItems.CORAL_ITEMS.put(typeId + "_coral_fan", FFItems.register(typeId + "_coral_wall_fan", new VerticallyAttachableBlockItem(CORALS.get(typeId + "_coral_fan"), CORALS.get(typeId + "_coral_wall_fan"), new Item.Settings(), Direction.DOWN)));
     }
 
-    public static void registerCrateType(String typeId) {
+    public static void registerCrateType(String typeId) { //TODO: Add custom block sounds
         CRATES.put(typeId + "_crate", register(typeId + "_crate", new CrateBlock(FFProperties.BlockP.CRATE), true));
         FISHING_CRATES.put("mossy_" + typeId + "_fishing_crate", register("mossy_" + typeId + "_fishing_crate", new OpenableCrateBlock(FFLootTables.COMMON_CRATE, FFProperties.BlockP.CRATE), true));
         FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("mossy_" + typeId + "_fishing_crate"), CRATES.get(typeId + "_crate"));
@@ -77,17 +77,6 @@ public class FFBlocks {
         FISHING_CRATES.put("chained_" + typeId + "_fishing_crate", register("chained_" + typeId + "_fishing_crate", new OpenableCrateBlock(FFLootTables.RARE_CRATE, FFProperties.BlockP.CRATE), true));
         FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("chained_" + typeId + "_fishing_crate"), CRATES.get(typeId + "_crate"));
     }
-
-    //CRATES
-    //TODO: Improve names, add custom block sounds
-////    Mossy Fishing Crate
-//    public static final Block MOSSY_FISHING_CRATE = register("mossy_fishing_crate", new OpenableCrateBlock(FFLootTables.COMMON_CRATE, FFProperties.BlockP.CRATE), true);
-////    Fishing Crate
-//    public static final Block FISHING_CRATE = register("fishing_crate", new OpenableCrateBlock(FFLootTables.CRATE, FFProperties.BlockP.CRATE), true);
-////    Chained Fishing Crate
-//    public static final Block CHAINED_FISHING_CRATE = register("chained_fishing_crate", new OpenableCrateBlock(FFLootTables.RARE_CRATE, FFProperties.BlockP.CRATE), new Item.Settings().rarity(Rarity.UNCOMMON));
-//    public static final Block CRATE = register("crate", new CrateBlock(FFProperties.BlockP.CRATE), true);
-
 
     private static Block register(String id, Block block, boolean registerItem) {
         if (registerItem) {

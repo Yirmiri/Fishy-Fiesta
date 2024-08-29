@@ -5,6 +5,7 @@ import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.minecraft.block.Blocks;
 import net.minecraft.data.server.recipe.RecipeExporter;
 import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
 import net.minecraft.item.Item;
@@ -41,13 +42,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN, FFItems.ROSE_PEARL);
 
         offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0.35F);
 
         offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0.35F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0.35F);
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
-                FFItems.SHRIMP, FFItems.COOKED_SHRIMP, 0F);
+                FFItems.SHRIMP, FFItems.FRIED_SHRIMP, 0F);
 
         offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
                 FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0.35F);
@@ -57,6 +58,27 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
                 FFItems.JUNE_SUCKER, FFItems.COOKED_JUNE_SUCKER, 0F);
+
+        offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
+                FFItems.RED_SNAPPER, FFItems.COOKED_RED_SNAPPER, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
+                FFItems.RED_SNAPPER, FFItems.COOKED_RED_SNAPPER, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
+                FFItems.RED_SNAPPER, FFItems.COOKED_RED_SNAPPER, 0F);
+
+        createTwoByTwoRecipe(Blocks.MOSS_BLOCK, 1, Ingredient.ofItems(FFItems.CLUMP_OF_MOSS));
+        createONERecipe(FFItems.CLUMP_OF_MOSS, 4, Ingredient.ofItems(Blocks.MOSS_BLOCK));
+
+        offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
+                FFItems.RAINBOW_TROUT, FFItems.COOKED_RAINBOW_TROUT, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
+                FFItems.RAINBOW_TROUT, FFItems.COOKED_RAINBOW_TROUT, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
+                FFItems.RAINBOW_TROUT, FFItems.COOKED_RAINBOW_TROUT, 0F);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -71,6 +93,12 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .input('#', input)
                 .pattern("##")
                 .pattern("##");
+    }
+
+    public static ShapedRecipeJsonBuilder createONERecipe(ItemConvertible output, int count, Ingredient input) {
+        return ShapedRecipeJsonBuilder.create(RecipeCategory.BUILDING_BLOCKS, output, count)
+                .input('#', input)
+                .pattern("#");
     }
 
     public void offerPearlLanternRecipe(ItemConvertible output, Item input) {

@@ -13,7 +13,7 @@ public class FishyFiestaUtil {
     public static Set<Identifier> allBlockIdsInNamespace(String namespace) {
         Set<Identifier> set = Registries.BLOCK.getIds();
         Set<Identifier> a = new HashSet<>();
-        for(Identifier id : set) {
+        for (Identifier id : set) {
             if(Objects.equals(id.getNamespace(), namespace)) {
                 a.add(id);
             }
@@ -23,7 +23,7 @@ public class FishyFiestaUtil {
     public static Set<Identifier> allItemIdsInNamespace(String namespace) {
         Set<Identifier> set = Registries.ITEM.getIds();
         Set<Identifier> a = new HashSet<>();
-        for(Identifier id : set) {
+        for (Identifier id : set) {
             if(Objects.equals(id.getNamespace(), namespace)) {
                 a.add(id);
             }
@@ -34,7 +34,7 @@ public class FishyFiestaUtil {
     public static String toSentanceCase(String s) {
         String words[] = s.split("[\\s|_]");
         StringBuilder capitalizeWord = new StringBuilder();
-        for(String w : words){
+        for (String w : words){
             String first = w.substring(0,1);
             String afterfirst = w.substring(1);
             capitalizeWord
