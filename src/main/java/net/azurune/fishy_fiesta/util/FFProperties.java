@@ -47,7 +47,7 @@ public class FFProperties {
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 
-        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(96);
+        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(64);
 
         public static final Item.Settings RED_SNAPPER = new Item.Settings().food(FFFoods.RED_SNAPPER);
         public static final Item.Settings COOKED_RED_SNAPPER = new Item.Settings().food(FFFoods.COOKED_RED_SNAPPER);
