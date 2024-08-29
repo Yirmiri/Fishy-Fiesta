@@ -28,7 +28,7 @@ public class TetraEntityRenderer extends MobEntityRenderer<TetraEntity, TetraEnt
         float j = 4.3F * MathHelper.sin(0.6F * f);
         matrixStack.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(j));
         if (!entity.isTouchingWater()) {
-            matrixStack.translate(-0.1f, 0, 0);
+            matrixStack.translate(0.14f, 0, 0);
             matrixStack.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(90.0F));
         }
     }

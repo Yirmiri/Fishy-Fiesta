@@ -13,11 +13,15 @@ public class RedSnapperEntityModel<T extends RedSnapperEntity> extends EntityMod
     private final ModelPart root;
     private final ModelPart tail;
     private final ModelPart tail_fin;
+    private final ModelPart left_body_fin;
+    private final ModelPart right_body_fin;
 
     public RedSnapperEntityModel(ModelPart root) {
         this.root = root;
         this.tail = root.getChild("tail");
         this.tail_fin = root.getChild("tail").getChild("tail_fin");
+        this.right_body_fin = root.getChild("right_body_fin");
+        this.left_body_fin = root.getChild("left_body_fin");
     }
     public static TexturedModelData getTexturedModelData() {
         ModelData modelData = new ModelData();
@@ -55,6 +59,9 @@ public class RedSnapperEntityModel<T extends RedSnapperEntity> extends EntityMod
         }
         this.tail.yaw = -f * 0.3F * MathHelper.sin(0.6F * animationProgress);
         this.tail_fin.yaw = -f * 0.45F * MathHelper.sin(0.6F * animationProgress);
+
+        this.right_body_fin.roll = -f * 0.3F * MathHelper.sin(0.1F * animationProgress) + 0.7854F;
+        this.left_body_fin.roll = -f * 0.3F * -MathHelper.sin(0.1F * animationProgress) - 0.7854F;
     }
 
     @Override
