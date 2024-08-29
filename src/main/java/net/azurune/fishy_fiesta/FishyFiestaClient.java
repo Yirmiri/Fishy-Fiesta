@@ -82,7 +82,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
-            boolean EVILbool = Random.create().nextFloat() > 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
+            boolean EVILbool = Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
             if (EVILbool) {
                 EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
             } else {
