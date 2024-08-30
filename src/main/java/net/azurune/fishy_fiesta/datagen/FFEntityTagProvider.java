@@ -21,6 +21,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         appendImpactProjectile();
         appendFallDamageImmune();
         appendModFish();
+        appendSensitiveToBaneOfArthropods();
     }
 
     public void appendModFish() {
@@ -37,10 +38,17 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         ;
     }
 
+    public void appendSensitiveToBaneOfArthropods() {
+        getOrCreateTagBuilder(EntityTypeTags.SENSITIVE_TO_BANE_OF_ARTHROPODS)
+                .add(FFEntities.SHRIMP)
+        ;
+    }
+
     public void appendAquatic() {
         getOrCreateTagBuilder(EntityTypeTags.AQUATIC)
                 .addTag(FFTags.EntityT.MOD_FISH)
                 .add(FFEntities.SHRIMP)
+                .add(FFEntities.NOVAJELLY)
         ;
     }
 

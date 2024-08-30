@@ -1,6 +1,6 @@
 package net.azurune.fishy_fiesta.item;
 
-import net.azurune.fishy_fiesta.entities.misc.LavaFishingBobberEntity;
+import net.azurune.fishy_fiesta.entities.lava_fishing.LavaFishingBobberEntity;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.PlayerEntity;

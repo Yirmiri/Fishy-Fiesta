@@ -1,6 +1,7 @@
-// 1.21	2024-08-29T22:23:12.1270304	Fishy Fiesta/Tags for minecraft:entity_type
-ae2698e82a784e761ff2d050799696f1e8360446 data\minecraft\tags\entity_type\aquatic.json
+// 1.21	2024-08-30T00:47:48.1768612	Fishy Fiesta/Tags for minecraft:entity_type
+a03b7bda9ae091a4c0e9a169770177ffbf4816e9 data\minecraft\tags\entity_type\aquatic.json
 ae2698e82a784e761ff2d050799696f1e8360446 data\minecraft\tags\entity_type\axolotl_hunt_targets.json
+902533cd80889e47dbdc65ffb50923641bdc191c data\minecraft\tags\entity_type\sensitive_to_bane_of_arthropods.json
 3341a30c1cd1d799a35907c6cce566bf3f98cdf8 data\minecraft\tags\entity_type\impact_projectiles.json
 e4b13d43f1eec547c307e9f4acbfa523dc9914a6 data\minecraft\tags\entity_type\fall_damage_immune.json
 dbc5b602fb1b6f49f1853bef7de717d6ca76fcf6 data\fishy_fiesta\tags\entity_type\mod_fish.json
