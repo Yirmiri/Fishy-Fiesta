@@ -45,7 +45,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.SHRIMP, Models.GENERATED);
         generator.register(FFItems.FRIED_SHRIMP, Models.GENERATED);
         generator.register(FFItems.SHRIMP_BUCKET, Models.GENERATED);
-        generator.register(FFItems.SACABAMBASPIS_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.TETRA_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.TETRA, Models.GENERATED);
         generator.register(FFItems.TETRA_BUCKET, Models.GENERATED);
@@ -73,5 +72,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.RAINBOW_TROUT, Models.GENERATED);
         generator.register(FFItems.COOKED_RAINBOW_TROUT, Models.GENERATED);
         generator.register(FFItems.RAINBOW_TROUT_BUCKET, Models.GENERATED);
+        generator.register(FFItems.NOVAJELLY_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.JELLYPUNCH_JUICE, Models.GENERATED);
+        generator.register(FFItems.NOVAJELLY, Models.GENERATED);
+        generator.register(FFItems.NOVAJELLY_BUCKET, Models.GENERATED);
     }
 }

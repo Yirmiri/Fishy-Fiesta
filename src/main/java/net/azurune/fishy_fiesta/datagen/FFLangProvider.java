@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
+import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -111,9 +112,13 @@ public class FFLangProvider extends FabricLanguageProvider {
             build.add(key, toSentanceCase(id.getPath()));
         }
 
+        //EFFECTS
+        build.add("effect.fishy_fiesta.shocking", "Shocking");
+
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");
         build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
+        build.add("tooltip.item.jellypunch", "Shocking (5:00)");
 
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");
@@ -123,6 +128,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");
         build.add("death.attack.fishy_fiesta.swordfish", "%1$s was stabbed in the chest by a Swordfish");
         build.add("death.attack.fishy_fiesta.swordfish.player", "%1$s was stabbed in the chest by a Swordfish thrown by %2$s");
+        build.add("death.attack.fishy_fiesta.shock", "%1$s had their heart stopped");
+        build.add("death.attack.fishy_fiesta.shock.player", "%1$s had their heart stopped by %2$s");
 
         //MESSAGES (IN BOTTLES)
         build.add("bottle_message.fishy_fiesta.msg", "This message will never show up in game");

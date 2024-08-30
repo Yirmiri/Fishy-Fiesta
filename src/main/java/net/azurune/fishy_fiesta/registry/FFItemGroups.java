@@ -58,6 +58,11 @@ public class FFItemGroups {
                         entries.add(FFItems.FRIED_SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
 
+                        entries.add(FFItems.NOVAJELLY_SPAWN_EGG);
+                        entries.add(FFItems.NOVAJELLY);
+                        entries.add(FFItems.JELLYPUNCH_JUICE);
+                        entries.add(FFItems.NOVAJELLY_BUCKET);
+
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
