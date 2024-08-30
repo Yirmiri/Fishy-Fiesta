@@ -9,6 +9,9 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.particle.BlockStateParticleEffect;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.sound.SoundCategory;
+import net.minecraft.state.StateManager;
+import net.minecraft.state.property.BooleanProperty;
+import net.minecraft.state.property.Properties;
 import net.minecraft.util.ActionResult;
 import net.minecraft.util.function.BooleanBiFunction;
 import net.minecraft.util.hit.BlockHitResult;
@@ -21,8 +24,10 @@ import net.minecraft.world.World;
 import java.util.stream.Stream;
 
 public class CrateBlock extends Block {
+    public static final BooleanProperty OPEN = Properties.OPEN;
     public CrateBlock(Settings settings) {
         super(settings);
+        this.setDefaultState(this.getStateManager().getDefaultState().with(OPEN, true));
     }
 
     @Override
@@ -34,6 +39,12 @@ public class CrateBlock extends Block {
                 Block.createCuboidShape(0, 0, 14, 16, 16, 16),
                 Block.createCuboidShape(0, 0, 2, 2, 16, 14)
         ).reduce((v1, v2) -> VoxelShapes.combineAndSimplify(v1, v2, BooleanBiFunction.OR)).get();
+    }
+
+    @Override
+    protected void appendProperties(StateManager.Builder<Block, BlockState> builder) {
+        builder.add(OPEN);
+        super.appendProperties(builder);
     }
 
     @Override

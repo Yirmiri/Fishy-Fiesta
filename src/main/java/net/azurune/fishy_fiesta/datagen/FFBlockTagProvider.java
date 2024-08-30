@@ -78,9 +78,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     public void appendCrates() {
         for (String string : FFBlocks.CRATE_TYPES) {
-            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_fishing_crate"));
-            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get(string + "_fishing_crate"));
-            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_fishing_crate"));
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"));
+            getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
             getOrCreateTagBuilder(FFTags.BlockT.CRATES).add(FFBlocks.CRATES.get(string + "_crate"));
         }
     }

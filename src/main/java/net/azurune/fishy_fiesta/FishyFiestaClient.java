@@ -51,9 +51,8 @@ public class FishyFiestaClient implements ClientModInitializer {
     public void onInitializeClient() {
         for (String string : FFBlocks.CRATE_TYPES) {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.PUFFER_BLOCK, RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_fishing_crate"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get(string + "_fishing_crate"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("chained_" + string + "_fishing_crate"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CRATES.get(string + "_crate"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.SILVER_PEARL_LANTERN, RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.MURKY_PEARL_LANTERN, RenderLayer.getCutout());

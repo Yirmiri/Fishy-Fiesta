@@ -1,12 +1,19 @@
 {
   "values": [
-    "fishy_fiesta:mossy_oak_fishing_crate",
-    "fishy_fiesta:oak_fishing_crate",
-    "fishy_fiesta:chained_oak_fishing_crate",
+    "fishy_fiesta:mossy_oak_crate",
+    "fishy_fiesta:chained_oak_crate",
     "fishy_fiesta:oak_crate",
-    "fishy_fiesta:mossy_spruce_fishing_crate",
-    "fishy_fiesta:spruce_fishing_crate",
-    "fishy_fiesta:chained_spruce_fishing_crate",
-    "fishy_fiesta:spruce_crate"
+    "fishy_fiesta:mossy_spruce_crate",
+    "fishy_fiesta:chained_spruce_crate",
+    "fishy_fiesta:spruce_crate",
+    "fishy_fiesta:mossy_birch_crate",
+    "fishy_fiesta:chained_birch_crate",
+    "fishy_fiesta:birch_crate",
+    "fishy_fiesta:mossy_jungle_crate",
+    "fishy_fiesta:chained_jungle_crate",
+    "fishy_fiesta:jungle_crate",
+    "fishy_fiesta:mossy_acacia_crate",
+    "fishy_fiesta:chained_acacia_crate",
+    "fishy_fiesta:acacia_crate"
   ]
 }

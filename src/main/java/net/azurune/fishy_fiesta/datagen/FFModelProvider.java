@@ -1,14 +1,16 @@
 package net.azurune.fishy_fiesta.datagen;
 
+import com.google.gson.JsonElement;
+import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
-import net.minecraft.data.client.BlockStateModelGenerator;
-import net.minecraft.data.client.ItemModelGenerator;
-import net.minecraft.data.client.Model;
-import net.minecraft.data.client.Models;
+import net.minecraft.block.Block;
+import net.minecraft.data.client.*;
+import net.minecraft.state.property.Properties;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.math.Direction;
 
 import java.util.Optional;
 
@@ -26,6 +28,10 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.registerCoral(FFBlocks.CORALS.get("sun_coral"), FFBlocks.CORALS.get("dead_sun_coral"), FFBlocks.CORALS.get("sun_coral_block"), FFBlocks.CORALS.get("dead_sun_coral_block"), FFBlocks.CORALS.get("sun_coral_fan"), FFBlocks.CORALS.get("dead_sun_coral_fan"), FFBlocks.CORALS.get("sun_coral_wall_fan"), FFBlocks.CORALS.get("dead_sun_coral_wall_fan"));
         generator.registerCoral(FFBlocks.CORALS.get("hammer_coral"), FFBlocks.CORALS.get("dead_hammer_coral"), FFBlocks.CORALS.get("hammer_coral_block"), FFBlocks.CORALS.get("dead_hammer_coral_block"), FFBlocks.CORALS.get("hammer_coral_fan"), FFBlocks.CORALS.get("dead_hammer_coral_fan"), FFBlocks.CORALS.get("hammer_coral_wall_fan"), FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"));
+
+        for (String string : FFBlocks.CRATE_TYPES) {
+            registerCrates(generator, FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), FFBlocks.CRATES.get(string + "_crate"), string + "_crate");
+        }
     }
 
     @Override
@@ -76,5 +82,32 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.JELLYPUNCH_JUICE, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY_BUCKET, Models.GENERATED);
+    }
+    public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
+    public static final Model TEMPLATE_CHAINED_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_chained_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
+    public static final Model TEMPLATE_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
+    public static final Model TEMPLATE_OPEN_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_open_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
+    public static void registerCrates(BlockStateModelGenerator blockStateModelGenerator, Block mossyBlock, Block chainedBlock, Block block, String texture){
+        Identifier mossyModel = TEMPLATE_MOSSY_CRATE.upload(mossyBlock, TextureMap.texture(mossyBlock).put(TextureKey.PARTICLE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture + "_particle")).put(TextureKey.TEXTURE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture)), blockStateModelGenerator.modelCollector);
+
+        blockStateModelGenerator.registerParentedItemModel(mossyBlock, mossyModel);
+        blockStateModelGenerator.excludeFromSimpleItemModelGeneration(mossyBlock);
+        blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createSingletonBlockState(mossyBlock, mossyModel));
+
+        Identifier chainedModel = TEMPLATE_CHAINED_CRATE.upload(chainedBlock, TextureMap.texture(chainedBlock).put(TextureKey.PARTICLE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture + "_particle")).put(TextureKey.TEXTURE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture)), blockStateModelGenerator.modelCollector);
+
+        blockStateModelGenerator.registerParentedItemModel(chainedBlock, chainedModel);
+        blockStateModelGenerator.excludeFromSimpleItemModelGeneration(chainedBlock);
+        blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createSingletonBlockState(chainedBlock, chainedModel));
+
+        Identifier model = TEMPLATE_CRATE.upload(block, TextureMap.texture(block).put(TextureKey.PARTICLE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture + "_particle")).put(TextureKey.TEXTURE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture)), blockStateModelGenerator.modelCollector);
+        Identifier openModel = TEMPLATE_OPEN_CRATE.upload(Identifier.of(FishyFiesta.MOD_ID, "open_" + texture), TextureMap.texture(block).put(TextureKey.PARTICLE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture + "_particle")).put(TextureKey.TEXTURE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture)), blockStateModelGenerator.modelCollector);
+
+        blockStateModelGenerator.registerParentedItemModel(block, model);
+        blockStateModelGenerator.excludeFromSimpleItemModelGeneration(block);
+        blockStateModelGenerator.blockStateCollector.accept(VariantsBlockStateSupplier.create(block)
+                .coordinate(BlockStateVariantMap.create(Properties.OPEN)
+                        .register(false, BlockStateVariant.create().put(VariantSettings.MODEL, model))
+                        .register(true, BlockStateVariant.create().put(VariantSettings.MODEL, openModel))));
     }
 }
