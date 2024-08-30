@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "fishy_fiesta:block/dark_oak_crate"
+    },
+    "open=true": {
+      "model": "fishy_fiesta:open_dark_oak_crate"
+    }
+  }
+}

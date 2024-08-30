@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "fishy_fiesta:block/cherry_crate"
+    },
+    "open=true": {
+      "model": "fishy_fiesta:open_cherry_crate"
+    }
+  }
+}

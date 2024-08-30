@@ -14,6 +14,15 @@
     "fishy_fiesta:jungle_crate",
     "fishy_fiesta:mossy_acacia_crate",
     "fishy_fiesta:chained_acacia_crate",
-    "fishy_fiesta:acacia_crate"
+    "fishy_fiesta:acacia_crate",
+    "fishy_fiesta:mossy_dark_oak_crate",
+    "fishy_fiesta:chained_dark_oak_crate",
+    "fishy_fiesta:dark_oak_crate",
+    "fishy_fiesta:mossy_mangrove_crate",
+    "fishy_fiesta:chained_mangrove_crate",
+    "fishy_fiesta:mangrove_crate",
+    "fishy_fiesta:mossy_cherry_crate",
+    "fishy_fiesta:chained_cherry_crate",
+    "fishy_fiesta:cherry_crate"
   ]
 }

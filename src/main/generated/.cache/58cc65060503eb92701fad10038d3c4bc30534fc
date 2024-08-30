@@ -1,10 +1,10 @@
-// 1.21	2024-08-29T23:28:56.477533	Fishy Fiesta/Tags for minecraft:block
+// 1.21	2024-08-30T15:01:02.117566	Fishy Fiesta/Tags for minecraft:block
 460bd20f7b085a370360148eff54629d3e3c7801 data/minecraft/tags/block/mineable/axe.json
 fb74c3dca8fb7a728d02a306debb876af888fb48 data/fishy_fiesta/tags/block/pearl_blocks.json
 8923bfebcb05518aa9a28f696a7b90bb74f1c7fd data/minecraft/tags/block/coral_plants.json
 f64e162e5fdfc4828aa1d07d2210c21a41a15377 data/minecraft/tags/block/wall_corals.json
 b27abf120121c0080b154835e05eb6ff3f022237 data/minecraft/tags/block/coral_blocks.json
 0bbad05b173e37dae8097fb829a236b992c6e60a data/minecraft/tags/block/corals.json
-cf5a33604a2c8efeda175078a7bf45cb28c28d8f data/fishy_fiesta/tags/block/crates.json
+1f0f20e313fa51379f397ede46d174f422ac45a1 data/fishy_fiesta/tags/block/crates.json
 f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data/minecraft/tags/block/mineable/pickaxe.json
 f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data/minecraft/tags/block/beacon_base_blocks.json

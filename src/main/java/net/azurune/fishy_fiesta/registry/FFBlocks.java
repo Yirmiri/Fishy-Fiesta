@@ -52,6 +52,12 @@ public class FFBlocks {
         registerCrateType("jungle");
         CRATE_TYPES.add("acacia");
         registerCrateType("acacia");
+        CRATE_TYPES.add("dark_oak");
+        registerCrateType("dark_oak");
+        CRATE_TYPES.add("mangrove");
+        registerCrateType("mangrove");
+        CRATE_TYPES.add("cherry");
+        registerCrateType("cherry");
 
         registerCoralType("sun", MapColor.ORANGE);
         registerCoralType("hammer", MapColor.DIAMOND_BLUE);

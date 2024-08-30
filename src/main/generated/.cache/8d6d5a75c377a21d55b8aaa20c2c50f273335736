@@ -1,8 +1,8 @@
-// 1.21	2024-08-29T23:28:56.477897	Fishy Fiesta/Recipes
+// 1.21	2024-08-30T15:01:02.118021	Fishy Fiesta/Recipes
 2b5415011a1e372aebe03b0e317d6ad0a0f5e11c data/fishy_fiesta/advancement/recipes/food/fried_shrimp_from_furnace.json
 5a569144ce4ec73e012f082179fbda16663c71b5 data/fishy_fiesta/advancement/recipes/misc/murky_pearl_from_block.json
-45392bb2d90cfb2900e0da7d1eae3eadd60c8cc1 data/fishy_fiesta/advancement/recipes/food/cooked_mackerel_from_furnace.json
 c00053a00e35371f85fb0a0e11f3a4b7d4017b00 data/fishy_fiesta/advancement/recipes/decorations/silver_pearl_block.json
+45392bb2d90cfb2900e0da7d1eae3eadd60c8cc1 data/fishy_fiesta/advancement/recipes/food/cooked_mackerel_from_furnace.json
 c9b7c520cbc2e1e09d5115d13c3496a1e69b1852 data/fishy_fiesta/advancement/recipes/food/fried_shrimp_from_campfire.json
 9296fd65da29974029e4f8470af0c6f34b2a76de data/fishy_fiesta/advancement/recipes/decorations/rose_pearl_block.json
 814a69b45239a9d7da34ad49134c27f0dff83d1b data/fishy_fiesta/recipe/cooked_mackerel_from_campfire.json

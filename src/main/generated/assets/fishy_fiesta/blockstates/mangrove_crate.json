@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "fishy_fiesta:block/mangrove_crate"
+    },
+    "open=true": {
+      "model": "fishy_fiesta:open_mangrove_crate"
+    }
+  }
+}
