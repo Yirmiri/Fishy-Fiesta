@@ -23,5 +23,6 @@ public class FishyFiesta implements ModInitializer {
 		FFRegistries.loadMiscRegistries();
 		FFBlockEntities.loadBlockEntities();
 		FFEntitySpawns.loadSpawns();
+		FFEffects.loadEffects();
 	}
 }

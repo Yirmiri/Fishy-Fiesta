@@ -1,10 +1,14 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.minecraft.component.type.FoodComponent;
+import net.minecraft.entity.effect.StatusEffectInstance;
 
 public class FFFoods {
     //MISC
     public static final FoodComponent NOTHING = new FoodComponent.Builder().build();
+    public static final FoodComponent JELLYPUNCH = new FoodComponent.Builder()
+            .statusEffect(new StatusEffectInstance(FFEffects.SHOCKING, 6000, 0), 1.0F).alwaysEdible().build();
 
     //FISH
     public static final FoodComponent MACKEREL = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
@@ -12,11 +16,11 @@ public class FFFoods {
 
     public static final FoodComponent GOLDFISH = new FoodComponent.Builder().nutrition(6).saturationModifier(1.6F).build();
 
-    public static final FoodComponent JUNE_SUCKER = new FoodComponent.Builder().nutrition(2).saturationModifier(0.9F).build();
-    public static final FoodComponent COOKED_JUNE_SUCKER = new FoodComponent.Builder().nutrition(3).saturationModifier(6.9F).build();
+    public static final FoodComponent JUNE_SUCKER = new FoodComponent.Builder().nutrition(2).saturationModifier(0.6F).build();
+    public static final FoodComponent COOKED_JUNE_SUCKER = new FoodComponent.Builder().nutrition(3).saturationModifier(3.2F).build();
 
     public static final FoodComponent SHRIMP = new FoodComponent.Builder().nutrition(2).saturationModifier(0.2F).snack().build();
-    public static final FoodComponent FRIED_SHRIMP = new FoodComponent.Builder().nutrition(4).saturationModifier(2.2F).snack().build();
+    public static final FoodComponent FRIED_SHRIMP = new FoodComponent.Builder().nutrition(4).saturationModifier(2.0F).snack().build();
 
     public static final FoodComponent SACABAMBASPIS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
 
@@ -29,6 +33,6 @@ public class FFFoods {
 
     public static final FoodComponent MOSSFIN = new FoodComponent.Builder().nutrition(-2).saturationModifier(0.0F).snack().build();
 
-    public static final FoodComponent RAINBOW_TROUT = new FoodComponent.Builder().nutrition(3).saturationModifier(0.75F).build();
-    public static final FoodComponent COOKED_RAINBOW_TROUT = new FoodComponent.Builder().nutrition(6).saturationModifier(4.0F).build();
+    public static final FoodComponent RAINBOW_TROUT = new FoodComponent.Builder().nutrition(3).saturationModifier(1.25F).build();
+    public static final FoodComponent COOKED_RAINBOW_TROUT = new FoodComponent.Builder().nutrition(6).saturationModifier(6.0F).build();
 }

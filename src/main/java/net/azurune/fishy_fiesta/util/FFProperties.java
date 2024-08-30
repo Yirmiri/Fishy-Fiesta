@@ -31,6 +31,7 @@ public class FFProperties {
         public static final Item.Settings QUARTER_COUNT = new Item.Settings().maxCount(16);
 
         //MISC
+        public static final Item.Settings JELLYPUNCH = new Item.Settings().maxCount(1).rarity(Rarity.UNCOMMON).food(FFFoods.JELLYPUNCH);
         public static final Item.Settings MESSAGE_IN_A_BOTTLE = new Item.Settings().rarity(Rarity.UNCOMMON).food(FFFoods.NOTHING);
 
         //FISH

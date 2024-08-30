@@ -1,10 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.item.EmptyBottleItem;
-import net.azurune.fishy_fiesta.item.MessageInABottleItem;
-import net.azurune.fishy_fiesta.item.NetheriteFishingRod;
-import net.azurune.fishy_fiesta.item.SwordfishItem;
+import net.azurune.fishy_fiesta.item.*;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.EntityBucketItem;
@@ -67,14 +64,19 @@ public class FFItems {
     public static final Item RAINBOW_TROUT = register("rainbow_trout", new Item(FFProperties.ItemP.RAINBOW_TROUT));
     public static final Item COOKED_RAINBOW_TROUT = register("cooked_rainbow_trout", new Item(FFProperties.ItemP.COOKED_RAINBOW_TROUT));
     public static final Item RAINBOW_TROUT_BUCKET = register("rainbow_trout_bucket", new EntityBucketItem(FFEntities.RAINBOW_TROUT, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+//TODO: REMOVE PLACEHOLDER GOLDFISH ENTITY AND REPLACE WITH NOVAJELLY ENTITY
+    public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.GOLDFISH, 0x71d683, 0x1c6165, new Item.Settings()));
+    public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.GOLDFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
 
     //INGREDIENTS
+    public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
     public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
 
     //MISC
+    public static final Item JELLYPUNCH_JUICE = register("jellypunch_juice", new JellypunchJuiceItem(FFProperties.ItemP.JELLYPUNCH, 32));
     public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
     public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
     public static final Item EMPTY_BOTTLE = register("empty_bottle", new EmptyBottleItem(FFProperties.ItemP.GENERIC));
