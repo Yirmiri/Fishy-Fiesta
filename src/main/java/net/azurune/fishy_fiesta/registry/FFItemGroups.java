@@ -73,9 +73,8 @@ public class FFItemGroups {
                         entries.add(FFItems.CORAL_ITEMS.get("dead_hammer_coral_fan"));
 
                         for (String string : FFBlocks.CRATE_TYPES) {
-                            entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_fishing_crate"));
-                            entries.add(FFBlocks.FISHING_CRATES.get(string + "_fishing_crate"));
-                            entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_fishing_crate"));
+                            entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"));
+                            entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
                             entries.add(FFBlocks.CRATES.get(string + "_crate"));
                         }
 

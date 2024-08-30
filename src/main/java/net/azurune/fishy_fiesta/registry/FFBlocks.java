@@ -46,6 +46,12 @@ public class FFBlocks {
         registerCrateType("oak");
         CRATE_TYPES.add("spruce");
         registerCrateType("spruce");
+        CRATE_TYPES.add("birch");
+        registerCrateType("birch");
+        CRATE_TYPES.add("jungle");
+        registerCrateType("jungle");
+        CRATE_TYPES.add("acacia");
+        registerCrateType("acacia");
 
         registerCoralType("sun", MapColor.ORANGE);
         registerCoralType("hammer", MapColor.DIAMOND_BLUE);
@@ -70,12 +76,10 @@ public class FFBlocks {
 
     public static void registerCrateType(String typeId) { //TODO: Add custom block sounds
         CRATES.put(typeId + "_crate", register(typeId + "_crate", new CrateBlock(FFProperties.BlockP.CRATE), true));
-        FISHING_CRATES.put("mossy_" + typeId + "_fishing_crate", register("mossy_" + typeId + "_fishing_crate", new OpenableCrateBlock(FFLootTables.COMMON_CRATE, FFProperties.BlockP.CRATE), true));
-        FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("mossy_" + typeId + "_fishing_crate"), CRATES.get(typeId + "_crate"));
-        FISHING_CRATES.put(typeId + "_fishing_crate", register(typeId + "_fishing_crate", new OpenableCrateBlock(FFLootTables.CRATE, FFProperties.BlockP.CRATE), true));
-        FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get(typeId + "_fishing_crate"), CRATES.get(typeId + "_crate"));
-        FISHING_CRATES.put("chained_" + typeId + "_fishing_crate", register("chained_" + typeId + "_fishing_crate", new OpenableCrateBlock(FFLootTables.RARE_CRATE, FFProperties.BlockP.CRATE), true));
-        FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("chained_" + typeId + "_fishing_crate"), CRATES.get(typeId + "_crate"));
+        FISHING_CRATES.put("mossy_" + typeId + "_crate", register("mossy_" + typeId + "_crate", new OpenableCrateBlock(FFLootTables.COMMON_CRATE, FFProperties.BlockP.CRATE), true));
+        FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("mossy_" + typeId + "_crate"), CRATES.get(typeId + "_crate"));
+        FISHING_CRATES.put("chained_" + typeId + "_crate", register("chained_" + typeId + "_crate", new OpenableCrateBlock(FFLootTables.RARE_CRATE, FFProperties.BlockP.CRATE), true));
+        FISHING_CRATE_TO_CRATE.put(FISHING_CRATES.get("chained_" + typeId + "_crate"), CRATES.get(typeId + "_crate"));
     }
 
     private static Block register(String id, Block block, boolean registerItem) {

@@ -118,7 +118,7 @@ public class FFLootModifiers {
                         //MESSAGE IN A BOTTLE
                         .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).quality(NO_QUALITY).build())
                         //MOSSY OAK CRATE //todo: when biome crates are added, add a blacklist of biomes this shouldnt spawn in || ALSO add crate catcher functionality
-                        .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_fishing_crate")).quality(DECENT_QUALITY).build())
+                        .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_crate")).quality(DECENT_QUALITY).build())
 
                         ;
                 return mergePools(original, lootPool.build());
