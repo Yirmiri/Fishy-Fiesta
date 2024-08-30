@@ -8,12 +8,13 @@ import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
-import net.azurune.fishy_fiesta.entities.misc.LavaFishingBobberEntity;
+import net.azurune.fishy_fiesta.entities.lava_fishing.LavaFishingBobberEntity;
 import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
 import net.azurune.fishy_fiesta.entities.fish.tetra.TetraEntity;
+import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
@@ -45,13 +46,16 @@ public class FFEntities {
             .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("red_snapper"));
 
     public static final EntityType<CrownfishEntity> CROWNFISH = register("crownfish", EntityType.Builder.create(CrownfishEntity::new, SpawnGroup.WATER_AMBIENT)
-            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("crownfish"));
+            .maxTrackingRange(4).spawnableFarFromPlayer().dimensions(0.5F, 0.3F).build("crownfish"));
 
     public static final EntityType<MossfinEntity> MOSSFIN = register("mossfin", EntityType.Builder.create(MossfinEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mossfin"));
 
     public static final EntityType<RainbowTroutEntity> RAINBOW_TROUT = register("rainbow_trout", EntityType.Builder.create(RainbowTroutEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("rainbow_trout"));
+
+    public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
+            .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));
 
     public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));

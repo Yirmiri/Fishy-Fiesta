@@ -7,6 +7,7 @@ import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
+import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.attribute.EntityAttributes;
 
@@ -33,5 +34,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.CROWNFISH, GoldfishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.4F).add(EntityAttributes.GENERIC_ARMOR, 4.0f));
         FabricDefaultAttributeRegistry.register(FFEntities.MOSSFIN, MossfinEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT, MossfinEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY, NovajellyEntity.createNovajellyAttributes());
     }
 }

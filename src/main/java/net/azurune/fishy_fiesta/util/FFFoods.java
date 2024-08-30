@@ -5,10 +5,13 @@ import net.minecraft.component.type.FoodComponent;
 import net.minecraft.entity.effect.StatusEffectInstance;
 
 public class FFFoods {
+    public static int JELLYPUNCH_DURATION = 6000;
+    public static int JELLYPUNCH_AMPLIFIER = 0;
+
     //MISC
     public static final FoodComponent NOTHING = new FoodComponent.Builder().build();
     public static final FoodComponent JELLYPUNCH = new FoodComponent.Builder()
-            .statusEffect(new StatusEffectInstance(FFEffects.SHOCKING, 6000, 0), 1.0F).alwaysEdible().build();
+            .statusEffect(new StatusEffectInstance(FFEffects.SHOCKING, JELLYPUNCH_DURATION, JELLYPUNCH_AMPLIFIER), 1.0F).alwaysEdible().build();
 
     //FISH
     public static final FoodComponent MACKEREL = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();

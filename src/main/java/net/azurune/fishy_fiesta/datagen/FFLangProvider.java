@@ -61,6 +61,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.CROWNFISH_BUCKET, "Bucket of Crownfish");
         generate(build, FFItems.MOSSFIN_BUCKET, "Bucket of Mossfin");
         generate(build, FFItems.RAINBOW_TROUT_BUCKET, "Bucket of Rainbow Trout");
+        generate(build, FFItems.NOVAJELLY_BUCKET, "Bucket of Novajelly");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -94,15 +95,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.crownfish", "Crownfish");
         generate(build, "entity.fishy_fiesta.mossfin", "Mossfin");
         generate(build, "entity.fishy_fiesta.rainbow_trout", "Rainbow Trout");
+        generate(build, "entity.fishy_fiesta.novajelly", "Novajelly");
 
-        for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
+        for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
             if (usedTranslationKeys.contains(key)) { continue; }
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
 
-        for(Identifier id : FishyFiestaUtil.allItemIdsInNamespace(FishyFiesta.MOD_ID)) {
+        for (Identifier id : FishyFiestaUtil.allItemIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.ITEM.get(id).getTranslationKey();
             if (usedTranslationKeys.contains(key)) {
                 continue;
@@ -118,7 +120,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");
         build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
-        build.add("tooltip.item.jellypunch", "Shocking (5:00)");
 
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");

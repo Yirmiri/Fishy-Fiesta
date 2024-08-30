@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.worldgen;
 
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
+import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
@@ -62,5 +63,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.RAINBOW_TROUT, 6, 4, 6);
         SpawnRestriction.register(FFEntities.RAINBOW_TROUT, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //CROWNFISH
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 2, 1, 1);
+        SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);
     }
 }

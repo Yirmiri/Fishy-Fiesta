@@ -15,4 +15,5 @@ public class FFModelLayers {
     public static final EntityModelLayer CROWNFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "crownfish"), "main");
     public static final EntityModelLayer MOSSFIN = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "mossfin"), "main");
     public static final EntityModelLayer RAINBOW_TROUT = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "rainbow_trout"), "main");
+    public static final EntityModelLayer NOVAJELLY = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "novajelly"), "main");
 }
