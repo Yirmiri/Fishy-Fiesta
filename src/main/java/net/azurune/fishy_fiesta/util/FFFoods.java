@@ -1,12 +1,13 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.azurune.fishy_fiesta.FFConfig;
 import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.minecraft.component.type.FoodComponent;
 import net.minecraft.entity.effect.StatusEffectInstance;
 
 public class FFFoods {
-    public static int JELLYPUNCH_DURATION = 6000;
-    public static int JELLYPUNCH_AMPLIFIER = 0;
+    public static int JELLYPUNCH_DURATION = FFConfig.JELLYPUNCH_DURATION.get();
+    public static int JELLYPUNCH_AMPLIFIER = FFConfig.JELLYPUNCH_LEVEL.get() - 1;
 
     //MISC
     public static final FoodComponent NOTHING = new FoodComponent.Builder().build();

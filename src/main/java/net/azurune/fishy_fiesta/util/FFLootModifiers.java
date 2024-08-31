@@ -29,14 +29,14 @@ public class FFLootModifiers {
     public static final Identifier TREASURE = Identifier.ofVanilla("gameplay/fishing/treasure");
 
     //WEIGHTS
-    private static final int ULTRA_COMMON = 60; //60% chance
-    private static final int VERY_COMMON = 53; //53% chance
-    private static final int COMMON = 45; //45% chance
-    private static final int SLIGHTLY_COMMON = 35; //35% chance
-    private static final int UNCOMMON = 25; //25% chance
-    private static final int RARE = 15; //15% chance
-    private static final int VERY_RARE = 7; //7% chance
-    private static final int ULTRA_RARE = 2; //2% chance
+    private static final int ULTRA_COMMON = 60; //default: 60% chance
+    private static final int VERY_COMMON = 53; //default: 53% chance
+    private static final int COMMON = 45; //default: 45% chance
+    private static final int SLIGHTLY_COMMON = 35; //default: 35% chance
+    private static final int UNCOMMON = 25; //default: 25% chance
+    private static final int RARE = 15; //default: 15% chance
+    private static final int VERY_RARE = 7; //default: 7% chance (lucky number)
+    private static final int ULTRA_RARE = 2; //default: 2% chance
 
     //QUALITY (luck makes higher quality items appear more and unluck doing the opposite, quality has 0 influence without the luck attribute)
     private static final int EXTREME_QUALITY = 7;

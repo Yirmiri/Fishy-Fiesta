@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.util;
 
+import net.azurune.fishy_fiesta.FFConfig;
 import net.azurune.fishy_fiesta.block.PearlLanternBlock;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -20,6 +21,8 @@ public class FFProperties {
     }
 
     public static class ItemP {
+        public static int SHRIMP_SIZE = FFConfig.HIGH_SHRIMP_STACKS.get() ? 96 : 64;
+
         //GENERIC
         public static final Item.Settings GENERIC = new Item.Settings();
         public static final Item.Settings GENERIC_UNCOMMON = new Item.Settings().rarity(Rarity.UNCOMMON);
@@ -43,8 +46,8 @@ public class FFProperties {
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
         public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
-        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP).maxCount(96);
-        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP).maxCount(96);
+        public static final Item.Settings SHRIMP = new Item.Settings().food(FFFoods.SHRIMP).maxCount(SHRIMP_SIZE);
+        public static final Item.Settings FRIED_SHRIMP = new Item.Settings().food(FFFoods.FRIED_SHRIMP).maxCount(SHRIMP_SIZE);
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 

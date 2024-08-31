@@ -1,10 +1,12 @@
 package net.azurune.fishy_fiesta;
 
+import fuzs.forgeconfigapiport.fabric.api.forge.v4.ForgeConfigRegistry;
 import net.azurune.fishy_fiesta.registry.*;
 import net.azurune.fishy_fiesta.util.FFLootModifiers;
 import net.azurune.fishy_fiesta.worldgen.FFEntitySpawns;
 import net.fabricmc.api.ModInitializer;
 
+import net.neoforged.fml.config.ModConfig;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -14,6 +16,8 @@ public class FishyFiesta implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ForgeConfigRegistry.INSTANCE.register(MOD_ID, ModConfig.Type.COMMON, FFConfig.COMMON, "fishy_fiesta-config.toml");
+
 		FFItems.loadItems();
 		FFBlocks.loadBlocks();
 		FFItemGroups.registerItemGroups();

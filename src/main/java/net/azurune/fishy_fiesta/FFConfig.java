@@ -1,0 +1,63 @@
+package net.azurune.fishy_fiesta;
+
+import net.minecraftforge.common.ForgeConfigSpec;
+
+public class FFConfig {
+    public static final ForgeConfigSpec COMMON;
+    public static final ForgeConfigSpec.Builder BUILDER = new ForgeConfigSpec.Builder();
+
+    //CONTENT
+    public static final ForgeConfigSpec.BooleanValue ENABLE_WEIGHT_TOOLTIPS;
+
+    //BALANCE
+    public static final ForgeConfigSpec.BooleanValue HIGH_SHRIMP_STACKS;
+    public static final ForgeConfigSpec.IntValue JELLYPUNCH_DURATION;
+    public static final ForgeConfigSpec.IntValue JELLYPUNCH_LEVEL;
+    public static final ForgeConfigSpec.FloatValue SHOCKING_ACTIVATE_CHANCE;
+    public static final ForgeConfigSpec.IntValue SHOCKING_MAIN_DAMAGE;
+    public static final ForgeConfigSpec.IntValue SHOCKING_AOE_DAMAGE;
+
+    static {
+        //CONTENT CONFIGURATION
+        BUILDER.push("Content Configuration");
+        BUILDER.comment("Configuration for to enable/disable specific features in the mod.");
+
+        ENABLE_WEIGHT_TOOLTIPS = BUILDER
+                .comment("Should fish have tooltips to display their weight? Does not impact gameplay. (default: true)")
+                .define("enableWeightTooltips", true);
+
+        BUILDER.pop();
+
+        //BALANCE CONFIGURATION
+        BUILDER.push("Balance Configuration");
+        BUILDER.comment("Configuration for features that may impact gameplay in a large way.");
+
+        HIGH_SHRIMP_STACKS = BUILDER
+                .comment("Should Shrimp and Fried Shrimp stack to 96? (default: true)")
+                .define("highShrimpStacks", true);
+
+        JELLYPUNCH_DURATION = BUILDER
+                .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 6000)")
+                .defineInRange("jellypunchDuration", 6000, 0, 72000);
+
+        JELLYPUNCH_LEVEL = BUILDER
+                .comment("What level of the Shocking effect should Jellypunch grant? (default: 1)")
+                .defineInRange("jellypunchLevel", 1, 1, 256);
+
+        SHOCKING_ACTIVATE_CHANCE = BUILDER
+                .comment("What percent chance should the Shocking effect have to activate? (default: 0.75 | 75%)")
+                .defineInRange("shockingActivateChance", 0.75F, 0.0F, 1.0F);
+
+        SHOCKING_MAIN_DAMAGE = BUILDER
+                .comment("How much damage should be done to the main target of Shocking? (default: 1)")
+                .defineInRange("shockingMainDamage", 4, 0, 1024);
+
+        SHOCKING_AOE_DAMAGE = BUILDER
+                .comment("How much damage should be done to nearby targets of Shocking? (default: 1)")
+                .defineInRange("shockingAoEDamage", 2, 0, 1024);
+
+        BUILDER.pop();
+
+        COMMON = BUILDER.build();
+    }
+}
