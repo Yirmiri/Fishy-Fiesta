@@ -19,7 +19,7 @@ public class ShockingEffect extends StatusEffect {
     public void onEntityDamage(LivingEntity user, int amplifier, DamageSource damageSource, float f) {
         Entity attacker = damageSource.getAttacker();
         DamageSource shockDamage = FFDamageTypes.of(user.getWorld(), FFDamageTypes.SHOCK);
-        if (attacker != null && Math.random() < 0.75 + (user.getAttributeValue(EntityAttributes.GENERIC_LUCK) / 100)) {
+        if (attacker != null && Math.random() < FFConfig.SHOCKING_ACTIVATE_CHANCE.get() + (user.getAttributeValue(EntityAttributes.GENERIC_LUCK) / 100)) {
             int SHOCK_DAMAGE = attacker.isTouchingWaterOrRain() ? FFConfig.SHOCKING_MAIN_DAMAGE.get() * 2 : FFConfig.SHOCKING_MAIN_DAMAGE.get();
             int SHOCK_AOE_DAMAGE = attacker.isTouchingWaterOrRain() ? FFConfig.SHOCKING_AOE_DAMAGE.get() * 2 : FFConfig.SHOCKING_AOE_DAMAGE.get();
             attacker.damage(shockDamage, SHOCK_DAMAGE);

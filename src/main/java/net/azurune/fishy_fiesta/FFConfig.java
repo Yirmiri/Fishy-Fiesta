@@ -11,11 +11,11 @@ public class FFConfig {
 
     //BALANCE
     public static final ForgeConfigSpec.BooleanValue HIGH_SHRIMP_STACKS;
-    public static final ForgeConfigSpec.IntValue JELLYPUNCH_DURATION;
-    public static final ForgeConfigSpec.IntValue JELLYPUNCH_LEVEL;
     public static final ForgeConfigSpec.FloatValue SHOCKING_ACTIVATE_CHANCE;
     public static final ForgeConfigSpec.IntValue SHOCKING_MAIN_DAMAGE;
     public static final ForgeConfigSpec.IntValue SHOCKING_AOE_DAMAGE;
+    public static final ForgeConfigSpec.IntValue JELLYPUNCH_DURATION;
+    public static final ForgeConfigSpec.IntValue JELLYPUNCH_LEVEL;
 
     static {
         //CONTENT CONFIGURATION
@@ -36,14 +36,6 @@ public class FFConfig {
                 .comment("Should Shrimp and Fried Shrimp stack to 96? (default: true)")
                 .define("highShrimpStacks", true);
 
-        JELLYPUNCH_DURATION = BUILDER
-                .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 6000)")
-                .defineInRange("jellypunchDuration", 6000, 0, 72000);
-
-        JELLYPUNCH_LEVEL = BUILDER
-                .comment("What level of the Shocking effect should Jellypunch grant? (default: 1)")
-                .defineInRange("jellypunchLevel", 1, 1, 256);
-
         SHOCKING_ACTIVATE_CHANCE = BUILDER
                 .comment("What percent chance should the Shocking effect have to activate? (default: 0.75 | 75%)")
                 .defineInRange("shockingActivateChance", 0.75F, 0.0F, 1.0F);
@@ -55,6 +47,14 @@ public class FFConfig {
         SHOCKING_AOE_DAMAGE = BUILDER
                 .comment("How much damage should be done to nearby targets of Shocking? (default: 1)")
                 .defineInRange("shockingAoEDamage", 2, 0, 1024);
+
+        JELLYPUNCH_DURATION = BUILDER
+                .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 5200)")
+                .defineInRange("jellypunchDuration", 5200, 0, 72000);
+
+        JELLYPUNCH_LEVEL = BUILDER
+                .comment("What level of the Shocking effect should Jellypunch grant? (default: 1)")
+                .defineInRange("jellypunchLevel", 1, 1, 256);
 
         BUILDER.pop();
 
