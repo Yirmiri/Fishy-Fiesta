@@ -55,25 +55,29 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     public void appendCoralBlocks() {
         getOrCreateTagBuilder(BlockTags.CORAL_BLOCKS)
                 .add(FFBlocks.CORALS.get("sun_coral_block"))
-                .add(FFBlocks.CORALS.get("hammer_coral_block"));
+                .add(FFBlocks.CORALS.get("hammer_coral_block"))
+                .add(FFBlocks.CORALS.get("leaf_coral_block"));
     }
 
     public void appendCoralPlants() {
         getOrCreateTagBuilder(BlockTags.CORAL_PLANTS)
                 .add(FFBlocks.CORALS.get("sun_coral"))
-                .add(FFBlocks.CORALS.get("hammer_coral"));
+                .add(FFBlocks.CORALS.get("hammer_coral"))
+                .add(FFBlocks.CORALS.get("leaf_coral"));
     }
 
     public void appendCorals() {
         getOrCreateTagBuilder(BlockTags.CORALS)
                 .add(FFBlocks.CORALS.get("sun_coral_fan"))
-                .add(FFBlocks.CORALS.get("hammer_coral_fan"));
+                .add(FFBlocks.CORALS.get("hammer_coral_fan"))
+                .add(FFBlocks.CORALS.get("leaf_coral_fan"));
     }
 
     public void appendWallCorals() {
         getOrCreateTagBuilder(BlockTags.WALL_CORALS)
                 .add(FFBlocks.CORALS.get("sun_coral_wall_fan"))
-                .add(FFBlocks.CORALS.get("hammer_coral_wall_fan"));
+                .add(FFBlocks.CORALS.get("hammer_coral_wall_fan"))
+                .add(FFBlocks.CORALS.get("leaf_coral_wall_fan"));
     }
 
     public void appendCrates() {
