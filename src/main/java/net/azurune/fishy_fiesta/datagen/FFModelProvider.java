@@ -28,6 +28,7 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.registerCoral(FFBlocks.CORALS.get("sun_coral"), FFBlocks.CORALS.get("dead_sun_coral"), FFBlocks.CORALS.get("sun_coral_block"), FFBlocks.CORALS.get("dead_sun_coral_block"), FFBlocks.CORALS.get("sun_coral_fan"), FFBlocks.CORALS.get("dead_sun_coral_fan"), FFBlocks.CORALS.get("sun_coral_wall_fan"), FFBlocks.CORALS.get("dead_sun_coral_wall_fan"));
         generator.registerCoral(FFBlocks.CORALS.get("hammer_coral"), FFBlocks.CORALS.get("dead_hammer_coral"), FFBlocks.CORALS.get("hammer_coral_block"), FFBlocks.CORALS.get("dead_hammer_coral_block"), FFBlocks.CORALS.get("hammer_coral_fan"), FFBlocks.CORALS.get("dead_hammer_coral_fan"), FFBlocks.CORALS.get("hammer_coral_wall_fan"), FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"));
+        generator.registerCoral(FFBlocks.CORALS.get("leaf_coral"), FFBlocks.CORALS.get("dead_leaf_coral"), FFBlocks.CORALS.get("leaf_coral_block"), FFBlocks.CORALS.get("dead_leaf_coral_block"), FFBlocks.CORALS.get("leaf_coral_fan"), FFBlocks.CORALS.get("dead_leaf_coral_fan"), FFBlocks.CORALS.get("leaf_coral_wall_fan"), FFBlocks.CORALS.get("dead_leaf_coral_wall_fan"));
 
         for (String string : FFBlocks.CRATE_TYPES) {
             registerCrates(generator, FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), FFBlocks.CRATES.get(string + "_crate"), string + "_crate");
