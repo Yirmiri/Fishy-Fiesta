@@ -84,6 +84,13 @@ public class FFItemGroups {
                         entries.add(FFBlocks.CORALS.get("dead_leaf_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("dead_leaf_coral_fan"));
 
+                        entries.add(FFBlocks.CORALS.get("flower_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("flower_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("flower_coral_fan"));
+                        entries.add(FFBlocks.CORALS.get("dead_flower_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_flower_coral"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_flower_coral_fan"));
+
                         for (String string : FFBlocks.CRATE_TYPES) {
                             entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"));
                             entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
