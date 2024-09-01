@@ -41,6 +41,7 @@ public class ShockingEffect extends StatusEffect {
                 }
             }
         }
+
         super.onEntityDamage(user, amplifier, damageSource, f);
     }
 }
