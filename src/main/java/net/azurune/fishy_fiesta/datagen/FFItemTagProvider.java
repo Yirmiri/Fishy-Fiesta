@@ -24,6 +24,15 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendFishingEnchantable();
         appendMossfinFoods();
         appendAxolotlFood();
+        appendBeaconPaymentItems();
+    }
+
+    public void appendBeaconPaymentItems() {
+        getOrCreateTagBuilder(ItemTags.BEACON_PAYMENT_ITEMS)
+                .add(FFItems.SILVER_PEARL)
+                .add(FFItems.MURKY_PEARL)
+                .add(FFItems.ROSE_PEARL)
+        ;
     }
 
     public void appendFishes() {
