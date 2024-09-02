@@ -146,7 +146,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         //NOVAJELLY
         builder.accept(FFEntities.NOVAJELLY.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
-                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .rolls(ConstantLootNumberProvider.create(0.25F))
                         .with(ItemEntry.builder(FFItems.NOVAJELLY))
                 ));
     }

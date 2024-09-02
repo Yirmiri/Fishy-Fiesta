@@ -14,35 +14,45 @@ public class NovajellyEntityModel<T extends NovajellyEntity> extends EntityModel
     public NovajellyEntityModel(ModelPart root) {
         this.root = root;
     }
-
     public static TexturedModelData getTexturedModelData() {
         ModelData modelData = new ModelData();
         ModelPartData modelPartData = modelData.getRoot();
+        ModelPartData body = modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-8.0F, -19.0F, -8.0F, 16.0F, 14.0F, 16.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 18.0F, 0.0F));
 
-        modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-4.0F, -6.0F, -7.0F, 8.0F, 12.0F, 14.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 23.0F, 1.0F));
+        body.addChild("cube_r1", ModelPartBuilder.create().uv(0, 23).cuboid(0.0F, 0.0F, -8.0F, 0.0F, 13.0F, 16.0F, new Dilation(0.0F)), ModelTransform.of(4.0F, -5.0F, 0.0F, 0.0F, 0.0F, -0.5236F));
 
-        ModelPartData tail = modelPartData.addChild("tail", ModelPartBuilder.create().uv(18, 26).cuboid(-3.0F, -3.5F, 0.0F, 6.0F, 7.0F, 5.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.525F, 8.0F));
+        body.addChild("cube_r2", ModelPartBuilder.create().uv(0, 39).cuboid(-8.0F, 0.0F, 0.0F, 16.0F, 13.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, -5.0F, 4.0F, 0.5236F, 0.0F, 0.0F));
 
-        tail.addChild("tail_fin", ModelPartBuilder.create().uv(0, 38).cuboid(0.0F, -5.5F, 0.0F, 0.0F, 11.0F, 7.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 0.0F, 5.0F));
+        body.addChild("cube_r3", ModelPartBuilder.create().uv(0, 23).cuboid(0.0F, 0.0F, -8.0F, 0.0F, 13.0F, 16.0F, new Dilation(0.0F)), ModelTransform.of(-4.0F, -5.0F, 0.0F, 0.0F, 0.0F, 0.5236F));
 
-        modelPartData.addChild("back_fin", ModelPartBuilder.create().uv(14, 34).cuboid(-4.0F, -3.0F, -13.0F, 0.0F, 3.0F, 10.0F, new Dilation(0.0F)), ModelTransform.pivot(4.0F, 17.0F, 11.0F));
+        body.addChild("cube_r4", ModelPartBuilder.create().uv(0, 39).cuboid(-8.0F, 0.0F, 0.0F, 16.0F, 13.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, -5.0F, -4.0F, -0.5236F, 0.0F, 0.0F));
 
-        modelPartData.addChild("left_fin", ModelPartBuilder.create().uv(20, 32).cuboid(0.0F, 0.0F, -2.0F, 0.0F, 4.0F, 6.0F, new Dilation(0.0F)).mirrored(false), ModelTransform.of(4.0F, 26.0F, -4.0F, 0.0F, 0.0F, -0.7854F));
+        body.addChild("cube_r5", ModelPartBuilder.create().uv(0, 10).cuboid(0.0F, 0.0F, -10.0F, 0.0F, 9.0F, 20.0F, new Dilation(0.0F)), ModelTransform.of(8.0F, -6.0F, 0.0F, 0.0F, 0.0F, -0.5236F));
 
-        modelPartData.addChild("left_small_fin", ModelPartBuilder.create().uv(18, 38).cuboid(0.0F, 0.0F, -1.0F, 0.0F, 2.0F, 4.0F, new Dilation(0.0F)).mirrored(false), ModelTransform.of(4.0F, 29.0F, 2.0F, 0.0F, 0.0F, -0.7854F));
+        body.addChild("cube_r6", ModelPartBuilder.create().uv(0, 30).cuboid(-10.0F, 0.0F, 0.0F, 20.0F, 9.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, -6.0F, 8.0F, 0.5236F, 0.0F, 0.0F));
 
-        modelPartData.addChild("right_fin", ModelPartBuilder.create().uv(14, 32).cuboid(0.0F, 0.0F, -2.0F, 0.0F, 4.0F, 6.0F, new Dilation(0.0F)), ModelTransform.of(-4.0F, 26.0F, -4.0F, 0.0F, 0.0F, 0.7854F));
+        body.addChild("cube_r7", ModelPartBuilder.create().uv(0, 10).cuboid(0.0F, 0.0F, -10.0F, 0.0F, 9.0F, 20.0F, new Dilation(0.0F)), ModelTransform.of(-8.0F, -6.0F, 0.0F, 0.0F, 0.0F, 0.5236F));
 
-        modelPartData.addChild("right_small_fin", ModelPartBuilder.create().uv(14, 38).cuboid(0.0F, 0.0F, -1.0F, 0.0F, 2.0F, 4.0F, new Dilation(0.0F)), ModelTransform.of(-4.0F, 29.0F, 2.0F, 0.0F, 0.0F, 0.7854F));
+        body.addChild("cube_r8", ModelPartBuilder.create().uv(0, 30).cuboid(-10.0F, 0.0F, 0.0F, 20.0F, 9.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, -6.0F, -8.0F, -0.5236F, 0.0F, 0.0F));
 
+        ModelPartData tentacles = modelPartData.addChild("tentacles", ModelPartBuilder.create(), ModelTransform.of(0.0F, 24.0F, 1.0F, 0.0F, -0.7854F, 0.0F));
 
-        ModelPartData head = modelPartData.addChild("head", ModelPartBuilder.create().uv(0, 26).cuboid(-6.0F, -6.0F, -4.0F, 4.0F, 6.0F, 5.0F, new Dilation(0.0F))
-                .uv(0, 37).cuboid(-5.5F, -4.0F, -5.0F, 3.0F, 3.0F, 1.0F, new Dilation(0.0F)), ModelTransform.pivot(4.0F, 25.0F, -7.0F));
+        ModelPartData tentacle_1 = tentacles.addChild("tentacle_1", ModelPartBuilder.create().uv(0, 40).cuboid(-2.847F, -10.6252F, -6.0F, 0.0F, 20.0F, 12.0F, new Dilation(0.0F)), ModelTransform.of(-2.75F, 0.0F, -0.75F, 0.0F, 0.0F, 0.2618F));
 
-        head.addChild("left_mustache_r1", ModelPartBuilder.create().uv(0, 40).mirrored().cuboid(0.0F, 0.0F, -0.5F, 0.0F, 4.0F, 1.0F, new Dilation(0.0F)).mirrored(false), ModelTransform.of(-2.5F, -3.0F, -4.5F, 0.0F, 0.0F, -0.4363F));
+        tentacle_1.addChild("tentacle_bend_1", ModelPartBuilder.create().uv(0, 60).cuboid(-2.847F, -10.6252F, -6.0F, 0.0F, 20.0F, 12.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.0F, 0.0F));
 
-        head.addChild("right_mustache_r1", ModelPartBuilder.create().uv(0, 40).cuboid(0.0F, 0.0F, -0.5F, 0.0F, 4.0F, 1.0F, new Dilation(0.0F)), ModelTransform.of(-5.5F, -3.0F, -4.5F, 0.0F, 0.0F, 0.4363F));
-        return TexturedModelData.of(modelData, 64, 64);
+        ModelPartData tentacle_2 = tentacles.addChild("tentacle_2", ModelPartBuilder.create().uv(0, 52).cuboid(-6.0F, -10.6252F, 2.847F, 12.0F, 20.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(-0.75F, 0.0F, 1.25F, 0.2618F, 0.0F, 0.0F));
+
+        tentacle_2.addChild("tentacle_bend_2", ModelPartBuilder.create().uv(0, 72).cuboid(-6.0F, -10.6252F, 2.847F, 12.0F, 20.0F, 0.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.0F, 0.0F));
+
+        ModelPartData tentacle_3 = tentacles.addChild("tentacle_3", ModelPartBuilder.create().uv(0, 40).cuboid(2.847F, -10.6252F, -6.0F, 0.0F, 20.0F, 12.0F, new Dilation(0.0F)), ModelTransform.of(1.25F, 0.0F, -0.75F, 0.0F, 0.0F, -0.2618F));
+
+        tentacle_3.addChild("tentacle_bend_3", ModelPartBuilder.create().uv(0, 60).cuboid(2.847F, -10.6252F, -6.0F, 0.0F, 20.0F, 12.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.0F, 0.0F));
+
+        ModelPartData tentacle_4 = tentacles.addChild("tentacle_4", ModelPartBuilder.create().uv(0, 52).cuboid(-6.0F, -10.6252F, -2.847F, 12.0F, 20.0F, 0.0F, new Dilation(0.0F)), ModelTransform.of(-0.75F, 0.0F, -2.75F, -0.2618F, 0.0F, 0.0F));
+
+        tentacle_4.addChild("tentacle_bend_4", ModelPartBuilder.create().uv(0, 72).cuboid(-6.0F, -10.6252F, -2.847F, 12.0F, 20.0F, 0.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.0F, 0.0F));
+        return TexturedModelData.of(modelData, 128, 128);
     }
 
     public ModelPart getPart() {

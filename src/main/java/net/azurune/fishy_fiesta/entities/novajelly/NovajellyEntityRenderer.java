@@ -13,25 +13,24 @@ import net.minecraft.util.math.RotationAxis;
 
 @Environment(EnvType.CLIENT)
 public class NovajellyEntityRenderer extends MobEntityRenderer<NovajellyEntity, NovajellyEntityModel<NovajellyEntity>> {
-    private static final Identifier TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/goldfish.png");
+    private static final Identifier TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/novajelly.png");
 
     public NovajellyEntityRenderer(EntityRendererFactory.Context context) {
-        super(context, new NovajellyEntityModel<>(context.getPart(FFModelLayers.NOVAJELLY)), 0.5F);
+        super(context, new NovajellyEntityModel<>(context.getPart(FFModelLayers.NOVAJELLY)), 0.7F);
     }
 
     @Override
     public Identifier getTexture(NovajellyEntity entity) {
         return TEXTURE;
     }
+
     protected void setupTransforms(NovajellyEntity entity, MatrixStack matrixStack, float f, float g, float h, float i) {
-        super.setupTransforms(entity, matrixStack, f, g, h, i);
-        float j = 4.3F * MathHelper.sin(0.4F * f);
-        matrixStack.translate(0, 0.38f, 0);
-        if (!entity.isTouchingWater()) {
-            matrixStack.translate(0.1F, -0.1f, -0.1F);
-            matrixStack.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(90.0F));
-        } else {
-            matrixStack.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(j));
-        }
+        float j = MathHelper.lerp(h, entity.prevTiltAngle, entity.tiltAngle);
+        float k = MathHelper.lerp(h, entity.prevRollAngle, entity.rollAngle);
+        matrixStack.translate(0.0F, 0.5F, 0.0F);
+        matrixStack.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(180.0F - g));
+        matrixStack.multiply(RotationAxis.POSITIVE_X.rotationDegrees(j));
+        matrixStack.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(k));
+        matrixStack.translate(0.0F, -1.2F, 0.0F);
     }
 }

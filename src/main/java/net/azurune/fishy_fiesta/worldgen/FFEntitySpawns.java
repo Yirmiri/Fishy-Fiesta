@@ -64,7 +64,7 @@ public class FFEntitySpawns {
                 SpawnGroup.WATER_AMBIENT, FFEntities.RAINBOW_TROUT, 6, 4, 6);
         SpawnRestriction.register(FFEntities.RAINBOW_TROUT, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
-        //CROWNFISH
+        //NOVAJELLY
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
                 SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 2, 1, 1);
         SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);

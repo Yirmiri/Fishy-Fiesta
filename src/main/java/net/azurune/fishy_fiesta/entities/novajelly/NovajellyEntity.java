@@ -53,11 +53,11 @@ public class NovajellyEntity extends WaterCreatureEntity {
 
     @Override
     public int getMaxAir() {
-        return 1200;
+        return 800;
     }
 
     public static boolean canSpawn(EntityType<? extends NovajellyEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {
-        int i = -32;
+        int i = -24;
         int j = -64;
         return pos.getY() >= j && pos.getY() <= i && world.getFluidState(pos.down()).isIn(FluidTags.WATER) && world.getBlockState(pos.up()).isOf(Blocks.WATER);
     }
@@ -79,27 +79,14 @@ public class NovajellyEntity extends WaterCreatureEntity {
         Entity attacker = damageSource.getAttacker();
         DamageSource shockDamage = FFDamageTypes.of(getWorld(), FFDamageTypes.SHOCK);
         int darkTicksRemaining = getDarkTicksRemaining();
-        if (darkTicksRemaining == 0) {
-            if (attacker != null && Math.random() < 0.4) {
-                if (attacker.isTouchingWaterOrRain()) {
-                    attacker.damage(shockDamage, 6);
-                } else {
-                    attacker.damage(shockDamage, 4);
-                }
-                attacker.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
-                if (attacker.isTouchingWaterOrRain()) {
-                    for (LivingEntity shockVictim : getWorld().getNonSpectatingEntities(LivingEntity.class, attacker.getBoundingBox().expand(8.0, 4.0, 8.0))) {
-                        if (shockVictim != this && shockVictim != attacker && squaredDistanceTo(shockVictim) < 18.0) {
-                            shockVictim.damage(shockDamage, 4);
-                            shockVictim.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
-                        }
-                    }
-                } else {
-                    for (LivingEntity shockVictim : getWorld().getNonSpectatingEntities(LivingEntity.class, attacker.getBoundingBox().expand(4.0, 2.0, 4.0))) {
-                        if (shockVictim != this && shockVictim != attacker && squaredDistanceTo(shockVictim) < 9.0) {
-                            shockVictim.damage(shockDamage, 2);
-                            shockVictim.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
-                        }
+        if (attacker != null && darkTicksRemaining == 0 && attacker.isTouchingWaterOrRain() && Math.random() < 0.4) {
+            attacker.damage(shockDamage, 6);
+            attacker.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
+            if (attacker.isTouchingWaterOrRain()) {
+                for (LivingEntity shockVictim : getWorld().getNonSpectatingEntities(LivingEntity.class, attacker.getBoundingBox().expand(8.0, 4.0, 8.0))) {
+                    if (shockVictim != this && shockVictim != attacker && squaredDistanceTo(shockVictim) < 18.0) {
+                        shockVictim.damage(shockDamage, 4);
+                        shockVictim.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
                     }
                 }
             }
