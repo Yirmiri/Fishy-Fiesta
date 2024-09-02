@@ -1,5 +1,7 @@
 package net.azurune.fishy_fiesta;
 
+import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
@@ -94,6 +96,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MOSSFIN, MossfinEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.NOVAJELLY, NovajellyEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
             boolean EVILbool = Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
@@ -116,6 +119,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.MOSSFIN, MossfinEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT, RainbowTroutEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.NOVAJELLY, NovajellyEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.CARP, CarpEntityRenderer::new);
 
             ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
             ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);

@@ -31,6 +31,7 @@ public class FFTags {
         public static final TagKey<Biome> CROWNFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "crownfish_spawns_in"));
         public static final TagKey<Biome> MOSSFIN_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mossfin_spawns_in"));
         public static final TagKey<Biome> RAINBOW_TROUT_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "rainbow_trout_spawns_in"));
+        public static final TagKey<Biome> CARP_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "carp_spawns_in"));
     }
 
     public static class EntityT {

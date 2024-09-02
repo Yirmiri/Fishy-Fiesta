@@ -62,6 +62,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.MOSSFIN_BUCKET, "Bucket of Mossfin");
         generate(build, FFItems.RAINBOW_TROUT_BUCKET, "Bucket of Rainbow Trout");
         generate(build, FFItems.NOVAJELLY_BUCKET, "Bucket of Novajelly");
+        generate(build, FFItems.CARP_BUCKET, "Bucket of Carp");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -69,6 +70,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.SHRIMP, "Raw Shrimp");
         generate(build, FFItems.RED_SNAPPER, "Raw Red Snapper");
         generate(build, FFItems.RAINBOW_TROUT, "Raw Rainbow Trout");
+        generate(build, FFItems.CARP, "Raw Carp");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -96,6 +98,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.mossfin", "Mossfin");
         generate(build, "entity.fishy_fiesta.rainbow_trout", "Rainbow Trout");
         generate(build, "entity.fishy_fiesta.novajelly", "Novajelly");
+        generate(build, "entity.fishy_fiesta.carp", "Carp");
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -212,6 +215,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "crownfish.weight", "17lbs");
         build.add("item." + MOD_ID + "mossfin.weight", "3lbs");
         build.add("item." + MOD_ID + "rainbow_trout.weight", "6lbs");
+        build.add("item." + MOD_ID + "carp.weight", "10lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");

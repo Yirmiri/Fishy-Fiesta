@@ -62,5 +62,8 @@ public class FFProperties {
 
         public static final Item.Settings RAINBOW_TROUT = new Item.Settings().food(FFFoods.RAINBOW_TROUT);
         public static final Item.Settings COOKED_RAINBOW_TROUT = new Item.Settings().food(FFFoods.COOKED_RAINBOW_TROUT);
+
+        public static final Item.Settings CARP = new Item.Settings().food(FFFoods.CARP);
+        public static final Item.Settings COOKED_CARP = new Item.Settings().food(FFFoods.COOKED_CARP);
     }
 }

@@ -35,5 +35,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.MOSSFIN, MossfinEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT, MossfinEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY, NovajellyEntity.createNovajellyAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CARP, MackerelEntity.createFishAttributes());
     }
 }

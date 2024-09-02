@@ -108,6 +108,10 @@ public class FFLootModifiers {
                         .with(ItemEntry.builder(FFItems.RAINBOW_TROUT).weight(COMMON).quality(NO_QUALITY)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.FROZEN_RIVER))))).build())
+                        //CARP
+                        .with(ItemEntry.builder(FFItems.CARP).weight(COMMON).quality(NO_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.PLAINS))))).build())
 
                         ;
                 return mergePools(original, lootPool.build());

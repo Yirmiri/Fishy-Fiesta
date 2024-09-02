@@ -65,7 +65,12 @@ public class FFItems {
     public static final Item RAINBOW_TROUT = register("rainbow_trout", new Item(FFProperties.ItemP.RAINBOW_TROUT));
     public static final Item COOKED_RAINBOW_TROUT = register("cooked_rainbow_trout", new Item(FFProperties.ItemP.COOKED_RAINBOW_TROUT));
     public static final Item RAINBOW_TROUT_BUCKET = register("rainbow_trout_bucket", new EntityBucketItem(FFEntities.RAINBOW_TROUT, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
-//TODO: REMOVE PLACEHOLDER GOLDFISH ENTITY AND REPLACE WITH NOVAJELLY ENTITY
+
+    public static final Item CARP_SPAWN_EGG = register("carp_spawn_egg", new SpawnEggItem(FFEntities.CARP, 0x6a7350, 0x9e945f, new Item.Settings()));
+    public static final Item CARP = register("carp", new Item(FFProperties.ItemP.CARP));
+    public static final Item COOKED_CARP = register("cooked_carp", new Item(FFProperties.ItemP.COOKED_CARP));
+    public static final Item CARP_BUCKET = register("carp_bucket", new EntityBucketItem(FFEntities.CARP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x71d683, 0x1c6165, new Item.Settings()));
     public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
 

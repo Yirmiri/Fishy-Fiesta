@@ -34,6 +34,13 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         ;
     }
 
+    public void appendCarpSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.CARP_SPAWNS_IN)
+                .add(BiomeKeys.RIVER)
+                .add(BiomeKeys.PLAINS)
+        ;
+    }
+
     public void appendRainbowTroutSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
                 .add(BiomeKeys.RIVER)

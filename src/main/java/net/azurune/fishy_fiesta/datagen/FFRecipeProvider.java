@@ -79,6 +79,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
                 FFItems.RAINBOW_TROUT, FFItems.COOKED_RAINBOW_TROUT, 0F);
+
+        offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
+                FFItems.CARP, FFItems.COOKED_CARP, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "smoker", RecipeSerializer.SMOKING, SmokingRecipe::new, 100,
+                FFItems.CARP, FFItems.COOKED_CARP, 0.35F);
+
+        offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
+                FFItems.CARP, FFItems.COOKED_CARP, 0F);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
