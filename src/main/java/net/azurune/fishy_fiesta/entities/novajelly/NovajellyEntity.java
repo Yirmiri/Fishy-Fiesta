@@ -135,6 +135,7 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
                 if (shockVictim != this && squaredDistanceTo(shockVictim) < 18.0) {
                     shockVictim.damage(damageSource, 4);
                     shockVictim.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
+                    setDarkTicksRemaining(80);
                 }
             }
         } else return Bucketable.tryBucket(player, hand, this).orElse(super.interactMob(player, hand));
