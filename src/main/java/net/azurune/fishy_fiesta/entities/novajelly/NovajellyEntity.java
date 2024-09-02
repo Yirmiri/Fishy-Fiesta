@@ -2,9 +2,9 @@ package net.azurune.fishy_fiesta.entities.novajelly;
 
 import net.azurune.fishy_fiesta.entities.goals.NovaJellySwimGoal;
 import net.azurune.fishy_fiesta.registry.FFDamageTypes;
+import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.block.Blocks;
 import net.minecraft.entity.*;
-import net.minecraft.entity.ai.goal.Goal;
 import net.minecraft.entity.attribute.DefaultAttributeContainer;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.damage.DamageSource;
@@ -14,11 +14,15 @@ import net.minecraft.entity.data.TrackedDataHandlerRegistry;
 import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.mob.MobEntity;
 import net.minecraft.entity.mob.WaterCreatureEntity;
+import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NbtCompound;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.registry.tag.FluidTags;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
+import net.minecraft.util.ActionResult;
+import net.minecraft.util.Hand;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
@@ -26,8 +30,9 @@ import net.minecraft.util.math.random.Random;
 import net.minecraft.world.ServerWorldAccess;
 import net.minecraft.world.World;
 
-public class NovajellyEntity extends WaterCreatureEntity {
+public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
     private static final TrackedData<Integer> DARK_TICKS_REMAINING = DataTracker.registerData(NovajellyEntity.class, TrackedDataHandlerRegistry.INTEGER);
+    private static final TrackedData<Boolean> FROM_BUCKET;
 
     public float tiltAngle;
     public float prevTiltAngle;
@@ -97,18 +102,21 @@ public class NovajellyEntity extends WaterCreatureEntity {
     protected void initDataTracker(DataTracker.Builder builder) {
         super.initDataTracker(builder);
         builder.add(DARK_TICKS_REMAINING, 0);
+        builder.add(FROM_BUCKET, false);
     }
 
     @Override
     public void writeCustomDataToNbt(NbtCompound nbt) {
         super.writeCustomDataToNbt(nbt);
         nbt.putInt("DarkTicksRemaining", getDarkTicksRemaining());
+        nbt.putBoolean("FromBucket", this.isFromBucket());
     }
 
     @Override
     public void readCustomDataFromNbt(NbtCompound nbt) {
         super.readCustomDataFromNbt(nbt);
         setDarkTicksRemaining(nbt.getInt("DarkTicksRemaining"));
+        this.setFromBucket(nbt.getBoolean("FromBucket"));
     }
 
     private void setDarkTicksRemaining(int ticks) {
@@ -117,6 +125,16 @@ public class NovajellyEntity extends WaterCreatureEntity {
 
     public int getDarkTicksRemaining() {
         return dataTracker.get(DARK_TICKS_REMAINING);
+    }
+
+    protected ActionResult interactMob(PlayerEntity player, Hand hand) {
+        DamageSource damageSource = FFDamageTypes.of(getWorld(), FFDamageTypes.SHOCK);
+        float amount = 4;
+        if (getDarkTicksRemaining() == 0) {
+            super.interactMob(player, hand);
+            shockNearbyEntities(damageSource, amount);
+        } else return Bucketable.tryBucket(player, hand, this).orElse(super.interactMob(player, hand));
+        return super.interactMob(player, hand);
     }
 
     @Override
@@ -145,8 +163,8 @@ public class NovajellyEntity extends WaterCreatureEntity {
     }
 
     @Override
-    protected Entity.MoveEffect getMoveEffect() {
-        return Entity.MoveEffect.EVENTS;
+    protected MoveEffect getMoveEffect() {
+        return MoveEffect.EVENTS;
     }
 
     @Override
@@ -242,5 +260,39 @@ public class NovajellyEntity extends WaterCreatureEntity {
 
     public boolean hasSwimmingVector() {
         return swimX != 0.0F || swimY != 0.0F || swimZ != 0.0F;
+    }
+
+    @Override
+    public boolean isFromBucket() {
+        return this.dataTracker.get(FROM_BUCKET);
+    }
+
+    @Override
+    public void setFromBucket(boolean fromBucket) {
+        this.dataTracker.set(FROM_BUCKET, fromBucket);
+    }
+
+    @Override
+    public void copyDataToStack(ItemStack stack) {
+        Bucketable.copyDataToStack(this, stack);
+    }
+
+    @Override
+    public void copyDataFromNbt(NbtCompound nbt) {
+        Bucketable.copyDataFromNbt(this, nbt);
+    }
+
+    @Override
+    public ItemStack getBucketItem() {
+        return new ItemStack(FFItems.NOVAJELLY_BUCKET);
+    }
+
+    @Override
+    public SoundEvent getBucketFillSound() {
+        return SoundEvents.ITEM_BUCKET_FILL_FISH;
+    }
+
+    static {
+        FROM_BUCKET = DataTracker.registerData(NovajellyEntity.class, TrackedDataHandlerRegistry.BOOLEAN);
     }
 }
