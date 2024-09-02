@@ -129,10 +129,14 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
 
     protected ActionResult interactMob(PlayerEntity player, Hand hand) {
         DamageSource damageSource = FFDamageTypes.of(getWorld(), FFDamageTypes.SHOCK);
-        float amount = 4;
         if (getDarkTicksRemaining() == 0) {
             super.interactMob(player, hand);
-            shockNearbyEntities(damageSource, amount);
+            for (LivingEntity shockVictim : getWorld().getNonSpectatingEntities(LivingEntity.class, this.getBoundingBox().expand(8.0, 4.0, 8.0))) {
+                if (shockVictim != this && squaredDistanceTo(shockVictim) < 18.0) {
+                    shockVictim.damage(damageSource, 4);
+                    shockVictim.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
+                }
+            }
         } else return Bucketable.tryBucket(player, hand, this).orElse(super.interactMob(player, hand));
         return super.interactMob(player, hand);
     }
