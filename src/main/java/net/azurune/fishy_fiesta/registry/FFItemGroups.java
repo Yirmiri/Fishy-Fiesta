@@ -18,6 +18,11 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_BUCKET);
 
+                        entries.add(FFItems.CARP_SPAWN_EGG);
+                        entries.add(FFItems.CARP);
+                        entries.add(FFItems.COOKED_CARP);
+                        entries.add(FFItems.CARP_BUCKET);
+
                         entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
                         entries.add(FFItems.JUNE_SUCKER);
                         entries.add(FFItems.COOKED_JUNE_SUCKER);
