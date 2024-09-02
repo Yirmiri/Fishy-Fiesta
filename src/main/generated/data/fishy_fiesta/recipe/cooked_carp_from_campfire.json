@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "fishy_fiesta:carp"
+  },
+  "result": {
+    "id": "fishy_fiesta:cooked_carp"
+  }
+}
