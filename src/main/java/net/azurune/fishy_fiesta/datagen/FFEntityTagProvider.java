@@ -22,6 +22,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
         appendFallDamageImmune();
         appendModFish();
         appendSensitiveToBaneOfArthropods();
+        appendShockingImmune();
     }
 
     public void appendModFish() {
@@ -36,6 +37,12 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.MOSSFIN)
                 .add(FFEntities.RAINBOW_TROUT)
                 .add(FFEntities.CARP)
+        ;
+    }
+
+    public void appendShockingImmune() {
+        getOrCreateTagBuilder(FFTags.EntityT.SHOCKING_IMMUNE)
+                .add(FFEntities.NOVAJELLY)
         ;
     }
 

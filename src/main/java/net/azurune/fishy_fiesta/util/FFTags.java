@@ -36,5 +36,6 @@ public class FFTags {
 
     public static class EntityT {
         public static final TagKey<EntityType<?>> MOD_FISH = TagKey.of(RegistryKeys.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, "mod_fish"));
+        public static final TagKey<EntityType<?>> SHOCKING_IMMUNE = TagKey.of(RegistryKeys.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, "shocking_immune"));
     }
 }

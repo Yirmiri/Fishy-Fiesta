@@ -4,7 +4,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "AxolotlEntityMixin",
-    "BrewingRecipeRegistryMixin"
+    "BrewingRecipeRegistryMixin",
+    "LivingEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 1
