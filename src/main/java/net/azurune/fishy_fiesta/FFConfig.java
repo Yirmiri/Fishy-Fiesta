@@ -41,11 +41,11 @@ public class FFConfig {
                 .defineInRange("shockingActivateChance", 0.75F, 0.0F, 1.0F);
 
         SHOCKING_MAIN_DAMAGE = BUILDER
-                .comment("How much damage should be done to the main target of Shocking? (default: 1)")
+                .comment("How much damage should be done to the main target of Shocking? (default: 4)")
                 .defineInRange("shockingMainDamage", 4, 0, 1024);
 
         SHOCKING_AOE_DAMAGE = BUILDER
-                .comment("How much damage should be done to nearby targets of Shocking? (default: 1)")
+                .comment("How much damage should be done to nearby targets of Shocking? (default: 2)")
                 .defineInRange("shockingAoEDamage", 2, 0, 1024);
 
         JELLYPUNCH_DURATION = BUILDER
