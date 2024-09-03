@@ -3,7 +3,8 @@
   "package": "net.azurune.fishy_fiesta.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "AxolotlEntityMixin"
+    "AxolotlEntityMixin",
+    "BrewingRecipeRegistryMixin"
   ],
   "injectors": {
     "defaultRequire": 1

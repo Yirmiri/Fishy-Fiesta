@@ -117,15 +117,21 @@ public class FFLangProvider extends FabricLanguageProvider {
             build.add(key, toSentanceCase(id.getPath()));
         }
 
-        //EFFECTS
-        build.add("effect.fishy_fiesta.shocking", "Shocking");
-
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");
         build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
 
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");
+
+        //EFFECTS
+        build.add("effect.fishy_fiesta.shocking", "Shocking");
+        build.add("effect.fishy_fiesta.shocking.description", "Chance to shock nearby attackers, does more damage when entities are wet");
+
+        build.add("item.minecraft.potion.effect.shocking_potion", "Potion of Shocking");
+        build.add("item.minecraft.splash_potion.effect.shocking_potion", "Splash Potion of Shocking");
+        build.add("item.minecraft.lingering_potion.effect.shocking_potion", "Lingering Potion of Shocking");
+        build.add("item.minecraft.tipped_arrow.effect.shocking_potion", "Arrow of Shocking");
 
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");

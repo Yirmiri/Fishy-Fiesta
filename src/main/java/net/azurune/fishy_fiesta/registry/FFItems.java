@@ -72,10 +72,10 @@ public class FFItems {
     public static final Item CARP_BUCKET = register("carp_bucket", new EntityBucketItem(FFEntities.CARP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x71d683, 0x1c6165, new Item.Settings()));
-    public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
+    public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     //INGREDIENTS
-    public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
+    public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC));
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
