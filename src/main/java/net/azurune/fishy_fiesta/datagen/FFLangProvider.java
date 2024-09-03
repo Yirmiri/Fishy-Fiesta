@@ -128,10 +128,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("effect.fishy_fiesta.shocking", "Shocking");
         build.add("effect.fishy_fiesta.shocking.description", "Chance to shock nearby attackers, does more damage when entities are wet");
 
-        build.add("item.minecraft.potion.effect.shocking_potion", "Potion of Shocking");
-        build.add("item.minecraft.splash_potion.effect.shocking_potion", "Splash Potion of Shocking");
-        build.add("item.minecraft.lingering_potion.effect.shocking_potion", "Lingering Potion of Shocking");
-        build.add("item.minecraft.tipped_arrow.effect.shocking_potion", "Arrow of Shocking");
+        build.add("item.minecraft.potion.effect.shocking_potion", "Potion of Jellypunch");
+        build.add("item.minecraft.splash_potion.effect.shocking_potion", "Splash Potion of Jellypunch");
+        build.add("item.minecraft.lingering_potion.effect.shocking_potion", "Lingering Potion of Jellypunch");
+        build.add("item.minecraft.tipped_arrow.effect.shocking_potion", "Arrow of Jellypunch");
 
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
