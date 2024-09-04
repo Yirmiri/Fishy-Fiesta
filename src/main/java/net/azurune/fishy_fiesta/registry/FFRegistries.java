@@ -4,12 +4,14 @@ import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
+import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
 import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.attribute.EntityAttributes;
+import net.minecraft.entity.passive.FishEntity;
 
 import static net.minecraft.block.ComposterBlock.ITEM_TO_LEVEL_INCREASE_CHANCE;
 
@@ -24,17 +26,18 @@ public class FFRegistries {
     }
 
     private static void registerAttributes() {
-        FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL, MackerelEntity.createFishAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.GOLDFISH, GoldfishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.6F));
-        FabricDefaultAttributeRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntity.createFishAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.SHRIMP, ShrimpEntity.createFishAttributes().add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1.0F));
-        FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntity.createFishAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntity.createFishAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.TETRA, SacabambaspisEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 2.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1.0F));
-        FabricDefaultAttributeRegistry.register(FFEntities.CROWNFISH, GoldfishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.4F).add(EntityAttributes.GENERIC_ARMOR, 4.0f));
-        FabricDefaultAttributeRegistry.register(FFEntities.MOSSFIN, MossfinEntity.createFishAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT, MossfinEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.GOLDFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.6F));
+        FabricDefaultAttributeRegistry.register(FFEntities.JUNE_SUCKER, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SHRIMP, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1.0F));
+        FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RED_SNAPPER, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.TETRA, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 2.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -1.0F));
+        FabricDefaultAttributeRegistry.register(FFEntities.CROWNFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 6.0F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.4F).add(EntityAttributes.GENERIC_ARMOR, 4.0f));
+        FabricDefaultAttributeRegistry.register(FFEntities.MOSSFIN, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY, NovajellyEntity.createNovajellyAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.CARP, MackerelEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CARP, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.PARROTFISH, FishEntity.createFishAttributes());
     }
 }

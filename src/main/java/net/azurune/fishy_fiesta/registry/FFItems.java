@@ -53,7 +53,7 @@ public class FFItems {
     public static final Item COOKED_RED_SNAPPER = register("cooked_red_snapper", new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
     public static final Item RED_SNAPPER_BUCKET = register("red_snapper_bucket", new EntityBucketItem(FFEntities.RED_SNAPPER, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
-    public static final Item CROWNFISH_SPAWN_EGG = register("crownfish_spawn_egg", new SpawnEggItem(FFEntities.CROWNFISH, 0xc32d4a, 0x511644, new Item.Settings()));
+    public static final Item CROWNFISH_SPAWN_EGG = register("crownfish_spawn_egg", new SpawnEggItem(FFEntities.CROWNFISH, 0xc32d4a, 0x711f56, new Item.Settings()));
     public static final Item CROWNFISH = register("crownfish", new Item(FFProperties.ItemP.CROWNFISH));
     public static final Item CROWNFISH_BUCKET = register("crownfish_bucket", new EntityBucketItem(FFEntities.CROWNFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE_UNCOMMON)));
 
@@ -71,7 +71,11 @@ public class FFItems {
     public static final Item COOKED_CARP = register("cooked_carp", new Item(FFProperties.ItemP.COOKED_CARP));
     public static final Item CARP_BUCKET = register("carp_bucket", new EntityBucketItem(FFEntities.CARP, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
-    public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x71d683, 0x1c6165, new Item.Settings()));
+    public static final Item PARROTFISH_SPAWN_EGG = register("parrotfish_spawn_egg", new SpawnEggItem(FFEntities.PARROTFISH, 0x0058d9, 0x20cbde, new Item.Settings()));
+    public static final Item PARROTFISH = register("parrotfish", new Item(FFProperties.ItemP.PARROTFISH));
+    public static final Item PARROTFISH_BUCKET = register("parrotfish_bucket", new EntityBucketItem(FFEntities.PARROTFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
+    public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x2b2d43, 0x88ff88, new Item.Settings()));
     public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
     //INGREDIENTS

@@ -46,6 +46,10 @@ public class FFItemGroups {
                         entries.add(FFItems.TETRA);
                         entries.add(FFItems.TETRA_BUCKET);
 
+                        entries.add(FFItems.PARROTFISH_SPAWN_EGG);
+                        entries.add(FFItems.PARROTFISH);
+                        entries.add(FFItems.PARROTFISH_BUCKET);
+
                         entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
                         entries.add(FFItems.SACABAMBASPIS);
                         entries.add(FFItems.SACABAMBASPIS_BUCKET);

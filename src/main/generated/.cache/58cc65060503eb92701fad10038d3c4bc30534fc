@@ -1,10 +1,10 @@
-// 1.21	2024-09-02T20:39:30.1016587	Fishy Fiesta/Tags for minecraft:block
-f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data\minecraft\tags\block\mineable\pickaxe.json
-06d3b5c4bd03c978b7e8d89b51ce3ac151f5e7eb data\minecraft\tags\block\coral_blocks.json
-f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data\minecraft\tags\block\beacon_base_blocks.json
-1f0f20e313fa51379f397ede46d174f422ac45a1 data\fishy_fiesta\tags\block\crates.json
-98f61f62840d729734e6c009d8b9150c1d7b1075 data\minecraft\tags\block\coral_plants.json
-460bd20f7b085a370360148eff54629d3e3c7801 data\minecraft\tags\block\mineable\axe.json
-4d78e19b01183defbb28a64cf9819daeb0a8e578 data\minecraft\tags\block\corals.json
-3093b65f7d8b241fedde159a9ecbb07f465dad74 data\minecraft\tags\block\wall_corals.json
-fb74c3dca8fb7a728d02a306debb876af888fb48 data\fishy_fiesta\tags\block\pearl_blocks.json
+// 1.21	2024-09-04T16:33:59.247154	Fishy Fiesta/Tags for minecraft:block
+460bd20f7b085a370360148eff54629d3e3c7801 data/minecraft/tags/block/mineable/axe.json
+fb74c3dca8fb7a728d02a306debb876af888fb48 data/fishy_fiesta/tags/block/pearl_blocks.json
+98f61f62840d729734e6c009d8b9150c1d7b1075 data/minecraft/tags/block/coral_plants.json
+3093b65f7d8b241fedde159a9ecbb07f465dad74 data/minecraft/tags/block/wall_corals.json
+06d3b5c4bd03c978b7e8d89b51ce3ac151f5e7eb data/minecraft/tags/block/coral_blocks.json
+4d78e19b01183defbb28a64cf9819daeb0a8e578 data/minecraft/tags/block/corals.json
+1f0f20e313fa51379f397ede46d174f422ac45a1 data/fishy_fiesta/tags/block/crates.json
+f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data/minecraft/tags/block/mineable/pickaxe.json
+f1847f0b4683ad87f6ba194f86dd5d2cc9ec1709 data/minecraft/tags/block/beacon_base_blocks.json

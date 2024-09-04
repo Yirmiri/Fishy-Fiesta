@@ -5,18 +5,19 @@ import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityModel;
-import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
-import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.EvilSacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntityModel;
@@ -36,10 +37,8 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
 import net.minecraft.client.render.RenderLayer;
-import net.minecraft.client.render.RenderLayers;
 import net.minecraft.client.render.entity.FishingBobberEntityRenderer;
 import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
-import net.minecraft.nbt.NbtCompound;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.random.Random;
 
@@ -49,6 +48,7 @@ import static net.azurune.fishy_fiesta.registry.FFItems.*;
 
 @Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
+    public static final boolean EVILbool = Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
     private static boolean isModelLayerRegistered = false;
     @Override
     public void onInitializeClient() {
@@ -98,15 +98,11 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.NOVAJELLY, NovajellyEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
-            boolean EVILbool = Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
-            if (EVILbool) {
-                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, EvilSacabambaspisEntityRenderer::new);
-            } else {
-                EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
-            }
 
+            EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.EMPTY_BOTTLE, FlyingItemEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
             EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
@@ -121,6 +117,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT, RainbowTroutEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.NOVAJELLY, NovajellyEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.CARP, CarpEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
 
             ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
             ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);

@@ -63,6 +63,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.RAINBOW_TROUT_BUCKET, "Bucket of Rainbow Trout");
         generate(build, FFItems.NOVAJELLY_BUCKET, "Bucket of Novajelly");
         generate(build, FFItems.CARP_BUCKET, "Bucket of Carp");
+        generate(build, FFItems.PARROTFISH_BUCKET, "Bucket of Parrotfish");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -99,6 +100,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.rainbow_trout", "Rainbow Trout");
         generate(build, "entity.fishy_fiesta.novajelly", "Novajelly");
         generate(build, "entity.fishy_fiesta.carp", "Carp");
+        generate(build, "entity.fishy_fiesta.parrotfish", "Parrotfish");
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();

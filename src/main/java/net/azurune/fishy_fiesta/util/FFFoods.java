@@ -42,4 +42,5 @@ public class FFFoods {
 
     public static final FoodComponent CARP = new FoodComponent.Builder().nutrition(3).saturationModifier(0.5F).build();
     public static final FoodComponent COOKED_CARP = new FoodComponent.Builder().nutrition(5).saturationModifier(5.0F).build();
+    public static final FoodComponent PARROTFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).build();
 }
