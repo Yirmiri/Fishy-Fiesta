@@ -224,6 +224,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "mossfin.weight", "3lbs");
         build.add("item." + MOD_ID + "rainbow_trout.weight", "6lbs");
         build.add("item." + MOD_ID + "carp.weight", "10lbs");
+        build.add("item." + MOD_ID + "parrotfish.weight", "38lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
