@@ -49,6 +49,12 @@ public class ParrotfishEntityModel<T extends ParrotfishEntity> extends EntityMod
         ModelPartData right_bottom_fin = modelPartData.addChild("right_bottom_fin", ModelPartBuilder.create().uv(0, 6).cuboid(0.0F, 0.0F, 0.0F, 0.0F, 3.0F, 4.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, 24.0F, -4.0F, 0.0F, 0.0F, -0.7854F));
 
         ModelPartData left_bottom_fin = modelPartData.addChild("left_bottom_fin", ModelPartBuilder.create().uv(0, 9).cuboid(0.0F, 0.0F, 0.0F, 0.0F, 3.0F, 4.0F, new Dilation(0.0F)), ModelTransform.of(0.0F, 24.0F, -4.0F, 0.0F, 0.0F, 0.7854F));
+
+        ModelPartData alt_head = modelPartData.addChild("alt_head", ModelPartBuilder.create().uv(40, 46).cuboid(-2.0F, 0.0F, -7.0F, 5.0F, 3.0F, 7.0F, new Dilation(0.0F))
+                .uv(48, 37).cuboid(-2.0F, 3.0F, -3.0F, 5.0F, 6.0F, 3.0F, new Dilation(0.0F))
+                .uv(50, 28).cuboid(-1.0F, 3.0F, -7.0F, 3.0F, 5.0F, 4.0F, new Dilation(0.0F)), ModelTransform.pivot(-0.5F, 13.0F, -8.0F));
+
+        ModelPartData cube_r1 = alt_head.addChild("cube_r1", ModelPartBuilder.create().uv(54, 51).cuboid(0.0F, -8.0F, 0.0F, 0.0F, 8.0F, 5.0F, new Dilation(0.0F)), ModelTransform.of(0.5F, 0.0F, -5.0F, -0.1745F, 0.0F, 0.0F));
         return TexturedModelData.of(modelData, 64, 64);
     }
 

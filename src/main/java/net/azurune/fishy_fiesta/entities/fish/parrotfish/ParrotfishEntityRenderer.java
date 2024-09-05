@@ -8,6 +8,7 @@ import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.MobEntityRenderer;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.text.Text;
+import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RotationAxis;
@@ -15,14 +16,14 @@ import net.minecraft.util.math.RotationAxis;
 @Environment(EnvType.CLIENT)
 public class ParrotfishEntityRenderer extends MobEntityRenderer<ParrotfishEntity, ParrotfishEntityModel<ParrotfishEntity>> {
     private static final Identifier TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/parrotfish.png");
-    private static final Identifier PARROT_TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/parrotfish.png");
+    private static final Identifier PARROT_TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/parrot_fish.png");
 
     public ParrotfishEntityRenderer(EntityRendererFactory.Context context) {
         super(context, new ParrotfishEntityModel<>(context.getPart(FFModelLayers.PARROTFISH)), 0.6F);
     }
     @Override
     public Identifier getTexture(ParrotfishEntity entity) {
-        if (entity.getCustomName() == Text.of("Parrot")) {
+        if ("Parrot Fish".equals(Formatting.strip(entity.getName().getString()))) {
             return PARROT_TEXTURE;
         }
         return TEXTURE;
