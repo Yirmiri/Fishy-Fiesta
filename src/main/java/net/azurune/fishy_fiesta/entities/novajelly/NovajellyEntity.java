@@ -31,7 +31,7 @@ import net.minecraft.world.ServerWorldAccess;
 import net.minecraft.world.World;
 
 public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
-    private static final TrackedData<Integer> DARK_TICKS_REMAINING = DataTracker.registerData(NovajellyEntity.class, TrackedDataHandlerRegistry.INTEGER);
+    public static final TrackedData<Integer> DARK_TICKS_REMAINING = DataTracker.registerData(NovajellyEntity.class, TrackedDataHandlerRegistry.INTEGER);
     private static final TrackedData<Boolean> FROM_BUCKET;
 
     public float tiltAngle;
@@ -119,7 +119,7 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
         this.setFromBucket(nbt.getBoolean("FromBucket"));
     }
 
-    private void setDarkTicksRemaining(int ticks) {
+    public void setDarkTicksRemaining(int ticks) {
         dataTracker.set(DARK_TICKS_REMAINING, ticks);
     }
 

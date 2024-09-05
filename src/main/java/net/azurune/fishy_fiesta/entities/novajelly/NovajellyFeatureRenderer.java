@@ -35,8 +35,10 @@ public class NovajellyFeatureRenderer<T extends NovajellyEntity, M extends Novaj
             this.updateModelPartVisibility();
             VertexConsumer vertexConsumer = vertexConsumerProvider.getBuffer(RenderLayer.getBeaconBeam(this.texture, true));
             float m = this.animationAngleAdjuster.apply(novajellyEntity, h, j);
-            int n = ColorHelper.Argb.getArgb(MathHelper.floor(m * 255.0F), 255, 255, 255);
-            (this.getContextModel()).render(matrixStack, vertexConsumer, i, LivingEntityRenderer.getOverlay(novajellyEntity, 0.0F), n);
+            if (novajellyEntity.getDarkTicksRemaining() == 0) {
+                int n = ColorHelper.Argb.getArgb(MathHelper.floor(m * 255.0F), 255, 255, 255);
+                (this.getContextModel()).render(matrixStack, vertexConsumer, i, LivingEntityRenderer.getOverlay(novajellyEntity, 0.0F), n);
+            }
             this.unhideAllModelParts();
         }
     }

@@ -24,7 +24,7 @@ public class NovajellyEntityRenderer extends MobEntityRenderer<NovajellyEntity, 
 
     public NovajellyEntityRenderer(EntityRendererFactory.Context context) {
         super(context, new NovajellyEntityModel<>(context.getPart(FFModelLayers.NOVAJELLY)), 0.7F);
-        this.addFeature(new NovajellyFeatureRenderer<>(this, BIOLUMINESCENT_TEXTURE, (warden, tickDelta, animationProgress) -> 1.0F, NovajellyEntityModel::getModel));
+        addFeature(new NovajellyFeatureRenderer<>(this, BIOLUMINESCENT_TEXTURE, (warden, tickDelta, animationProgress) -> 1.0F, NovajellyEntityModel::getModel));
     }
 
     @Override
