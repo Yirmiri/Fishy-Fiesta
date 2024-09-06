@@ -63,6 +63,7 @@ public class FFBlocks {
         registerCoralType("hammer", MapColor.DIAMOND_BLUE);
         registerCoralType("leaf", MapColor.LIME);
         registerCoralType("flower", MapColor.DULL_RED);
+        registerCoralType("pillar", MapColor.PURPLE);
     }
 
     public static void registerCoralType(String typeId, MapColor color) {

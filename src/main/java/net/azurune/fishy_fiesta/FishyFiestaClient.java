@@ -84,6 +84,12 @@ public class FishyFiestaClient implements ClientModInitializer {
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_flower_coral_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("flower_coral_wall_fan"), RenderLayer.getCutout());
             BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_flower_coral_wall_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral_wall_fan"), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral_wall_fan"), RenderLayer.getCutout());
 
             if (!isModelLayerRegistered) {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelEntityModel::getTexturedModelData);

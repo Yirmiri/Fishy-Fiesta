@@ -57,7 +57,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CORALS.get("sun_coral_block"))
                 .add(FFBlocks.CORALS.get("hammer_coral_block"))
                 .add(FFBlocks.CORALS.get("leaf_coral_block"))
-                .add(FFBlocks.CORALS.get("flower_coral_block"));
+                .add(FFBlocks.CORALS.get("flower_coral_block"))
+                .add(FFBlocks.CORALS.get("pillar_coral_block"));
     }
 
     public void appendCoralPlants() {
@@ -65,7 +66,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CORALS.get("sun_coral"))
                 .add(FFBlocks.CORALS.get("hammer_coral"))
                 .add(FFBlocks.CORALS.get("leaf_coral"))
-                .add(FFBlocks.CORALS.get("flower_coral"));
+                .add(FFBlocks.CORALS.get("flower_coral"))
+                .add(FFBlocks.CORALS.get("pillar_coral"));
     }
 
     public void appendCorals() {
@@ -73,7 +75,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CORALS.get("sun_coral_fan"))
                 .add(FFBlocks.CORALS.get("hammer_coral_fan"))
                 .add(FFBlocks.CORALS.get("leaf_coral_fan"))
-                .add(FFBlocks.CORALS.get("flower_coral_fan"));
+                .add(FFBlocks.CORALS.get("flower_coral_fan"))
+                .add(FFBlocks.CORALS.get("pillar_coral_fan"));
     }
 
     public void appendWallCorals() {
@@ -81,7 +84,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CORALS.get("sun_coral_wall_fan"))
                 .add(FFBlocks.CORALS.get("hammer_coral_wall_fan"))
                 .add(FFBlocks.CORALS.get("leaf_coral_wall_fan"))
-                .add(FFBlocks.CORALS.get("flower_coral_wall_fan"));
+                .add(FFBlocks.CORALS.get("flower_coral_wall_fan"))
+                .add(FFBlocks.CORALS.get("pillar_coral_wall_fan"));
     }
 
     public void appendCrates() {
