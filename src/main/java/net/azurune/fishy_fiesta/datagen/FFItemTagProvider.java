@@ -1,9 +1,11 @@
 package net.azurune.fishy_fiesta.datagen;
 
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.block.Blocks;
 import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.ItemTags;
@@ -25,6 +27,40 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendMossfinFoods();
         appendAxolotlFood();
         appendBeaconPaymentItems();
+        appendParrotfishLargeFoods();
+        appendParrotfishSmallFoods();
+    }
+
+    public void appendParrotfishLargeFoods() {
+        getOrCreateTagBuilder(FFTags.ItemT.PARROTFISH_LARGE_FOODS)
+                .add(Blocks.BRAIN_CORAL_BLOCK.asItem())
+                .add(Blocks.TUBE_CORAL_BLOCK.asItem())
+                .add(Blocks.FIRE_CORAL_BLOCK.asItem())
+                .add(Blocks.BUBBLE_CORAL_BLOCK.asItem())
+                .add(Blocks.HORN_CORAL_BLOCK.asItem())
+                .add(FFBlocks.CORALS.get("sun_coral_block").asItem())
+                .add(FFBlocks.CORALS.get("hammer_coral_block").asItem())
+                .add(FFBlocks.CORALS.get("leaf_coral_block").asItem())
+                .add(FFBlocks.CORALS.get("flower_coral_block").asItem())
+        ;
+    }
+
+    public void appendParrotfishSmallFoods() {
+        getOrCreateTagBuilder(FFTags.ItemT.PARROTFISH_SMALL_FOODS)
+                .add(Blocks.BRAIN_CORAL.asItem())
+                .add(Blocks.TUBE_CORAL.asItem())
+                .add(Blocks.FIRE_CORAL.asItem())
+                .add(Blocks.BUBBLE_CORAL.asItem())
+                .add(Blocks.HORN_CORAL.asItem())
+                .add(FFBlocks.CORALS.get("sun_coral").asItem())
+                .add(FFBlocks.CORALS.get("hammer_coral").asItem())
+                .add(FFBlocks.CORALS.get("leaf_coral").asItem())
+                .add(FFBlocks.CORALS.get("flower_coral").asItem())
+                .add(FFBlocks.CORALS.get("sun_coral_fan").asItem())
+                .add(FFBlocks.CORALS.get("hammer_coral_fan").asItem())
+                .add(FFBlocks.CORALS.get("leaf_coral_fan").asItem())
+                .add(FFBlocks.CORALS.get("flower_coral_fan").asItem())
+        ;
     }
 
     public void appendBeaconPaymentItems() {
