@@ -1,6 +1,5 @@
 package net.azurune.fishy_fiesta.util;
 
-import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.item.Items;
@@ -55,6 +54,8 @@ public class FFLootModifiers {
     public static final LootCondition.Builder NEEDS_SKY = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().canSeeSky(true));
     public static final LootCondition.Builder ABOVE_DEEPSLATE = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.atLeast(0)));
     public static final LootCondition.Builder DEEPSLATE_LAYER = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.atMost(0)));
+    public static final LootCondition.Builder SACABAMBASPIS_FISH_SPAWN_CONDITIONS = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.exactly(0)));
+    public static final LootCondition.Builder SILVER_FISH_SPAWN_CONDITIONS = LocationCheckLootCondition.builder(LocationPredicate.Builder.create().y(NumberRange.DoubleRange.atLeast(24)).y(NumberRange.DoubleRange.atMost(48)));
 
     public static void replaceLoot() {
         LootTableEvents.REPLACE.register((key, original, source, registries) -> {
@@ -112,18 +113,21 @@ public class FFLootModifiers {
                         .with(ItemEntry.builder(FFItems.CARP).weight(COMMON).quality(NO_QUALITY)
                                 .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
                                         .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.PLAINS))))).build())
-
-                        ;
-                return mergePools(original, lootPool.build());
-            }
-
-            if (TREASURE.equals(key.getValue())) {
-                LootPool.Builder lootPool = LootPool.builder()
-                        //MESSAGE IN A BOTTLE
-                        .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).quality(NO_QUALITY).build())
-                        //MOSSY OAK CRATE //todo: when biome crates are added, add a blacklist of biomes this shouldnt spawn in || ALSO add crate catcher functionality
-                        .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_crate")).quality(DECENT_QUALITY).build())
-
+                        //PARROTFISH
+                        .with(ItemEntry.builder(FFItems.PARROTFISH).weight(SLIGHTLY_COMMON).quality(NO_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.WARM_OCEAN))))).build())
+                        //SACABAMBASPIS
+                        .with(ItemEntry.builder(FFItems.SACABAMBASPIS).weight(UNCOMMON).quality(DECENT_QUALITY)
+                                .conditionally((SACABAMBASPIS_FISH_SPAWN_CONDITIONS))
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.DEEP_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_COLD_OCEAN),
+                                                impl.getOrThrow(BiomeKeys.DEEP_LUKEWARM_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_FROZEN_OCEAN))))).build())
+                        //SILVER FISH
+                        .with(ItemEntry.builder(FFItems.SILVER_FISH).weight(SLIGHTLY_COMMON).quality(NO_QUALITY)
+                                .conditionally(SILVER_FISH_SPAWN_CONDITIONS).build())
+                        //TODO: IMPORTANTE FIX CRASH ON NON DEV ENVIO - yirmriieraojrfeido
+//todo: crates/msg in bottles from treasure
                         ;
                 return mergePools(original, lootPool.build());
             }
@@ -137,3 +141,87 @@ public class FFLootModifiers {
         return LootTable.builder().pools(List.of(lootPool)).build();
     }
 }
+
+//todo: old method of adding onto vanilla tables, remove later
+
+//    public static void replaceLoot() {
+//        LootTableEvents.REPLACE.register((key, original, source, registries) -> {
+//            RegistryWrapper.Impl<Biome> impl = registries.getWrapperOrThrow(RegistryKeys.BIOME);
+//            if (FISH.equals(key.getValue())) {
+//                LootPool.Builder lootPool = LootPool.builder()
+//                        //MACKEREL
+//                        .with(ItemEntry.builder(FFItems.MACKEREL).weight(VERY_COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.FOREST))))).build())
+//                        //GOLDFISH
+//                        .with(ItemEntry.builder(FFItems.GOLDFISH).weight(SLIGHTLY_COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER))))).build())
+//                        //JUNE SUCKER
+//                        .with(ItemEntry.builder(FFItems.JUNE_SUCKER).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.WARM_OCEAN))))).build())
+//                        //SHRIMP
+//                        .with(ItemEntry.builder(FFItems.SHRIMP).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.OCEAN), impl.getOrThrow(BiomeKeys.COLD_OCEAN),
+//                                                impl.getOrThrow(BiomeKeys.DEEP_COLD_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_OCEAN),
+//                                                impl.getOrThrow(BiomeKeys.WARM_OCEAN), impl.getOrThrow(BiomeKeys.FROZEN_OCEAN),
+//                                                impl.getOrThrow(BiomeKeys.DEEP_FROZEN_OCEAN), impl.getOrThrow(BiomeKeys.DEEP_LUKEWARM_OCEAN),
+//                                                impl.getOrThrow(BiomeKeys.LUKEWARM_OCEAN))))).build()) //no tags :cry:
+//                        //CROWNFISH //todo: lock to overworld only
+//                        .with(ItemEntry.builder(FFItems.CROWNFISH).weight(VERY_RARE).quality(HIGH_QUALITY)
+//                                .conditionally(DEEPSLATE_LAYER).build())
+//                        //RED SNAPPER
+//                        .with(ItemEntry.builder(FFItems.RED_SNAPPER).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.WARM_OCEAN), impl.getOrThrow(BiomeKeys.SWAMP),
+//                                                impl.getOrThrow(BiomeKeys.MANGROVE_SWAMP), impl.getOrThrow(BiomeKeys.LUKEWARM_OCEAN),
+//                                                impl.getOrThrow(BiomeKeys.DEEP_LUKEWARM_OCEAN))))).build())
+//                        //TETRA
+//                        .with(ItemEntry.builder(FFItems.TETRA).weight(COMMON).quality(LOW_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.SWAMP), impl.getOrThrow(BiomeKeys.MANGROVE_SWAMP),
+//                                                impl.getOrThrow(BiomeKeys.JUNGLE), impl.getOrThrow(BiomeKeys.BAMBOO_JUNGLE),
+//                                                impl.getOrThrow(BiomeKeys.SPARSE_JUNGLE))))).build())
+//                        //COMMON TROPICAL FISH
+//                        .with(ItemEntry.builder(Items.TROPICAL_FISH).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.LUSH_CAVES))))).build())
+//                        //MOSSFIN
+//                        .with(ItemEntry.builder(FFItems.MOSSFIN).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.LUSH_CAVES))))).build())
+//                        //RAINBOW TROUT
+//                        .with(ItemEntry.builder(FFItems.RAINBOW_TROUT).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.FROZEN_RIVER))))).build())
+//                        //CARP
+//                        .with(ItemEntry.builder(FFItems.CARP).weight(COMMON).quality(NO_QUALITY)
+//                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+//                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.RIVER), impl.getOrThrow(BiomeKeys.PLAINS))))).build())
+//
+//                        ;
+//                return mergePools(original, lootPool.build());
+//            }
+//
+//            if (TREASURE.equals(key.getValue())) {
+//                LootPool.Builder lootPool = LootPool.builder()
+//                        //MESSAGE IN A BOTTLE
+//                        .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).quality(NO_QUALITY).build())
+//                        //MOSSY OAK CRATE //todo: when biome crates are added, add a blacklist of biomes this shouldnt spawn in || ALSO add crate catcher functionality
+//                        .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_crate")).quality(DECENT_QUALITY).build())
+//
+//                        ;
+//                return mergePools(original, lootPool.build());
+//            }
+//
+//            return null;
+//        });
+//    }
+//
+//    private static LootTable mergePools(LootTable lootTable, LootPool lootPool) {
+//        lootPool = LootPool.builder().with(lootTable.pools.getFirst().entries).with(lootPool.entries).build();
+//        return LootTable.builder().pools(List.of(lootPool)).build();
+//    }
+//}

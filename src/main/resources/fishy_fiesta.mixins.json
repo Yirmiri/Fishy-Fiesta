@@ -5,8 +5,7 @@
   "mixins": [
     "AxolotlEntityMixin",
     "BrewingRecipeRegistryMixin",
-    "LivingEntityMixin",
-    "WoodlandMansionFirstFloorRoomPoolMixin"
+    "LivingEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 1

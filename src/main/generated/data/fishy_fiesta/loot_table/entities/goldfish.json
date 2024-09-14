@@ -13,13 +13,19 @@
     },
     {
       "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "chance": 0.01,
+          "condition": "minecraft:random_chance"
+        }
+      ],
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:gold_nugget"
         }
       ],
-      "rolls": 0.01
+      "rolls": 1.0
     },
     {
       "bonus_rolls": 0.0,

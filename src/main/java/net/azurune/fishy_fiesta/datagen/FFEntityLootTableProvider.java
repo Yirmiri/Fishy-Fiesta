@@ -62,8 +62,9 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .with(ItemEntry.builder(FFItems.GOLDFISH))
                 )
                 .pool(LootPool.builder()
-                        .rolls(ConstantLootNumberProvider.create(0.01F))
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.GOLD_NUGGET))
+                        .conditionally(RandomChanceLootCondition.builder(0.01F))
                 )
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
@@ -146,8 +147,9 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         //NOVAJELLY
         builder.accept(FFEntities.NOVAJELLY.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
-                        .rolls(ConstantLootNumberProvider.create(0.25F))
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.NOVAJELLY))
+                        .conditionally(RandomChanceLootCondition.builder(0.25F))
                 ));
         //CARP
         builder.accept(FFEntities.CARP.getLootTableId(), LootTable.builder()
@@ -169,6 +171,22 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .with(ItemEntry.builder(FFItems.PARROTFISH).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
                                         .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
+                )
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(Items.BONE_MEAL))
+                        .conditionally(RandomChanceLootCondition.builder(0.05F))
+                ));
+        //SILVER FISH
+        builder.accept(FFEntities.SILVER_FISH.getLootTableId(), LootTable.builder()
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(FFItems.SILVER_FISH))
+                )
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(Items.IRON_NUGGET))
+                        .conditionally(RandomChanceLootCondition.builder(0.01F))
                 )
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))

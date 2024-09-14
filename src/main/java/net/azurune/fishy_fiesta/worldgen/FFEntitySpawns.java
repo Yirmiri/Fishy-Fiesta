@@ -1,6 +1,9 @@
 package net.azurune.fishy_fiesta.worldgen;
 
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
+import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
+import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
+import net.azurune.fishy_fiesta.entities.fish.silver_fish.SilverFishEntity;
 import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.util.FFTags;
@@ -37,7 +40,7 @@ public class FFEntitySpawns {
         //SACABAMBASPIS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.SACABAMBASPIS, 4, 2, 4);
-        SpawnRestriction.register(FFEntities.SACABAMBASPIS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+        SpawnRestriction.register(FFEntities.SACABAMBASPIS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, SacabambaspisEntity::canSpawn);
 
         //TETRA
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TETRA_SPAWNS_IN),
@@ -68,5 +71,15 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
                 SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 2, 1, 1);
         SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);
+
+        //PARROTFISH
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.PARROTFISH_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.PARROTFISH, 3, 2, 3);
+        SpawnRestriction.register(FFEntities.PARROTFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ParrotfishEntity::canSpawn);
+
+        //SILVER FISH
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.WATER_AMBIENT, FFEntities.SILVER_FISH, 3, 1, 2);
+        SpawnRestriction.register(FFEntities.SILVER_FISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, SilverFishEntity::canSpawn);
     }
 }

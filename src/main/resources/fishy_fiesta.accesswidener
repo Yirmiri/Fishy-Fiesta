@@ -2,4 +2,3 @@ accessWidener   v1  named
 
 accessible field net/minecraft/loot/LootTable pools Ljava/util/List;
 accessible class net/minecraft/entity/projectile/FishingBobberEntity$State
-accessible class net/minecraft/structure/WoodlandMansionGenerator$FirstFloorRoomPool

@@ -5,6 +5,7 @@ import net.minecraft.data.DataOutput;
 import net.minecraft.data.server.tag.TagProvider;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper;
+import net.minecraft.registry.tag.BiomeTags;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
@@ -26,11 +27,29 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendTetraSpawnsIn();
         appendMossfinSpawnsIn();
         appendRainbowTroutSpawnsIn();
+        appendCarpSpawnsIn();
+        appendParrotfishSpawnsIn();
+        appendSilverfishCantSpawnIn();
     }
 
     public void appendMackerelSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(BiomeKeys.FOREST)
+        ;
+    }
+
+    public void appendSilverfishCantSpawnIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.SILVER_FISH_CANT_SPAWN_IN)
+                .add(BiomeKeys.LUSH_CAVES)
+                .add(BiomeKeys.DRIPSTONE_CAVES)
+                .add(BiomeKeys.DEEP_DARK)
+                .addTag(BiomeTags.IS_OCEAN)
+        ;
+    }
+
+    public void appendParrotfishSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.PARROTFISH_SPAWNS_IN)
+                .add(BiomeKeys.WARM_OCEAN)
         ;
     }
 
@@ -89,7 +108,10 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
 
     public void appendSacabambaspisSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN)
-
+                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
+                .add(BiomeKeys.DEEP_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
+                .add(BiomeKeys.DEEP_COLD_OCEAN)
         ;
     }
 
