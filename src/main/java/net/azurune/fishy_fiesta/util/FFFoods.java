@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FFConfig;
 import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.minecraft.component.type.FoodComponent;
 import net.minecraft.entity.effect.StatusEffectInstance;
+import net.minecraft.entity.effect.StatusEffects;
 
 public class FFFoods {
     public static int JELLYPUNCH_DURATION = FFConfig.JELLYPUNCH_DURATION.get();
@@ -43,4 +44,5 @@ public class FFFoods {
     public static final FoodComponent CARP = new FoodComponent.Builder().nutrition(3).saturationModifier(0.5F).build();
     public static final FoodComponent COOKED_CARP = new FoodComponent.Builder().nutrition(5).saturationModifier(5.0F).build();
     public static final FoodComponent PARROTFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).build();
+    public static final FoodComponent SILVER_FISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).statusEffect(new StatusEffectInstance(StatusEffects.POISON, 30), 1.0f).statusEffect(new StatusEffectInstance(StatusEffects.BLINDNESS, 15), 0.5f).build();
 }

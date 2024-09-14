@@ -64,6 +64,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.NOVAJELLY_BUCKET, "Bucket of Novajelly");
         generate(build, FFItems.CARP_BUCKET, "Bucket of Carp");
         generate(build, FFItems.PARROTFISH_BUCKET, "Bucket of Parrotfish");
+        generate(build, FFItems.SILVER_FISH_BUCKET, "Bucket of Silver Fish");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -101,6 +102,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.novajelly", "Novajelly");
         generate(build, "entity.fishy_fiesta.carp", "Carp");
         generate(build, "entity.fishy_fiesta.parrotfish", "Parrotfish");
+        generate(build, "entity.fishy_fiesta.silver_fish", "Silver Fish");
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -218,13 +220,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "goldfish.weight", "60lbs"); //based off the real fat goldfish weight
         build.add("item." + MOD_ID + "june_sucker.weight", "7lbs");
         build.add("item." + MOD_ID + "sacabambaspis.weight", "27lbs"); //idk if this is accurate smh
-        build.add("item." + MOD_ID + "tetra.weight", "1lbs");
+        build.add("item." + MOD_ID + "tetra.weight", "0.2lbs");
         build.add("item." + MOD_ID + "red_snapper.weight", "28lbs");
         build.add("item." + MOD_ID + "crownfish.weight", "17lbs");
         build.add("item." + MOD_ID + "mossfin.weight", "3lbs");
         build.add("item." + MOD_ID + "rainbow_trout.weight", "6lbs");
         build.add("item." + MOD_ID + "carp.weight", "10lbs");
         build.add("item." + MOD_ID + "parrotfish.weight", "38lbs");
+        build.add("item." + MOD_ID + "silver_fish.weight", "15lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
@@ -254,6 +257,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(YT_ID + "item." + MOD_ID + "rainbow_trout_spawn_egg.desc", "A size 1 fish that lives in all kinds of rivers");
         build.add(YT_ID + "item." + MOD_ID + "rainbow_trout.desc", "A size 1 fish that is made up of many colors, hence it's name");
         build.add(YT_ID + "item." + MOD_ID + "cooked_rainbow_trout.desc", "A searing piece of not-so-colorful anymore meat");
+        build.add(YT_ID + "item." + MOD_ID + "silver_fish_spawn_egg.desc", "A size 1 fish that lives in caves");
+        build.add(YT_ID + "item." + MOD_ID + "silver_fish.desc", "Hey, isn't this fish already in the game?");
         //todo coral, crates, and pearl stuff
     }
 }

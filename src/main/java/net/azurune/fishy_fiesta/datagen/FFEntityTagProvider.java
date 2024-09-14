@@ -38,6 +38,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.RAINBOW_TROUT)
                 .add(FFEntities.CARP)
                 .add(FFEntities.PARROTFISH)
+                .add(FFEntities.SILVER_FISH)
         ;
     }
 

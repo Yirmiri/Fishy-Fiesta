@@ -39,5 +39,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY, NovajellyEntity.createNovajellyAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.CARP, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.PARROTFISH, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SILVER_FISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 5.0F).add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.5F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -2.0f));
     }
 }

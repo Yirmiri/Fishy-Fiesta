@@ -42,6 +42,10 @@ public class FFItemGroups {
                         entries.add(FFItems.GOLDFISH);
                         entries.add(FFItems.GOLDFISH_BUCKET);
 
+                        entries.add(FFItems.SILVER_FISH_SPAWN_EGG);
+                        entries.add(FFItems.SILVER_FISH);
+                        entries.add(FFItems.SILVER_FISH_BUCKET);
+
                         entries.add(FFItems.TETRA_SPAWN_EGG);
                         entries.add(FFItems.TETRA);
                         entries.add(FFItems.TETRA_BUCKET);

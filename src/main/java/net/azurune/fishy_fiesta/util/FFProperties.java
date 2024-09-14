@@ -66,5 +66,6 @@ public class FFProperties {
         public static final Item.Settings CARP = new Item.Settings().food(FFFoods.CARP);
         public static final Item.Settings COOKED_CARP = new Item.Settings().food(FFFoods.COOKED_CARP);
         public static final Item.Settings PARROTFISH = new Item.Settings().food(FFFoods.PARROTFISH);
+        public static final Item.Settings SILVER_FISH = new Item.Settings().food(FFFoods.SILVER_FISH);
     }
 }

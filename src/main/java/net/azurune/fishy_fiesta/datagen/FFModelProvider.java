@@ -92,6 +92,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.PARROTFISH_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.PARROTFISH, Models.GENERATED);
         generator.register(FFItems.PARROTFISH_BUCKET, Models.GENERATED);
+        generator.register(FFItems.SILVER_FISH_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.SILVER_FISH, Models.GENERATED);
+        generator.register(FFItems.SILVER_FISH_BUCKET, Models.GENERATED);
     }
     public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
     public static final Model TEMPLATE_CHAINED_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_chained_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
