@@ -15,7 +15,7 @@ import net.minecraft.util.math.RotationAxis;
 @Environment(EnvType.CLIENT)
 public class SacabambaspisEntityRenderer extends MobEntityRenderer<SacabambaspisEntity, SacabambaspisEntityModel<SacabambaspisEntity>> {
     private static final Identifier TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/sacabambaspis.png");
-    private static final Identifier EVIL_TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/sacabambaspis_evil.png");
+    private static final Identifier EVIL_TEXTURE = Identifier.of(FishyFiesta.MOD_ID, "textures/entity/fish/sacabambaspis_layer0.png");
     public SacabambaspisEntityRenderer(EntityRendererFactory.Context context) {
         super(context, new SacabambaspisEntityModel<>(context.getPart(FFModelLayers.SACABAMBASPIS)), 0.3F);
     }
