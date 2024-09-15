@@ -84,6 +84,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MOSSFIN)
                 .add(FFItems.RAINBOW_TROUT)
                 .add(FFItems.CARP)
+                .add(FFItems.PARROTFISH)
+                .add(FFItems.SILVER_FISH)
+                .add(FFItems.KOI)
         ;
     }
 
@@ -104,6 +107,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.RAINBOW_TROUT)
                 .add(FFItems.CARP)
                 .add(FFItems.PARROTFISH)
+                .add(FFItems.SILVER_FISH)
+                .add(FFItems.KOI)
         ;
     }
 

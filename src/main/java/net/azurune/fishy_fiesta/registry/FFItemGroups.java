@@ -33,6 +33,10 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_RAINBOW_TROUT);
                         entries.add(FFItems.RAINBOW_TROUT_BUCKET);
 
+                        entries.add(FFItems.KOI_SPAWN_EGG);
+                        entries.add(FFItems.KOI);
+                        entries.add(FFItems.KOI_BUCKET);
+
                         entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
                         entries.add(FFItems.RED_SNAPPER);
                         entries.add(FFItems.COOKED_RED_SNAPPER);

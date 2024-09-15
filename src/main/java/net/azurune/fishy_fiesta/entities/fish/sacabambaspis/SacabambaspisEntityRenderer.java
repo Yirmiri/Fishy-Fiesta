@@ -25,7 +25,7 @@ public class SacabambaspisEntityRenderer extends MobEntityRenderer<Sacabambaspis
         if (FishyFiestaClient.EVILbool) {
             return EVIL_TEXTURE;
         }
-        
+
         return TEXTURE;
     }
     protected void setupTransforms(SacabambaspisEntity entity, MatrixStack matrixStack, float f, float g, float h, float i) {

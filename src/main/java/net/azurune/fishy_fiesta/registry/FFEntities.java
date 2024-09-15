@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntity;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
+import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntity;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
@@ -65,6 +66,8 @@ public class FFEntities {
 
     public static final EntityType<SilverFishEntity> SILVER_FISH = register("silver_fish", EntityType.Builder.create(SilverFishEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
             .maxTrackingRange(4).dimensions(1.0F, 0.4F).build("silver_fish"));
+    public static final EntityType<KoiEntity> KOI = register("koi", EntityType.Builder.create(KoiEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("koi"));
 
     public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
             .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));

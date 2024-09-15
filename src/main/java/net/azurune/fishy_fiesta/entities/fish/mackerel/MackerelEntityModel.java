@@ -11,10 +11,10 @@ import net.minecraft.util.math.MathHelper;
 @Environment(EnvType.CLIENT)
 public class MackerelEntityModel<T extends MackerelEntity> extends EntityModel<T> {
     private final ModelPart root;
-    private final ModelPart tailFin;
+    private final ModelPart tail_fin;
     public MackerelEntityModel(ModelPart root) {
         this.root = root;
-        this.tailFin = root.getChild("tail_fin");
+        this.tail_fin = root.getChild("tail_fin");
     }
 
     public static TexturedModelData getTexturedModelData() {
@@ -38,7 +38,7 @@ public class MackerelEntityModel<T extends MackerelEntity> extends EntityModel<T
             f = 1.5F;
         }
 
-        this.tailFin.yaw = -f * 0.45F * MathHelper.sin(0.6F * animationProgress);
+        this.tail_fin.yaw = -f * 0.45F * MathHelper.sin(0.6F * animationProgress);
     }
 
     @Override

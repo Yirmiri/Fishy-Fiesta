@@ -8,6 +8,8 @@ import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntityModel;
@@ -108,6 +110,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -128,6 +131,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.CARP, CarpEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
 
             ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
             ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);

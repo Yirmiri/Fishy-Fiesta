@@ -64,7 +64,7 @@ public class GoldfishEntityModel<T extends GoldfishEntity> extends EntityModel<T
     public void setAngles(T entity, float limbAngle, float limbDistance, float animationProgress, float headYaw, float headPitch) {
         float f = 1.0F;
         if (!entity.isTouchingWater()) {
-            f = 1.5F;
+            f = 0.5F;
         }
         this.tail.yaw = -f * 0.2F * MathHelper.sin(0.4F * animationProgress);
         this.tailFin.yaw = -f * 0.45F * MathHelper.sin(0.4F * animationProgress);
@@ -73,7 +73,7 @@ public class GoldfishEntityModel<T extends GoldfishEntity> extends EntityModel<T
         this.leftFin.roll = -f * 0.3F * -MathHelper.sin(0.1F * animationProgress) - 0.7854F;
 
         this.rightSmallFin.roll = -f * 0.2F * MathHelper.sin(0.1F * animationProgress + 0.5f) + 0.7854F;
-        this.leftSmallFin.roll = -f * 0.3F * -MathHelper.sin(0.1F * animationProgress + 0.5f) - 0.7854F;
+        this.leftSmallFin.roll = -f * 0.2F * -MathHelper.sin(0.1F * animationProgress + 0.5f) - 0.7854F;
     }
 
     @Override

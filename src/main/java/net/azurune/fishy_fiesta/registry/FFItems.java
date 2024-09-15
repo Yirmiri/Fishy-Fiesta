@@ -79,6 +79,10 @@ public class FFItems {
     public static final Item SILVER_FISH = register("silver_fish", new Item(FFProperties.ItemP.SILVER_FISH));
     public static final Item SILVER_FISH_BUCKET = register("silver_fish_bucket", new EntityBucketItem(FFEntities.SILVER_FISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item KOI_SPAWN_EGG = register("koi_spawn_egg", new SpawnEggItem(FFEntities.KOI, 0xfbfffe, 0xf68450, new Item.Settings()));
+    public static final Item KOI = register("koi", new Item(FFProperties.ItemP.KOI));
+    public static final Item KOI_BUCKET = register("koi_bucket", new EntityBucketItem(FFEntities.KOI, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x2b2d43, 0x88ff88, new Item.Settings()));
     public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 

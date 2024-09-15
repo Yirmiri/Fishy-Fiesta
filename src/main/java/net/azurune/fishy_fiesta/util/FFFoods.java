@@ -45,4 +45,5 @@ public class FFFoods {
     public static final FoodComponent COOKED_CARP = new FoodComponent.Builder().nutrition(5).saturationModifier(5.0F).build();
     public static final FoodComponent PARROTFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).build();
     public static final FoodComponent SILVER_FISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).statusEffect(new StatusEffectInstance(StatusEffects.POISON, 30), 1.0f).statusEffect(new StatusEffectInstance(StatusEffects.BLINDNESS, 15), 0.5f).build();
+    public static final FoodComponent KOI = new FoodComponent.Builder().nutrition(2).saturationModifier(0.1f).build();
 }
