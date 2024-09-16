@@ -1,10 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.block.CrateBlock;
-import net.azurune.fishy_fiesta.block.OpenableCrateBlock;
-import net.azurune.fishy_fiesta.block.PearlLanternBlock;
-import net.azurune.fishy_fiesta.block.PufferBlockBlock;
+import net.azurune.fishy_fiesta.block.*;
 import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;

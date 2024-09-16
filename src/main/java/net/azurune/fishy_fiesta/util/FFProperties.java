@@ -9,10 +9,14 @@ import net.minecraft.block.MapColor;
 import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.Item;
 import net.minecraft.sound.BlockSoundGroup;
+import net.minecraft.state.property.BooleanProperty;
 import net.minecraft.util.Rarity;
 
 public class FFProperties {
     public static class BlockP {
+        //STATES
+        public static final BooleanProperty LAVALOGGED = BooleanProperty.of("lavalogged");
+
         //MISC
         public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
 
