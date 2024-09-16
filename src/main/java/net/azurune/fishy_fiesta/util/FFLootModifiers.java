@@ -126,6 +126,10 @@ public class FFLootModifiers {
                         //SILVER FISH
                         .with(ItemEntry.builder(FFItems.SILVER_FISH).weight(SLIGHTLY_COMMON).quality(NO_QUALITY)
                                 .conditionally(SILVER_FISH_SPAWN_CONDITIONS).build())
+                        //KOI
+                        .with(ItemEntry.builder(FFItems.KOI).weight(COMMON).quality(NO_QUALITY)
+                                .conditionally(LocationCheckLootCondition.builder(LocationPredicate.Builder.create()
+                                        .biome(RegistryEntryList.of(impl.getOrThrow(BiomeKeys.CHERRY_GROVE))))).build())
                         //TODO: IMPORTANTE FIX CRASH ON NON DEV ENVIO - yirmriieraojrfeido
 //todo: crates/msg in bottles from treasure
                         ;

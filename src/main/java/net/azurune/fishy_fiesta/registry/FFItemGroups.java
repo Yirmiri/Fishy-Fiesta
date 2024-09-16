@@ -70,6 +70,10 @@ public class FFItemGroups {
                         entries.add(FFItems.CROWNFISH);
                         entries.add(FFItems.CROWNFISH_BUCKET);
 
+                        entries.add(FFItems.HECTORFISH_SPAWN_EGG);
+                        entries.add(FFItems.HECTORFISH);
+                        entries.add(FFItems.HECTORFISH_BUCKET);
+
                         entries.add(FFItems.SHRIMP_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP);
                         entries.add(FFItems.FRIED_SHRIMP);

@@ -30,6 +30,8 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendCarpSpawnsIn();
         appendParrotfishSpawnsIn();
         appendSilverfishCantSpawnIn();
+        appendHectorfishSpawnsIn();
+        appendKoiSpawnsIn();
     }
 
     public void appendMackerelSpawnsIn() {
@@ -38,12 +40,32 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         ;
     }
 
+    public void appendHectorfishSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.HECTORFISH_SPAWNS_IN)
+
+        ;
+    }
+
+    public void appendKoiSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.KOI_SPAWNS_IN)
+                .add(BiomeKeys.CHERRY_GROVE)
+        ;
+    }
+
     public void appendSilverfishCantSpawnIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.SILVER_FISH_CANT_SPAWN_IN)
                 .add(BiomeKeys.LUSH_CAVES)
                 .add(BiomeKeys.DRIPSTONE_CAVES)
                 .add(BiomeKeys.DEEP_DARK)
-                .addTag(BiomeTags.IS_OCEAN)
+                .add(BiomeKeys.OCEAN)
+                .add(BiomeKeys.DEEP_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
+                .add(BiomeKeys.FROZEN_OCEAN)
+                .add(BiomeKeys.LUKEWARM_OCEAN)
+                .add(BiomeKeys.WARM_OCEAN)
+                .add(BiomeKeys.COLD_OCEAN)
+                .add(BiomeKeys.DEEP_COLD_OCEAN)
+                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
 

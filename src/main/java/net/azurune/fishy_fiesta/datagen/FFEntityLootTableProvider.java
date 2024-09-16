@@ -193,5 +193,31 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .with(ItemEntry.builder(Items.BONE_MEAL))
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
+        //KOI
+        builder.accept(FFEntities.KOI.getLootTableId(), LootTable.builder()
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(FFItems.KOI).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
+                )
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(Items.BONE_MEAL))
+                        .conditionally(RandomChanceLootCondition.builder(0.05F))
+                ));
+        //HECTORFISH
+        builder.accept(FFEntities.HECTORFISH.getLootTableId(), LootTable.builder()
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(FFItems.HECTORFISH).apply(FurnaceSmeltLootFunction.builder().conditionally(
+                                EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
+                )
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(Items.BONE_MEAL))
+                        .conditionally(RandomChanceLootCondition.builder(0.05F))
+                ));
     }
 }

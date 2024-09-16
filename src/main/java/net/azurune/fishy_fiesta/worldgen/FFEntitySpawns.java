@@ -81,5 +81,15 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
                 SpawnGroup.WATER_AMBIENT, FFEntities.SILVER_FISH, 3, 1, 2);
         SpawnRestriction.register(FFEntities.SILVER_FISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, SilverFishEntity::canSpawn);
+
+        //HECTORFISH
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.HECTORFISH_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.HECTORFISH, 3, 1, 3);
+        SpawnRestriction.register(FFEntities.HECTORFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //KOI
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.KOI_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.KOI, 6, 4, 8);
+        SpawnRestriction.register(FFEntities.KOI, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

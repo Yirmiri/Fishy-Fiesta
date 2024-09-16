@@ -1,13 +1,5 @@
 package net.azurune.fishy_fiesta.registry;
 
-import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
-import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
-import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
-import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
-import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
-import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
-import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
-import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
 import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.attribute.EntityAttributes;
@@ -41,5 +33,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.PARROTFISH, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SILVER_FISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MAX_HEALTH, 5.0F).add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.5F).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, -2.0f));
         FabricDefaultAttributeRegistry.register(FFEntities.KOI, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.HECTORFISH, FishEntity.createFishAttributes());
     }
 }

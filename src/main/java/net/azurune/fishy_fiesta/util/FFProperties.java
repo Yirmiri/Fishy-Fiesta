@@ -41,8 +41,6 @@ public class FFProperties {
         public static final Item.Settings MACKEREL = new Item.Settings().food(FFFoods.MACKEREL);
         public static final Item.Settings COOKED_MACKEREL = new Item.Settings().food(FFFoods.COOKED_MACKEREL);
 
-        public static final Item.Settings GOLDFISH = new Item.Settings().food(FFFoods.GOLDFISH);
-
         public static final Item.Settings JUNE_SUCKER = new Item.Settings().food(FFFoods.JUNE_SUCKER);
         public static final Item.Settings COOKED_JUNE_SUCKER = new Item.Settings().food(FFFoods.COOKED_JUNE_SUCKER);
 
@@ -51,22 +49,22 @@ public class FFProperties {
 
         public static final Item.Settings SACABAMBASPIS = new Item.Settings().food(FFFoods.SACABAMBASPIS);
 
-        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(64);
-
         public static final Item.Settings RED_SNAPPER = new Item.Settings().food(FFFoods.RED_SNAPPER);
         public static final Item.Settings COOKED_RED_SNAPPER = new Item.Settings().food(FFFoods.COOKED_RED_SNAPPER);
-
-        public static final Item.Settings CROWNFISH = new Item.Settings().food(FFFoods.CROWNFISH).rarity(Rarity.UNCOMMON);
-
-        public static final Item.Settings MOSSFIN = new Item.Settings().food(FFFoods.MOSSFIN);
 
         public static final Item.Settings RAINBOW_TROUT = new Item.Settings().food(FFFoods.RAINBOW_TROUT);
         public static final Item.Settings COOKED_RAINBOW_TROUT = new Item.Settings().food(FFFoods.COOKED_RAINBOW_TROUT);
 
+        //UNCOOKABLE FISH
+        public static final Item.Settings GOLDFISH = new Item.Settings().food(FFFoods.GOLDFISH);
+        public static final Item.Settings CROWNFISH = new Item.Settings().food(FFFoods.CROWNFISH).rarity(Rarity.UNCOMMON);
+        public static final Item.Settings TETRA = new Item.Settings().food(FFFoods.TETRA).maxCount(64);
+        public static final Item.Settings MOSSFIN = new Item.Settings().food(FFFoods.MOSSFIN);
         public static final Item.Settings CARP = new Item.Settings().food(FFFoods.CARP);
         public static final Item.Settings KOI = new Item.Settings().food(FFFoods.KOI);
         public static final Item.Settings COOKED_CARP = new Item.Settings().food(FFFoods.COOKED_CARP);
         public static final Item.Settings PARROTFISH = new Item.Settings().food(FFFoods.PARROTFISH);
         public static final Item.Settings SILVER_FISH = new Item.Settings().food(FFFoods.SILVER_FISH);
+        public static final Item.Settings HECTORFISH = new Item.Settings().food(FFFoods.HECTORFISH);
     }
 }

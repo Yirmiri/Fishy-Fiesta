@@ -1,6 +1,8 @@
-// 1.21	2024-09-13T23:45:20.7339109	Fishy Fiesta/minecraft:entity Loot Table
+// 1.21	2024-09-15T19:52:33.3948899	Fishy Fiesta/minecraft:entity Loot Table
 312d6df6cd81748babbadeab246e2c9d6714b7b5 data\fishy_fiesta\loot_table\entities\rainbow_trout.json
 4bba2cc71cc26f64ecf1af83f01362b188dda3e1 data\fishy_fiesta\loot_table\entities\goldfish.json
+aa6711a57d652702cd12265b1e0d46633f9b9481 data\fishy_fiesta\loot_table\entities\koi.json
+fb978f433af916bb31e4e7dafad29badeb82e635 data\fishy_fiesta\loot_table\entities\hectorfish.json
 387d1de641737dabab9257f83b7a5b43e541a201 data\fishy_fiesta\loot_table\entities\red_snapper.json
 aade603d22e1e78f04fad1414176693658b5e305 data\fishy_fiesta\loot_table\entities\parrotfish.json
 213fa6efcdb4ebed8597e4bbf91bf812dd610469 data\fishy_fiesta\loot_table\entities\june_sucker.json

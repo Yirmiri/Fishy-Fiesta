@@ -6,6 +6,8 @@ import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntityModel;
@@ -111,6 +113,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.HECTORFISH, HectorfishEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -132,6 +135,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.HECTORFISH, HectorfishEntityRenderer::new);
 
             ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
             ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
