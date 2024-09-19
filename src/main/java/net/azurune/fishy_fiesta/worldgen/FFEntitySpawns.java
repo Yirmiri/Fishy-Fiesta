@@ -91,5 +91,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.KOI_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.KOI, 6, 4, 8);
         SpawnRestriction.register(FFEntities.KOI, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //BASS
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.BASS_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.BASS, 8, 1, 3);
+        SpawnRestriction.register(FFEntities.BASS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

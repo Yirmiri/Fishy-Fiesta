@@ -83,6 +83,11 @@ public class FFItems {
     public static final Item KOI = register("koi", new Item(FFProperties.ItemP.KOI));
     public static final Item KOI_BUCKET = register("koi_bucket", new EntityBucketItem(FFEntities.KOI, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item BASS_SPAWN_EGG = register("bass_spawn_egg", new SpawnEggItem(FFEntities.BASS, 0x737238, 0xbaab81, new Item.Settings()));
+    public static final Item BASS = register("bass", new Item(FFProperties.ItemP.BASS));
+    public static final Item COOKED_BASS = register("cooked_bass", new Item(FFProperties.ItemP.COOKED_BASS));
+    public static final Item BASS_BUCKET = register("bass_bucket", new EntityBucketItem(FFEntities.BASS, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     public static final Item NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", new SpawnEggItem(FFEntities.NOVAJELLY, 0x2b2d43, 0x88ff88, new Item.Settings()));
     public static final Item NOVAJELLY_BUCKET = register("novajelly_bucket", new EntityBucketItem(FFEntities.NOVAJELLY, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 

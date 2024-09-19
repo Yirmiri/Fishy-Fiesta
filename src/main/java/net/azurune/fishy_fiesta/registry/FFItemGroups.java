@@ -42,6 +42,11 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_RED_SNAPPER);
                         entries.add(FFItems.RED_SNAPPER_BUCKET);
 
+                        entries.add(FFItems.BASS_SPAWN_EGG);
+                        entries.add(FFItems.BASS);
+                        entries.add(FFItems.COOKED_BASS);
+                        entries.add(FFItems.BASS_BUCKET);
+
                         entries.add(FFItems.GOLDFISH_SPAWN_EGG);
                         entries.add(FFItems.GOLDFISH);
                         entries.add(FFItems.GOLDFISH_BUCKET);

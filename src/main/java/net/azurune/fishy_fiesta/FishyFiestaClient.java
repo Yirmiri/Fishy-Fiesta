@@ -1,5 +1,7 @@
 package net.azurune.fishy_fiesta;
 
+import net.azurune.fishy_fiesta.entities.fish.bass.BassEntityModel;
+import net.azurune.fishy_fiesta.entities.fish.bass.BassEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
@@ -114,6 +116,7 @@ public class FishyFiestaClient implements ClientModInitializer {
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
                 EntityModelLayerRegistry.registerModelLayer(FFModelLayers.HECTORFISH, HectorfishEntityModel::getTexturedModelData);
+                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
                 isModelLayerRegistered = true;
             }
 
@@ -136,6 +139,7 @@ public class FishyFiestaClient implements ClientModInitializer {
             EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
             EntityRendererRegistry.register(FFEntities.HECTORFISH, HectorfishEntityRenderer::new);
+            EntityRendererRegistry.register(FFEntities.BASS, BassEntityRenderer::new);
 
             ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
             ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);

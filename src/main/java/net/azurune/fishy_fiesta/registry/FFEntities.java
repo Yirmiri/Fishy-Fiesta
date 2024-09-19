@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
+import net.azurune.fishy_fiesta.entities.fish.bass.BassEntity;
 import net.azurune.fishy_fiesta.entities.fish.carp.CarpEntity;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntity;
@@ -73,6 +74,9 @@ public class FFEntities {
 
     public static final EntityType<HectorfishEntity> HECTORFISH = register("hectorfish", EntityType.Builder.create(HectorfishEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("hectorfish"));
+
+    public static final EntityType<BassEntity> BASS = register("bass", EntityType.Builder.create(BassEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("koi"));
 
     public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
             .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));
