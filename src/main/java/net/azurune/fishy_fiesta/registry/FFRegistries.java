@@ -35,5 +35,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.KOI, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.HECTORFISH, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.BASS, FishEntity.createFishAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CORNETFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 1.2f));
     }
 }
