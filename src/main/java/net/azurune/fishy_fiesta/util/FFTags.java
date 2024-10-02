@@ -40,6 +40,7 @@ public class FFTags {
         public static final TagKey<Biome> SILVER_FISH_CANT_SPAWN_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "silver_fish_cant_spawn_in"));
         public static final TagKey<Biome> BASS_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "bass_spawns_in"));
         public static final TagKey<Biome> CORNETFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "cornetfish_spawns_in"));
+        public static final TagKey<Biome> OARFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "oarfish_spawn_in"));
     }
 
     public static class EntityT {

@@ -243,5 +243,11 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .with(ItemEntry.builder(Items.BONE_MEAL))
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
+        //TETRA
+        builder.accept(FFEntities.OARFISH.getLootTableId(), LootTable.builder()
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(ItemEntry.builder(FFItems.OARFISH))
+                ));
     }
 }

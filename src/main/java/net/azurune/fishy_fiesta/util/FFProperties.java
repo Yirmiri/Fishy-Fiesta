@@ -74,5 +74,6 @@ public class FFProperties {
         public static final Item.Settings COOKED_BASS = new Item.Settings().food(FFFoods.COOKED_BASS);
 
         public static final Item.Settings CORNETFISH = new Item.Settings().food(FFFoods.CORNETFISH);
+        public static final Item.Settings OARFISH = new Item.Settings();
     }
 }

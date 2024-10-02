@@ -90,6 +90,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.HECTORFISH)
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
+                .add(FFItems.OARFISH)
         ;
     }
 
@@ -115,6 +116,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.HECTORFISH)
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
+                .add(FFItems.OARFISH)
         ;
     }
 

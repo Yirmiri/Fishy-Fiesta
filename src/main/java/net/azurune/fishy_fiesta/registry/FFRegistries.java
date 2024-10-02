@@ -36,5 +36,6 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.HECTORFISH, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.BASS, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.CORNETFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 1.2f));
+        FabricDefaultAttributeRegistry.register(FFEntities.OARFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_ARMOR, 3.0f).add(EntityAttributes.GENERIC_MAX_HEALTH, 10.0f).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.6f));
     }
 }

@@ -99,6 +99,10 @@ public class FFItems {
     public static final Item CORNETFISH = register("cornetfish", new Item(FFProperties.ItemP.CORNETFISH));
     public static final Item CORNETFISH_BUCKET = register("cornetfish_bucket", new EntityBucketItem(FFEntities.CORNETFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item OARFISH_SPAWN_EGG = register("oarfish_spawn_egg", new SpawnEggItem(FFEntities.OARFISH, 0x959592, 0xc76254, new Item.Settings()));
+    public static final Item OARFISH = register("oarfish", new Item(FFProperties.ItemP.OARFISH));
+    public static final Item OARFISH_BUCKET = register("oarfish_bucket", new EntityBucketItem(FFEntities.OARFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
 
     //INGREDIENTS
     public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC));

@@ -23,4 +23,5 @@ public class FFModelLayers {
     public static final EntityModelLayer HECTORFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "hectorfish"), "main");
     public static final EntityModelLayer BASS = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "bass"), "main");
     public static final EntityModelLayer CORNETFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "cornetfish"), "main");
+    public static final EntityModelLayer OARFISH = new EntityModelLayer(Identifier.of(FishyFiesta.MOD_ID, "oarfish"), "main");
 }

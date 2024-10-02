@@ -9,6 +9,7 @@ import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntity;
 import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntity;
 import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
+import net.azurune.fishy_fiesta.entities.fish.oarfish.OarfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
 import net.azurune.fishy_fiesta.entities.fish.silver_fish.SilverFishEntity;
@@ -81,6 +82,9 @@ public class FFEntities {
 
     public static final EntityType<CornetfishEntity> CORNETFISH = register("cornetfish", EntityType.Builder.create(CornetfishEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.8F, 0.2F).build("cornetfish"));
+
+    public static final EntityType<OarfishEntity> OARFISH = register("oarfish", EntityType.Builder.create(OarfishEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(8).dimensions(2.0F, 0.7F).build("oarfish"));
 
     public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
             .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));
