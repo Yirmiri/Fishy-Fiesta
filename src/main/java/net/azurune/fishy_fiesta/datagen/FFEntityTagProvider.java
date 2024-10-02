@@ -40,6 +40,8 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.PARROTFISH)
                 .add(FFEntities.SILVER_FISH)
                 .add(FFEntities.KOI)
+                .add(FFEntities.BASS)
+                .add(FFEntities.CORNETFISH)
         ;
     }
 

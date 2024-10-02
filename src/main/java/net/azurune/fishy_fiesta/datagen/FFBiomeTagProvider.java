@@ -32,6 +32,8 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendSilverfishCantSpawnIn();
         appendHectorfishSpawnsIn();
         appendKoiSpawnsIn();
+        appendBassSpawnsIn();
+        appendCornetfishSpawnsIn();
     }
 
     public void appendMackerelSpawnsIn() {
@@ -86,6 +88,22 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         getOrCreateTagBuilder(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
                 .add(BiomeKeys.RIVER)
                 .add(BiomeKeys.FROZEN_RIVER)
+        ;
+    }
+
+    public void appendBassSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.BASS_SPAWNS_IN)
+                .add(BiomeKeys.RIVER)
+                .add(BiomeKeys.SWAMP)
+        ;
+    }
+
+    public void appendCornetfishSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.KOI_SPAWNS_IN)
+                .add(BiomeKeys.WARM_OCEAN)
+                .add(BiomeKeys.DEEP_COLD_OCEAN)
+                .add(BiomeKeys.DEEP_OCEAN)
+                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
 

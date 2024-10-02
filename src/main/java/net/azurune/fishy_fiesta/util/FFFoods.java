@@ -47,4 +47,7 @@ public class FFFoods {
     public static final FoodComponent SILVER_FISH = new FoodComponent.Builder().nutrition(3).saturationModifier(1f).statusEffect(new StatusEffectInstance(StatusEffects.POISON, 30), 1.0f).statusEffect(new StatusEffectInstance(StatusEffects.BLINDNESS, 15), 0.5f).build();
     public static final FoodComponent KOI = new FoodComponent.Builder().nutrition(2).saturationModifier(0.1f).build();
     public static final FoodComponent HECTORFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(0.75f).build(); //HE SAID 3 QUARTERS SO .75 SATURATION
+    public static final FoodComponent BASS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+    public static final FoodComponent COOKED_BASS = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
+    public static final FoodComponent CORNETFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(0.3F).build();
 }

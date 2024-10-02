@@ -67,6 +67,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.SILVER_FISH_BUCKET, "Bucket of Silver Fish");
         generate(build, FFItems.KOI_BUCKET, "Bucket of Koi");
         generate(build, FFItems.HECTORFISH_BUCKET, "Bucket of Hectorfish");
+        generate(build, FFItems.BASS_BUCKET, "Bucket of Bass");
+        generate(build, FFItems.CORNETFISH_BUCKET, "Bucket of Cornetfish");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -75,6 +77,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.RED_SNAPPER, "Raw Red Snapper");
         generate(build, FFItems.RAINBOW_TROUT, "Raw Rainbow Trout");
         generate(build, FFItems.CARP, "Raw Carp");
+        generate(build, FFItems.BASS, "Raw Bass");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -107,6 +110,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.silver_fish", "Silver Fish");
         generate(build, "entity.fishy_fiesta.koi", "Koi");
         generate(build, "entity.fishy_fiesta.hectorfish", "Hectorfish");
+        generate(build, "entity.fishy_fiesta.bass", "Bass");
+        generate(build, "entity.fishy_fiesta.cornetfish", "Cornetfish");
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -234,6 +239,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "silver_fish.weight", "15lbs");
         build.add("item." + MOD_ID + "koi.weight", "16lbs");
         build.add("item." + MOD_ID + "hectorfish.weight", "8lbs");
+        build.add("item." + MOD_ID + "bass.weight", "12lbs");
+        build.add("item." + MOD_ID + "cornetfish.weight", "6lbs");
 
         //YAPPING TOOLTIPS COMPAT
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
