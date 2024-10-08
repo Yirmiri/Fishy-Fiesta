@@ -129,6 +129,9 @@ public class FFItems {
     public static final Item COPPER_CAN = register("copper_can", new Item(FFProperties.ItemP.GENERIC));
     public static final Item CERAMIC_SHARDS = register("ceramic_shards", new Item(FFProperties.ItemP.GENERIC));
     public static final Item EMERALD_AMULET = register("emerald_amulet", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item SHATTERED_PIKE = register("shattered_pike", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item FRACTURED_BLADE = register("fractured_blade", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item FRAGMENTED_STAFF = register("fragmented_staff", new Item(FFProperties.ItemP.GENERIC));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

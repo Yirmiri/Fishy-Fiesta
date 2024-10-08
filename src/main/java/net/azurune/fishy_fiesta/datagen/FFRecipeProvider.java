@@ -112,6 +112,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.EMERALD, FFItems.EMERALD_AMULET, "emerald_amulet");
 
         createTrimDupeRecipe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Ingredient.ofItems(FFItems.SILVER_PEARL));
+
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SHATTERED_PIKE, "shattered_pike");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.CRYING_OBSIDIAN, FFItems.FRACTURED_BLADE, "fractured_blade");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.PRISMARINE, FFItems.FRAGMENTED_STAFF, "fragmented_staff");
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {

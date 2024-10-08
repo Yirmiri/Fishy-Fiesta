@@ -90,6 +90,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.COPPER_CAN, "§7Copper Can");
         generate(build, FFItems.CERAMIC_SHARDS, "§7Ceramic Shards");
         generate(build, FFItems.EMERALD_AMULET, "§7Emerald Amulet");
+        generate(build, FFItems.SHATTERED_PIKE, "§7Shattered Pike");
+        generate(build, FFItems.FRACTURED_BLADE, "§7Fractured Blade");
+        generate(build, FFItems.FRAGMENTED_STAFF, "§7Fragmented Staff");
 
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");

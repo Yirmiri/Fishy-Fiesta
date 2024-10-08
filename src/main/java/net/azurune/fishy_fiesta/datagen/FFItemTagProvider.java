@@ -63,6 +63,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.FRAGMENTED_UTENSIL)
                 .add(FFItems.STAINED_LENS)
                 .add(FFItems.EMERALD_AMULET)
+                .add(FFItems.SHATTERED_PIKE)
+                .add(FFItems.FRAGMENTED_STAFF)
+                .add(FFItems.FRACTURED_BLADE)
         ;
     }
 

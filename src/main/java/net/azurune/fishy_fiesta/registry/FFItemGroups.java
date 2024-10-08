@@ -168,6 +168,9 @@ public class FFItemGroups {
                         entries.add(FFItems.FRAGMENTED_UTENSIL);
                         entries.add(FFItems.STAINED_LENS);
                         entries.add(FFItems.ANOMALOUS_DEVICE);
+                        entries.add(FFItems.FRAGMENTED_STAFF);
+                        entries.add(FFItems.SHATTERED_PIKE);
+                        entries.add(FFItems.FRACTURED_BLADE);
                     }).build());
     public static void registerItemGroups () {
 
