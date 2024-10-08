@@ -16,7 +16,14 @@ public class FFLootTables {
     public static final RegistryKey<LootTable> FISHING_FOREST_FISH = register("gameplay/fishing/forest/fish");
     public static final RegistryKey<LootTable> FISHING_FOREST_JUNK = register("gameplay/fishing/forest/junk");
     public static final RegistryKey<LootTable> FISHING_FOREST_TREASURE = register("gameplay/fishing/forest/treasure");
-    public static final RegistryKey<LootTable> FISHING_FOREST_CRATE = register("gameplay/fishing/forest/crate");
+
+    public static final RegistryKey<LootTable> FISHING_RIVER = register("gameplay/fishing/river");
+    public static final RegistryKey<LootTable> FISHING_RIVER_FISH = register("gameplay/fishing/river/fish");
+    public static final RegistryKey<LootTable> FISHING_RIVER_JUNK = register("gameplay/fishing/river/junk");
+    public static final RegistryKey<LootTable> FISHING_RIVER_TREASURE = register("gameplay/fishing/river/treasure");
+
+    //CRATES
+    public static final RegistryKey<LootTable> FISHING_CRATES_OAK = register("gameplay/fishing/crates/oak");
 
     private static RegistryKey<LootTable> register(String path) {
         return RegistryKey.of(RegistryKeys.LOOT_TABLE, Identifier.of(FishyFiesta.MOD_ID, path));

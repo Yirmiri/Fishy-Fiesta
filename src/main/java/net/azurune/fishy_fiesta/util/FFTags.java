@@ -17,15 +17,16 @@ public class FFTags {
 
     public static class ItemT {
         public static final TagKey<Item> WEIGHTED_FISH = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "weighted_fish"));
-        public static final TagKey<Item> MOSSFIN_FOODS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "mossfin_foods"));
         public static final TagKey<Item> PARROTFISH_LARGE_FOODS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "parrotfish_large_foods"));
         public static final TagKey<Item> PARROTFISH_SMALL_FOODS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "parrotfish_small_foods"));
+        public static final TagKey<Item> JUNK_ITEMS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "junk_items"));
     }
 
     public static class BiomeT {
         //FISHING CLIMATES
         public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "has_modded_fishing_tables"));
         public static final TagKey<Biome> FISHING_IN_FOREST = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_forest"));
+        public static final TagKey<Biome> FISHING_IN_RIVER = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_river"));
 
         //FISH SPAWNING
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mackerel_spawns_in"));

@@ -24,11 +24,25 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimMaterials();
         appendWeightedFish();
         appendFishingEnchantable();
-        appendMossfinFoods();
         appendAxolotlFood();
         appendBeaconPaymentItems();
         appendParrotfishLargeFoods();
         appendParrotfishSmallFoods();
+        appendJunkItems();
+    }
+
+    public void appendJunkItems() {
+        getOrCreateTagBuilder(FFTags.ItemT.JUNK_ITEMS)
+                .add(FFItems.CLUMP_OF_MOSS)
+                .add(FFItems.COPPER_CAN)
+                .add(FFItems.IRON_CAN)
+                .add(FFItems.CERAMIC_SHARDS)
+                .add(FFItems.ANCIENT_GADGET)
+                .add(FFItems.ANOMALOUS_DEVICE)
+                .add(FFItems.FRAGMENTED_UTENSIL)
+                .add(FFItems.STAINED_LENS)
+                .add(FFItems.EMERALD_AMULET)
+        ;
     }
 
     public void appendParrotfishLargeFoods() {
@@ -117,12 +131,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
                 .add(FFItems.OARFISH)
-        ;
-    }
-
-    public void appendMossfinFoods() {
-        getOrCreateTagBuilder(FFTags.ItemT.MOSSFIN_FOODS)
-                .add(FFItems.CLUMP_OF_MOSS)
         ;
     }
 

@@ -82,7 +82,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
 
     public void appendImpactProjectile() {
         getOrCreateTagBuilder(EntityTypeTags.IMPACT_PROJECTILES)
-                .add(FFEntities.EMPTY_BOTTLE)
+                .add(FFEntities.BRITTLE_BOTTLE)
                 .add(FFEntities.SWORDFISH)
         ;
     }

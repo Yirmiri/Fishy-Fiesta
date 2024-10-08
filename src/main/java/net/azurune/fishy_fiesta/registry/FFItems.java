@@ -103,20 +103,29 @@ public class FFItems {
     public static final Item OARFISH = register("oarfish", new Item(FFProperties.ItemP.OARFISH));
     public static final Item OARFISH_BUCKET = register("oarfish_bucket", new EntityBucketItem(FFEntities.OARFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
-
     //INGREDIENTS
     public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC));
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MURKY_PEARL = register("murky_pearl", new Item(FFProperties.ItemP.GENERIC_UNCOMMON));
     public static final Item ROSE_PEARL = register("rose_pearl", new Item(FFProperties.ItemP.GENERIC_EPIC));
-    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
 
     //MISC
     public static final Item JELLYPUNCH_JUICE = register("jellypunch_juice", new JellypunchJuiceItem(FFProperties.ItemP.JELLYPUNCH, 32, FFFoods.JELLYPUNCH_DURATION, FFFoods.JELLYPUNCH_AMPLIFIER));
     public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
     public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
-    public static final Item EMPTY_BOTTLE = register("empty_bottle", new EmptyBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
+
+    //JUNK
+    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item BRITTLE_BOTTLE = register("brittle_bottle", new BrittleBottleItem(FFProperties.ItemP.GENERIC));
+    public static final Item ANCIENT_GADGET = register("ancient_gadget", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item ANOMALOUS_DEVICE = register("anomalous_device", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item FRAGMENTED_UTENSIL = register("fragmented_utensil", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item STAINED_LENS = register("stained_lens", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item IRON_CAN = register("iron_can", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item COPPER_CAN = register("copper_can", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item CERAMIC_SHARDS = register("ceramic_shards", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item EMERALD_AMULET = register("emerald_amulet", new Item(FFProperties.ItemP.GENERIC));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

@@ -8,6 +8,7 @@ public class FFConfig {
 
     //CONTENT
     public static final ForgeConfigSpec.BooleanValue ENABLE_WEIGHT_TOOLTIPS;
+    public static final ForgeConfigSpec.IntValue BOTTLED_MESSAGES_COUNT;
 
     //BALANCE
     public static final ForgeConfigSpec.BooleanValue HIGH_SHRIMP_STACKS;
@@ -25,6 +26,10 @@ public class FFConfig {
         ENABLE_WEIGHT_TOOLTIPS = BUILDER
                 .comment("Should fish have tooltips to display their weight? Does not impact gameplay. (default: true)")
                 .define("enableWeightTooltips", true);
+
+        BOTTLED_MESSAGES_COUNT = BUILDER
+                .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 62)")
+                .defineInRange("bottledMessagesCount", 62, 0,1069);
 
         BUILDER.pop();
 

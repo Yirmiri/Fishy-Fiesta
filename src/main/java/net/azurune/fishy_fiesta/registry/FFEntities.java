@@ -13,7 +13,7 @@ import net.azurune.fishy_fiesta.entities.fish.oarfish.OarfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
 import net.azurune.fishy_fiesta.entities.fish.silver_fish.SilverFishEntity;
-import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
+import net.azurune.fishy_fiesta.entities.misc.BrittleBottleEntity;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
 import net.azurune.fishy_fiesta.entities.misc.lava_fishing.LavaFishingBobberEntity;
@@ -89,8 +89,8 @@ public class FFEntities {
     public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
             .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));
 
-    public static final EntityType<EmptyBottleEntity> EMPTY_BOTTLE = register("empty_bottle", EntityType.Builder.<EmptyBottleEntity>create(EmptyBottleEntity::new, SpawnGroup.MISC)
-            .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("empty_bottle"));
+    public static final EntityType<BrittleBottleEntity> BRITTLE_BOTTLE = register("brittle_bottle", EntityType.Builder.<BrittleBottleEntity>create(BrittleBottleEntity::new, SpawnGroup.MISC)
+            .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("brittle_bottle"));
 
     public static final EntityType<SwordfishEntity> SWORDFISH = register("swordfish", EntityType.Builder.<SwordfishEntity>create(SwordfishEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("swordfish"));

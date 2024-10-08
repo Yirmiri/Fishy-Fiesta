@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.block.Blocks;
+import net.minecraft.data.server.recipe.CookingRecipeJsonBuilder;
 import net.minecraft.data.server.recipe.RecipeExporter;
 import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
 import net.minecraft.item.Item;
@@ -69,7 +70,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 FFItems.RED_SNAPPER, FFItems.COOKED_RED_SNAPPER, 0F);
 
         createTwoByTwoRecipe(Blocks.MOSS_BLOCK, 1, Ingredient.ofItems(FFItems.CLUMP_OF_MOSS));
-        createONERecipe(FFItems.CLUMP_OF_MOSS, 4, Ingredient.ofItems(Blocks.MOSS_BLOCK));
 
         offerFoodCookingRecipe(exporter, "furnace", RecipeSerializer.SMELTING, SmeltingRecipe::new, 200,
                 FFItems.RAINBOW_TROUT, FFItems.COOKED_RAINBOW_TROUT, 0.35F);
@@ -97,6 +97,19 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
                 FFItems.BASS, FFItems.COOKED_BASS, 0F);
+
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.IRON_INGOT, FFItems.IRON_CAN, "iron_can");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.COPPER_INGOT, FFItems.COPPER_CAN, "copper_can");
+
+        createONERecipe(RecipeCategory.BUILDING_BLOCKS, FFItems.CLUMP_OF_MOSS, 4, Ingredient.ofItems(Blocks.MOSS_BLOCK));
+        createONERecipe(RecipeCategory.MISC, Items.BRICK, 4, Ingredient.ofItems(FFItems.CERAMIC_SHARDS));
+
+        offerJunkSmeltingRecipe(RecipeCategory.BUILDING_BLOCKS, exporter, Items.GLASS, FFItems.BRITTLE_BOTTLE, "brittle_bottle");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.AMETHYST_SHARD, FFItems.ANCIENT_GADGET, "ancient_gadget");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.FRAGMENTED_UTENSIL, "fragmented_utensil");
+        offerJunkSmeltingRecipe(RecipeCategory.BUILDING_BLOCKS, exporter, Items.GLASS, FFItems.STAINED_LENS, "stained_lens");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.REDSTONE, FFItems.ANOMALOUS_DEVICE, "anomalous_device");
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.EMERALD, FFItems.EMERALD_AMULET, "emerald_amulet");
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -106,6 +119,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("##");
     }
 
+    public static void offerJunkSmeltingRecipe(RecipeCategory category, RecipeExporter exporter, ItemConvertible output, ItemConvertible input, String string) {
+        CookingRecipeJsonBuilder.createSmelting(Ingredient.ofItems(input), category, output, 0.15F, 100).criterion(hasItem(input), conditionsFromItem(input)).offerTo(exporter, output + "_from_" + string);
+    }
+
     public static ShapedRecipeJsonBuilder createTwoByTwoRecipe(ItemConvertible output, int count, Ingredient input) {
         return ShapedRecipeJsonBuilder.create(RecipeCategory.BUILDING_BLOCKS, output, count)
                 .input('#', input)
@@ -113,8 +130,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("##");
     }
 
-    public static ShapedRecipeJsonBuilder createONERecipe(ItemConvertible output, int count, Ingredient input) {
-        return ShapedRecipeJsonBuilder.create(RecipeCategory.BUILDING_BLOCKS, output, count)
+    public static ShapedRecipeJsonBuilder createONERecipe(RecipeCategory category, ItemConvertible output, int count, Ingredient input) {
+        return ShapedRecipeJsonBuilder.create(category, output, count)
                 .input('#', input)
                 .pattern("#");
     }

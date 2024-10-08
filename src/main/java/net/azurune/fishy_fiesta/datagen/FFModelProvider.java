@@ -1,6 +1,5 @@
 package net.azurune.fishy_fiesta.datagen;
 
-import com.google.gson.JsonElement;
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
@@ -10,7 +9,6 @@ import net.minecraft.block.Block;
 import net.minecraft.data.client.*;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.Identifier;
-import net.minecraft.util.math.Direction;
 
 import java.util.Optional;
 
@@ -39,6 +37,14 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator generator) {
+        generator.register(FFItems.EMERALD_AMULET, Models.GENERATED);
+        generator.register(FFItems.CERAMIC_SHARDS, Models.GENERATED);
+        generator.register(FFItems.IRON_CAN, Models.GENERATED);
+        generator.register(FFItems.COPPER_CAN, Models.GENERATED);
+        generator.register(FFItems.STAINED_LENS, Models.GENERATED);
+        generator.register(FFItems.ANCIENT_GADGET, Models.GENERATED);
+        generator.register(FFItems.ANOMALOUS_DEVICE, Models.GENERATED);
+        generator.register(FFItems.FRAGMENTED_UTENSIL, Models.GENERATED);
         generator.register(FFItems.MACKEREL_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.MACKEREL, Models.GENERATED);
         generator.register(FFItems.COOKED_MACKEREL, Models.GENERATED);
@@ -68,7 +74,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFBlocks.MURKY_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFBlocks.ROSE_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFItems.MESSAGE_IN_A_BOTTLE, Models.GENERATED);
-        generator.register(FFItems.EMPTY_BOTTLE, Models.GENERATED);
+        generator.register(FFItems.BRITTLE_BOTTLE, Models.GENERATED);
         generator.register(FFItems.SWORDFISH, Models.GENERATED);
         generator.register(FFItems.CROWNFISH_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.CROWNFISH, Models.GENERATED);
@@ -112,6 +118,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.OARFISH, Models.GENERATED);
         generator.register(FFItems.OARFISH_BUCKET, Models.GENERATED);
     }
+
     public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
     public static final Model TEMPLATE_CHAINED_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_chained_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
     public static final Model TEMPLATE_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);

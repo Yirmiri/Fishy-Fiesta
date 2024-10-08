@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ancient_gadget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:ancient_gadget"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:amethyst_shard_from_ancient_gadget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ancient_gadget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:amethyst_shard_from_ancient_gadget"
+    ]
+  }
+}

@@ -47,7 +47,7 @@
         {
           "type": "minecraft:loot_table",
           "quality": 3,
-          "value": "fishy_fiesta:gameplay/fishing/forest/crate",
+          "value": "fishy_fiesta:gameplay/fishing/crates/oak",
           "weight": 2
         }
       ],

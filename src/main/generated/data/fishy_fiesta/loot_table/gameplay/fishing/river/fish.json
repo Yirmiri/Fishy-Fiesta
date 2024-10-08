@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:june_sucker",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:rainbow_trout",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:carp",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bass",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:goldfish",
+          "quality": 1,
+          "weight": 38
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 55
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

@@ -1,8 +1,9 @@
-// 1.21	2024-10-07T23:43:48.1674461	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21	2024-10-08T04:18:07.08587	Fishy Fiesta/Tags for minecraft:worldgen/biome
 cd5625952c68ebd32bd5af92287aa1ff28d4529a data\fishy_fiesta\tags\worldgen\biome\carp_spawns_in.json
 6410267e4c6c6e433ffa5df5cb5f1fefed919409 data\fishy_fiesta\tags\worldgen\biome\parrotfish_spawns_in.json
-35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\hectorfish_spawns_in.json
 3a8d281584c0df02db2de45b5148feea3cc913a8 data\fishy_fiesta\tags\worldgen\biome\fishing_in_forest.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\hectorfish_spawns_in.json
+3437f146e7780b8779e1617366226f1892d8a533 data\fishy_fiesta\tags\worldgen\biome\fishing_in_river.json
 3a8d281584c0df02db2de45b5148feea3cc913a8 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 b85752d3bad40e5e33cc1b10afe726bbce1b3dff data\fishy_fiesta\tags\worldgen\biome\silver_fish_cant_spawn_in.json
 d2b6ea28fbe1dd35fedb1de17cf7b80e560aa110 data\fishy_fiesta\tags\worldgen\biome\red_snapper_spawns_in.json
@@ -12,7 +13,7 @@ d0700d316a229c4f2b2bea5f22b15945fce6ec87 data\fishy_fiesta\tags\worldgen\biome\g
 0cd5fabbb6bb742d952825ec6b66d1a86b78354b data\fishy_fiesta\tags\worldgen\biome\tetra_spawns_in.json
 695b41a7b3c0e8bb38a6756dc4d2fd841a8709ef data\fishy_fiesta\tags\worldgen\biome\sacabambaspis_spawns_in.json
 4fd5672b3dfe3cfb29a57b9e99522eccf4ead605 data\fishy_fiesta\tags\worldgen\biome\oarfish_spawn_in.json
-86c967588edfb3d186f174b860e551f09808746f data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
+0cc32c19ac62122a91c39cc34201ac6abf94b85e data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
 f41f50712808399b718e4db9a48bda2255480776 data\fishy_fiesta\tags\worldgen\biome\koi_spawns_in.json
 9122d80c1fc9b56b95891ff8e731935e5fb49840 data\fishy_fiesta\tags\worldgen\biome\june_sucker_spawns_in.json
 0f241c94b10e4b16b4304f66ad949bb089955b1e data\fishy_fiesta\tags\worldgen\biome\mossfin_spawns_in.json

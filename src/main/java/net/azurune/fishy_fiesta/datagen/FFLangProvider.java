@@ -80,6 +80,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.CARP, "Raw Carp");
         generate(build, FFItems.BASS, "Raw Bass");
 
+        //fake rarities cuz too much effort
+        generate(build, FFItems.CLUMP_OF_MOSS, "§7Clump of Moss");
+        generate(build, FFItems.ANCIENT_GADGET, "§7Ancient Gadget");
+        generate(build, FFItems.ANOMALOUS_DEVICE, "§7Anomalous Device");
+        generate(build, FFItems.FRAGMENTED_UTENSIL, "§7Fragmented Utensil");
+        generate(build, FFItems.STAINED_LENS, "§7Stained Lens");
+        generate(build, FFItems.IRON_CAN, "§7Iron Can");
+        generate(build, FFItems.COPPER_CAN, "§7Copper Can");
+        generate(build, FFItems.CERAMIC_SHARDS, "§7Ceramic Shards");
+        generate(build, FFItems.EMERALD_AMULET, "§7Emerald Amulet");
+
         generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         generate(build, "trim_material.fishy_fiesta.rose_pearl", "Rose Material");
@@ -193,7 +204,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg32", "You're the moron they built to make me an idiot");
         build.add("bottle_message.fishy_fiesta.msg33", "Sir, I need a weapon");
         build.add("bottle_message.fishy_fiesta.msg34", "Finish The Fight");
-        build.add("bottle_message.fishy_fiesta.msg35", "One Final Effort");
+        build.add("bottle_message.fishy_fiesta.msg35", "I'm writing this one during a category 5 hurricane");
         build.add("bottle_message.fishy_fiesta.msg36", "All gamblers quit before their big win");
         build.add("bottle_message.fishy_fiesta.msg37", "Guess we doin circles now");
         build.add("bottle_message.fishy_fiesta.msg38", "Were it so easy...");

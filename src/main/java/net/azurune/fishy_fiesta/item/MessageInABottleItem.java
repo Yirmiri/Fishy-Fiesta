@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.item;
 
+import net.azurune.fishy_fiesta.FFConfig;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.advancement.criterion.Criteria;
 import net.minecraft.entity.LivingEntity;
@@ -27,17 +28,17 @@ public class MessageInABottleItem extends Item {
             Criteria.CONSUME_ITEM.trigger(player, stack);
             player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
-            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(62)), true);
+            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
             player.getItemCooldownManager().set(this, 20);
         }
 
         stack.decrementUnlessCreative(1, user);
 
         if (stack.isEmpty()) {
-            return new ItemStack(FFItems.EMPTY_BOTTLE);
+            return new ItemStack(FFItems.BRITTLE_BOTTLE);
         } else {
             if (user instanceof PlayerEntity playerEntity && !playerEntity.isInCreativeMode()) {
-                ItemStack itemStack = new ItemStack(FFItems.EMPTY_BOTTLE);
+                ItemStack itemStack = new ItemStack(FFItems.BRITTLE_BOTTLE);
                 if (!playerEntity.getInventory().insertStack(itemStack)) {
                     playerEntity.dropItem(itemStack, false);
                 }

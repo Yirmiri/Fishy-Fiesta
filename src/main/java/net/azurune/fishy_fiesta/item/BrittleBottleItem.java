@@ -1,6 +1,6 @@
 package net.azurune.fishy_fiesta.item;
 
-import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
+import net.azurune.fishy_fiesta.entities.misc.BrittleBottleEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.ProjectileEntity;
 import net.minecraft.item.Item;
@@ -15,8 +15,8 @@ import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.Position;
 import net.minecraft.world.World;
 
-public class EmptyBottleItem extends Item implements ProjectileItem {
-    public EmptyBottleItem(Item.Settings settings) {
+public class BrittleBottleItem extends Item implements ProjectileItem {
+    public BrittleBottleItem(Item.Settings settings) {
         super(settings);
     }
 
@@ -27,7 +27,7 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
                 SoundEvents.ENTITY_SNOWBALL_THROW, SoundCategory.NEUTRAL, 0.5F, 0.4F / (world.random.nextFloat() * 0.4F + 0.8F));
 
         if (!world.isClient) {
-            EmptyBottleEntity emptyBottleEntity = new EmptyBottleEntity(world, user);
+            BrittleBottleEntity emptyBottleEntity = new BrittleBottleEntity(world, user);
             emptyBottleEntity.setItem(itemStack);
             emptyBottleEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 0.25F + world.random.nextFloat(), 3.0F);
             world.spawnEntity(emptyBottleEntity);
@@ -43,8 +43,8 @@ public class EmptyBottleItem extends Item implements ProjectileItem {
 
     @Override
     public ProjectileEntity createEntity(World world, Position pos, ItemStack stack, Direction direction) {
-        EmptyBottleEntity emptyBottleEntity = new EmptyBottleEntity(world, pos.getX(), pos.getY(), pos.getZ());
-        emptyBottleEntity.setItem(stack);
-        return emptyBottleEntity;
+        BrittleBottleEntity brittleBottleEntity = new BrittleBottleEntity(world, pos.getX(), pos.getY(), pos.getZ());
+        brittleBottleEntity.setItem(stack);
+        return brittleBottleEntity;
     }
 }

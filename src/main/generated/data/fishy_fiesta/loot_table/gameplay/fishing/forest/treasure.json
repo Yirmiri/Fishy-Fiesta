@@ -6,8 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:goldfish",
-          "weight": 60
+          "name": "fishy_fiesta:goldfish"
         }
       ],
       "rolls": 1.0

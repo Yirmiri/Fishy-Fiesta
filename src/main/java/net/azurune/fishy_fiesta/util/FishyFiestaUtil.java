@@ -15,13 +15,18 @@ import java.util.Set;
 
 public class FishyFiestaUtil {
     public static boolean canGetModdedFishingLoot(World world, BlockPos pos) {
-        return world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST);
+        return world.getBiome(pos).isIn(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES);
     }
-
+//todo: simplify
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
         if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
             return FFLootTables.FISHING_FOREST;
-        } else return LootTables.FISHING_GAMEPLAY; //fallback loot table
+        }
+
+        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_RIVER)) {
+            return FFLootTables.FISHING_RIVER;
+        }
+        else return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }
 
     public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");

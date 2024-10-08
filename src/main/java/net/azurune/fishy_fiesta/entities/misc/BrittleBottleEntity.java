@@ -17,22 +17,22 @@ import net.minecraft.util.hit.EntityHitResult;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.world.World;
 
-public class EmptyBottleEntity extends ThrownItemEntity {
-    public EmptyBottleEntity(EntityType<? extends EmptyBottleEntity> entityType, World world) {
+public class BrittleBottleEntity extends ThrownItemEntity {
+    public BrittleBottleEntity(EntityType<? extends BrittleBottleEntity> entityType, World world) {
         super(entityType, world);
     }
 
-    public EmptyBottleEntity(World world, LivingEntity owner) {
-        super(FFEntities.EMPTY_BOTTLE, owner, world);
+    public BrittleBottleEntity(World world, LivingEntity owner) {
+        super(FFEntities.BRITTLE_BOTTLE, owner, world);
     }
 
-    public EmptyBottleEntity(World world, double x, double y, double z) {
-        super(FFEntities.EMPTY_BOTTLE, x, y, z, world);
+    public BrittleBottleEntity(World world, double x, double y, double z) {
+        super(FFEntities.BRITTLE_BOTTLE, x, y, z, world);
     }
 
     @Override
     protected Item getDefaultItem() {
-        return FFItems.EMPTY_BOTTLE;
+        return FFItems.BRITTLE_BOTTLE;
     }
 
     @Override
