@@ -1,6 +1,5 @@
-package net.azurune.fishy_fiesta.datagen;
+package net.azurune.fishy_fiesta.datagen.loot;
 
-import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.registry.FFLootTables;
 import net.azurune.fishy_fiesta.util.FishingRarities;
@@ -9,7 +8,6 @@ import net.fabricmc.fabric.api.datagen.v1.provider.SimpleFabricLootTableProvider
 import net.minecraft.item.Items;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
-import net.minecraft.loot.LootTables;
 import net.minecraft.loot.condition.EntityPropertiesLootCondition;
 import net.minecraft.loot.context.LootContext;
 import net.minecraft.loot.context.LootContextTypes;

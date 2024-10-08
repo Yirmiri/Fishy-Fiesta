@@ -1,6 +1,9 @@
 package net.azurune.fishy_fiesta;
 
 import net.azurune.fishy_fiesta.datagen.*;
+import net.azurune.fishy_fiesta.datagen.loot.FFEntityLootTableProvider;
+import net.azurune.fishy_fiesta.datagen.loot.FFFishingLootProvider;
+import net.azurune.fishy_fiesta.datagen.loot.FFLootTableProvider;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 

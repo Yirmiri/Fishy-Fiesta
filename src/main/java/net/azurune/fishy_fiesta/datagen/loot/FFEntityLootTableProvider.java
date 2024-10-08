@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta.datagen;
+package net.azurune.fishy_fiesta.datagen.loot;
 
 import net.azurune.fishy_fiesta.registry.FFEntities;
 import net.azurune.fishy_fiesta.registry.FFItems;
