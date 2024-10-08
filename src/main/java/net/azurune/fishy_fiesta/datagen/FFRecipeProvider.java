@@ -110,6 +110,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerJunkSmeltingRecipe(RecipeCategory.BUILDING_BLOCKS, exporter, Items.GLASS, FFItems.STAINED_LENS, "stained_lens");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.REDSTONE, FFItems.ANOMALOUS_DEVICE, "anomalous_device");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.EMERALD, FFItems.EMERALD_AMULET, "emerald_amulet");
+
+        createTrimDupeRecipe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Ingredient.ofItems(FFItems.SILVER_PEARL));
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -121,6 +123,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
     public static void offerJunkSmeltingRecipe(RecipeCategory category, RecipeExporter exporter, ItemConvertible output, ItemConvertible input, String string) {
         CookingRecipeJsonBuilder.createSmelting(Ingredient.ofItems(input), category, output, 0.15F, 100).criterion(hasItem(input), conditionsFromItem(input)).offerTo(exporter, output + "_from_" + string);
+    }
+
+    public static ShapedRecipeJsonBuilder createTrimDupeRecipe(ItemConvertible output, Ingredient input) {
+        return ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, output, 2)
+                .input('#', input).input('@', output).input('!', Items.DIAMOND)
+                .pattern("!!!")
+                .pattern("!@!")
+                .pattern("!#!");
     }
 
     public static ShapedRecipeJsonBuilder createTwoByTwoRecipe(ItemConvertible output, int count, Ingredient input) {

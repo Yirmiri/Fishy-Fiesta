@@ -42,14 +42,12 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(LootTableEntry.builder(FFLootTables.FISHING_CRATES_OAK).weight(2).quality(3)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_FOREST_FISH, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(FFItems.MACKEREL).weight(55).quality(0))
                 .with(ItemEntry.builder(FFItems.CARP).weight(50).quality(0))
                 .with(ItemEntry.builder(FFItems.BASS).weight(45).quality(0))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_FOREST_JUNK, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(Items.BOWL).weight(10).quality(-1))
                 .with(ItemEntry.builder(Items.KELP).weight(10).quality(-1))
@@ -65,7 +63,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(3).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_FOREST_TREASURE, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(FFItems.GOLDFISH).weight(1).quality(0))
                 .build()
@@ -79,17 +76,15 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(LootTableEntry.builder(FFLootTables.FISHING_CRATES_OAK).weight(2).quality(3)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_RIVER_FISH, LootTable.builder().pool(LootPool.builder()
-                .with(ItemEntry.builder(FFItems.JUNE_SUCKER).weight(50).quality(0))
                 .with(ItemEntry.builder(FFItems.RAINBOW_TROUT).weight(55).quality(0))
+                .with(ItemEntry.builder(FFItems.JUNE_SUCKER).weight(50).quality(0))
                 .with(ItemEntry.builder(FFItems.CARP).weight(45).quality(0))
                 .with(ItemEntry.builder(FFItems.BASS).weight(45).quality(0))
                 .with(ItemEntry.builder(FFItems.GOLDFISH).weight(38).quality(1))
                 .with(ItemEntry.builder(Items.SALMON).weight(55).quality(0))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_RIVER_JUNK, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(Items.BOWL).weight(10).quality(-1))
                 .with(ItemEntry.builder(Items.KELP).weight(10).quality(-1))
@@ -104,7 +99,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(3).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
                 .build()
         ));
-
         builder.accept(FFLootTables.FISHING_RIVER_TREASURE, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(FFItems.GOLDFISH).weight(1).quality(0))
                 .build()

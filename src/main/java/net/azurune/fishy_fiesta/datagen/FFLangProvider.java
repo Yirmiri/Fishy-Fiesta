@@ -100,9 +100,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFBlocks.ROSE_PEARL_BLOCK, "Block of Rose Pearls");
 
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
+        generate(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, "Smithing Template");
 
         //ENCHANTMENTS
         build.add("enchantment.fishy_fiesta.plundering", "Plundering");
+        build.add("enchantment.fishy_fiesta.angling", "Angling");
+        build.add("enchantment.fishy_fiesta.hot_rod", "Hot Rod");
+        build.add("enchantment.fishy_fiesta.dual_rod", "Dual Rod");
+
+        //TRIMS
+        build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
 
         generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");

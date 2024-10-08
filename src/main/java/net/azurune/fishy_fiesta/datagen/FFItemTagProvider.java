@@ -29,6 +29,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendParrotfishLargeFoods();
         appendParrotfishSmallFoods();
         appendJunkItems();
+        appendTrimTemplates();
+    }
+
+    public void appendTrimTemplates() {
+        getOrCreateTagBuilder(ItemTags.TRIM_TEMPLATES)
+                .add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE)
+        ;
     }
 
     public void appendJunkItems() {

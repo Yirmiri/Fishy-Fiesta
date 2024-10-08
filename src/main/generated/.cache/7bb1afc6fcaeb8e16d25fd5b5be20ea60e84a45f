@@ -1,4 +1,4 @@
-// 1.21	2024-10-08T04:18:07.1696464	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-10-08T15:01:56.5121995	Fishy Fiesta/Block Loot Tables
 51bff31f73d531935d66c28dbf3f706799a7d858 data\fishy_fiesta\loot_table\blocks\dead_hammer_coral_block.json
 3a2a5b06e748825c65d44455d077a83e09c171b6 data\fishy_fiesta\loot_table\blocks\puffer_block.json
 4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\minecraft\loot_table\blocks\dead_fire_coral_fan.json
@@ -36,8 +36,8 @@ c4aae7c37824f0b9d6281ecd3654171843d2396e data\fishy_fiesta\loot_table\blocks\flo
 155662f401f10f857319fe5613a99577c0e616d9 data\fishy_fiesta\loot_table\blocks\silver_pearl_block.json
 53690607deedcaa9492b5b25df816ef4fd32802f data\fishy_fiesta\loot_table\blocks\mossy_birch_crate.json
 60708e59a27bc097a67136081dbc374674e00804 data\fishy_fiesta\loot_table\blocks\chained_spruce_crate.json
-9b10e8b4706255dbde855d64b9ab1a0821432f73 data\fishy_fiesta\loot_table\blocks\dead_pillar_coral_block.json
 eccf542c8df5d4df3cbcf573502b362b53f1e5a7 data\fishy_fiesta\loot_table\blocks\spruce_crate.json
+9b10e8b4706255dbde855d64b9ab1a0821432f73 data\fishy_fiesta\loot_table\blocks\dead_pillar_coral_block.json
 0d1b627724f029de45a10d48a68b5ce0bef7d5df data\fishy_fiesta\loot_table\blocks\mossy_jungle_crate.json
 e4de316cae609853d358f1ebd48de1880757f0f3 data\fishy_fiesta\loot_table\blocks\chained_mangrove_crate.json
 52fb1dfce2b5f5f7c86d8d9766abd6f4b8c1f9c0 data\fishy_fiesta\loot_table\blocks\murky_pearl_block.json
@@ -60,5 +60,5 @@ f3c9921661ae2d777ca7813e02710b5ce998c056 data\fishy_fiesta\loot_table\blocks\dea
 b58d906f2cdea4cc7c4c99dd0fcdf5aff001dfae data\fishy_fiesta\loot_table\blocks\chained_oak_crate.json
 2c3bc9ece64f368e961a74a1d1fa7eda41bf55d5 data\fishy_fiesta\loot_table\blocks\chained_jungle_crate.json
 a52711d514cc4c191597bdcac5f39808fc985d75 data\fishy_fiesta\loot_table\blocks\sun_coral_fan.json
-df93b494cbbb2a214bf2dc02b6a4ff208a5caf4d data\fishy_fiesta\loot_table\blocks\dead_hammer_coral.json
 540f765f262d473f46802339a337e6a232d07543 data\fishy_fiesta\loot_table\blocks\mossy_dark_oak_crate.json
+df93b494cbbb2a214bf2dc02b6a4ff208a5caf4d data\fishy_fiesta\loot_table\blocks\dead_hammer_coral.json

@@ -7,6 +7,7 @@ import net.azurune.fishy_fiesta.util.FFProperties;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.EntityBucketItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.SmithingTemplateItem;
 import net.minecraft.item.SpawnEggItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -114,6 +115,7 @@ public class FFItems {
     public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
     public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
+    public static final Item WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", SmithingTemplateItem.of(FFArmorTrimPatterns.WAVE));
 
     //JUNK
     public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));

@@ -37,6 +37,7 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator generator) {
+        generator.register(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Models.GENERATED);
         generator.register(FFItems.EMERALD_AMULET, Models.GENERATED);
         generator.register(FFItems.CERAMIC_SHARDS, Models.GENERATED);
         generator.register(FFItems.IRON_CAN, Models.GENERATED);

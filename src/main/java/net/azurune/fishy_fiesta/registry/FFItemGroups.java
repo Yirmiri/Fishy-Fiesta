@@ -138,12 +138,6 @@ public class FFItemGroups {
                             entries.add(FFBlocks.CRATES.get(string + "_crate"));
                         }
 
-                        entries.add(FFItems.NETHERITE_FISHING_ROD);
-                        entries.add(FFItems.SWORDFISH);
-
-                        entries.add(FFItems.BRITTLE_BOTTLE);
-                        entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
-
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);
                         entries.add(FFBlocks.SILVER_PEARL_LANTERN);
@@ -153,6 +147,13 @@ public class FFItemGroups {
                         entries.add(FFItems.ROSE_PEARL);
                         entries.add(FFBlocks.ROSE_PEARL_BLOCK);
                         entries.add(FFBlocks.ROSE_PEARL_LANTERN);
+
+                        entries.add(FFItems.NETHERITE_FISHING_ROD);
+                        entries.add(FFItems.SWORDFISH);
+
+                        entries.add(FFItems.BRITTLE_BOTTLE);
+                        entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
+                        entries.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE);
 
                         entries.add(FFBlocks.PUFFER_BLOCK);
 

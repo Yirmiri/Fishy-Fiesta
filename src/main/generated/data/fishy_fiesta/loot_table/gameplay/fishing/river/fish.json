@@ -6,13 +6,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:june_sucker",
-          "weight": 50
+          "name": "fishy_fiesta:rainbow_trout",
+          "weight": 55
         },
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:rainbow_trout",
-          "weight": 55
+          "name": "fishy_fiesta:june_sucker",
+          "weight": 50
         },
         {
           "type": "minecraft:item",
