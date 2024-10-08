@@ -88,7 +88,7 @@ public class OarfishEntityModel<T extends OarfishEntity> extends EntityModel<T> 
         this.right_fin.roll = -f * 0.2F * MathHelper.sin(0.2F * animationProgress - 2) - 0.6109F;
         this.left_fin.roll = -f * 0.2F * -MathHelper.sin(0.2F * animationProgress - 2) + 0.6109F;
         this.mouth.pitch = -j * 0.2F * MathHelper.sin(0.1F * animationProgress) + (0.3491F + (!entity.isTouchingWater() ? 0.2f : 0.0f));
-        this.right_ribbon.pitch = -j * 0.2F * MathHelper.sin(0.1F * animationProgress) + 0.8727F;
+        this.right_ribbon.pitch = (float) (-j * 0.2F * MathHelper.sin(0.1F * animationProgress) + 0.8727F);
         this.right_ribbon.roll = -j * 0.1F * MathHelper.cos(0.135F * animationProgress) - 0.5236F;
         this.left_ribbon.pitch = -j * 0.2F * MathHelper.sin(0.1F * animationProgress) + 0.8727F;
         this.left_ribbon.roll = -j * 0.1F * -MathHelper.cos(0.2F * animationProgress + 1f) + 0.5236F;

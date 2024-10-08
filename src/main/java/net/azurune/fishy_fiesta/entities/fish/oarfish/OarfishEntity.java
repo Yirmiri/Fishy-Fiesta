@@ -14,6 +14,7 @@ public class OarfishEntity extends SchoolingFishEntity {
         super(entityType, world);
     }
 // TODO: Make oarfish attack shrimp
+//    TODO: Make placeable cooked oarfish block
     public int getMaxGroupSize() {
         return 2;
     }
