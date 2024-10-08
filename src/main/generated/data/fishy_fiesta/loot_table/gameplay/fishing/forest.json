@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific": {
+              "type": "minecraft:fishing_hook",
+              "in_open_water": true
+            }
+          }
+        },
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific": {
+              "type": "minecraft:fishing_hook",
+              "in_open_water": true
+            }
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "quality": -1,
+          "value": "fishy_fiesta:gameplay/fishing/forest/fish",
+          "weight": 84
+        },
+        {
+          "type": "minecraft:loot_table",
+          "quality": -2,
+          "value": "fishy_fiesta:gameplay/fishing/forest/junk",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "quality": 2,
+          "value": "fishy_fiesta:gameplay/fishing/forest/treasure",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "quality": 3,
+          "value": "fishy_fiesta:gameplay/fishing/forest/crate",
+          "weight": 2
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

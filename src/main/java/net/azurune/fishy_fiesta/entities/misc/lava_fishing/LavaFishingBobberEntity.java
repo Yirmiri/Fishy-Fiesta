@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta.entities.lava_fishing;
+package net.azurune.fishy_fiesta.entities.misc.lava_fishing;
 
 import com.mojang.logging.LogUtils;
 import net.azurune.fishy_fiesta.registry.FFEntities;

@@ -25,7 +25,7 @@ public abstract class AxolotlEntityMixin extends AnimalEntity {
     }
 
     @Inject(at = @At("HEAD"), method = "eat")
-    private void eat(PlayerEntity player, Hand hand, ItemStack stack, CallbackInfo ci) {
+    private void fishyfiesta_eat(PlayerEntity player, Hand hand, ItemStack stack, CallbackInfo ci) {
         if (stack.isOf(FFItems.MOSSFIN_BUCKET)) {
             player.setStackInHand(hand, ItemUsage.exchangeStack(stack, player, new ItemStack(Items.WATER_BUCKET)));
         }

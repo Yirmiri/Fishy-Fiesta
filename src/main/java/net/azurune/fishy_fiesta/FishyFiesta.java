@@ -2,7 +2,6 @@ package net.azurune.fishy_fiesta;
 
 import fuzs.forgeconfigapiport.fabric.api.forge.v4.ForgeConfigRegistry;
 import net.azurune.fishy_fiesta.registry.*;
-import net.azurune.fishy_fiesta.util.FFLootModifiers;
 import net.azurune.fishy_fiesta.worldgen.FFEntitySpawns;
 import net.fabricmc.api.ModInitializer;
 
@@ -21,7 +20,6 @@ public class FishyFiesta implements ModInitializer {
 		FFItems.loadItems();
 		FFBlocks.loadBlocks();
 		FFItemGroups.registerItemGroups();
-		FFLootModifiers.replaceLoot();
 		FFEntities.loadEntities();
 		FFSounds.loadSounds();
 		FFRegistries.loadMiscRegistries();

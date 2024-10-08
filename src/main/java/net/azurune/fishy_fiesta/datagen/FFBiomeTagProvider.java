@@ -35,6 +35,20 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendBassSpawnsIn();
         appendCornetfishSpawnsIn();
         appendOarfishSpawnsIn();
+        appendFishingInForest();
+        appendHasModdedFishingTables();
+    }
+
+    public void appendHasModdedFishingTables() {
+        getOrCreateTagBuilder(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)
+                .addTag(FFTags.BiomeT.FISHING_IN_FOREST)
+        ;
+    }
+
+    public void appendFishingInForest() {
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_FOREST)
+                .add(BiomeKeys.FOREST)
+        ;
     }
 
     public void appendMackerelSpawnsIn() {

@@ -16,7 +16,7 @@ public abstract class LivingEntityMixin {
     @Unique @Final LivingEntity living = (LivingEntity) (Object) this;
 
     @Inject(at = @At("HEAD"), method = "damage", cancellable = true)
-    public void damage(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
+    public void fishyfiesta_damage(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
         if (living.getType().isIn(FFTags.EntityT.SHOCKING_IMMUNE) && source.isOf(FFDamageTypes.SHOCK)) {
             cir.setReturnValue(false);
         }

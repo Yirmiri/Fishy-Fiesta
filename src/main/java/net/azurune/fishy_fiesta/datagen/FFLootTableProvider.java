@@ -32,9 +32,9 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
-        for(Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
+        for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             Block block = Registries.BLOCK.get(id);
-            if(usedBlocks.contains(block)) { continue; }
+            if (usedBlocks.contains(block)) { continue; }
             this.addDrop(block);
         }
     }

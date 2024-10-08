@@ -23,6 +23,11 @@ public class FFTags {
     }
 
     public static class BiomeT {
+        //FISHING CLIMATES
+        public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "has_modded_fishing_tables"));
+        public static final TagKey<Biome> FISHING_IN_FOREST = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_forest"));
+
+        //FISH SPAWNING
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mackerel_spawns_in"));
         public static final TagKey<Biome> GOLDFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "goldfish_spawns_in"));
         public static final TagKey<Biome> JUNE_SUCKER_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "june_sucker_spawns_in"));

@@ -1,7 +1,12 @@
 package net.azurune.fishy_fiesta.util;
 
-import net.minecraft.registry.Registries;
+import net.azurune.fishy_fiesta.registry.FFLootTables;
+import net.minecraft.loot.LootTable;
+import net.minecraft.loot.LootTables;
+import net.minecraft.registry.*;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
 
 import java.util.HashSet;
 import java.util.List;
@@ -9,6 +14,16 @@ import java.util.Objects;
 import java.util.Set;
 
 public class FishyFiestaUtil {
+    public static boolean canGetModdedFishingLoot(World world, BlockPos pos) {
+        return world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST);
+    }
+
+    public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
+        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
+            return FFLootTables.FISHING_FOREST;
+        } else return LootTables.FISHING_GAMEPLAY; //fallback loot table
+    }
+
     public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
     public static Set<Identifier> allBlockIdsInNamespace(String namespace) {
         Set<Identifier> set = Registries.BLOCK.getIds();

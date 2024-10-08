@@ -16,7 +16,7 @@ import net.azurune.fishy_fiesta.entities.fish.silver_fish.SilverFishEntity;
 import net.azurune.fishy_fiesta.entities.misc.EmptyBottleEntity;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
-import net.azurune.fishy_fiesta.entities.lava_fishing.LavaFishingBobberEntity;
+import net.azurune.fishy_fiesta.entities.misc.lava_fishing.LavaFishingBobberEntity;
 import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;

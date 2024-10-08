@@ -1,4 +1,4 @@
-package net.azurune.fishy_fiesta.entities.lava_fishing;
+package net.azurune.fishy_fiesta.entities.misc.lava_fishing;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.fabricmc.api.EnvType;
