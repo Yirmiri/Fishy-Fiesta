@@ -5,6 +5,7 @@
   "mixins": [
     "AxolotlEntityMixin",
     "BrewingRecipeRegistryMixin",
+    "DecoratedPotPatternsMixin",
     "FishingBobberEntityMixin",
     "LivingEntityMixin"
   ],

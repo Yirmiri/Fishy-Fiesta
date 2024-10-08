@@ -24,7 +24,7 @@ public abstract class ItemStackMixin {
     public abstract String getTranslationKey();
 
     @Inject(at = @At("HEAD"), method = "appendTooltip")
-    private void fishyfiesta_appendTooltip(ItemStack stack, Item.TooltipContext ctx, List<Text> tooltip, TooltipType type, CallbackInfo ci) {
+    private void fishyFiesta_appendTooltip(ItemStack stack, Item.TooltipContext ctx, List<Text> tooltip, TooltipType type, CallbackInfo ci) {
         if (stack.isIn(FFTags.ItemT.WEIGHTED_FISH) && FFConfig.ENABLE_WEIGHT_TOOLTIPS.get()) {
             tooltip.add(Text.translatable(this.getTranslationKey() + ".weight").formatted(Formatting.GRAY));
         }

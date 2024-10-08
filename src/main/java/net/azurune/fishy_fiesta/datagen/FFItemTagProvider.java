@@ -30,6 +30,20 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendParrotfishSmallFoods();
         appendJunkItems();
         appendTrimTemplates();
+        appendDecoratedPotIngredients();
+        appendDecoratedPotSherds();
+    }
+
+    public void appendDecoratedPotIngredients() {
+        getOrCreateTagBuilder(ItemTags.DECORATED_POT_INGREDIENTS)
+                .add(FFItems.WAVETIDE_POTTERY_SHERD)
+        ;
+    }
+
+    public void appendDecoratedPotSherds() {
+        getOrCreateTagBuilder(ItemTags.DECORATED_POT_SHERDS)
+                .add(FFItems.WAVETIDE_POTTERY_SHERD)
+        ;
     }
 
     public void appendTrimTemplates() {

@@ -151,9 +151,11 @@ public class FFItemGroups {
                         entries.add(FFItems.NETHERITE_FISHING_ROD);
                         entries.add(FFItems.SWORDFISH);
 
-                        entries.add(FFItems.BRITTLE_BOTTLE);
-                        entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
+                        entries.add(FFItems.WAVETIDE_POTTERY_SHERD);
                         entries.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE);
+
+                        entries.add(FFItems.MESSAGE_IN_A_BOTTLE);
+                        entries.add(FFItems.BRITTLE_BOTTLE);
 
                         entries.add(FFBlocks.PUFFER_BLOCK);
 
