@@ -43,6 +43,16 @@
               "in_open_water": true
             }
           }
+        },
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific": {
+              "type": "minecraft:fishing_hook",
+              "in_open_water": true
+            }
+          }
         }
       ],
       "entries": [
@@ -91,6 +101,12 @@
           "name": "fishy_fiesta:copper_can",
           "quality": 1,
           "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bizarre_cd",
+          "quality": 2,
+          "weight": 3
         },
         {
           "type": "minecraft:item",

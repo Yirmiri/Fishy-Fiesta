@@ -1,11 +1,11 @@
-// 1.21	2024-10-08T22:29:25.8384314	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21	2024-10-09T02:52:49.8183167	Fishy Fiesta/minecraft:fishing Loot Table
 25de64317f63e973109bb1e88f1d29936b61bffe data\fishy_fiesta\loot_table\gameplay\fishing\forest\treasure.json
 8ae862154267ee326ba2a4a5cb662951979f7b5a data\fishy_fiesta\loot_table\gameplay\fishing\swamp.json
 fa8dc1bb46c335cb156e95fc2f9e49bea330fa66 data\fishy_fiesta\loot_table\gameplay\fishing\crates\oak.json
 976528ab645b255efc38caae670d6b62c61e2952 data\fishy_fiesta\loot_table\gameplay\fishing\forest.json
-8c8984be0cd0ab7095f059bd668aae5427b968a0 data\fishy_fiesta\loot_table\gameplay\fishing\river\junk.json
-e07613172642319ef9eb97cb28a105aee14e59b4 data\fishy_fiesta\loot_table\gameplay\fishing\forest\junk.json
+a4c892ad0a8741d148e2ad5ac63e00839d18ee89 data\fishy_fiesta\loot_table\gameplay\fishing\river\junk.json
 ac98fe824b359147d527cf8a29bc0df6158da088 data\fishy_fiesta\loot_table\gameplay\fishing\swamp\fish.json
+3f5a346743e15142e204d2235bdd369b77683859 data\fishy_fiesta\loot_table\gameplay\fishing\forest\junk.json
 25de64317f63e973109bb1e88f1d29936b61bffe data\fishy_fiesta\loot_table\gameplay\fishing\river\treasure.json
 25de64317f63e973109bb1e88f1d29936b61bffe data\fishy_fiesta\loot_table\gameplay\fishing\swamp\treasure.json
 504a50bc073590c7ca789d8ac4735cc2ac0520f2 data\fishy_fiesta\loot_table\gameplay\fishing\river\fish.json

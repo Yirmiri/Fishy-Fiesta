@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "fishy_fiesta:twisted_beak"
+  },
+  "result": {
+    "id": "minecraft:iron_ingot"
+  }
+}

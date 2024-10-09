@@ -132,6 +132,8 @@ public class FFItems {
     public static final Item SHATTERED_PIKE = register("shattered_pike", new Item(FFProperties.ItemP.GENERIC));
     public static final Item FRACTURED_BLADE = register("fractured_blade", new Item(FFProperties.ItemP.GENERIC));
     public static final Item FRAGMENTED_STAFF = register("fragmented_staff", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item BIZARRE_CD = register("bizarre_cd", new BizarreCDItem(FFProperties.ItemP.GENERIC));
+    public static final Item TWISTED_BEAK = register("twisted_beak", new Item(FFProperties.ItemP.GENERIC));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

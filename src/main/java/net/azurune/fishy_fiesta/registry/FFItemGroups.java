@@ -179,13 +179,15 @@ public class FFItemGroups {
                         entries.add(FFItems.EMERALD_AMULET);
                         entries.add(FFItems.CERAMIC_SHARDS);
                         entries.add(FFItems.CLUMP_OF_MOSS);
-                        entries.add(FFItems.ANCIENT_GADGET);
-                        entries.add(FFItems.FRAGMENTED_UTENSIL);
+                        entries.add(FFItems.BIZARRE_CD);
                         entries.add(FFItems.STAINED_LENS);
                         entries.add(FFItems.ANOMALOUS_DEVICE);
+                        entries.add(FFItems.FRAGMENTED_UTENSIL);
+                        entries.add(FFItems.ANCIENT_GADGET);
+                        entries.add(FFItems.FRACTURED_BLADE);
                         entries.add(FFItems.FRAGMENTED_STAFF);
                         entries.add(FFItems.SHATTERED_PIKE);
-                        entries.add(FFItems.FRACTURED_BLADE);
+                        entries.add(FFItems.TWISTED_BEAK);
                     }).build());
     public static void registerItemGroups () {
 

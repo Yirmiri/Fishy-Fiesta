@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:iron_ingot_from_twisted_beak"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_twisted_beak": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:twisted_beak"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_twisted_beak"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:iron_ingot_from_twisted_beak"
+    ]
+  }
+}

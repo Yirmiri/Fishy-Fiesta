@@ -1,4 +1,4 @@
-// 1.21	2024-10-08T22:29:25.8434185	Fishy Fiesta/Model Definitions
+// 1.21	2024-10-09T02:52:49.8233036	Fishy Fiesta/Model Definitions
 cf16ca968800cc9931cd7a73d66f6c70b2de487a assets\fishy_fiesta\models\block\hammer_coral_fan.json
 41382ff76f1a772ad972625f137fb91873f73e6c assets\fishy_fiesta\models\item\dead_flower_coral_block.json
 1b28ae755453bd18e8c7e21f5e3f27c5e6205688 assets\fishy_fiesta\models\block\jungle_crate.json
@@ -222,6 +222,7 @@ c853187dff68b05e8bea15eb22bb04113b3a7370 assets\fishy_fiesta\models\open_mangrov
 22a37ce5a6692cf6cde454d73a970854c0e2aaf9 assets\fishy_fiesta\models\open_birch_crate.json
 6eea05780f3fd502cbb452f6870e0e0369ba5fc3 assets\fishy_fiesta\models\item\rainbow_trout_bucket.json
 ae1e60bea5972d7fc835755babb5463f3fbcfb71 assets\fishy_fiesta\models\block\polished_bluepetra_slab.json
+f51a33aea91d916a0112623eb786c089429ac55b assets\fishy_fiesta\models\item\twisted_beak.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\fishy_fiesta\models\item\bass_spawn_egg.json
 e859e6e6a4efb3d0ed9e33511e26132d49256933 assets\fishy_fiesta\blockstates\birch_crate.json
 819cae100afe25f02e8107a81511397387e49096 assets\fishy_fiesta\models\block\bluepetra_brick_wall_post.json
@@ -292,9 +293,9 @@ ed35ce08173309e98696610602aef24e2315833d assets\fishy_fiesta\models\item\novajel
 e00d64e1527009cc9625035788c2dcfb1f4da300 assets\fishy_fiesta\models\item\ceramic_shards.json
 217623330a1119e04f7b6b964a6f1e1d82e965e5 assets\fishy_fiesta\blockstates\dead_leaf_coral.json
 ef0bca83627ef792a521cac313fa92f41aa827f1 assets\fishy_fiesta\models\item\cooked_carp.json
+f4b81d7902e68973c0bc3c381703b1710d8af0a6 assets\fishy_fiesta\blockstates\mangrove_crate.json
 455956c00599aafe236585a29315693c91c3d803 assets\fishy_fiesta\blockstates\dead_hammer_coral_block.json
 f078d4bded577e5615a132e44bdd092f58fdf28f assets\fishy_fiesta\blockstates\bluepetra_stairs.json
-f4b81d7902e68973c0bc3c381703b1710d8af0a6 assets\fishy_fiesta\blockstates\mangrove_crate.json
 98fed31bc05963171e6b368f545243489a89eeb6 assets\fishy_fiesta\models\item\bluepetra_slab.json
 b9e2d75e90373531ae84d42eafd42a5ce784a93c assets\fishy_fiesta\models\item\jungle_crate.json
 57b76f717db46e2b01522343478e7f46030cd908 assets\fishy_fiesta\blockstates\flower_coral.json
@@ -332,5 +333,6 @@ f5e70ce6c48f48640fef2d4738d1bab32293d795 assets\fishy_fiesta\models\item\message
 7b051452c53a58756f32069a0d50bb46527088b3 assets\fishy_fiesta\blockstates\oak_crate.json
 f60587aa523ead2ef67c0d8d318f7969a8fc81ef assets\fishy_fiesta\models\item\chained_jungle_crate.json
 e33b07a875a23905a960965b8d1f4f14bfea5303 assets\fishy_fiesta\models\item\parrotfish_bucket.json
+c1deb48a22a0b19a3a6f32e3c9a54fb28b86ba44 assets\fishy_fiesta\models\item\bizarre_cd.json
 302bfbfeb0ec6a68f75a4825970b671bbb34d950 assets\fishy_fiesta\blockstates\bluepetra_slab.json
 a1d461d518526f74c7e4e6af4d8201686845b55d assets\fishy_fiesta\models\item\stained_lens.json
