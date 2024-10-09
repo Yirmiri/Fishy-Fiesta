@@ -38,6 +38,22 @@ public class FFBlocks {
     public static final Block MURKY_PEARL_LANTERN = register("murky_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_UNCOMMON);
     public static final Block ROSE_PEARL_LANTERN = register("rose_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_EPIC);
 
+    //BLUEPETRA
+    public static final Block BLUEPETRA = register("bluepetra", new Block(FFProperties.BlockP.BLUEPETRA), true);
+    public static final Block BLUEPETRA_STAIRS = register("bluepetra_stairs", new StairsBlock(BLUEPETRA.getDefaultState(), FFProperties.BlockP.BLUEPETRA), true);
+    public static final Block BLUEPETRA_SLAB = register("bluepetra_slab", new SlabBlock(FFProperties.BlockP.BLUEPETRA), true);
+    public static final Block BLUEPETRA_WALL = register("bluepetra_wall", new WallBlock(FFProperties.BlockP.BLUEPETRA), true);
+
+    public static final Block POLISHED_BLUEPETRA = register("polished_bluepetra", new Block(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Block POLISHED_BLUEPETRA_STAIRS = register("polished_bluepetra_stairs", new StairsBlock(POLISHED_BLUEPETRA.getDefaultState(), FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Block POLISHED_BLUEPETRA_SLAB = register("polished_bluepetra_slab", new SlabBlock(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+
+    public static final Block BLUEPETRA_BRICKS = register("bluepetra_bricks", new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Block BLUEPETRA_BRICK_STAIRS = register("bluepetra_brick_stairs", new StairsBlock(BLUEPETRA_BRICKS.getDefaultState(), FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Block BLUEPETRA_BRICK_SLAB = register("bluepetra_brick_slab", new SlabBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Block BLUEPETRA_BRICK_WALL = register("bluepetra_brick_wall", new WallBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Block CRACKED_BLUEPETRA_BRICKS = register("cracked_bluepetra_bricks", new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+
     public static void registerMiscBlocks() {
         CRATE_TYPES.add("oak");
         registerCrateType("oak");

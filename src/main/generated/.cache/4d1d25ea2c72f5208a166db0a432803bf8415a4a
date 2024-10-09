@@ -1,4 +1,4 @@
-// 1.21	2024-10-08T18:47:26.3916514	Fishy Fiesta/Tags for minecraft:item
+// 1.21	2024-10-08T20:24:48.8552181	Fishy Fiesta/Tags for minecraft:item
 f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_ingredients.json
 d363c48036f64c54940e3dc81e860f08c8de5aac data\fishy_fiesta\tags\item\parrotfish_large_foods.json
 f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_sherds.json
@@ -8,6 +8,7 @@ d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\beacon_payment
 5f11b72f0ed595b0a16bbaa5d933c6f335a162b8 data\fishy_fiesta\tags\item\junk_items.json
 b5a43c358e6c077d8f70980f19938431bd878583 data\minecraft\tags\item\fishes.json
 95ccba0bac7d9116d91b0972e2dfa2c5861c5632 data\minecraft\tags\item\enchantable\fishing.json
+3dfc137337654b2173756664835149289181eaee data\fishy_fiesta\tags\item\fish_above_100lbs.json
 d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json
 09365f2f32bf24799c3a9ac6c7e66b1e717c419c data\fishy_fiesta\tags\item\parrotfish_small_foods.json
 0ff0176ab882762259612bfcd28b8fb8611642b9 data\fishy_fiesta\tags\item\weighted_fish.json

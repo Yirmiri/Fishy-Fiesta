@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "fishy_fiesta:block/polished_bluepetra",
+    "side": "fishy_fiesta:block/polished_bluepetra",
+    "top": "fishy_fiesta:block/polished_bluepetra"
+  }
+}

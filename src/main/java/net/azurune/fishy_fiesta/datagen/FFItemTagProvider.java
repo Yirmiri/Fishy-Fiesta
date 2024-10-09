@@ -32,6 +32,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimTemplates();
         appendDecoratedPotIngredients();
         appendDecoratedPotSherds();
+        appendFishAbove100Lbs();
+    }
+
+    public void appendFishAbove100Lbs() {
+        getOrCreateTagBuilder(FFTags.ItemT.FISH_ABOVE_100LBS)
+                .add(FFItems.OARFISH)
+        ;
     }
 
     public void appendDecoratedPotIngredients() {

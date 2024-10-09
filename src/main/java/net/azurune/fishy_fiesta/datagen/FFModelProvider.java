@@ -14,6 +14,7 @@ import java.util.Optional;
 
 public class FFModelProvider extends FabricModelProvider {
     public static final Model SPAWN_EGG = new Model(Optional.of(Identifier.of("item/template_spawn_egg")), Optional.empty());
+
     public FFModelProvider(FabricDataOutput output) {
         super(output);
     }
@@ -33,13 +34,29 @@ public class FFModelProvider extends FabricModelProvider {
         for (String string : FFBlocks.CRATE_TYPES) {
             registerCrates(generator, FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), FFBlocks.CRATES.get(string + "_crate"), string + "_crate");
         }
+
+        BlockStateModelGenerator.BlockTexturePool bluePetra = generator.registerCubeAllModelTexturePool(FFBlocks.BLUEPETRA);
+        bluePetra.stairs(FFBlocks.BLUEPETRA_STAIRS);
+        bluePetra.slab(FFBlocks.BLUEPETRA_SLAB);
+        bluePetra.wall(FFBlocks.BLUEPETRA_WALL);
+
+        BlockStateModelGenerator.BlockTexturePool polishedBluePetra = generator.registerCubeAllModelTexturePool(FFBlocks.POLISHED_BLUEPETRA);
+        polishedBluePetra.stairs(FFBlocks.POLISHED_BLUEPETRA_STAIRS);
+        polishedBluePetra.slab(FFBlocks.POLISHED_BLUEPETRA_SLAB);
+
+        BlockStateModelGenerator.BlockTexturePool bluePetraBricks = generator.registerCubeAllModelTexturePool(FFBlocks.BLUEPETRA_BRICKS);
+        bluePetraBricks.stairs(FFBlocks.BLUEPETRA_BRICK_STAIRS);
+        bluePetraBricks.slab(FFBlocks.BLUEPETRA_BRICK_SLAB);
+        bluePetraBricks.wall(FFBlocks.BLUEPETRA_BRICK_WALL);
+
+        generator.registerSimpleCubeAll(FFBlocks.CRACKED_BLUEPETRA_BRICKS);
     }
 
     @Override
     public void generateItemModels(ItemModelGenerator generator) {
-        generator.register(FFItems.FRAGMENTED_STAFF, Models.GENERATED);
-        generator.register(FFItems.FRACTURED_BLADE, Models.GENERATED);
-        generator.register(FFItems.SHATTERED_PIKE, Models.GENERATED);
+        generator.register(FFItems.FRAGMENTED_STAFF, Models.HANDHELD);
+        generator.register(FFItems.FRACTURED_BLADE, Models.HANDHELD);
+        generator.register(FFItems.SHATTERED_PIKE, Models.HANDHELD);
         generator.register(FFItems.WAVETIDE_POTTERY_SHERD, Models.GENERATED);
         generator.register(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Models.GENERATED);
         generator.register(FFItems.EMERALD_AMULET, Models.GENERATED);

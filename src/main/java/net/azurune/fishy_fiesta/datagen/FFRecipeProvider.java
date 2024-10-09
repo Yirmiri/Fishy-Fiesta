@@ -15,6 +15,7 @@ import net.minecraft.item.Items;
 import net.minecraft.recipe.*;
 import net.minecraft.recipe.book.RecipeCategory;
 import net.minecraft.registry.RegistryWrapper;
+import net.minecraft.util.Identifier;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -116,6 +117,71 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SHATTERED_PIKE, "shattered_pike");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.CRYING_OBSIDIAN, FFItems.FRACTURED_BLADE, "fractured_blade");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.PRISMARINE, FFItems.FRAGMENTED_STAFF, "fragmented_staff");
+
+        createStairsRecipe(FFBlocks.BLUEPETRA_STAIRS,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA))
+                .criterion(hasItem(FFBlocks.BLUEPETRA), conditionsFromItem(FFBlocks.BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_SLAB,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA))
+                .criterion(hasItem(FFBlocks.BLUEPETRA), conditionsFromItem(FFBlocks.BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_WALL,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA))
+                .criterion(hasItem(FFBlocks.BLUEPETRA), conditionsFromItem(FFBlocks.BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_WALL)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_STAIRS, FFBlocks.BLUEPETRA, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_SLAB, FFBlocks.BLUEPETRA, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_WALL, FFBlocks.BLUEPETRA, 1);
+
+        createFourForFourWendysMealRecipe(FFBlocks.POLISHED_BLUEPETRA,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA))
+                .criterion(hasItem(FFBlocks.BLUEPETRA), conditionsFromItem(FFBlocks.BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.POLISHED_BLUEPETRA)));
+
+        createStairsRecipe(FFBlocks.POLISHED_BLUEPETRA_STAIRS,
+                Ingredient.ofItems(FFBlocks.POLISHED_BLUEPETRA))
+                .criterion(hasItem(FFBlocks.POLISHED_BLUEPETRA), conditionsFromItem(FFBlocks.POLISHED_BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.POLISHED_BLUEPETRA_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_SLAB,
+                Ingredient.ofItems(FFBlocks.POLISHED_BLUEPETRA))
+                .criterion(hasItem(FFBlocks.POLISHED_BLUEPETRA), conditionsFromItem(FFBlocks.POLISHED_BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.POLISHED_BLUEPETRA_SLAB)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA, FFBlocks.BLUEPETRA, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_STAIRS, FFBlocks.POLISHED_BLUEPETRA, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_SLAB, FFBlocks.POLISHED_BLUEPETRA, 2);
+
+        createFourForFourWendysMealRecipe(FFBlocks.BLUEPETRA_BRICKS,
+                Ingredient.ofItems(FFBlocks.POLISHED_BLUEPETRA))
+                .criterion(hasItem(FFBlocks.POLISHED_BLUEPETRA), conditionsFromItem(FFBlocks.POLISHED_BLUEPETRA))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_BRICKS)));
+
+        createStairsRecipe(FFBlocks.BLUEPETRA_BRICK_STAIRS,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA_BRICKS))
+                .criterion(hasItem(FFBlocks.BLUEPETRA_BRICKS), conditionsFromItem(FFBlocks.BLUEPETRA_BRICKS))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_BRICK_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA_BRICKS))
+                .criterion(hasItem(FFBlocks.BLUEPETRA_BRICKS), conditionsFromItem(FFBlocks.BLUEPETRA_BRICKS))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_BRICK_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL,
+                Ingredient.ofItems(FFBlocks.BLUEPETRA_BRICKS))
+                .criterion(hasItem(FFBlocks.BLUEPETRA_BRICKS), conditionsFromItem(FFBlocks.BLUEPETRA_BRICKS))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.BLUEPETRA_BRICK_WALL)));
+
+        offerCrackingRecipe(exporter, FFBlocks.CRACKED_BLUEPETRA_BRICKS, FFBlocks.BLUEPETRA_BRICKS);
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICKS, FFBlocks.POLISHED_BLUEPETRA, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_STAIRS, FFBlocks.BLUEPETRA_BRICKS, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB, FFBlocks.BLUEPETRA_BRICKS, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL, FFBlocks.BLUEPETRA_BRICKS, 1);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {

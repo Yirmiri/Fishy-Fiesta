@@ -20,6 +20,7 @@ public class FFTags {
         public static final TagKey<Item> PARROTFISH_LARGE_FOODS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "parrotfish_large_foods"));
         public static final TagKey<Item> PARROTFISH_SMALL_FOODS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "parrotfish_small_foods"));
         public static final TagKey<Item> JUNK_ITEMS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "junk_items"));
+        public static final TagKey<Item> FISH_ABOVE_100LBS = TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, "fish_above_100lbs"));
     }
 
     public static class BiomeT {

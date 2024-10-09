@@ -22,6 +22,11 @@ public class FFProperties {
 
         public static final AbstractBlock.Settings PEARL_BLOCK = AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK);
         public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.create().mapColor(MapColor.IRON_GRAY).solid().requiresTool().strength(3.5F).sounds(BlockSoundGroup.LANTERN).nonOpaque().pistonBehavior(PistonBehavior.DESTROY).luminance(PearlLanternBlock.STATE_TO_LUMINANCE);
+
+        //BLUEPETRA
+        public static final AbstractBlock.Settings BLUEPETRA = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.DEEPSLATE);
+        public static final AbstractBlock.Settings BLUEPETRA_BRICKS = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.DEEPSLATE_BRICKS);
+        public static final AbstractBlock.Settings POLISHED_BLUEPETRA = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.POLISHED_DEEPSLATE);
     }
 
     public static class ItemP {

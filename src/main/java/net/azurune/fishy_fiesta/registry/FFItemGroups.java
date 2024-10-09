@@ -97,6 +97,21 @@ public class FFItemGroups {
                         entries.add(FFItems.JELLYPUNCH_JUICE);
                         entries.add(FFItems.NOVAJELLY_BUCKET);
 
+                        entries.add(FFBlocks.BLUEPETRA);
+                        entries.add(FFBlocks.BLUEPETRA_STAIRS);
+                        entries.add(FFBlocks.BLUEPETRA_SLAB);
+                        entries.add(FFBlocks.BLUEPETRA_WALL);
+
+                        entries.add(FFBlocks.POLISHED_BLUEPETRA);
+                        entries.add(FFBlocks.POLISHED_BLUEPETRA_STAIRS);
+                        entries.add(FFBlocks.POLISHED_BLUEPETRA_SLAB);
+
+                        entries.add(FFBlocks.BLUEPETRA_BRICKS);
+                        entries.add(FFBlocks.CRACKED_BLUEPETRA_BRICKS);
+                        entries.add(FFBlocks.BLUEPETRA_BRICK_STAIRS);
+                        entries.add(FFBlocks.BLUEPETRA_BRICK_SLAB);
+                        entries.add(FFBlocks.BLUEPETRA_BRICK_WALL);
+
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
                         entries.add(FFBlocks.CORALS.get("sun_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
@@ -132,12 +147,6 @@ public class FFItemGroups {
                         entries.add(FFBlocks.CORALS.get("dead_pillar_coral"));
                         entries.add(FFItems.CORAL_ITEMS.get("dead_pillar_coral_fan"));
 
-                        for (String string : FFBlocks.CRATE_TYPES) {
-                            entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"));
-                            entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
-                            entries.add(FFBlocks.CRATES.get(string + "_crate"));
-                        }
-
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);
                         entries.add(FFBlocks.SILVER_PEARL_LANTERN);
@@ -158,6 +167,12 @@ public class FFItemGroups {
                         entries.add(FFItems.BRITTLE_BOTTLE);
 
                         entries.add(FFBlocks.PUFFER_BLOCK);
+
+                        for (String string : FFBlocks.CRATE_TYPES) {
+                            entries.add(FFBlocks.CRATES.get(string + "_crate"));
+                            entries.add(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"));
+                            entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
+                        }
 
                         entries.add(FFItems.IRON_CAN);
                         entries.add(FFItems.COPPER_CAN);

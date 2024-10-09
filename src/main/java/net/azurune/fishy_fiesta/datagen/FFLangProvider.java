@@ -172,8 +172,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
         build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");
-        build.add("death.attack.fishy_fiesta.swordfish", "%1$s was stabbed in the chest by a Swordfish");
-        build.add("death.attack.fishy_fiesta.swordfish.player", "%1$s was stabbed in the chest by a Swordfish thrown by %2$s");
+        build.add("death.attack.fishy_fiesta.swordfish", "%1$s was pierced by a Swordfish");
+        build.add("death.attack.fishy_fiesta.swordfish.player", "%1$s was pierced by a Swordfish thrown by %2$s");
         build.add("death.attack.fishy_fiesta.shock", "%1$s had their heart stopped");
         build.add("death.attack.fishy_fiesta.shock.player", "%1$s had their heart stopped by %2$s");
 
@@ -206,7 +206,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg24", "Did you know squids live between 1 and 3 years?");
         build.add("bottle_message.fishy_fiesta.msg25", "Say, you're good at murder. Could you - ow - murder this bird for me?");
         build.add("bottle_message.fishy_fiesta.msg26", "This is the part where he kills you!");
-        build.add("bottle_message.fishy_fiesta.msg27", "Shoutout to Jeff");
+        build.add("bottle_message.fishy_fiesta.msg27", "Journey from a jar to the sky.");
         build.add("bottle_message.fishy_fiesta.msg28", "I'm gonna get my engineers to invent a combustible lemon that'll burn your house down!");
         build.add("bottle_message.fishy_fiesta.msg29", "Gamers, please open your rockstar energy drinks and let's freaking game");
         build.add("bottle_message.fishy_fiesta.msg30", "Welcome back gamer"); //redeyevain.com reference v_v
