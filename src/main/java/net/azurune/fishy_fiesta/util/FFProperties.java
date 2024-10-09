@@ -27,6 +27,9 @@ public class FFProperties {
         public static final AbstractBlock.Settings BLUEPETRA = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.DEEPSLATE);
         public static final AbstractBlock.Settings BLUEPETRA_BRICKS = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.DEEPSLATE_BRICKS);
         public static final AbstractBlock.Settings POLISHED_BLUEPETRA = AbstractBlock.Settings.copy(Blocks.COBBLESTONE).mapColor(MapColor.DEEPSLATE_GRAY).sounds(BlockSoundGroup.POLISHED_DEEPSLATE);
+
+        //TETRITE
+        public static final AbstractBlock.Settings TETRITE = AbstractBlock.Settings.copy(Blocks.COBBLED_DEEPSLATE);
     }
 
     public static class ItemP {

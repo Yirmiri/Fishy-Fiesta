@@ -6,6 +6,7 @@ import net.minecraft.data.server.tag.TagProvider;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.BiomeTags;
+import net.minecraft.util.Identifier;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
@@ -40,7 +41,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendFishingInRiver();
         appendFishingInSwamp();
     }
-
+//TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
         getOrCreateTagBuilder(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)
                 .addTag(FFTags.BiomeT.FISHING_IN_FOREST)

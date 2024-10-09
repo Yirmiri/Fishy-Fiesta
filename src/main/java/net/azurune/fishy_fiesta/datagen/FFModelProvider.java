@@ -50,6 +50,42 @@ public class FFModelProvider extends FabricModelProvider {
         bluePetraBricks.wall(FFBlocks.BLUEPETRA_BRICK_WALL);
 
         generator.registerSimpleCubeAll(FFBlocks.CRACKED_BLUEPETRA_BRICKS);
+
+        BlockStateModelGenerator.BlockTexturePool tepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.TEPID_TETRITE);
+        tepidTetrite.stairs(FFBlocks.TEPID_TETRITE_STAIRS);
+        tepidTetrite.slab(FFBlocks.TEPID_TETRITE_SLAB);
+        tepidTetrite.wall(FFBlocks.TEPID_TETRITE_WALL);
+
+        BlockStateModelGenerator.BlockTexturePool smoothTepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_TEPID_TETRITE);
+        smoothTepidTetrite.stairs(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS);
+        smoothTepidTetrite.slab(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB);
+
+        BlockStateModelGenerator.BlockTexturePool clementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.CLEMENT_TETRITE);
+        clementTetrite.stairs(FFBlocks.CLEMENT_TETRITE_STAIRS);
+        clementTetrite.slab(FFBlocks.CLEMENT_TETRITE_SLAB);
+        clementTetrite.wall(FFBlocks.CLEMENT_TETRITE_WALL);
+
+        BlockStateModelGenerator.BlockTexturePool smoothClementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_CLEMENT_TETRITE);
+        smoothClementTetrite.stairs(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS);
+        smoothClementTetrite.slab(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB);
+
+        BlockStateModelGenerator.BlockTexturePool algidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.ALGID_TETRITE);
+        algidTetrite.stairs(FFBlocks.ALGID_TETRITE_STAIRS);
+        algidTetrite.slab(FFBlocks.ALGID_TETRITE_SLAB);
+        algidTetrite.wall(FFBlocks.ALGID_TETRITE_WALL);
+
+        BlockStateModelGenerator.BlockTexturePool smoothAlgidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_ALGID_TETRITE);
+        smoothAlgidTetrite.stairs(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS);
+        smoothAlgidTetrite.slab(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB);
+
+        BlockStateModelGenerator.BlockTexturePool murkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.MURKY_TETRITE);
+        murkyTetrite.stairs(FFBlocks.MURKY_TETRITE_STAIRS);
+        murkyTetrite.slab(FFBlocks.MURKY_TETRITE_SLAB);
+        murkyTetrite.wall(FFBlocks.MURKY_TETRITE_WALL);
+
+        BlockStateModelGenerator.BlockTexturePool smoothMurkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_MURKY_TETRITE);
+        smoothMurkyTetrite.stairs(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS);
+        smoothMurkyTetrite.slab(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB);
     }
 
     @Override
