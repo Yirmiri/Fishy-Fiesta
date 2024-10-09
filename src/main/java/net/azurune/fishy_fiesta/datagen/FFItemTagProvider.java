@@ -75,6 +75,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.FRACTURED_BLADE)
                 .add(FFItems.BIZARRE_CD)
                 .add(FFItems.TWISTED_BEAK)
+                .add(FFItems.FORGOTTEN_CROWN)
         ;
     }
 

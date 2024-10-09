@@ -13,6 +13,9 @@
     "defaultRequire": 1
   },
   "client": [
-    "ItemStackMixin"
+    "ItemRendererAccessorMixin",
+    "ItemRendererMixin",
+    "ItemStackMixin",
+    "ModelLoaderMixin"
   ]
 }

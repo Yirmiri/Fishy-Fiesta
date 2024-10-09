@@ -177,6 +177,7 @@ public class FFItemGroups {
                         entries.add(FFItems.IRON_CAN);
                         entries.add(FFItems.COPPER_CAN);
                         entries.add(FFItems.EMERALD_AMULET);
+                        entries.add(FFItems.FORGOTTEN_CROWN);
                         entries.add(FFItems.CERAMIC_SHARDS);
                         entries.add(FFItems.CLUMP_OF_MOSS);
                         entries.add(FFItems.BIZARRE_CD);

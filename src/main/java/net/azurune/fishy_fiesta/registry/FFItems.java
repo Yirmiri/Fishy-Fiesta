@@ -134,6 +134,7 @@ public class FFItems {
     public static final Item FRAGMENTED_STAFF = register("fragmented_staff", new Item(FFProperties.ItemP.GENERIC));
     public static final Item BIZARRE_CD = register("bizarre_cd", new BizarreCDItem(FFProperties.ItemP.GENERIC));
     public static final Item TWISTED_BEAK = register("twisted_beak", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item FORGOTTEN_CROWN = register("forgotten_crown", new ForgottenCrownItem(FFProperties.ItemP.UNSTACKABLE));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

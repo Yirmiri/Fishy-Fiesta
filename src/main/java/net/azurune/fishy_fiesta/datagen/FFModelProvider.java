@@ -54,6 +54,7 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator generator) {
+        generator.register(FFItems.FORGOTTEN_CROWN, Models.GENERATED);
         generator.register(FFItems.BIZARRE_CD, Models.GENERATED);
         generator.register(FFItems.TWISTED_BEAK, Models.HANDHELD);
         generator.register(FFItems.FRAGMENTED_STAFF, Models.HANDHELD);
