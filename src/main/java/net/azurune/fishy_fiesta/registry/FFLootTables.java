@@ -22,8 +22,20 @@ public class FFLootTables {
     public static final RegistryKey<LootTable> FISHING_RIVER_JUNK = register("gameplay/fishing/river/junk");
     public static final RegistryKey<LootTable> FISHING_RIVER_TREASURE = register("gameplay/fishing/river/treasure");
 
+    public static final RegistryKey<LootTable> FISHING_SWAMP = register("gameplay/fishing/swamp");
+    public static final RegistryKey<LootTable> FISHING_SWAMP_FISH = register("gameplay/fishing/swamp/fish");
+    public static final RegistryKey<LootTable> FISHING_SWAMP_JUNK = register("gameplay/fishing/swamp/junk");
+    public static final RegistryKey<LootTable> FISHING_SWAMP_TREASURE = register("gameplay/fishing/swamp/treasure");
+
     //CRATES
     public static final RegistryKey<LootTable> FISHING_CRATES_OAK = register("gameplay/fishing/crates/oak");
+    public static final RegistryKey<LootTable> FISHING_CRATES_SPRUCE = register("gameplay/fishing/crates/spruce");
+    public static final RegistryKey<LootTable> FISHING_CRATES_BIRCH = register("gameplay/fishing/crates/birch");
+    public static final RegistryKey<LootTable> FISHING_CRATES_JUNGLE = register("gameplay/fishing/crates/jungle");
+    public static final RegistryKey<LootTable> FISHING_CRATES_ACACIA = register("gameplay/fishing/crates/acacia");
+    public static final RegistryKey<LootTable> FISHING_CRATES_DARK_OAK = register("gameplay/fishing/crates/dark_oak");
+    public static final RegistryKey<LootTable> FISHING_CRATES_MANGROVE = register("gameplay/fishing/crates/mangrove");
+    public static final RegistryKey<LootTable> FISHING_CRATES_CHERRY = register("gameplay/fishing/crates/cherry");
 
     private static RegistryKey<LootTable> register(String path) {
         return RegistryKey.of(RegistryKeys.LOOT_TABLE, Identifier.of(FishyFiesta.MOD_ID, path));

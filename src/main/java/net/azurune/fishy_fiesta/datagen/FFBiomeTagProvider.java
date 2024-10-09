@@ -38,12 +38,20 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendFishingInForest();
         appendHasModdedFishingTables();
         appendFishingInRiver();
+        appendFishingInSwamp();
     }
 
     public void appendHasModdedFishingTables() {
         getOrCreateTagBuilder(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)
                 .addTag(FFTags.BiomeT.FISHING_IN_FOREST)
                 .addTag(FFTags.BiomeT.FISHING_IN_RIVER)
+                .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
+        ;
+    }
+
+    public void appendFishingInSwamp() {
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_SWAMP)
+                .add(BiomeKeys.SWAMP)
         ;
     }
 
@@ -51,6 +59,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_RIVER)
                 .add(BiomeKeys.RIVER)
                 .add(BiomeKeys.FROZEN_RIVER)
+                .add(BiomeKeys.PLAINS)
         ;
     }
 

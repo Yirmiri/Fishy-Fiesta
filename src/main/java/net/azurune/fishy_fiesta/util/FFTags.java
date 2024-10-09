@@ -28,6 +28,7 @@ public class FFTags {
         public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "has_modded_fishing_tables"));
         public static final TagKey<Biome> FISHING_IN_FOREST = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_forest"));
         public static final TagKey<Biome> FISHING_IN_RIVER = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_river"));
+        public static final TagKey<Biome> FISHING_IN_SWAMP = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "fishing_in_swamp"));
 
         //FISH SPAWNING
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "mackerel_spawns_in"));

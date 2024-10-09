@@ -110,6 +110,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("enchantment.fishy_fiesta.angling", "Angling");
         build.add("enchantment.fishy_fiesta.hot_rod", "Hot Rod");
         build.add("enchantment.fishy_fiesta.dual_rod", "Dual Rod");
+        build.add("enchantment.fishy_fiesta.misfortune_curse", "Curse of Misfortune");
 
         //TRIMS
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");

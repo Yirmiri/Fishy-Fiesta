@@ -16,9 +16,8 @@ public class FFSounds {
     public static SoundEvent PUFFER_BLOCK_HIT = registerSoundEvent("puffer_block_hit");
     public static SoundEvent PUFFER_BLOCK_BURP = registerSoundEvent("puffer_block_burp");
 
-    public static final BlockSoundGroup PUFFER_BLOCK = new BlockSoundGroup(1f, 1f,
-            PUFFER_BLOCK_BREAK, PUFFER_BLOCK_WALK, PUFFER_BLOCK_PLACE,
-            PUFFER_BLOCK_HIT, PUFFER_BLOCK_WALK);
+    public static final BlockSoundGroup PUFFER_BLOCK = new BlockSoundGroup(1F, 1F,
+            PUFFER_BLOCK_BREAK, PUFFER_BLOCK_WALK, PUFFER_BLOCK_PLACE, PUFFER_BLOCK_HIT, PUFFER_BLOCK_WALK);
 
     private static SoundEvent registerSoundEvent(String id) {
         Identifier mod_id = Identifier.of(FishyFiesta.MOD_ID, id);
