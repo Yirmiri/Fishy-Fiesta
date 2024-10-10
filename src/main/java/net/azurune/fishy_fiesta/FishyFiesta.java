@@ -29,5 +29,6 @@ public class FishyFiesta implements ModInitializer {
 		FFEffects.loadEffects();
 		FFPotions.loadPotions();
 		FFDecoratedPotPatterns.loadPotteryPatterns();
+		FFBannerPatterns.loadBannerPatterns();
 	}
 }

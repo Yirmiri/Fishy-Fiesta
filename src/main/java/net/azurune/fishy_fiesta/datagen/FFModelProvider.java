@@ -96,6 +96,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.FRAGMENTED_STAFF, Models.HANDHELD);
         generator.register(FFItems.FRACTURED_BLADE, Models.HANDHELD);
         generator.register(FFItems.SHATTERED_PIKE, Models.HANDHELD);
+        generator.register(FFItems.MEANDER_BANNER_PATTERN, Models.GENERATED);
         generator.register(FFItems.WAVETIDE_POTTERY_SHERD, Models.GENERATED);
         generator.register(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Models.GENERATED);
         generator.register(FFItems.EMERALD_AMULET, Models.GENERATED);

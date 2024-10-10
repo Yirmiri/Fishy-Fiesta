@@ -118,6 +118,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         //TRIMS
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
 
+        //BANNER PATTERNS
+        for (String color : FishyFiestaUtil.VANILLA_COLORS) {
+            build.add("block.fishy_fiesta.banner.meander." + color, toSentanceCase(color) + " Meander");
+        }
+
         generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");

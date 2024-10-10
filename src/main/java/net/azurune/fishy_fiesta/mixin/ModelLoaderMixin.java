@@ -17,6 +17,6 @@ public abstract class ModelLoaderMixin {
 
     @Inject(method = {"<init>"}, at = {@At(value = "INVOKE", ordinal = 0, target = "Lnet/minecraft/client/render/model/ModelLoader;loadItemModel(Lnet/minecraft/client/util/ModelIdentifier;)V")})
     private void addModels(CallbackInfo info) {
-        this.loadItemModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "forgotten_crown_model")));
+        this.loadItemModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "forgotten_crown_head")));
     }
 }
