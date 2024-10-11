@@ -35,6 +35,7 @@ public class FFModelProvider extends FabricModelProvider {
             registerCrates(generator, FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), FFBlocks.CRATES.get(string + "_crate"), string + "_crate");
         }
 
+        //generator.registerAxisRotated(FFBlocks.BLUEPETRA, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
         BlockStateModelGenerator.BlockTexturePool bluePetra = generator.registerCubeAllModelTexturePool(FFBlocks.BLUEPETRA);
         bluePetra.stairs(FFBlocks.BLUEPETRA_STAIRS);
         bluePetra.slab(FFBlocks.BLUEPETRA_SLAB);
@@ -51,6 +52,7 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.registerSimpleCubeAll(FFBlocks.CRACKED_BLUEPETRA_BRICKS);
 
+        //generator.registerAxisRotated(FFBlocks.TEPID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
         BlockStateModelGenerator.BlockTexturePool tepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.TEPID_TETRITE);
         tepidTetrite.stairs(FFBlocks.TEPID_TETRITE_STAIRS);
         tepidTetrite.slab(FFBlocks.TEPID_TETRITE_SLAB);
@@ -60,6 +62,7 @@ public class FFModelProvider extends FabricModelProvider {
         smoothTepidTetrite.stairs(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS);
         smoothTepidTetrite.slab(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB);
 
+        //generator.registerAxisRotated(FFBlocks.CLEMENT_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
         BlockStateModelGenerator.BlockTexturePool clementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.CLEMENT_TETRITE);
         clementTetrite.stairs(FFBlocks.CLEMENT_TETRITE_STAIRS);
         clementTetrite.slab(FFBlocks.CLEMENT_TETRITE_SLAB);
@@ -69,6 +72,7 @@ public class FFModelProvider extends FabricModelProvider {
         smoothClementTetrite.stairs(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS);
         smoothClementTetrite.slab(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB);
 
+        //generator.registerAxisRotated(FFBlocks.ALGID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
         BlockStateModelGenerator.BlockTexturePool algidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.ALGID_TETRITE);
         algidTetrite.stairs(FFBlocks.ALGID_TETRITE_STAIRS);
         algidTetrite.slab(FFBlocks.ALGID_TETRITE_SLAB);
@@ -78,6 +82,7 @@ public class FFModelProvider extends FabricModelProvider {
         smoothAlgidTetrite.stairs(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS);
         smoothAlgidTetrite.slab(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB);
 
+        //generator.registerAxisRotated(FFBlocks.MURKY_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
         BlockStateModelGenerator.BlockTexturePool murkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.MURKY_TETRITE);
         murkyTetrite.stairs(FFBlocks.MURKY_TETRITE_STAIRS);
         murkyTetrite.slab(FFBlocks.MURKY_TETRITE_SLAB);

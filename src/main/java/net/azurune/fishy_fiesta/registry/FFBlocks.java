@@ -39,7 +39,7 @@ public class FFBlocks {
     public static final Block ROSE_PEARL_LANTERN = register("rose_pearl_lantern", new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), FFProperties.ItemP.GENERIC_EPIC);
 
     //BLUEPETRA
-    public static final Block BLUEPETRA = register("bluepetra", new Block(FFProperties.BlockP.BLUEPETRA), true);
+    public static final Block BLUEPETRA = register("bluepetra", new PillarBlock(FFProperties.BlockP.BLUEPETRA), true);
     public static final Block BLUEPETRA_STAIRS = register("bluepetra_stairs", new StairsBlock(BLUEPETRA.getDefaultState(), FFProperties.BlockP.BLUEPETRA), true);
     public static final Block BLUEPETRA_SLAB = register("bluepetra_slab", new SlabBlock(FFProperties.BlockP.BLUEPETRA), true);
     public static final Block BLUEPETRA_WALL = register("bluepetra_wall", new WallBlock(FFProperties.BlockP.BLUEPETRA), true);
@@ -55,7 +55,7 @@ public class FFBlocks {
     public static final Block CRACKED_BLUEPETRA_BRICKS = register("cracked_bluepetra_bricks", new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
 
     //TEPID TETRITE
-    public static final Block TEPID_TETRITE = register("tepid_tetrite", new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Block TEPID_TETRITE = register("tepid_tetrite", new PillarBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block TEPID_TETRITE_STAIRS = register("tepid_tetrite_stairs", new StairsBlock(TEPID_TETRITE.getDefaultState(), FFProperties.BlockP.TETRITE), true);
     public static final Block TEPID_TETRITE_SLAB = register("tepid_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block TEPID_TETRITE_WALL = register("tepid_tetrite_wall", new WallBlock(FFProperties.BlockP.TETRITE), true);
@@ -65,7 +65,7 @@ public class FFBlocks {
     public static final Block SMOOTH_TEPID_TETRITE_SLAB = register("smooth_tepid_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
 
     //CLEMENT TETRITE
-    public static final Block CLEMENT_TETRITE = register("clement_tetrite", new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Block CLEMENT_TETRITE = register("clement_tetrite", new PillarBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block CLEMENT_TETRITE_STAIRS = register("clement_tetrite_stairs", new StairsBlock(CLEMENT_TETRITE.getDefaultState(), FFProperties.BlockP.TETRITE), true);
     public static final Block CLEMENT_TETRITE_SLAB = register("clement_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block CLEMENT_TETRITE_WALL = register("clement_tetrite_wall", new WallBlock(FFProperties.BlockP.TETRITE), true);
@@ -75,7 +75,7 @@ public class FFBlocks {
     public static final Block SMOOTH_CLEMENT_TETRITE_SLAB = register("smooth_clement_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
 
     //ALGID TETRITE
-    public static final Block ALGID_TETRITE = register("algid_tetrite", new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Block ALGID_TETRITE = register("algid_tetrite", new PillarBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block ALGID_TETRITE_STAIRS = register("algid_tetrite_stairs", new StairsBlock(ALGID_TETRITE.getDefaultState(), FFProperties.BlockP.TETRITE), true);
     public static final Block ALGID_TETRITE_SLAB = register("algid_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block ALGID_TETRITE_WALL = register("algid_tetrite_wall", new WallBlock(FFProperties.BlockP.TETRITE), true);
@@ -85,7 +85,7 @@ public class FFBlocks {
     public static final Block SMOOTH_ALGID_TETRITE_SLAB = register("smooth_algid_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
 
     //MURKY TETRITE
-    public static final Block MURKY_TETRITE = register("murky_tetrite", new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Block MURKY_TETRITE = register("murky_tetrite", new PillarBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block MURKY_TETRITE_STAIRS = register("murky_tetrite_stairs", new StairsBlock(MURKY_TETRITE.getDefaultState(), FFProperties.BlockP.TETRITE), true);
     public static final Block MURKY_TETRITE_SLAB = register("murky_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
     public static final Block MURKY_TETRITE_WALL = register("murky_tetrite_wall", new WallBlock(FFProperties.BlockP.TETRITE), true);
