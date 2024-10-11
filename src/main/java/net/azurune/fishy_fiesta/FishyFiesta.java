@@ -14,6 +14,7 @@ public class FishyFiesta implements ModInitializer {
 	public static final String MOD_ID = "fishy_fiesta";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
+	// Zeus cameo
 	@Override
 	public void onInitialize() {
 		ForgeConfigRegistry.INSTANCE.register(MOD_ID, ModConfig.Type.COMMON, FFConfig.COMMON, "fishy_fiesta-config.toml");
