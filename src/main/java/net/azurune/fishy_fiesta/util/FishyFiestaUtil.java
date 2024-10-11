@@ -14,31 +14,37 @@ import java.util.Objects;
 import java.util.Set;
 
 public class FishyFiestaUtil {
-
-    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue",
-            "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
+    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
 
     public static boolean canGetModdedFishingLoot(World world, BlockPos pos) {
         return world.getBiome(pos).isIn(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES);
     }
 
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
-        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
-            return FFLootTables.FISHING_FOREST;
+        boolean skyLayer = pos.getY() > 256 && world.getRegistryKey() == World.OVERWORLD;
+        boolean surfaceLayer = pos.getY() >= 52 && pos.getY() >= 256 && world.getRegistryKey() == World.OVERWORLD;
+        boolean cavernLayer = pos.getY() < 52 && pos.getY() >= 0 && world.getRegistryKey() == World.OVERWORLD;
+        boolean deepslateLayer = pos.getY() < 0 && world.getRegistryKey() == World.OVERWORLD;
+
+        if (surfaceLayer) {
+            if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
+                return FFLootTables.FISHING_FOREST;
+            }
+
+            if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_RIVER)) {
+                return FFLootTables.FISHING_RIVER;
+            }
+
+            if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_SWAMP)) {
+                return FFLootTables.FISHING_SWAMP;
+            }
+
+            if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_DESERT)) {
+                return FFLootTables.FISHING_DESERT;
+            }
         }
 
-        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_RIVER)) {
-            return FFLootTables.FISHING_RIVER;
-        }
-
-        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_SWAMP)) {
-            return FFLootTables.FISHING_SWAMP;
-        }
-
-        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_DESERT)) {
-            return FFLootTables.FISHING_DESERT;
-        }
-        else return LootTables.FISHING_GAMEPLAY; //fallback loot table
+        return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }
 
     public static Set<Identifier> allBlockIdsInNamespace(String namespace) {

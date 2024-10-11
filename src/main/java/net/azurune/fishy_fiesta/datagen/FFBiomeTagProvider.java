@@ -70,12 +70,14 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .add(BiomeKeys.RIVER)
                 .add(BiomeKeys.FROZEN_RIVER)
                 .add(BiomeKeys.PLAINS)
+                .add(BiomeKeys.SUNFLOWER_PLAINS)
         ;
     }
 
     public void appendFishingInForest() {
         getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_FOREST)
                 .add(BiomeKeys.FOREST)
+                .add(BiomeKeys.FLOWER_FOREST)
         ;
     }
 
