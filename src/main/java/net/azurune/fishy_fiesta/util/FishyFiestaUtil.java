@@ -14,10 +14,15 @@ import java.util.Objects;
 import java.util.Set;
 
 public class FishyFiestaUtil {
+
+    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue",
+            "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
+
     public static boolean canGetModdedFishingLoot(World world, BlockPos pos) {
         return world.getBiome(pos).isIn(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES);
     }
-//todo: simplify
+
+    //TODO: simplify
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
         if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
             return FFLootTables.FISHING_FOREST;
@@ -32,9 +37,6 @@ public class FishyFiestaUtil {
         }
         else return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }
-
-    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue",
-            "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
 
     public static Set<Identifier> allBlockIdsInNamespace(String namespace) {
         Set<Identifier> set = Registries.BLOCK.getIds();

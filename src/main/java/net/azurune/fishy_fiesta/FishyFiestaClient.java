@@ -45,116 +45,109 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
-import net.fabricmc.fabric.api.client.model.loading.v1.ModelLoadingPlugin;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.minecraft.block.Block;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.entity.FishingBobberEntityRenderer;
 import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
-import net.minecraft.data.client.ModelProvider;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.random.Random;
 
 import java.util.Calendar;
+import java.util.Map;
 
 import static net.azurune.fishy_fiesta.registry.FFItems.*;
 
 @Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
     public static final boolean EVILbool = Random.create().nextFloat() < 0.01F || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
-    private static boolean isModelLayerRegistered = false;
 
     @Override
     public void onInitializeClient() {
+        registerCrateLayers();
+        registerCorals();
+        registerBlocks();
+        registerModelLayers();
+        registerRenderers();
+        registerEvilFish();
+    }
+
+    public static void registerCrateLayers() {
         for (String string : FFBlocks.CRATE_TYPES) {
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.PUFFER_BLOCK, RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("mossy_" + string + "_crate"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CRATES.get(string + "_crate"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.SILVER_PEARL_LANTERN, RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.MURKY_PEARL_LANTERN, RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.ROSE_PEARL_LANTERN, RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("sun_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_sun_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("hammer_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_hammer_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("leaf_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_leaf_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("leaf_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_leaf_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("leaf_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_leaf_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("flower_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_flower_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("flower_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_flower_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("flower_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_flower_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("pillar_coral_wall_fan"), RenderLayer.getCutout());
-            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CORALS.get("dead_pillar_coral_wall_fan"), RenderLayer.getCutout());
-
-            if (!isModelLayerRegistered) {
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.JUNE_SUCKER, JuneSuckerEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SHRIMP, ShrimpEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MOSSFIN, MossfinEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.NOVAJELLY, NovajellyEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.HECTORFISH, HectorfishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CORNETFISH, CornetfishEntityModel::getTexturedModelData);
-                EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishEntityModel::getTexturedModelData);
-                isModelLayerRegistered = true;
-            }
-
-            EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.BRITTLE_BOTTLE, FlyingItemEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //todo: move to 3d model
-            EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.CROWNFISH, CrownfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.MOSSFIN, MossfinEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT, RainbowTroutEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.NOVAJELLY, NovajellyEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.CARP, CarpEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.HECTORFISH, HectorfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.BASS, BassEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.CORNETFISH, CornetfishEntityRenderer::new);
-            EntityRendererRegistry.register(FFEntities.OARFISH, OarfishEntityRenderer::new);
-
-            ModelPredicateProviderRegistry.register(SACABAMBASPIS, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
-            ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
-            ModelPredicateProviderRegistry.register(SACABAMBASPIS_SPAWN_EGG, Identifier.of("evil"), (itemStack, clientWorld, livingEntity, seed) -> EVILbool ? 1.0f : 0.0f);
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("mossy_%s_crate".formatted(string)), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.FISHING_CRATES.get("chained_%s_crate".formatted(string)), RenderLayer.getCutout());
+            BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.CRATES.get("%s_crate".formatted(string)), RenderLayer.getCutout());
         }
     }
+
+    public static void registerCorals() {
+        for (Map.Entry<String, Block> block : FFBlocks.CORALS.entrySet()) {
+            BlockRenderLayerMap.INSTANCE.putBlock(block.getValue(), RenderLayer.getCutout());
+        }
+    }
+
+    public static void registerBlocks() {
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.PUFFER_BLOCK, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.SILVER_PEARL_LANTERN, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.MURKY_PEARL_LANTERN, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.ROSE_PEARL_LANTERN, RenderLayer.getCutout());
+    }
+
+    public static void registerModelLayers() {
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.JUNE_SUCKER, JuneSuckerEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SHRIMP, ShrimpEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MOSSFIN, MossfinEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.NOVAJELLY, NovajellyEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.HECTORFISH, HectorfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CORNETFISH, CornetfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishEntityModel::getTexturedModelData);
+    }
+
+    public static void registerRenderers() {
+        EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.BRITTLE_BOTTLE, FlyingItemEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //TODO: move to 3d model
+        EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.SHRIMP, ShrimpEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.TETRA, TetraEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.RED_SNAPPER, RedSnapperEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.CROWNFISH, CrownfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.MOSSFIN, MossfinEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT, RainbowTroutEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.NOVAJELLY, NovajellyEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.CARP, CarpEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.HECTORFISH, HectorfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.BASS, BassEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.CORNETFISH, CornetfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.OARFISH, OarfishEntityRenderer::new);
+    }
+
+    public static void registerEvilFish() {
+        Identifier EVIL_ID = Identifier.of("evil");
+        float isEvil = EVILbool ? 1.0F : 0.0F;
+        ModelPredicateProviderRegistry.register(SACABAMBASPIS, EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+        ModelPredicateProviderRegistry.register(SACABAMBASPIS_BUCKET, EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+        ModelPredicateProviderRegistry.register(SACABAMBASPIS_SPAWN_EGG, EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+    }
+
 }
