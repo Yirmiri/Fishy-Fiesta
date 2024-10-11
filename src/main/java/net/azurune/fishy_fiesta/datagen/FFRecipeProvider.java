@@ -112,7 +112,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.REDSTONE, FFItems.ANOMALOUS_DEVICE, "anomalous_device");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.EMERALD, FFItems.EMERALD_AMULET, "emerald_amulet");
 
-        createTrimDupeRecipe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Ingredient.ofItems(FFItems.SILVER_PEARL));
+        createTrimDupeRecipe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, Ingredient.ofItems(FFItems.SILVER_PEARL), Ingredient.ofItems(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE));
 
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SHATTERED_PIKE, "shattered_pike");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.CRYING_OBSIDIAN, FFItems.FRACTURED_BLADE, "fractured_blade");
@@ -185,6 +185,142 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.IRON_INGOT, FFItems.TWISTED_BEAK, "twisted_beak");
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.FORGOTTEN_CROWN, "forgotten_crown");
+
+        createStairsRecipe(FFBlocks.TEPID_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.TEPID_TETRITE))
+                .criterion(hasItem(FFBlocks.TEPID_TETRITE), conditionsFromItem(FFBlocks.TEPID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.TEPID_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.TEPID_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.TEPID_TETRITE))
+                .criterion(hasItem(FFBlocks.TEPID_TETRITE), conditionsFromItem(FFBlocks.TEPID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.TEPID_TETRITE_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.TEPID_TETRITE_WALL,
+                Ingredient.ofItems(FFBlocks.TEPID_TETRITE))
+                .criterion(hasItem(FFBlocks.TEPID_TETRITE), conditionsFromItem(FFBlocks.TEPID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.TEPID_TETRITE_WALL)));
+
+        offerCrackingRecipe(exporter, FFBlocks.SMOOTH_TEPID_TETRITE, FFBlocks.TEPID_TETRITE);
+
+        createStairsRecipe(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.SMOOTH_TEPID_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_TEPID_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_TEPID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_TEPID_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.SMOOTH_TEPID_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_TEPID_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_TEPID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.TEPID_TETRITE_STAIRS, FFBlocks.TEPID_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.TEPID_TETRITE_SLAB, FFBlocks.TEPID_TETRITE, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.TEPID_TETRITE_WALL, FFBlocks.TEPID_TETRITE, 1);
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS, FFBlocks.SMOOTH_TEPID_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_TEPID_TETRITE_SLAB, FFBlocks.SMOOTH_TEPID_TETRITE, 2);
+
+        createStairsRecipe(FFBlocks.ALGID_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.ALGID_TETRITE))
+                .criterion(hasItem(FFBlocks.ALGID_TETRITE), conditionsFromItem(FFBlocks.ALGID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.ALGID_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ALGID_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.ALGID_TETRITE))
+                .criterion(hasItem(FFBlocks.ALGID_TETRITE), conditionsFromItem(FFBlocks.ALGID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.ALGID_TETRITE_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ALGID_TETRITE_WALL,
+                Ingredient.ofItems(FFBlocks.ALGID_TETRITE))
+                .criterion(hasItem(FFBlocks.ALGID_TETRITE), conditionsFromItem(FFBlocks.ALGID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.ALGID_TETRITE_WALL)));
+
+        offerCrackingRecipe(exporter, FFBlocks.SMOOTH_ALGID_TETRITE, FFBlocks.ALGID_TETRITE);
+
+        createStairsRecipe(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.SMOOTH_ALGID_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_ALGID_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_ALGID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_ALGID_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.SMOOTH_ALGID_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_ALGID_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_ALGID_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ALGID_TETRITE_STAIRS, FFBlocks.ALGID_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ALGID_TETRITE_SLAB, FFBlocks.ALGID_TETRITE, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ALGID_TETRITE_WALL, FFBlocks.ALGID_TETRITE, 1);
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS, FFBlocks.SMOOTH_ALGID_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_ALGID_TETRITE_SLAB, FFBlocks.SMOOTH_ALGID_TETRITE, 2);
+
+        createStairsRecipe(FFBlocks.CLEMENT_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.CLEMENT_TETRITE))
+                .criterion(hasItem(FFBlocks.CLEMENT_TETRITE), conditionsFromItem(FFBlocks.CLEMENT_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.CLEMENT_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.CLEMENT_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.CLEMENT_TETRITE))
+                .criterion(hasItem(FFBlocks.CLEMENT_TETRITE), conditionsFromItem(FFBlocks.CLEMENT_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.CLEMENT_TETRITE_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.CLEMENT_TETRITE_WALL,
+                Ingredient.ofItems(FFBlocks.CLEMENT_TETRITE))
+                .criterion(hasItem(FFBlocks.CLEMENT_TETRITE), conditionsFromItem(FFBlocks.CLEMENT_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.CLEMENT_TETRITE_WALL)));
+
+        offerCrackingRecipe(exporter, FFBlocks.SMOOTH_CLEMENT_TETRITE, FFBlocks.CLEMENT_TETRITE);
+
+        createStairsRecipe(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.SMOOTH_CLEMENT_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_CLEMENT_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_CLEMENT_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.SMOOTH_CLEMENT_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_CLEMENT_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_CLEMENT_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CLEMENT_TETRITE_STAIRS, FFBlocks.CLEMENT_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CLEMENT_TETRITE_SLAB, FFBlocks.CLEMENT_TETRITE, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CLEMENT_TETRITE_WALL, FFBlocks.CLEMENT_TETRITE, 1);
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS, FFBlocks.SMOOTH_CLEMENT_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB, FFBlocks.SMOOTH_CLEMENT_TETRITE, 2);
+
+        createStairsRecipe(FFBlocks.MURKY_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.MURKY_TETRITE))
+                .criterion(hasItem(FFBlocks.MURKY_TETRITE), conditionsFromItem(FFBlocks.MURKY_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.MURKY_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.MURKY_TETRITE))
+                .criterion(hasItem(FFBlocks.MURKY_TETRITE), conditionsFromItem(FFBlocks.MURKY_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.MURKY_TETRITE_SLAB)));
+
+        getWallRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_TETRITE_WALL,
+                Ingredient.ofItems(FFBlocks.MURKY_TETRITE))
+                .criterion(hasItem(FFBlocks.MURKY_TETRITE), conditionsFromItem(FFBlocks.MURKY_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.MURKY_TETRITE_WALL)));
+
+        offerCrackingRecipe(exporter, FFBlocks.SMOOTH_MURKY_TETRITE, FFBlocks.MURKY_TETRITE);
+
+        createStairsRecipe(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS,
+                Ingredient.ofItems(FFBlocks.SMOOTH_MURKY_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_MURKY_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_MURKY_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS)));
+
+        createSlabRecipe(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_MURKY_TETRITE_SLAB,
+                Ingredient.ofItems(FFBlocks.SMOOTH_MURKY_TETRITE))
+                .criterion(hasItem(FFBlocks.SMOOTH_MURKY_TETRITE), conditionsFromItem(FFBlocks.SMOOTH_MURKY_TETRITE))
+                .offerTo(exporter, Identifier.of(getRecipeName(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB)));
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_TETRITE_STAIRS, FFBlocks.MURKY_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_TETRITE_SLAB, FFBlocks.MURKY_TETRITE, 2);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_TETRITE_WALL, FFBlocks.MURKY_TETRITE, 1);
+
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS, FFBlocks.SMOOTH_MURKY_TETRITE, 1);
+        offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SMOOTH_MURKY_TETRITE_SLAB, FFBlocks.SMOOTH_MURKY_TETRITE, 2);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -198,9 +334,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         CookingRecipeJsonBuilder.createSmelting(Ingredient.ofItems(input), category, output, 0.15F, 100).criterion(hasItem(input), conditionsFromItem(input)).offerTo(exporter, output + "_from_" + string);
     }
 
-    public static ShapedRecipeJsonBuilder createTrimDupeRecipe(ItemConvertible output, Ingredient input) {
+    public static ShapedRecipeJsonBuilder createTrimDupeRecipe(ItemConvertible output, Ingredient input, Ingredient trim) {
         return ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, output, 2)
-                .input('#', input).input('@', output).input('!', Items.DIAMOND)
+                .input('#', input).input('@', trim).input('!', Items.DIAMOND)
                 .pattern("!!!")
                 .pattern("!@!")
                 .pattern("!#!");

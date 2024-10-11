@@ -26,11 +26,11 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 
 public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
-    RegistryWrapper.WrapperLookup registries;
+    private final RegistryWrapper.WrapperLookup registries;
 
     public FFFishingLootProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> future) {
         super(output, future, LootContextTypes.FISHING);
-        this.registries = (RegistryWrapper.WrapperLookup) future;
+        registries = future.join();
     }
 
 //TODO: REDO QUALITY AND WEIGHT OF FISH BASED OFF FOOD VALUE AND WEIGHT AFTER REBALANCE FOOD LEVELS
@@ -40,7 +40,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFLootTables.FISHING_CRATES_OAK, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(Items.OAK_PLANKS).weight(60).quality(0)) //TODO: ADD CRATE TO TABLE
                 .build()
-        ));
+        )); //todo: too tired to fix but there is an issue where if a body of water is too small it wont drop any loot (PRIORITY ISSUE)
 
         //---FOREST FISHING---
         builder.accept(FFLootTables.FISHING_FOREST, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
@@ -66,11 +66,11 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.INK_SAC).weight(1).quality(0).apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(10.0F))))
                 .with(ItemEntry.builder(FFItems.IRON_CAN).weight(16).quality(1))
                 .with(ItemEntry.builder(FFItems.COPPER_CAN).weight(16).quality(1))
-                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.ANOMALOUS_DEVICE).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
+                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_STAFF).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2))
                 .build()
         ));
         builder.accept(FFLootTables.FISHING_FOREST_TREASURE, LootTable.builder().pool(LootPool.builder()
@@ -110,11 +110,11 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.BONE).weight(20).quality(0))
                 .with(ItemEntry.builder(Items.INK_SAC).weight(1).quality(0).apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(10.0F))))
                 .with(ItemEntry.builder(FFItems.IRON_CAN).weight(16).quality(1))
-                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.ANOMALOUS_DEVICE).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
+                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.EMERALD_AMULET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2))
                 .build()
         ));
         builder.accept(FFLootTables.FISHING_RIVER_TREASURE, LootTable.builder().pool(LootPool.builder()
@@ -155,11 +155,11 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.INK_SAC).weight(1).quality(0).apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(10.0F))))
                 .with(ItemEntry.builder(FFItems.CLUMP_OF_MOSS).weight(20).quality(0))
                 .with(ItemEntry.builder(FFItems.COPPER_CAN).weight(16).quality(1))
-                .with(ItemEntry.builder(FFItems.FRAGMENTED_STAFF).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.EMERALD_AMULET).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
-                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2)).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true))))
+                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.ANOMALOUS_DEVICE).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.EMERALD_AMULET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2))
                 .build()
         ));
         builder.accept(FFLootTables.FISHING_SWAMP_TREASURE, LootTable.builder().pool(LootPool.builder()

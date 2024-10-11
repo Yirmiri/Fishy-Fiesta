@@ -26,10 +26,16 @@ public class FishyFiestaUtil {
         if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_RIVER)) {
             return FFLootTables.FISHING_RIVER;
         }
+
+        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_SWAMP)) {
+            return FFLootTables.FISHING_SWAMP;
+        }
         else return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }
 
-    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
+    public static final List<String> VANILLA_COLORS = List.of("red", "orange", "yellow", "lime", "green", "cyan", "light_blue",
+            "blue", "purple", "magenta", "pink", "brown", "white", "light_gray", "gray", "black");
+
     public static Set<Identifier> allBlockIdsInNamespace(String namespace) {
         Set<Identifier> set = Registries.BLOCK.getIds();
         Set<Identifier> a = new HashSet<>();

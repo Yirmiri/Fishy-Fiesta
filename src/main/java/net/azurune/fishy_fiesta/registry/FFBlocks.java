@@ -93,7 +93,7 @@ public class FFBlocks {
     public static final Block SMOOTH_MURKY_TETRITE = register("smooth_murky_tetrite", new Block(FFProperties.BlockP.TETRITE), true);
     public static final Block SMOOTH_MURKY_TETRITE_STAIRS = register("smooth_murky_tetrite_stairs", new StairsBlock(SMOOTH_MURKY_TETRITE.getDefaultState(), FFProperties.BlockP.BLUEPETRA), true);
     public static final Block SMOOTH_MURKY_TETRITE_SLAB = register("smooth_murky_tetrite_slab", new SlabBlock(FFProperties.BlockP.TETRITE), true);
-//todo: cant cuz hurricane but add recipes and to item groups
+
     public static void registerMiscBlocks() {
         CRATE_TYPES.add("oak");
         registerCrateType("oak");
