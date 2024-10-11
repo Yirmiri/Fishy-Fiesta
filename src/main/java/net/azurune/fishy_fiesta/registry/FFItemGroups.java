@@ -97,6 +97,38 @@ public class FFItemGroups {
                         entries.add(FFItems.JELLYPUNCH_JUICE);
                         entries.add(FFItems.NOVAJELLY_BUCKET);
 
+                        entries.add(FFBlocks.TEPID_TETRITE);
+                        entries.add(FFBlocks.TEPID_TETRITE_STAIRS);
+                        entries.add(FFBlocks.TEPID_TETRITE_SLAB);
+                        entries.add(FFBlocks.TEPID_TETRITE_WALL);
+                        entries.add(FFBlocks.SMOOTH_TEPID_TETRITE);
+                        entries.add(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS);
+                        entries.add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB);
+
+                        entries.add(FFBlocks.CLEMENT_TETRITE);
+                        entries.add(FFBlocks.CLEMENT_TETRITE_STAIRS);
+                        entries.add(FFBlocks.CLEMENT_TETRITE_SLAB);
+                        entries.add(FFBlocks.CLEMENT_TETRITE_WALL);
+                        entries.add(FFBlocks.SMOOTH_CLEMENT_TETRITE);
+                        entries.add(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS);
+                        entries.add(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB);
+
+                        entries.add(FFBlocks.ALGID_TETRITE);
+                        entries.add(FFBlocks.ALGID_TETRITE_STAIRS);
+                        entries.add(FFBlocks.ALGID_TETRITE_SLAB);
+                        entries.add(FFBlocks.ALGID_TETRITE_WALL);
+                        entries.add(FFBlocks.SMOOTH_ALGID_TETRITE);
+                        entries.add(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS);
+                        entries.add(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB);
+
+                        entries.add(FFBlocks.MURKY_TETRITE);
+                        entries.add(FFBlocks.MURKY_TETRITE_STAIRS);
+                        entries.add(FFBlocks.MURKY_TETRITE_SLAB);
+                        entries.add(FFBlocks.MURKY_TETRITE_WALL);
+                        entries.add(FFBlocks.SMOOTH_MURKY_TETRITE);
+                        entries.add(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS);
+                        entries.add(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB);
+                        
                         entries.add(FFBlocks.BLUEPETRA);
                         entries.add(FFBlocks.BLUEPETRA_STAIRS);
                         entries.add(FFBlocks.BLUEPETRA_SLAB);
@@ -160,6 +192,7 @@ public class FFItemGroups {
                         entries.add(FFItems.NETHERITE_FISHING_ROD);
                         entries.add(FFItems.SWORDFISH);
 
+                        entries.add(FFItems.MEANDER_BANNER_PATTERN);
                         entries.add(FFItems.WAVETIDE_POTTERY_SHERD);
                         entries.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE);
 

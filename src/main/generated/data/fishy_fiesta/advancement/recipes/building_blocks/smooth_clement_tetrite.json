@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_clement_tetrite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:clement_tetrite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "fishy_fiesta:smooth_clement_tetrite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_clement_tetrite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "fishy_fiesta:smooth_clement_tetrite"
+    ]
+  }
+}

@@ -20,8 +20,7 @@ public class FFConfig {
 
     static {
         //CONTENT CONFIGURATION
-        BUILDER.push("Content Configuration");
-        BUILDER.comment("Configuration for to enable/disable specific features in the mod.");
+        BUILDER.push("Content Configuration").comment("Configuration for to enable/disable specific features in the mod.");
 
         ENABLE_WEIGHT_TOOLTIPS = BUILDER
                 .comment("Should fish have tooltips to display their weight? Does not impact gameplay. (default: true)")
@@ -29,13 +28,12 @@ public class FFConfig {
 
         BOTTLED_MESSAGES_COUNT = BUILDER
                 .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 62)")
-                .defineInRange("bottledMessagesCount", 62, 0,1069);
+                .defineInRange("bottledMessagesCount", 62, 0,1269);
 
         BUILDER.pop();
 
         //BALANCE CONFIGURATION
-        BUILDER.push("Balance Configuration");
-        BUILDER.comment("Configuration for features that may impact gameplay in a large way.");
+        BUILDER.push("Balance Configuration").comment("Configuration for features that may impact gameplay in a large way.");
 
         HIGH_SHRIMP_STACKS = BUILDER
                 .comment("Should Shrimp and Fried Shrimp stack to 96? (default: true)")

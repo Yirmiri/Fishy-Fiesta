@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "fishy_fiesta:block/tepid_tetrite",
+    "side": "fishy_fiesta:block/tepid_tetrite",
+    "top": "fishy_fiesta:block/tepid_tetrite"
+  }
+}

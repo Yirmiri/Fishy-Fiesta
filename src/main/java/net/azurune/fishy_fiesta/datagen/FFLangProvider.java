@@ -165,7 +165,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //TOOLTIPS
         build.add("tooltip.item.when_impact", "When Hitting a Block:");
         build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
-        build.add("tooltip.item.forgotten_crown_easter_egg", "...and so she left without a trace.");
+        build.add("tooltip.item.forgotten_crown_easter_egg", "...it means everything.");
 
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");

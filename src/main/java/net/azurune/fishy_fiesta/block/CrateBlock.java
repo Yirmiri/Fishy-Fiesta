@@ -25,6 +25,7 @@ import java.util.stream.Stream;
 
 public class CrateBlock extends Block {
     public static final BooleanProperty OPEN = Properties.OPEN;
+
     public CrateBlock(Settings settings) {
         super(settings);
         this.setDefaultState(this.getStateManager().getDefaultState().with(OPEN, true));

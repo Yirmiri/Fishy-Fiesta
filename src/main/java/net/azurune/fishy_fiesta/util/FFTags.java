@@ -2,6 +2,7 @@ package net.azurune.fishy_fiesta.util;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
+import net.minecraft.block.entity.BannerPattern;
 import net.minecraft.entity.EntityType;
 import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
@@ -49,6 +50,10 @@ public class FFTags {
         public static final TagKey<Biome> BASS_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "bass_spawns_in"));
         public static final TagKey<Biome> CORNETFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "cornetfish_spawns_in"));
         public static final TagKey<Biome> OARFISH_SPAWNS_IN = TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, "oarfish_spawn_in"));
+    }
+
+    public static class BannerT {
+        public static final TagKey<BannerPattern> MEANDER = TagKey.of(RegistryKeys.BANNER_PATTERN, Identifier.of(FishyFiesta.MOD_ID, "pattern_item/meander"));
     }
 
     public static class EntityT {

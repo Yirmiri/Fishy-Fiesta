@@ -62,8 +62,9 @@ import static net.azurune.fishy_fiesta.registry.FFItems.*;
 
 @Environment(EnvType.CLIENT)
 public class FishyFiestaClient implements ClientModInitializer {
-    public static final boolean EVILbool = Random.create().nextFloat() < 0.01f || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
+    public static final boolean EVILbool = Random.create().nextFloat() < 0.01F || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
     private static boolean isModelLayerRegistered = false;
+
     @Override
     public void onInitializeClient() {
         for (String string : FFBlocks.CRATE_TYPES) {

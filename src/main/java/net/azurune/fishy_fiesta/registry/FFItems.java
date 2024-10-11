@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.item.*;
 import net.azurune.fishy_fiesta.util.FFFoods;
 import net.azurune.fishy_fiesta.util.FFProperties;
+import net.azurune.fishy_fiesta.util.FFTags;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
@@ -114,7 +115,7 @@ public class FFItems {
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
     public static final Item WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", SmithingTemplateItem.of(FFArmorTrimPatterns.WAVE));
     public static final Item WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", new Item(FFProperties.ItemP.GENERIC));
-    public static final Item MEANDER_BANNER_PATTERN = register("meander_banner_pattern", new BannerPatternItem(FFBannerPatternTags.MEANDER, FFProperties.ItemP.UNSTACKABLE_UNCOMMON));
+    public static final Item MEANDER_BANNER_PATTERN = register("meander_banner_pattern", new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNSTACKABLE_UNCOMMON));
 
     //JUNK
     public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));

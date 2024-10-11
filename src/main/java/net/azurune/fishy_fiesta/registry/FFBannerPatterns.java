@@ -10,10 +10,10 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.util.Identifier;
 
 public class FFBannerPatterns {
-    public static final RegistryKey<ArmorTrimPattern> MEANDER = of("meander");
+    public static final RegistryKey<BannerPattern> MEANDER = of("meander");
 
-    private static RegistryKey<ArmorTrimPattern> of(String id) {
-        return RegistryKey.of(RegistryKeys.TRIM_PATTERN, Identifier.of(FishyFiesta.MOD_ID, id));
+    private static RegistryKey<BannerPattern> of(String id) {
+        return RegistryKey.of(RegistryKeys.BANNER_PATTERN, Identifier.of(FishyFiesta.MOD_ID, id));
     }
 
     public static void register(Registerable<BannerPattern> registry, RegistryKey<BannerPattern> key) {

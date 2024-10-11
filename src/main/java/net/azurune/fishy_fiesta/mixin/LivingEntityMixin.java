@@ -1,6 +1,7 @@
 package net.azurune.fishy_fiesta.mixin;
 
 import net.azurune.fishy_fiesta.registry.FFDamageTypes;
+import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.damage.DamageSource;
@@ -17,7 +18,7 @@ public abstract class LivingEntityMixin {
 
     @Inject(at = @At("HEAD"), method = "damage", cancellable = true)
     public void fishyFiesta_damage(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
-        if (living.getType().isIn(FFTags.EntityT.SHOCKING_IMMUNE) && source.isOf(FFDamageTypes.SHOCK)) {
+        if (living.getType().isIn(FFTags.EntityT.SHOCKING_IMMUNE) || living.hasStatusEffect(FFEffects.SHOCKING) && source.isOf(FFDamageTypes.SHOCK)) {
             cir.setReturnValue(false);
         }
     }
