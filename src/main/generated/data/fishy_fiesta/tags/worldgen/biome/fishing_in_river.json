@@ -2,6 +2,7 @@
   "values": [
     "minecraft:river",
     "minecraft:frozen_river",
-    "minecraft:plains"
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
   ]
 }

@@ -207,10 +207,11 @@ public class FFItemGroups {
                             entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
                         }
 
+                        entries.add(FFItems.CROWN);
+                        entries.add(FFItems.FORGOTTEN_CROWN);
                         entries.add(FFItems.IRON_CAN);
                         entries.add(FFItems.COPPER_CAN);
                         entries.add(FFItems.EMERALD_AMULET);
-                        entries.add(FFItems.FORGOTTEN_CROWN);
                         entries.add(FFItems.CERAMIC_SHARDS);
                         entries.add(FFItems.CLUMP_OF_MOSS);
                         entries.add(FFItems.BIZARRE_CD);
@@ -223,7 +224,7 @@ public class FFItemGroups {
                         entries.add(FFItems.SHATTERED_PIKE);
                         entries.add(FFItems.TWISTED_BEAK);
                     }).build());
-    public static void registerItemGroups () {
 
+    public static void loadItemGroups() {
     }
 }

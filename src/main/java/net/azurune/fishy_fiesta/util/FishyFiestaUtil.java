@@ -22,7 +22,7 @@ public class FishyFiestaUtil {
 
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
         boolean skyLayer = pos.getY() > 256 && world.getRegistryKey() == World.OVERWORLD;
-        boolean surfaceLayer = pos.getY() >= 52 && pos.getY() >= 256 && world.getRegistryKey() == World.OVERWORLD;
+        boolean surfaceLayer = pos.getY() >= 52 && pos.getY() <= 256 && world.getRegistryKey() == World.OVERWORLD;
         boolean cavernLayer = pos.getY() < 52 && pos.getY() >= 0 && world.getRegistryKey() == World.OVERWORLD;
         boolean deepslateLayer = pos.getY() < 0 && world.getRegistryKey() == World.OVERWORLD;
 
@@ -43,7 +43,6 @@ public class FishyFiestaUtil {
                 return FFLootTables.FISHING_DESERT;
             }
         }
-
         return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }
 

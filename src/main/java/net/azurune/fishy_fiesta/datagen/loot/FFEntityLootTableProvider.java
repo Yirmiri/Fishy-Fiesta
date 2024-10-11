@@ -117,8 +117,8 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                 )
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(Items.GOLD_INGOT))
-                        .conditionally(RandomChanceLootCondition.builder(0.07F))
+                        .with(ItemEntry.builder(FFItems.CROWN))
+                        .conditionally(RandomChanceLootCondition.builder(0.5F))
                 ));
         //MOSSFIN
         builder.accept(FFEntities.MOSSFIN.getLootTableId(), LootTable.builder()

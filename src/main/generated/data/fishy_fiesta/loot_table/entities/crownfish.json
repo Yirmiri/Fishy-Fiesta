@@ -15,14 +15,14 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "chance": 0.07,
+          "chance": 0.5,
           "condition": "minecraft:random_chance"
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_ingot"
+          "name": "fishy_fiesta:crown"
         }
       ],
       "rolls": 1.0

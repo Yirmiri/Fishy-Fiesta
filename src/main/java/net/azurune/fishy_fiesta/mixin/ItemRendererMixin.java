@@ -21,6 +21,10 @@ public abstract class ItemRendererMixin {
         if (stack.isOf(FFItems.FORGOTTEN_CROWN) && renderMode == ModelTransformationMode.HEAD) {
             return ((ItemRendererAccessorMixin) this).getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "forgotten_crown_head")));
         }
+
+        if (stack.isOf(FFItems.CROWN) && renderMode == ModelTransformationMode.HEAD) {
+            return ((ItemRendererAccessorMixin) this).getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "crown_head")));
+        }
         return value;
     }
 }

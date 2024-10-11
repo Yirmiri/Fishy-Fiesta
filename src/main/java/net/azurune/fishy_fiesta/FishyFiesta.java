@@ -21,7 +21,7 @@ public class FishyFiesta implements ModInitializer {
 
 		FFItems.loadItems();
 		FFBlocks.loadBlocks();
-		FFItemGroups.registerItemGroups();
+		FFItemGroups.loadItemGroups();
 		FFEntities.loadEntities();
 		FFSounds.loadSounds();
 		FFRegistries.loadMiscRegistries();
