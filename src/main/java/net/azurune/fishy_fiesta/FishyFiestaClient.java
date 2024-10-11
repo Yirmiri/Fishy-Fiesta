@@ -121,7 +121,7 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.BRITTLE_BOTTLE, FlyingItemEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //TODO: move to 3d model
-        EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
+        //EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);

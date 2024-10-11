@@ -1,6 +1,5 @@
 package net.azurune.fishy_fiesta.item;
 
-import net.azurune.fishy_fiesta.entities.misc.lava_fishing.LavaFishingBobberEntity;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.PlayerEntity;
@@ -40,7 +39,7 @@ public class NetheriteFishingRod extends FishingRodItem {
             if (world instanceof ServerWorld serverWorld) {
                 int j = (int)(EnchantmentHelper.getFishingTimeReduction(serverWorld, itemStack, user) * 20.0F);
                 int k = EnchantmentHelper.getFishingLuckBonus(serverWorld, itemStack, user);
-                world.spawnEntity(new LavaFishingBobberEntity(user, world, k, j));
+                //world.spawnEntity(new LavaFishingBobberEntity(user, world, k, j));
             }
 
             user.incrementStat(Stats.USED.getOrCreateStat(this));
