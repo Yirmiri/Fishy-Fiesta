@@ -190,6 +190,7 @@ public class FFModelProvider extends FabricModelProvider {
     public static final Model TEMPLATE_CHAINED_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_chained_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
     public static final Model TEMPLATE_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
     public static final Model TEMPLATE_OPEN_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_open_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);
+
     public static void registerCrates(BlockStateModelGenerator blockStateModelGenerator, Block mossyBlock, Block chainedBlock, Block block, String texture){
         Identifier mossyModel = TEMPLATE_MOSSY_CRATE.upload(mossyBlock, TextureMap.texture(mossyBlock).put(TextureKey.PARTICLE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture + "_particle")).put(TextureKey.TEXTURE, Identifier.of(FishyFiesta.MOD_ID, "block/" + texture)), blockStateModelGenerator.modelCollector);
 

@@ -67,7 +67,7 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:silver_pearl",
           "quality": 1,
-          "weight": 7
+          "weight": 8
         },
         {
           "type": "minecraft:item",
@@ -79,7 +79,7 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:message_in_a_bottle",
           "quality": -1,
-          "weight": 8
+          "weight": 7
         }
       ],
       "functions": [

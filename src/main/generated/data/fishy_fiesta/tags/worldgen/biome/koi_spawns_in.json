@@ -1,9 +1,5 @@
 {
   "values": [
-    "minecraft:cherry_grove",
-    "minecraft:warm_ocean",
-    "minecraft:deep_cold_ocean",
-    "minecraft:deep_ocean",
-    "minecraft:deep_frozen_ocean"
+    "minecraft:cherry_grove"
   ]
 }

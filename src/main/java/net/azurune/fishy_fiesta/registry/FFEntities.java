@@ -93,6 +93,7 @@ public class FFEntities {
 
     public static final EntityType<SwordfishEntity> SWORDFISH = register("swordfish", EntityType.Builder.<SwordfishEntity>create(SwordfishEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("swordfish"));
+//TODO: ADD FISH FROM THE DOC (pls ;w;)
 
 //    public static final EntityType<LavaFishingBobberEntity> LAVA_FISHING_BOBBER = register("lava_fishing_bobber", EntityType.Builder.<LavaFishingBobberEntity>create(LavaFishingBobberEntity::new, SpawnGroup.MISC)
 //            .maxTrackingRange(4).trackingTickInterval(5).dimensions(0.25F, 0.25F).disableSaving().disableSummon().makeFireImmune().build("lava_fishing_bobber"));

@@ -39,6 +39,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendFishingInRiver();
         appendFishingInSwamp();
         appendCornetfishSpawnsIn();
+        appendFishingInDesert();
     }
 //TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
@@ -46,6 +47,15 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .addTag(FFTags.BiomeT.FISHING_IN_FOREST)
                 .addTag(FFTags.BiomeT.FISHING_IN_RIVER)
                 .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
+        ;
+    }
+
+    public void appendFishingInDesert() {
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_DESERT)
+                .add(BiomeKeys.DESERT)
+                .add(BiomeKeys.BADLANDS)
+                .add(BiomeKeys.ERODED_BADLANDS)
+                .add(BiomeKeys.WOODED_BADLANDS)
         ;
     }
 

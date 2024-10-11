@@ -27,6 +27,11 @@ public class FFLootTables {
     public static final RegistryKey<LootTable> FISHING_SWAMP_JUNK = register("gameplay/fishing/swamp/junk");
     public static final RegistryKey<LootTable> FISHING_SWAMP_TREASURE = register("gameplay/fishing/swamp/treasure");
 
+    public static final RegistryKey<LootTable> FISHING_DESERT = register("gameplay/fishing/desert");
+    public static final RegistryKey<LootTable> FISHING_DESERT_FISH = register("gameplay/fishing/desert/fish");
+    public static final RegistryKey<LootTable> FISHING_DESERT_JUNK = register("gameplay/fishing/desert/junk");
+    public static final RegistryKey<LootTable> FISHING_DESERT_TREASURE = register("gameplay/fishing/desert/treasure");
+
     //CRATES
     public static final RegistryKey<LootTable> FISHING_CRATES_OAK = register("gameplay/fishing/crates/oak");
     public static final RegistryKey<LootTable> FISHING_CRATES_SPRUCE = register("gameplay/fishing/crates/spruce");

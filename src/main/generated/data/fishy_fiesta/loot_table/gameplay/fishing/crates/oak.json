@@ -6,8 +6,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:oak_planks",
-          "weight": 60
+          "name": "fishy_fiesta:mossy_oak_crate",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:chained_oak_crate",
+          "weight": 30
         }
       ],
       "rolls": 1.0

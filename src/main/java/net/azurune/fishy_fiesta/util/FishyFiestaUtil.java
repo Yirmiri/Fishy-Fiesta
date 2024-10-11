@@ -22,7 +22,6 @@ public class FishyFiestaUtil {
         return world.getBiome(pos).isIn(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES);
     }
 
-    //TODO: simplify
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
         if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
             return FFLootTables.FISHING_FOREST;
@@ -34,6 +33,10 @@ public class FishyFiestaUtil {
 
         if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_SWAMP)) {
             return FFLootTables.FISHING_SWAMP;
+        }
+
+        if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_DESERT)) {
+            return FFLootTables.FISHING_DESERT;
         }
         else return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }

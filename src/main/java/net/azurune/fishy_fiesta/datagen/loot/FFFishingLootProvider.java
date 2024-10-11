@@ -1,5 +1,6 @@
 package net.azurune.fishy_fiesta.datagen.loot;
 
+import net.azurune.fishy_fiesta.registry.FFBlocks;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.registry.FFLootTables;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -38,9 +39,36 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
     public void accept(BiConsumer<RegistryKey<LootTable>, LootTable.Builder> builder) {
         //---CRATES---
         builder.accept(FFLootTables.FISHING_CRATES_OAK, LootTable.builder().pool(LootPool.builder()
-                .with(ItemEntry.builder(Items.OAK_PLANKS).weight(60).quality(0)) //TODO: ADD CRATE TO TABLE
-                .build()
-        ));
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_oak_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_oak_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_SPRUCE, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_spruce_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_spruce_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_BIRCH, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_birch_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_birch_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_JUNGLE, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_jungle_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_jungle_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_ACACIA, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_acacia_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_acacia_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_DARK_OAK, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_dark_oak_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_dark_oak_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_MANGROVE, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_mangrove_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_mangrove_crate")).weight(30).quality(0)).build()));
+
+        builder.accept(FFLootTables.FISHING_CRATES_CHERRY, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_cherry_crate")).weight(70).quality(0))
+                .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_cherry_crate")).weight(30).quality(0)).build()));
 
         //---FOREST FISHING---
         builder.accept(FFLootTables.FISHING_FOREST, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
@@ -170,6 +198,44 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(8).quality(1))
                 .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(7).quality(-1))
+                .build()
+        ));
+
+        //---DESERT FISHING---
+        builder.accept(FFLootTables.FISHING_DESERT, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_DESERT_FISH).weight(84).quality(-1))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_DESERT_JUNK).weight(10).quality(-2))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_DESERT_TREASURE).weight(4).quality(2).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true)))))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_CRATES_DARK_OAK).weight(2).quality(2).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true)))))
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_DESERT_FISH, LootTable.builder().pool(LootPool.builder()
+                //TODO: we dead ass dont have any desert fish
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_DESERT_JUNK, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(Items.BOWL).weight(20).quality(-1))
+                .with(ItemEntry.builder(Items.KELP).weight(18).quality(-1))
+                .with(ItemEntry.builder(Items.NAUTILUS_SHELL).weight(18).quality(1))
+                .with(ItemEntry.builder(Items.NAME_TAG).weight(16).quality(1))
+                .with(ItemEntry.builder(Items.SADDLE).weight(18).quality(0))
+                .with(ItemEntry.builder(Items.BONE).weight(20).quality(0))
+                .with(ItemEntry.builder(Items.INK_SAC).weight(2).quality(0).apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(10.0F))))
+                .with(ItemEntry.builder(FFItems.EMERALD_AMULET).weight(16).quality(1))
+                .with(ItemEntry.builder(FFItems.COPPER_CAN).weight(16).quality(1))
+                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_STAFF).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRAGMENTED_UTENSIL).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2))
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_DESERT_TREASURE, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(Items.BOOK).weight(10).quality(2).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F))))
+                .with(ItemEntry.builder(Items.DIAMOND).weight(8).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
+                .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
+                .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
+                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(6).quality(2))
+                .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(10).quality(-1))
                 .build()
         ));
     }
