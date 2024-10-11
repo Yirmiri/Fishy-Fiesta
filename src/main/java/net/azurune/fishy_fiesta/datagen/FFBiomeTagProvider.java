@@ -5,8 +5,6 @@ import net.minecraft.data.DataOutput;
 import net.minecraft.data.server.tag.TagProvider;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper;
-import net.minecraft.registry.tag.BiomeTags;
-import net.minecraft.util.Identifier;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
 
@@ -30,7 +28,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendRainbowTroutSpawnsIn();
         appendCarpSpawnsIn();
         appendParrotfishSpawnsIn();
-        appendSilverfishCantSpawnIn();
+        appendSilverfishCanSpawnIn();
         appendHectorfishSpawnsIn();
         appendKoiSpawnsIn();
         appendBassSpawnsIn();
@@ -40,6 +38,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendHasModdedFishingTables();
         appendFishingInRiver();
         appendFishingInSwamp();
+        appendCornetfishSpawnsIn();
     }
 //TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
@@ -88,20 +87,9 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         ;
     }
 
-    public void appendSilverfishCantSpawnIn() {
-        getOrCreateTagBuilder(FFTags.BiomeT.SILVER_FISH_CANT_SPAWN_IN)
-                .add(BiomeKeys.LUSH_CAVES)
+    public void appendSilverfishCanSpawnIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.SILVER_FISH_CAN_SPAWN_IN)
                 .add(BiomeKeys.DRIPSTONE_CAVES)
-                .add(BiomeKeys.DEEP_DARK)
-                .add(BiomeKeys.OCEAN)
-                .add(BiomeKeys.DEEP_OCEAN)
-                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
-                .add(BiomeKeys.FROZEN_OCEAN)
-                .add(BiomeKeys.LUKEWARM_OCEAN)
-                .add(BiomeKeys.WARM_OCEAN)
-                .add(BiomeKeys.COLD_OCEAN)
-                .add(BiomeKeys.DEEP_COLD_OCEAN)
-                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
 
@@ -127,17 +115,9 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
 
     public void appendBassSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.BASS_SPAWNS_IN)
+                .add(BiomeKeys.FOREST)
                 .add(BiomeKeys.RIVER)
                 .add(BiomeKeys.SWAMP)
-        ;
-    }
-
-    public void appendCornetfishSpawnsIn() {
-        getOrCreateTagBuilder(FFTags.BiomeT.KOI_SPAWNS_IN)
-                .add(BiomeKeys.WARM_OCEAN)
-                .add(BiomeKeys.DEEP_COLD_OCEAN)
-                .add(BiomeKeys.DEEP_OCEAN)
-                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
 
@@ -202,6 +182,14 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
+
+    public void appendCornetfishSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.CORNETFISH_SPAWNS_IN)
+                .add(BiomeKeys.DEEP_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
     public void appendOarfishSpawnsIn() {
         getOrCreateTagBuilder(FFTags.BiomeT.OARFISH_SPAWNS_IN)
                 .add(BiomeKeys.OCEAN)

@@ -69,7 +69,7 @@ public class FFEntitySpawns {
 
         //NOVAJELLY
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
-                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 2, 1, 1);
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 3, 2, 4);
         SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);
 
         //PARROTFISH
@@ -96,5 +96,15 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.BASS_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.BASS, 8, 1, 3);
         SpawnRestriction.register(FFEntities.BASS, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //OARFISH
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.OARFISH_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.OARFISH, 1, 1, 1);
+        SpawnRestriction.register(FFEntities.OARFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //CORNETFISH
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.CORNETFISH_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.CORNETFISH, 2, 2, 4);
+        SpawnRestriction.register(FFEntities.CORNETFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

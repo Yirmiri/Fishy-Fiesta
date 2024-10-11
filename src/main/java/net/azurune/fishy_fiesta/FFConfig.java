@@ -27,8 +27,8 @@ public class FFConfig {
                 .define("enableWeightTooltips", true);
 
         BOTTLED_MESSAGES_COUNT = BUILDER
-                .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 62)")
-                .defineInRange("bottledMessagesCount", 62, 0,1269);
+                .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 64)")
+                .defineInRange("bottledMessagesCount", 64, 0,1269);
 
         BUILDER.pop();
 

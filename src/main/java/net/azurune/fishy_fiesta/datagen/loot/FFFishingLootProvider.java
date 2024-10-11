@@ -40,7 +40,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFLootTables.FISHING_CRATES_OAK, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(Items.OAK_PLANKS).weight(60).quality(0)) //TODO: ADD CRATE TO TABLE
                 .build()
-        )); //todo: too tired to fix but there is an issue where if a body of water is too small it wont drop any loot (PRIORITY ISSUE)
+        ));
 
         //---FOREST FISHING---
         builder.accept(FFLootTables.FISHING_FOREST, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
@@ -167,9 +167,9 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.DIAMOND).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
                 .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
-                .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(7).quality(1))
+                .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(8).quality(1))
                 .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
-                .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(8).quality(-1))
+                .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(7).quality(-1))
                 .build()
         ));
     }

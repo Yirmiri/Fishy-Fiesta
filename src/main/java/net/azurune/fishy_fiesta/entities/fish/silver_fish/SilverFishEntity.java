@@ -22,9 +22,9 @@ public class SilverFishEntity extends SchoolingFishEntity {
     }
 
     public static boolean canSpawn(EntityType<? extends SilverFishEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {
-        int i = 48;
+        int i = 128;
         int j = 24;
-        return !world.getBiome(pos).isIn(FFTags.BiomeT.SILVER_FISH_CANT_SPAWN_IN) && pos.getY() >= j && pos.getY() <= i && world.getFluidState(pos.down()).isIn(FluidTags.WATER) && world.getBlockState(pos.up()).isOf(Blocks.WATER);
+        return world.getBiome(pos).isIn(FFTags.BiomeT.SILVER_FISH_CAN_SPAWN_IN) && pos.getY() >= j && pos.getY() <= i && world.getFluidState(pos.down()).isIn(FluidTags.WATER) && world.getBlockState(pos.up()).isOf(Blocks.WATER);
     }
 
     public int getMaxGroupSize() {
