@@ -47,6 +47,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .addTag(FFTags.BiomeT.FISHING_IN_FOREST)
                 .addTag(FFTags.BiomeT.FISHING_IN_RIVER)
                 .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
+                .addTag(FFTags.BiomeT.FISHING_IN_DESERT)
         ;
     }
 

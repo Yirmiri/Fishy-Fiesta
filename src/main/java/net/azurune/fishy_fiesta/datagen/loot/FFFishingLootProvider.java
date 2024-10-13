@@ -210,7 +210,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .build()
         ));
         builder.accept(FFLootTables.FISHING_DESERT_FISH, LootTable.builder().pool(LootPool.builder()
-                .with(ItemEntry.builder(Items.TROPICAL_FISH).weight(40).quality(0))
+                //WDYM WE HAVE NO DESERT FISH
                 .build()
         ));
         builder.accept(FFLootTables.FISHING_DESERT_JUNK, LootTable.builder().pool(LootPool.builder()

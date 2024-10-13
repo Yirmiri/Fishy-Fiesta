@@ -1,10 +1,10 @@
-// 1.21	2024-10-12T21:19:27.0426152	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21	2024-10-12T23:19:05.6374157	Fishy Fiesta/minecraft:fishing Loot Table
 ca97302d952bf0c8cc6ce2f00f663e57b2b8495d data\fishy_fiesta\loot_table\gameplay\fishing\forest\treasure.json
 e1dc0990079d53aec13f485f4469690e8ea50978 data\fishy_fiesta\loot_table\gameplay\fishing\crates\oak.json
 4dce2699d4cb68e9ca614d311c438906b139fb13 data\fishy_fiesta\loot_table\gameplay\fishing\crates\cherry.json
 8fa5a2c7a239ebe1cc0631e1196e5add16959558 data\fishy_fiesta\loot_table\gameplay\fishing\forest.json
 3e22356c07c0f154963a9db0435ad78b7de2f19b data\fishy_fiesta\loot_table\gameplay\fishing\forest\junk.json
-41629b17479abae5f61969a072decce88ff20c52 data\fishy_fiesta\loot_table\gameplay\fishing\desert\fish.json
+71e7fd85321865369d68dd6869407aec562709bb data\fishy_fiesta\loot_table\gameplay\fishing\desert\fish.json
 89d0a2639eb5f18d8c0a2ead4d5608825e2ee344 data\fishy_fiesta\loot_table\gameplay\fishing\swamp\treasure.json
 11e6c76bacb11ca8e16bc5cf2dc2f5bfd7a0c92c data\fishy_fiesta\loot_table\gameplay\fishing\crates\birch.json
 f9fbea48be965256c9d97bd9ad1c777f8528b2c0 data\fishy_fiesta\loot_table\gameplay\fishing\crates\dark_oak.json
@@ -17,8 +17,8 @@ fda10d8846b950876c5c8b5dcd80f0dbb7dd8c14 data\fishy_fiesta\loot_table\gameplay\f
 0253264ff261b0ae836e3ca04966a7af506272f3 data\fishy_fiesta\loot_table\gameplay\fishing\crates\acacia.json
 06887b21f1d3b66d3906ff7a9be61bcbbb89615c data\fishy_fiesta\loot_table\gameplay\fishing\desert.json
 ac98fe824b359147d527cf8a29bc0df6158da088 data\fishy_fiesta\loot_table\gameplay\fishing\swamp\fish.json
-ca97302d952bf0c8cc6ce2f00f663e57b2b8495d data\fishy_fiesta\loot_table\gameplay\fishing\river\treasure.json
 ebdec1d8e326d3aa1ec7963a004d7d1b03ded7eb data\fishy_fiesta\loot_table\gameplay\fishing\desert\treasure.json
+ca97302d952bf0c8cc6ce2f00f663e57b2b8495d data\fishy_fiesta\loot_table\gameplay\fishing\river\treasure.json
 445af6a100aa618f51b2c58cd6200bbbbed9dbfd data\fishy_fiesta\loot_table\gameplay\fishing\crates\jungle.json
 504a50bc073590c7ca789d8ac4735cc2ac0520f2 data\fishy_fiesta\loot_table\gameplay\fishing\river\fish.json
 ba5d43e4a92f142473ec628b7ddb03fd012bc624 data\fishy_fiesta\loot_table\gameplay\fishing\crates\mangrove.json
