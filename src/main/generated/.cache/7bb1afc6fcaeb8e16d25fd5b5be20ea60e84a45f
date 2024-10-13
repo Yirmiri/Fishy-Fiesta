@@ -1,4 +1,4 @@
-// 1.21	2024-10-11T18:16:59.2560414	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-10-12T21:19:27.0505934	Fishy Fiesta/Block Loot Tables
 3a2a5b06e748825c65d44455d077a83e09c171b6 data\fishy_fiesta\loot_table\blocks\puffer_block.json
 4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\fishy_fiesta\loot_table\blocks\dead_hammer_coral_fan.json
 c54e33b3194704cb52b53d6a90e1edf7150e2a55 data\fishy_fiesta\loot_table\blocks\dead_flower_coral_fan.json
@@ -81,8 +81,8 @@ c4aae7c37824f0b9d6281ecd3654171843d2396e data\fishy_fiesta\loot_table\blocks\flo
 9b10e8b4706255dbde855d64b9ab1a0821432f73 data\fishy_fiesta\loot_table\blocks\dead_pillar_coral_block.json
 e4de316cae609853d358f1ebd48de1880757f0f3 data\fishy_fiesta\loot_table\blocks\chained_mangrove_crate.json
 32c0749d6f25a605153871c29ba0a59bc8e8ff5f data\fishy_fiesta\loot_table\blocks\smooth_clement_tetrite_slab.json
-615f7c5222815d51e06ec4d82e8433c5e867830d data\fishy_fiesta\loot_table\blocks\tepid_tetrite_slab.json
 52fb1dfce2b5f5f7c86d8d9766abd6f4b8c1f9c0 data\fishy_fiesta\loot_table\blocks\murky_pearl_block.json
+615f7c5222815d51e06ec4d82e8433c5e867830d data\fishy_fiesta\loot_table\blocks\tepid_tetrite_slab.json
 59727b1dccec969ef7a29cb361e40732ddc99ded data\fishy_fiesta\loot_table\blocks\bluepetra_bricks.json
 f2d5c351c4e1e8d59b02d52d80cb7333a05ccd5e data\fishy_fiesta\loot_table\blocks\dead_flower_coral.json
 1fd6d937d9b3ada53f2087f2a7adf1ca5e6a2f79 data\fishy_fiesta\loot_table\blocks\polished_bluepetra.json

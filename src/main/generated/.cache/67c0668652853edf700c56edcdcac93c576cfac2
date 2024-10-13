@@ -1,4 +1,4 @@
-// 1.21	2024-10-11T18:16:59.251055	Fishy Fiesta/Model Definitions
+// 1.21	2024-10-12T21:19:27.0446103	Fishy Fiesta/Model Definitions
 1b28ae755453bd18e8c7e21f5e3f27c5e6205688 assets\fishy_fiesta\models\block\jungle_crate.json
 87407f260226fd737ceb82d35b2d3fa2d981fc5c assets\fishy_fiesta\models\item\oarfish_bucket.json
 4eb633d3b083cedbdfae25f7128ad0e2b9c9dc8e assets\fishy_fiesta\models\item\mossfin_bucket.json
@@ -204,9 +204,9 @@ ed35ce08173309e98696610602aef24e2315833d assets\fishy_fiesta\models\item\novajel
 c3038d555ce3a02f3423ccfc8a29576d7032b90c assets\fishy_fiesta\models\block\tepid_tetrite_stairs_outer.json
 ef0bca83627ef792a521cac313fa92f41aa827f1 assets\fishy_fiesta\models\item\cooked_carp.json
 e2ea91664b5ee6215aa966888a90a42363b575f5 assets\fishy_fiesta\blockstates\smooth_algid_tetrite_slab.json
+455956c00599aafe236585a29315693c91c3d803 assets\fishy_fiesta\blockstates\dead_hammer_coral_block.json
 f4b81d7902e68973c0bc3c381703b1710d8af0a6 assets\fishy_fiesta\blockstates\mangrove_crate.json
 f078d4bded577e5615a132e44bdd092f58fdf28f assets\fishy_fiesta\blockstates\bluepetra_stairs.json
-455956c00599aafe236585a29315693c91c3d803 assets\fishy_fiesta\blockstates\dead_hammer_coral_block.json
 98fed31bc05963171e6b368f545243489a89eeb6 assets\fishy_fiesta\models\item\bluepetra_slab.json
 b9e2d75e90373531ae84d42eafd42a5ce784a93c assets\fishy_fiesta\models\item\jungle_crate.json
 57b76f717db46e2b01522343478e7f46030cd908 assets\fishy_fiesta\blockstates\flower_coral.json
