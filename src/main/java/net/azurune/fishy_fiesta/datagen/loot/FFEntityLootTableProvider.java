@@ -35,8 +35,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.MACKEREL).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -48,8 +47,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.JUNE_SUCKER).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -59,13 +57,11 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFEntities.GOLDFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.GOLDFISH))
-                )
+                        .with(ItemEntry.builder(FFItems.GOLDFISH)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.GOLD_NUGGET))
-                        .conditionally(RandomChanceLootCondition.builder(0.01F))
-                )
+                        .conditionally(RandomChanceLootCondition.builder(0.01F)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE))
@@ -83,8 +79,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFEntities.SACABAMBASPIS.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.SACABAMBASPIS))
-                )
+                        .with(ItemEntry.builder(FFItems.SACABAMBASPIS)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -96,8 +91,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.RED_SNAPPER).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -113,8 +107,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFEntities.CROWNFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.CROWNFISH))
-                )
+                        .with(ItemEntry.builder(FFItems.CROWNFISH)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.CROWN))
@@ -124,8 +117,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFEntities.MOSSFIN.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.MOSSFIN))
-                )
+                        .with(ItemEntry.builder(FFItems.MOSSFIN)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.CLUMP_OF_MOSS))
@@ -137,8 +129,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.RAINBOW_TROUT).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -157,8 +148,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.CARP).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -170,8 +160,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.PARROTFISH).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -181,13 +170,11 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFEntities.SILVER_FISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.SILVER_FISH))
-                )
+                        .with(ItemEntry.builder(FFItems.SILVER_FISH)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.IRON_NUGGET))
-                        .conditionally(RandomChanceLootCondition.builder(0.01F))
-                )
+                        .conditionally(RandomChanceLootCondition.builder(0.01F)))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -199,8 +186,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.KOI).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
@@ -212,38 +198,37 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.HECTORFISH).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
+        //BASS
         builder.accept(FFEntities.BASS.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.BASS).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
+        //CORNETFISH
         builder.accept(FFEntities.CORNETFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(FFItems.CORNETFISH).apply(FurnaceSmeltLootFunction.builder().conditionally(
                                 EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate
-                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true))))))
-                )
+                                        .Builder.create().flags(EntityFlagsPredicate.Builder.create().onFire(true)))))))
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
                         .with(ItemEntry.builder(Items.BONE_MEAL))
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
-        //TETRA
+        //OARFISH
         builder.accept(FFEntities.OARFISH.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1.0F))
