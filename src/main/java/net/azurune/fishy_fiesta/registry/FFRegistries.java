@@ -20,18 +20,18 @@ public class FFRegistries {
         registerBiomeModifications();
     }
 
-    public static void registerBiomeModifications() {
-        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN),
-                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_TEPID_TETRITE);
-
-        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN),
-                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_CLEMENT_TETRITE);
-
-        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN),
-                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_ALGID_TETRITE);
-
-        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
+    public static void registerBiomeModifications() { //TODO: ADD TETRITE BLOBS
+//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN),
+//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_TEPID_TETRITE);
+//
+//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN),
+//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_CLEMENT_TETRITE);
+//
+//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN),
+//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_ALGID_TETRITE);
+//
+//        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
     }
 
     private static void registerCompostables() {
