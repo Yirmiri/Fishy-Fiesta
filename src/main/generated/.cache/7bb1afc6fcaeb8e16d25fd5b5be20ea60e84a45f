@@ -1,4 +1,4 @@
-// 1.21	2024-10-12T23:19:05.6493838	Fishy Fiesta/Block Loot Tables
+// 1.21	2024-10-14T18:18:14.255008	Fishy Fiesta/Block Loot Tables
 3a2a5b06e748825c65d44455d077a83e09c171b6 data\fishy_fiesta\loot_table\blocks\puffer_block.json
 4beb6630e87f25adaa5875ced629d9090b4d5bb8 data\fishy_fiesta\loot_table\blocks\dead_hammer_coral_fan.json
 c54e33b3194704cb52b53d6a90e1edf7150e2a55 data\fishy_fiesta\loot_table\blocks\dead_flower_coral_fan.json
@@ -36,8 +36,8 @@ c24855a79d6464c565dc5853a1245eba69ad996f data\fishy_fiesta\loot_table\blocks\blu
 bd4ea02def288d145393f9e20a42bc14926c3e16 data\fishy_fiesta\loot_table\blocks\oak_crate.json
 43b973816d8adf3fd4d3a031838dd0273a79bac0 data\fishy_fiesta\loot_table\blocks\sun_coral_block.json
 6e9ea9ea7b404f3c6e3667b1da11b5b5c6f6e119 data\fishy_fiesta\loot_table\blocks\smooth_tepid_tetrite_slab.json
-32ba70b4b00feb6e87e5495bf788458a9bb0d9b3 data\minecraft\loot_table\blocks\fire_coral_fan.json
 0544172fd5e7a296ced94f836588537c64731da4 data\fishy_fiesta\loot_table\blocks\birch_crate.json
+32ba70b4b00feb6e87e5495bf788458a9bb0d9b3 data\minecraft\loot_table\blocks\fire_coral_fan.json
 5058c6f0b893a37c89895da1e249f44f4b3e7952 data\fishy_fiesta\loot_table\blocks\jungle_crate.json
 55dd2c0a24fd6570dd1766f3f52684aec7ceea92 data\fishy_fiesta\loot_table\blocks\smooth_clement_tetrite_stairs.json
 ed17bf90659f5494f39fbf6c9a0bade8272f2d0f data\fishy_fiesta\loot_table\blocks\smooth_clement_tetrite.json

@@ -27,6 +27,7 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.util.math.random.Random;
+import net.minecraft.world.Difficulty;
 import net.minecraft.world.ServerWorldAccess;
 import net.minecraft.world.World;
 
@@ -62,7 +63,7 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
     }
 
     public static boolean canSpawn(EntityType<? extends NovajellyEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {
-        int i = -24;
+        int i = 24;
         int j = -64;
         return pos.getY() >= j && pos.getY() <= i && world.getFluidState(pos.down()).isIn(FluidTags.WATER) && world.getBlockState(pos.up()).isOf(Blocks.WATER);
     }
@@ -70,7 +71,7 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
     @Override
     public boolean damage(DamageSource damageSource, float amount) {
         if (super.damage(damageSource, amount) && getAttacker() != null) {
-            if (!getWorld().isClient) {
+            if (!getWorld().isClient && getWorld().getDifficulty() != Difficulty.PEACEFUL) {
                 shockNearbyEntities(damageSource, amount);
                 setDarkTicksRemaining(100);
             }

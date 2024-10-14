@@ -1,9 +1,15 @@
 package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.entities.novajelly.NovajellyEntity;
+import net.azurune.fishy_fiesta.util.FFTags;
+import net.azurune.fishy_fiesta.worldgen.FFFeatures;
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.passive.FishEntity;
+import net.minecraft.registry.tag.BiomeTags;
+import net.minecraft.world.gen.GenerationStep;
 
 import static net.minecraft.block.ComposterBlock.ITEM_TO_LEVEL_INCREASE_CHANCE;
 
@@ -11,6 +17,21 @@ public class FFRegistries {
     public static void loadMiscRegistries() {
         registerAttributes();
         registerCompostables();
+        registerBiomeModifications();
+    }
+
+    public static void registerBiomeModifications() {
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_TEPID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_CLEMENT_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_ALGID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
     }
 
     private static void registerCompostables() {

@@ -69,7 +69,7 @@ public class FFEntitySpawns {
 
         //NOVAJELLY
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
-                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 3, 2, 4);
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 4, 2, 4);
         SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);
 
         //PARROTFISH

@@ -40,6 +40,12 @@ public class FFTags {
         public static final TagKey<Biome> FISHING_IN_SWAMP = of("fishing_in_swamp"); //has normal swamp fishing loot
         public static final TagKey<Biome> FISHING_IN_DESERT = of("fishing_in_desert"); //has desert fishing loot
 
+        //FEATURES
+        public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = of("bluepetra_boulder_generates_in"); //biomes bluepetra boulders generate
+        public static final TagKey<Biome> TEPID_TETRITE_GENERATES_IN = of("tepid_tetrite_generates_in"); //biomes tepid (warm) tetrite generate
+        public static final TagKey<Biome> CLEMENT_TETRITE_GENERATES_IN = of("clement_tetrite_generates_in"); //biomes clement (hot) tetrite generate
+        public static final TagKey<Biome> ALGID_TETRITE_GENERATES_IN = of("algid_tetrite_generates_in"); //biomes algid (cold) tetrite generate
+
         //FISH SPAWNING
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = of("mackerel_spawns_in");
         public static final TagKey<Biome> GOLDFISH_SPAWNS_IN = of("goldfish_spawns_in");

@@ -9,23 +9,23 @@ import net.minecraft.world.gen.feature.PlacedFeature;
 
 public class FFFeatures {
     public static class ConfiguredFeatures {
-        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_TEPID_TETRITE = createKey("ore_tepid_tetrite");
-        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_CLEMENT_TETRITE = createKey("ore_clement_tetrite");
-        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_ALGID_TETRITE = createKey("ore_algid_tetrite");
-        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_MURKY_TETRITE = createKey("ore_murky_tetrite");
+        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_TEPID_TETRITE = of("ore_tepid_tetrite");
+        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_CLEMENT_TETRITE = of("ore_clement_tetrite");
+        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_ALGID_TETRITE = of("ore_algid_tetrite");
+        public static final RegistryKey<ConfiguredFeature<?, ?>> ORE_MURKY_TETRITE = of("ore_murky_tetrite");
 
-        public static RegistryKey<ConfiguredFeature<?, ?>> createKey(String id) {
+        public static RegistryKey<ConfiguredFeature<?, ?>> of(String id) {
             return RegistryKey.of(RegistryKeys.CONFIGURED_FEATURE, Identifier.of(FishyFiesta.MOD_ID, id));
         }
     }
-//TODO: TETRITE BLOBS
-    public static class PlacedFeatures {
-        public static final RegistryKey<PlacedFeature> ORE_TEPID_TETRITE = createKey("ore_tepid_tetrite");
-        public static final RegistryKey<PlacedFeature> ORE_CLEMENT_TETRITE = createKey("ore_clement_tetrite");
-        public static final RegistryKey<PlacedFeature> ORE_ALGID_TETRITE = createKey("ore_algid_tetrite");
-        public static final RegistryKey<PlacedFeature> ORE_MURKY_TETRITE = createKey("ore_murky_tetrite");
 
-        public static RegistryKey<PlacedFeature> createKey(String id) {
+    public static class PlacedFeatures {
+        public static final RegistryKey<PlacedFeature> ORE_TEPID_TETRITE = of("ore_tepid_tetrite");
+        public static final RegistryKey<PlacedFeature> ORE_CLEMENT_TETRITE = of("ore_clement_tetrite");
+        public static final RegistryKey<PlacedFeature> ORE_ALGID_TETRITE = of("ore_algid_tetrite");
+        public static final RegistryKey<PlacedFeature> ORE_MURKY_TETRITE = of("ore_murky_tetrite");
+
+        public static RegistryKey<PlacedFeature> of(String id) {
             return RegistryKey.of(RegistryKeys.PLACED_FEATURE, Identifier.of(FishyFiesta.MOD_ID, id));
         }
     }

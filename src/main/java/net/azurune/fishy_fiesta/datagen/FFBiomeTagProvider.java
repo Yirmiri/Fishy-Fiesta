@@ -40,6 +40,9 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendFishingInSwamp();
         appendCornetfishSpawnsIn();
         appendFishingInDesert();
+        appendAlgidTetriteGeneratesIn();
+        appendClementTetriteGeneratesIn();
+        appendTepidTetriteGeneratesIn();
     }
 //TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
@@ -79,6 +82,30 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_FOREST)
                 .add(BiomeKeys.FOREST)
                 .add(BiomeKeys.FLOWER_FOREST)
+        ;
+    }
+
+    public void appendTepidTetriteGeneratesIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN)
+                .add(BiomeKeys.OCEAN)
+                .add(BiomeKeys.DEEP_OCEAN)
+        ;
+    }
+
+    public void appendClementTetriteGeneratesIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN)
+                .add(BiomeKeys.WARM_OCEAN)
+                .add(BiomeKeys.LUKEWARM_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
+    public void appendAlgidTetriteGeneratesIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN)
+                .add(BiomeKeys.COLD_OCEAN)
+                .add(BiomeKeys.DEEP_COLD_OCEAN)
+                .add(BiomeKeys.FROZEN_OCEAN)
+                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
         ;
     }
 
