@@ -15,6 +15,9 @@ public class FFConfig {
     public static final ForgeConfigSpec.FloatValue SHOCKING_ACTIVATE_CHANCE;
     public static final ForgeConfigSpec.IntValue SHOCKING_MAIN_DAMAGE;
     public static final ForgeConfigSpec.IntValue SHOCKING_AOE_DAMAGE;
+    public static final ForgeConfigSpec.IntValue LUCK_I_POTION_DURATION;
+    public static final ForgeConfigSpec.IntValue LUCK_II_POTION_DURATION;
+    public static final ForgeConfigSpec.IntValue LUCK_III_POTION_DURATION;
     public static final ForgeConfigSpec.IntValue JELLYPUNCH_DURATION;
     public static final ForgeConfigSpec.IntValue JELLYPUNCH_LEVEL;
 
@@ -50,6 +53,18 @@ public class FFConfig {
         SHOCKING_AOE_DAMAGE = BUILDER
                 .comment("How much damage should be done to nearby targets of Shocking? (default: 2)")
                 .defineInRange("shockingAoEDamage", 2, 0, 1024);
+
+        LUCK_I_POTION_DURATION = BUILDER
+                .comment("How long in ticks should Luck I potions grant the Shocking effect for? (default: 6000)")
+                .defineInRange("luckIPotionDuration", 6000, 0, 72000);
+
+        LUCK_II_POTION_DURATION = BUILDER
+                .comment("How long in ticks should Luck II potions grant the Shocking effect for? (default: 6000)")
+                .defineInRange("luckIIPotionDuration", 6000, 0, 72000);
+
+        LUCK_III_POTION_DURATION = BUILDER
+                .comment("How long in ticks should Luck III potions grant the Shocking effect for? (default: 6000)")
+                .defineInRange("luckIIIPotionDuration", 6000, 0, 72000);
 
         JELLYPUNCH_DURATION = BUILDER
                 .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 5200)")

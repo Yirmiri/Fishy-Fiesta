@@ -109,10 +109,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, "Smithing Template");
 
         //ENCHANTMENTS
-        build.add("enchantment.fishy_fiesta.plundering", "Plundering");
-        build.add("enchantment.fishy_fiesta.angling", "Angling");
-        build.add("enchantment.fishy_fiesta.hot_rod", "Hot Rod");
-        build.add("enchantment.fishy_fiesta.dual_rod", "Dual Rod");
         build.add("enchantment.fishy_fiesta.misfortune_curse", "Curse of Misfortune");
 
         //TRIMS
@@ -178,6 +174,21 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.minecraft.splash_potion.effect.shocking_potion", "Splash Potion of Jellypunch");
         build.add("item.minecraft.lingering_potion.effect.shocking_potion", "Lingering Potion of Jellypunch");
         build.add("item.minecraft.tipped_arrow.effect.shocking_potion", "Arrow of Jellypunch");
+
+        build.add("item.minecraft.potion.effect.luck_potion", "Potion of Luck");
+        build.add("item.minecraft.splash_potion.effect.luck_potion", "Splash Potion of Luck");
+        build.add("item.minecraft.lingering_potion.effect.luck_potion", "Lingering Potion of Luck");
+        build.add("item.minecraft.tipped_arrow.effect.luck_potion", "Arrow of Luck");
+
+        build.add("item.minecraft.potion.effect.long_luck_potion", "Potion of Luck");
+        build.add("item.minecraft.splash_potion.effect.long_luck_potion", "Splash Potion of Luck");
+        build.add("item.minecraft.lingering_potion.effect.long_luck_potion", "Lingering Potion of Luck");
+        build.add("item.minecraft.tipped_arrow.effect.long_luck_potion", "Arrow of Luck");
+
+        build.add("item.minecraft.potion.effect.super_long_luck_potion", "Potion of Luck");
+        build.add("item.minecraft.splash_potion.effect.super_long_luck_potion", "Splash Potion of Luck");
+        build.add("item.minecraft.lingering_potion.effect.super_long_luck_potion", "Lingering Potion of Luck");
+        build.add("item.minecraft.tipped_arrow.effect.super_long_luck_potion", "Arrow of Luck");
 
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");

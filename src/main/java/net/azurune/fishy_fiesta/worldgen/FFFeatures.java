@@ -18,7 +18,7 @@ public class FFFeatures {
             return RegistryKey.of(RegistryKeys.CONFIGURED_FEATURE, Identifier.of(FishyFiesta.MOD_ID, id));
         }
     }
-
+//TODO: TETRITE BLOBS
     public static class PlacedFeatures {
         public static final RegistryKey<PlacedFeature> ORE_TEPID_TETRITE = createKey("ore_tepid_tetrite");
         public static final RegistryKey<PlacedFeature> ORE_CLEMENT_TETRITE = createKey("ore_clement_tetrite");

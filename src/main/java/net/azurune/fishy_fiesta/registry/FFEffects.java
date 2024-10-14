@@ -10,7 +10,7 @@ import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.util.Identifier;
 
 public class FFEffects {
-
+    //BENEFICIAL
     public static final RegistryEntry<StatusEffect> SHOCKING = register("shocking", new ShockingEffect(StatusEffectCategory.BENEFICIAL, 0x29d2b0));
 
     private static RegistryEntry<StatusEffect> register(String id, StatusEffect effect) {

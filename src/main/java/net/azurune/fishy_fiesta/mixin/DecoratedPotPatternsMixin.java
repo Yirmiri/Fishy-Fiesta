@@ -1,6 +1,6 @@
 package net.azurune.fishy_fiesta.mixin;
 
-import net.azurune.fishy_fiesta.util.FFDecoratedPotPatterns;
+import net.azurune.fishy_fiesta.registry.FFDecoratedPotPatterns;
 import net.minecraft.block.DecoratedPotPattern;
 import net.minecraft.block.DecoratedPotPatterns;
 import net.minecraft.item.Item;

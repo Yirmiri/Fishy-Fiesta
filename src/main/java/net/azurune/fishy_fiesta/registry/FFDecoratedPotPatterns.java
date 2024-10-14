@@ -1,7 +1,6 @@
-package net.azurune.fishy_fiesta.util;
+package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
-import net.azurune.fishy_fiesta.registry.FFItems;
 import net.minecraft.block.DecoratedPotPattern;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
