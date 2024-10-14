@@ -88,6 +88,14 @@ public class PearlLanternBlock extends BlockWithEntity implements Waterloggable 
         return new PearlLanternBlockEntity(pos, state);
     }
 
+    protected boolean hasComparatorOutput(BlockState state) {
+        return true;
+    }
+
+    protected int getComparatorOutput(BlockState state, World world, BlockPos pos) {
+        return world.getBlockState(pos).get(LUMINANCE);
+    }
+
     public static void lightLevelFromMoonPhase(World world, BlockState state, BlockPos pos) {
         if (world.getDimension().hasSkyLight()) {
             switch (world.getMoonPhase()) {
