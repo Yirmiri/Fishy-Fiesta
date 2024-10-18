@@ -266,6 +266,19 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg63", "The world looks §4RED.");
         build.add("bottle_message.fishy_fiesta.msg64", "The world looks WHITE.");
 
+        //PAINTINGS
+        build.add("painting.fishy_fiesta.floorfish.title", "Floorfish");
+        build.add("painting.fishy_fiesta.floorfish.author", "Hecco");
+        build.add("painting.fishy_fiesta.shoefish.title", "Shoefish");
+        build.add("painting.fishy_fiesta.shoefish.author", "Hecco");
+        build.add("painting.fishy_fiesta.built_different.title", "Built Different");
+        build.add("painting.fishy_fiesta.built_different.author", "Hecco");
+        build.add("painting.fishy_fiesta.bubbles.title", "Bubbles");
+        build.add("painting.fishy_fiesta.bubbles.author", "Drisfsh");
+
+        //BANNER PATTERNS
+        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
+
         //FISH WEIGHTS
         build.add("item." + ID + "cod.weight", "12lbs");
         build.add("item." + ID + "salmon.weight", "9lbs");
