@@ -24,6 +24,8 @@ public class FFFeatures {
         public static final RegistryKey<PlacedFeature> ORE_CLEMENT_TETRITE = of("ore_clement_tetrite");
         public static final RegistryKey<PlacedFeature> ORE_ALGID_TETRITE = of("ore_algid_tetrite");
         public static final RegistryKey<PlacedFeature> ORE_MURKY_TETRITE = of("ore_murky_tetrite");
+        public static final RegistryKey<PlacedFeature> BLUEPETRA_BOULDER = of("bluepetra_boulder");
+        public static final RegistryKey<PlacedFeature> LARGE_BLUEPETRA_BOULDER = of("large_bluepetra_boulder");
 
         public static RegistryKey<PlacedFeature> of(String id) {
             return RegistryKey.of(RegistryKeys.PLACED_FEATURE, Identifier.of(FishyFiesta.MOD_ID, id));

@@ -18,7 +18,7 @@ public class BluepetraBoulderFeature extends Feature<BluepetraBoulderFeatureConf
         BluepetraBoulderFeatureConfig config = context.getConfig();
         BlockPos pos = context.getOrigin();
         Random random = context.getRandom();
-        pos = pos.down(random.nextBetween(-1, 2));
+        pos = pos.down(random.nextBetween(0, 3));
         float size = config.size + (random.nextFloat()-0.5f);
         createSphere(context, pos, size);
         createSphere(context, pos.add(random.nextBetween(0, 2), random.nextBetween(-1, 0), random.nextBetween(0, 1)), size - random.nextFloat());

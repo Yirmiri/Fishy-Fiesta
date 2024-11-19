@@ -32,6 +32,11 @@ public class FFRegistries {
 //
 //        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
 //                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.BLUEPETRA_BOULDER);
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_DEEP_OCEAN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.LARGE_BLUEPETRA_BOULDER);
     }
 
     private static void registerCompostables() {
