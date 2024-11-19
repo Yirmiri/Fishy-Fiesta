@@ -4,7 +4,7 @@
       "model": "fishy_fiesta:block/murky_tetrite_slab"
     },
     "type=double": {
-      "model": "fishy_fiesta:block/murky_tetrite"
+      "model": "fishy_fiesta:block/murky_tetrite_slab_double"
     },
     "type=top": {
       "model": "fishy_fiesta:block/murky_tetrite_slab_top"

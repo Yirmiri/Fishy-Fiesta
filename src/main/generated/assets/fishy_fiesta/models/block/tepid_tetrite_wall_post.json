@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/template_wall_post",
+  "parent": "fishy_fiesta:block/template_wall_post_bottom_top",
   "textures": {
-    "wall": "fishy_fiesta:block/tepid_tetrite"
+    "bottom": "fishy_fiesta:block/tepid_tetrite_top",
+    "side": "fishy_fiesta:block/tepid_tetrite",
+    "top": "fishy_fiesta:block/tepid_tetrite_top"
   }
 }

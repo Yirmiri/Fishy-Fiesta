@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.block.Block;
 import net.minecraft.data.client.*;
+import net.minecraft.registry.Registries;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.Identifier;
 
@@ -52,41 +53,41 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.registerSimpleCubeAll(FFBlocks.CRACKED_BLUEPETRA_BRICKS);
 
-        //generator.registerAxisRotated(FFBlocks.TEPID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
-        BlockStateModelGenerator.BlockTexturePool tepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.TEPID_TETRITE);
-        tepidTetrite.stairs(FFBlocks.TEPID_TETRITE_STAIRS);
-        tepidTetrite.slab(FFBlocks.TEPID_TETRITE_SLAB);
-        tepidTetrite.wall(FFBlocks.TEPID_TETRITE_WALL);
+        generator.registerAxisRotated(FFBlocks.TEPID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN);
+        sideTopStairs(generator, FFBlocks.TEPID_TETRITE_STAIRS, Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"));
+        sideTopSlab(generator, FFBlocks.TEPID_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"));
+        sideTopWall(generator, FFBlocks.TEPID_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"));
+
 
         BlockStateModelGenerator.BlockTexturePool smoothTepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_TEPID_TETRITE);
         smoothTepidTetrite.stairs(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS);
         smoothTepidTetrite.slab(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB);
 
-        //generator.registerAxisRotated(FFBlocks.CLEMENT_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
-        BlockStateModelGenerator.BlockTexturePool clementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.CLEMENT_TETRITE);
-        clementTetrite.stairs(FFBlocks.CLEMENT_TETRITE_STAIRS);
-        clementTetrite.slab(FFBlocks.CLEMENT_TETRITE_SLAB);
-        clementTetrite.wall(FFBlocks.CLEMENT_TETRITE_WALL);
+        generator.registerAxisRotated(FFBlocks.CLEMENT_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN);
+        sideTopStairs(generator, FFBlocks.CLEMENT_TETRITE_STAIRS, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
+        sideTopSlab(generator, FFBlocks.CLEMENT_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
+        sideTopWall(generator, FFBlocks.CLEMENT_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
+
 
         BlockStateModelGenerator.BlockTexturePool smoothClementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_CLEMENT_TETRITE);
         smoothClementTetrite.stairs(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS);
         smoothClementTetrite.slab(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB);
 
-        //generator.registerAxisRotated(FFBlocks.ALGID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
-        BlockStateModelGenerator.BlockTexturePool algidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.ALGID_TETRITE);
-        algidTetrite.stairs(FFBlocks.ALGID_TETRITE_STAIRS);
-        algidTetrite.slab(FFBlocks.ALGID_TETRITE_SLAB);
-        algidTetrite.wall(FFBlocks.ALGID_TETRITE_WALL);
+        generator.registerAxisRotated(FFBlocks.ALGID_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN);
+        sideTopStairs(generator, FFBlocks.ALGID_TETRITE_STAIRS, Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"));
+        sideTopSlab(generator, FFBlocks.ALGID_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"));
+        sideTopWall(generator, FFBlocks.ALGID_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"));
+
 
         BlockStateModelGenerator.BlockTexturePool smoothAlgidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_ALGID_TETRITE);
         smoothAlgidTetrite.stairs(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS);
         smoothAlgidTetrite.slab(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB);
 
-        //generator.registerAxisRotated(FFBlocks.MURKY_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN, TexturedModel.END_FOR_TOP_CUBE_COLUMN_HORIZONTAL);
-        BlockStateModelGenerator.BlockTexturePool murkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.MURKY_TETRITE);
-        murkyTetrite.stairs(FFBlocks.MURKY_TETRITE_STAIRS);
-        murkyTetrite.slab(FFBlocks.MURKY_TETRITE_SLAB);
-        murkyTetrite.wall(FFBlocks.MURKY_TETRITE_WALL);
+        generator.registerAxisRotated(FFBlocks.MURKY_TETRITE, TexturedModel.END_FOR_TOP_CUBE_COLUMN);
+        sideTopStairs(generator, FFBlocks.MURKY_TETRITE_STAIRS, Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"));
+        sideTopSlab(generator, FFBlocks.MURKY_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"));
+        sideTopWall(generator, FFBlocks.MURKY_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"));
+
 
         BlockStateModelGenerator.BlockTexturePool smoothMurkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_MURKY_TETRITE);
         smoothMurkyTetrite.stairs(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS);
@@ -214,5 +215,33 @@ public class FFModelProvider extends FabricModelProvider {
                 .coordinate(BlockStateVariantMap.create(Properties.OPEN)
                         .register(false, BlockStateVariant.create().put(VariantSettings.MODEL, model))
                         .register(true, BlockStateVariant.create().put(VariantSettings.MODEL, openModel))));
+    }
+
+    public void sideTopStairs(BlockStateModelGenerator blockStateModelGenerator, Block block, Identifier sideTexture, Identifier topTexture, Identifier bottomTexture) {
+        TextureMap textures = new TextureMap().put(TextureKey.SIDE, sideTexture).put(TextureKey.TOP, topTexture).put(TextureKey.BOTTOM, bottomTexture);
+        Identifier identifier = Models.INNER_STAIRS.upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier2 = Models.STAIRS.upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier3 = Models.OUTER_STAIRS.upload(block, textures, blockStateModelGenerator.modelCollector);
+        blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createStairsBlockState(block, identifier, identifier2, identifier3));
+        blockStateModelGenerator.registerParentedItemModel(block, identifier2);
+    }
+
+    public void sideTopSlab(BlockStateModelGenerator blockStateModelGenerator, Block block, Identifier sideTexture, Identifier topTexture, Identifier bottomTexture) {
+        TextureMap textures = new TextureMap().put(TextureKey.SIDE, sideTexture).put(TextureKey.TOP, topTexture).put(TextureKey.BOTTOM, bottomTexture);
+        Identifier identifier = Models.SLAB.upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier2 = Models.SLAB_TOP.upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier3 = Models.CUBE_BOTTOM_TOP.upload(Identifier.of(Registries.BLOCK.getId(block).getNamespace(), "block/" + Registries.BLOCK.getId(block).getPath() + "_double"), textures, blockStateModelGenerator.modelCollector);
+        blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createSlabBlockState(block, identifier, identifier2, identifier3));
+        blockStateModelGenerator.registerParentedItemModel(block, identifier);
+    }
+
+    public void sideTopWall(BlockStateModelGenerator blockStateModelGenerator, Block block, Identifier sideTexture, Identifier topTexture, Identifier bottomTexture) {
+        TextureMap textures = new TextureMap().put(TextureKey.SIDE, sideTexture).put(TextureKey.TOP, topTexture).put(TextureKey.BOTTOM, bottomTexture);
+        Identifier identifier = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "block/template_wall_post_bottom_top")), Optional.of("_post"), TextureKey.SIDE, TextureKey.BOTTOM, TextureKey.TOP).upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier2 = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "block/template_wall_side_bottom_top")), Optional.of("_side"), TextureKey.SIDE, TextureKey.BOTTOM, TextureKey.TOP).upload(block, textures, blockStateModelGenerator.modelCollector);
+        Identifier identifier3 = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "block/template_wall_side_tall_bottom_top")), Optional.of("_side_tall"), TextureKey.SIDE, TextureKey.BOTTOM, TextureKey.TOP).upload(block, textures, blockStateModelGenerator.modelCollector);
+        blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createWallBlockState(block, identifier, identifier2, identifier3));
+        Identifier identifier4 = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "block/wall_inventory_bottom_top")), Optional.of("_inventory"), TextureKey.SIDE, TextureKey.BOTTOM, TextureKey.TOP).upload(block, textures, blockStateModelGenerator.modelCollector);
+        blockStateModelGenerator.registerParentedItemModel(block, identifier4);
     }
 }

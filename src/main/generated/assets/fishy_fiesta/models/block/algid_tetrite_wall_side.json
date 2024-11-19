@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/template_wall_side",
+  "parent": "fishy_fiesta:block/template_wall_side_bottom_top",
   "textures": {
-    "wall": "fishy_fiesta:block/algid_tetrite"
+    "bottom": "fishy_fiesta:block/algid_tetrite_top",
+    "side": "fishy_fiesta:block/algid_tetrite",
+    "top": "fishy_fiesta:block/algid_tetrite_top"
   }
 }

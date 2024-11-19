@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube_column",
   "textures": {
-    "all": "fishy_fiesta:block/murky_tetrite"
+    "end": "fishy_fiesta:block/murky_tetrite_top",
+    "side": "fishy_fiesta:block/murky_tetrite"
   }
 }

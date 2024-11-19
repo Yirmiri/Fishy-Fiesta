@@ -4,6 +4,7 @@ import fuzs.forgeconfigapiport.fabric.api.forge.v4.ForgeConfigRegistry;
 import net.azurune.fishy_fiesta.registry.*;
 import net.azurune.fishy_fiesta.registry.FFDecoratedPotPatterns;
 import net.azurune.fishy_fiesta.worldgen.FFEntitySpawns;
+import net.azurune.fishy_fiesta.worldgen.FFFeatureTypes;
 import net.fabricmc.api.ModInitializer;
 
 import net.neoforged.fml.config.ModConfig;
@@ -31,5 +32,6 @@ public class FishyFiesta implements ModInitializer {
 		FFPotions.loadPotions();
 		FFDecoratedPotPatterns.loadPotteryPatterns();
 		FFBannerPatterns.loadBannerPatterns();
+		FFFeatureTypes.loadFeatures();
 	}
 }

@@ -6,7 +6,7 @@
     "targets": [
       {
         "state": {
-          "Name": "fishy_fiesta:ore_tepid_tetrite"
+          "Name": "fishy_fiesta:clement_tetrite"
         },
         "target": {
           "predicate_type": "minecraft:tag_match",

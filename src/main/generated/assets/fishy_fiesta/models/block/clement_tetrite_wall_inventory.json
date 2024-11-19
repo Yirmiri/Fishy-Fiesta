@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/wall_inventory",
+  "parent": "fishy_fiesta:block/wall_inventory_bottom_top",
   "textures": {
-    "wall": "fishy_fiesta:block/clement_tetrite"
+    "bottom": "fishy_fiesta:block/clement_tetrite_top",
+    "side": "fishy_fiesta:block/clement_tetrite",
+    "top": "fishy_fiesta:block/clement_tetrite_top"
   }
 }
