@@ -273,7 +273,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("painting.fishy_fiesta.built_different.title", "Built Different");
         build.add("painting.fishy_fiesta.built_different.author", "Hecco");
         build.add("painting.fishy_fiesta.bubbles.title", "Bubbles");
-        build.add("painting.fishy_fiesta.bubbles.author", "Drisfsh");
+        build.add("painting.fishy_fiesta.bubbles.author", "drisfsh");
 
         //BANNER PATTERNS
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
