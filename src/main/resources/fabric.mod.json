@@ -3,11 +3,11 @@
 	"id": "fishy_fiesta",
 	"version": "${version}",
 	"name": "Fishy Fiesta",
-	"description": "Fishy Fiesta is a mod that expands upon fishing by adding new items and changing how player's catch things!",
+	"description": "Fishy Fiesta is a mod that expands upon fishing by adding new things to catch and changing how player's catch things!",
 	"authors": [
 		"Yirmiri, Hecco, and tellioari!"
 	],
-	"credits": [
+	"contributors": [
 		"Thanks to Arbeeet for help on some textures."
 	],
 	"contact": {
