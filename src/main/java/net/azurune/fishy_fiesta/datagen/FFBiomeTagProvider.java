@@ -43,6 +43,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendAlgidTetriteGeneratesIn();
         appendClementTetriteGeneratesIn();
         appendTepidTetriteGeneratesIn();
+        appendRazorbackSpawnsIn();
     }
 //TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
@@ -51,6 +52,15 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .addTag(FFTags.BiomeT.FISHING_IN_RIVER)
                 .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
                 .addTag(FFTags.BiomeT.FISHING_IN_DESERT)
+        ;
+    }
+
+    public void appendRazorbackSpawnsIn() {
+        getOrCreateTagBuilder(FFTags.BiomeT.RAZORBACK_SPAWNS_IN)
+                .add(BiomeKeys.DESERT)
+                .add(BiomeKeys.BADLANDS)
+                .add(BiomeKeys.ERODED_BADLANDS)
+                .add(BiomeKeys.WOODED_BADLANDS)
         ;
     }
 

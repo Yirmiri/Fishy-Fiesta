@@ -42,6 +42,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .add(FFEntities.KOI)
                 .add(FFEntities.BASS)
                 .add(FFEntities.CORNETFISH)
+                .add(FFEntities.RAZORBACK)
         ;
     }
 
@@ -83,7 +84,6 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
     public void appendImpactProjectile() {
         getOrCreateTagBuilder(EntityTypeTags.IMPACT_PROJECTILES)
                 .add(FFEntities.BRITTLE_BOTTLE)
-                .add(FFEntities.SWORDFISH)
         ;
     }
 }

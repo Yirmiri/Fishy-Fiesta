@@ -70,6 +70,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.BASS_BUCKET, "Bucket of Bass");
         generate(build, FFItems.CORNETFISH_BUCKET, "Bucket of Cornetfish");
         generate(build, FFItems.OARFISH_BUCKET, "Bucket of Oarfish");
+        generate(build, FFItems.RAZORBACK_BUCKET, "Bucket of Razorback");
 
         //only if cooked variant is present
         generate(build, FFItems.MACKEREL, "Raw Mackerel");
@@ -79,6 +80,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.RAINBOW_TROUT, "Raw Rainbow Trout");
         generate(build, FFItems.CARP, "Raw Carp");
         generate(build, FFItems.BASS, "Raw Bass");
+        generate(build, FFItems.RAZORBACK, "Raw Razorback");
 
         //fake rarities cuz too much effort
         generate(build, FFItems.CLUMP_OF_MOSS, "§7Clump of Moss");
@@ -140,6 +142,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, "entity.fishy_fiesta.bass", "Bass");
         generate(build, "entity.fishy_fiesta.cornetfish", "Cornetfish");
         generate(build, "entity.fishy_fiesta.oarfish", "Oarfish");
+        generate(build, "entity.fishy_fiesta.razorback", "Razorback");
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
@@ -157,11 +160,6 @@ public class FFLangProvider extends FabricLanguageProvider {
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
-
-        //TOOLTIPS
-        build.add("tooltip.item.when_impact", "When Hitting a Block:");
-        build.add("tooltip.item.swordfish_chance_to_drop", "Has a 44% chance to drop");
-        build.add("tooltip.item.forgotten_crown_easter_egg", "...it means everything.");
 
         //SOUNDS
         build.add("sounds.fishy_fiesta.puffer_block.burp", "Puffer Block Burps");
@@ -265,6 +263,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg62", "Fish mod names isn't so easy");
         build.add("bottle_message.fishy_fiesta.msg63", "The world looks §4RED.");
         build.add("bottle_message.fishy_fiesta.msg64", "The world looks WHITE.");
+        build.add("bottle_message.fishy_fiesta.msg65", "Sam deserved it");
 
         //PAINTINGS
         build.add("painting.fishy_fiesta.floorfish.title", "Floorfish");
@@ -278,6 +277,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //BANNER PATTERNS
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
+
+        //TOOLTIPS
+        build.add("tooltip.item.forgotten_crown_lydia_egg", "...it means everything.");
 
         //FISH WEIGHTS
         build.add("item." + ID + "cod.weight", "12lbs");
@@ -301,8 +303,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "bass.weight", "12lbs");
         build.add("item." + MOD_ID + "cornetfish.weight", "6lbs");
         build.add("item." + MOD_ID + "oarfish.weight", "600lbs");
+        build.add("item." + MOD_ID + "razorback.weight", "15lbs");
 
         //YAPPING TOOLTIPS COMPAT
+        build.add(YT_ID + "item." + MOD_ID + "crown.desc", "Fit for a Queen!");
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
         build.add(YT_ID + "item." + MOD_ID + "mackerel.desc", "A common size 1 fish found in forest lakes");
         build.add(YT_ID + "item." + MOD_ID + "cooked_mackerel.desc", "A small searing piece of delicious meat");

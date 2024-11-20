@@ -23,7 +23,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendFishes();
         appendTrimMaterials();
         appendWeightedFish();
-        appendFishingEnchantable();
         appendAxolotlFood();
         appendBeaconPaymentItems();
         appendParrotfishLargeFoods();
@@ -139,6 +138,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
                 .add(FFItems.OARFISH)
+                .add(FFItems.RAZORBACK)
         ;
     }
 
@@ -165,6 +165,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
                 .add(FFItems.OARFISH)
+                .add(FFItems.RAZORBACK)
         ;
     }
 
@@ -172,12 +173,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.AXOLOTL_FOOD)
                 .add(FFItems.MOSSFIN_BUCKET)
                 .add(FFItems.HECTORFISH_BUCKET)
-        ;
-    }
-
-    public void appendFishingEnchantable() {
-        getOrCreateTagBuilder(ItemTags.FISHING_ENCHANTABLE)
-                .add(FFItems.NETHERITE_FISHING_ROD)
         ;
     }
 

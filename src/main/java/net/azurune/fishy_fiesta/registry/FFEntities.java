@@ -12,11 +12,11 @@ import net.azurune.fishy_fiesta.entities.fish.mossfin.MossfinEntity;
 import net.azurune.fishy_fiesta.entities.fish.oarfish.OarfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntity;
+import net.azurune.fishy_fiesta.entities.fish.razorback.RazorbackEntity;
 import net.azurune.fishy_fiesta.entities.fish.silver_fish.SilverFishEntity;
 import net.azurune.fishy_fiesta.entities.misc.BrittleBottleEntity;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.mackerel.MackerelEntity;
-import net.azurune.fishy_fiesta.entities.misc.SwordfishEntity;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntity;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntity;
 import net.azurune.fishy_fiesta.entities.fish.shrimp.ShrimpEntity;
@@ -91,12 +91,8 @@ public class FFEntities {
     public static final EntityType<BrittleBottleEntity> BRITTLE_BOTTLE = register("brittle_bottle", EntityType.Builder.<BrittleBottleEntity>create(BrittleBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("brittle_bottle"));
 
-    public static final EntityType<SwordfishEntity> SWORDFISH = register("swordfish", EntityType.Builder.<SwordfishEntity>create(SwordfishEntity::new, SpawnGroup.MISC)
-            .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("swordfish"));
-//TODO: ADD FISH FROM THE DOC (pls ;w;)
-
-//    public static final EntityType<LavaFishingBobberEntity> LAVA_FISHING_BOBBER = register("lava_fishing_bobber", EntityType.Builder.<LavaFishingBobberEntity>create(LavaFishingBobberEntity::new, SpawnGroup.MISC)
-//            .maxTrackingRange(4).trackingTickInterval(5).dimensions(0.25F, 0.25F).disableSaving().disableSummon().makeFireImmune().build("lava_fishing_bobber"));
+    public static final EntityType<RazorbackEntity> RAZORBACK = register("razorback", EntityType.Builder.create(RazorbackEntity::new, SpawnGroup.WATER_AMBIENT)
+            .maxTrackingRange(4).dimensions(0.8F, 0.5F).build("razorback"));
 
     private static <T extends Entity, E extends EntityType<T>> EntityType<T> register(String id, E entity) {
         return Registry.register(Registries.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id), entity);

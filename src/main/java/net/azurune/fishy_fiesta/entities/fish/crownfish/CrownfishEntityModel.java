@@ -17,6 +17,7 @@ public class CrownfishEntityModel<T extends CrownfishEntity> extends EntityModel
         this.root = root;
         this.tail = root.getChild("tail");
     }
+
     public static TexturedModelData getTexturedModelData() {
         ModelData modelData = new ModelData();
         ModelPartData modelPartData = modelData.getRoot();

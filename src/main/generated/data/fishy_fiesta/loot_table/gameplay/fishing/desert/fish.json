@@ -3,7 +3,13 @@
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "entries": [],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:razorback",
+          "weight": 50
+        }
+      ],
       "rolls": 1.0
     }
   ]

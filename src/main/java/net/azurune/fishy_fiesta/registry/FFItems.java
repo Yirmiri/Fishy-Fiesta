@@ -102,6 +102,11 @@ public class FFItems {
     public static final Item OARFISH = register("oarfish", new Item(FFProperties.ItemP.OARFISH));
     public static final Item OARFISH_BUCKET = register("oarfish_bucket", new EntityBucketItem(FFEntities.OARFISH, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
 
+    public static final Item RAZORBACK_SPAWN_EGG = register("razorback_spawn_egg", new SpawnEggItem(FFEntities.RAZORBACK, 0x3b4e30, 0xc5aa3d, new Item.Settings()));
+    public static final Item RAZORBACK = register("razorback", new Item(FFProperties.ItemP.BASS));
+    public static final Item COOKED_RAZORBACK = register("cooked_razorback", new Item(FFProperties.ItemP.COOKED_RAZORBACK));
+    public static final Item RAZORBACK_BUCKET = register("razorback_bucket", new EntityBucketItem(FFEntities.RAZORBACK, Fluids.WATER, SoundEvents.ITEM_BUCKET_EMPTY_FISH, (FFProperties.ItemP.UNSTACKABLE)));
+
     //INGREDIENTS
     public static final Item NOVAJELLY = register("novajelly", new Item(FFProperties.ItemP.GENERIC));
     public static final Item SILVER_PEARL = register("silver_pearl", new Item(FFProperties.ItemP.GENERIC));
@@ -110,8 +115,6 @@ public class FFItems {
 
     //MISC
     public static final Item JELLYPUNCH_JUICE = register("jellypunch_juice", new JellypunchJuiceItem(FFProperties.ItemP.JELLYPUNCH, 32, FFFoods.JELLYPUNCH_DURATION, FFFoods.JELLYPUNCH_AMPLIFIER));
-    public static final Item NETHERITE_FISHING_ROD = register("netherite_fishing_rod", new NetheriteFishingRod(FFProperties.ItemP.NETHERITE_FISHING_ROD));
-    public static final Item SWORDFISH = register("swordfish", new SwordfishItem(FFProperties.ItemP.GENERIC)); //todo: rename all instances to swordfish nose?
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
     public static final Item WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", SmithingTemplateItem.of(FFArmorTrimPatterns.WAVE));
     public static final Item WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", new Item(FFProperties.ItemP.GENERIC));

@@ -58,7 +58,6 @@ public class FFModelProvider extends FabricModelProvider {
         sideTopSlab(generator, FFBlocks.TEPID_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"));
         sideTopWall(generator, FFBlocks.TEPID_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/tepid_tetrite_top"));
 
-
         BlockStateModelGenerator.BlockTexturePool smoothTepidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_TEPID_TETRITE);
         smoothTepidTetrite.stairs(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS);
         smoothTepidTetrite.slab(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB);
@@ -67,7 +66,6 @@ public class FFModelProvider extends FabricModelProvider {
         sideTopStairs(generator, FFBlocks.CLEMENT_TETRITE_STAIRS, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
         sideTopSlab(generator, FFBlocks.CLEMENT_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
         sideTopWall(generator, FFBlocks.CLEMENT_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/clement_tetrite_top"));
-
 
         BlockStateModelGenerator.BlockTexturePool smoothClementTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_CLEMENT_TETRITE);
         smoothClementTetrite.stairs(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS);
@@ -78,7 +76,6 @@ public class FFModelProvider extends FabricModelProvider {
         sideTopSlab(generator, FFBlocks.ALGID_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"));
         sideTopWall(generator, FFBlocks.ALGID_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/algid_tetrite_top"));
 
-
         BlockStateModelGenerator.BlockTexturePool smoothAlgidTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_ALGID_TETRITE);
         smoothAlgidTetrite.stairs(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS);
         smoothAlgidTetrite.slab(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB);
@@ -88,11 +85,10 @@ public class FFModelProvider extends FabricModelProvider {
         sideTopSlab(generator, FFBlocks.MURKY_TETRITE_SLAB, Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"));
         sideTopWall(generator, FFBlocks.MURKY_TETRITE_WALL, Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"), Identifier.of(FishyFiesta.MOD_ID, "block/murky_tetrite_top"));
 
-
         BlockStateModelGenerator.BlockTexturePool smoothMurkyTetrite = generator.registerCubeAllModelTexturePool(FFBlocks.SMOOTH_MURKY_TETRITE);
         smoothMurkyTetrite.stairs(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS);
         smoothMurkyTetrite.slab(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB);
-    } //todo make rotatable and have top texture
+    }
 
     @Override
     public void generateItemModels(ItemModelGenerator generator) {
@@ -144,7 +140,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFBlocks.ROSE_PEARL_LANTERN.asItem(), Models.GENERATED);
         generator.register(FFItems.MESSAGE_IN_A_BOTTLE, Models.GENERATED);
         generator.register(FFItems.BRITTLE_BOTTLE, Models.GENERATED);
-        generator.register(FFItems.SWORDFISH, Models.GENERATED);
         generator.register(FFItems.CROWNFISH_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.CROWNFISH, Models.GENERATED);
         generator.register(FFItems.CROWNFISH_BUCKET, Models.GENERATED);
@@ -186,6 +181,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.OARFISH_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.OARFISH, Models.GENERATED);
         generator.register(FFItems.OARFISH_BUCKET, Models.GENERATED);
+        generator.register(FFItems.RAZORBACK_SPAWN_EGG, SPAWN_EGG);
+        generator.register(FFItems.RAZORBACK, Models.GENERATED);
+        generator.register(FFItems.COOKED_RAZORBACK, Models.GENERATED);
+        generator.register(FFItems.RAZORBACK_BUCKET, Models.GENERATED);
     }
 
     public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);

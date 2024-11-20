@@ -106,5 +106,10 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.CORNETFISH_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.CORNETFISH, 2, 2, 4);
         SpawnRestriction.register(FFEntities.CORNETFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //RAZORBACK
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAZORBACK_SPAWNS_IN),
+                SpawnGroup.WATER_AMBIENT, FFEntities.RAZORBACK, 6, 1, 4);
+        SpawnRestriction.register(FFEntities.RAZORBACK, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
     }
 }

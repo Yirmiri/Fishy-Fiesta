@@ -50,4 +50,6 @@ public class FFFoods {
     public static final FoodComponent BASS = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
     public static final FoodComponent COOKED_BASS = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
     public static final FoodComponent CORNETFISH = new FoodComponent.Builder().nutrition(3).saturationModifier(0.3F).build();
+    public static final FoodComponent RAZORBACK = new FoodComponent.Builder().nutrition(4).saturationModifier(0.8F).build();
+    public static final FoodComponent COOKED_RAZORBACK = new FoodComponent.Builder().nutrition(6).saturationModifier(4.2F).build();
 }

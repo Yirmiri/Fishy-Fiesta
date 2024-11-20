@@ -14,6 +14,7 @@ public class BassEntityModel<T extends BassEntity> extends EntityModel<T> {
     private final ModelPart tail_fin;
     private final ModelPart tail;
     private final ModelPart mouth;
+
     public BassEntityModel(ModelPart root) {
         this.root = root;
         this.tail = root.getChild("tail");

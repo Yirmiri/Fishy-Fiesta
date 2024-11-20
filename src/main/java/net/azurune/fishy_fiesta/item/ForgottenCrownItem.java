@@ -28,7 +28,7 @@ public class ForgottenCrownItem extends Item implements Equipment {
     public void appendTooltip(ItemStack stack, Item.TooltipContext context, List<Text> tooltip, TooltipType options) {
         super.appendTooltip(stack, context, tooltip, options);
         if (lydiasBirthday) {
-            tooltip.add(ScreenTexts.space().append(Text.translatable("tooltip.item.forgotten_crown_easter_egg").formatted(Formatting.GOLD, Formatting.ITALIC)));
+            tooltip.add(ScreenTexts.space().append(Text.translatable("tooltip.item.forgotten_crown_lydia_egg").formatted(Formatting.GOLD, Formatting.ITALIC)));
         }
     }
 }

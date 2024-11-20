@@ -65,6 +65,7 @@ public class FFTags {
         public static final TagKey<Biome> BASS_SPAWNS_IN = of("bass_spawns_in");
         public static final TagKey<Biome> CORNETFISH_SPAWNS_IN = of("cornetfish_spawns_in");
         public static final TagKey<Biome> OARFISH_SPAWNS_IN = of("oarfish_spawn_in");
+        public static final TagKey<Biome> RAZORBACK_SPAWNS_IN = of("razorback_spawns_in");
 
         private static TagKey<Biome> of(String id) {
             return TagKey.of(RegistryKeys.BIOME, Identifier.of(FishyFiesta.MOD_ID, id));

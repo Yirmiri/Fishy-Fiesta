@@ -18,34 +18,39 @@ public class FFItemGroups {
                         entries.add(FFItems.COOKED_MACKEREL);
                         entries.add(FFItems.MACKEREL_BUCKET);
 
+                        entries.add(FFItems.BASS_SPAWN_EGG);
+                        entries.add(FFItems.BASS);
+                        entries.add(FFItems.COOKED_BASS);
+                        entries.add(FFItems.BASS_BUCKET);
+
                         entries.add(FFItems.CARP_SPAWN_EGG);
                         entries.add(FFItems.CARP);
                         entries.add(FFItems.COOKED_CARP);
                         entries.add(FFItems.CARP_BUCKET);
-
-                        entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
-                        entries.add(FFItems.JUNE_SUCKER);
-                        entries.add(FFItems.COOKED_JUNE_SUCKER);
-                        entries.add(FFItems.JUNE_SUCKER_BUCKET);
 
                         entries.add(FFItems.RAINBOW_TROUT_SPAWN_EGG);
                         entries.add(FFItems.RAINBOW_TROUT);
                         entries.add(FFItems.COOKED_RAINBOW_TROUT);
                         entries.add(FFItems.RAINBOW_TROUT_BUCKET);
 
-                        entries.add(FFItems.KOI_SPAWN_EGG);
-                        entries.add(FFItems.KOI);
-                        entries.add(FFItems.KOI_BUCKET);
+                        entries.add(FFItems.JUNE_SUCKER_SPAWN_EGG);
+                        entries.add(FFItems.JUNE_SUCKER);
+                        entries.add(FFItems.COOKED_JUNE_SUCKER);
+                        entries.add(FFItems.JUNE_SUCKER_BUCKET);
 
                         entries.add(FFItems.RED_SNAPPER_SPAWN_EGG);
                         entries.add(FFItems.RED_SNAPPER);
                         entries.add(FFItems.COOKED_RED_SNAPPER);
                         entries.add(FFItems.RED_SNAPPER_BUCKET);
 
-                        entries.add(FFItems.BASS_SPAWN_EGG);
-                        entries.add(FFItems.BASS);
-                        entries.add(FFItems.COOKED_BASS);
-                        entries.add(FFItems.BASS_BUCKET);
+                        entries.add(FFItems.RAZORBACK_SPAWN_EGG);
+                        entries.add(FFItems.RAZORBACK);
+                        entries.add(FFItems.COOKED_RAZORBACK);
+                        entries.add(FFItems.RAZORBACK_BUCKET);
+
+                        entries.add(FFItems.KOI_SPAWN_EGG);
+                        entries.add(FFItems.KOI);
+                        entries.add(FFItems.KOI_BUCKET);
 
                         entries.add(FFItems.GOLDFISH_SPAWN_EGG);
                         entries.add(FFItems.GOLDFISH);
@@ -55,18 +60,6 @@ public class FFItemGroups {
                         entries.add(FFItems.SILVER_FISH);
                         entries.add(FFItems.SILVER_FISH_BUCKET);
 
-                        entries.add(FFItems.CORNETFISH_SPAWN_EGG);
-                        entries.add(FFItems.CORNETFISH);
-                        entries.add(FFItems.CORNETFISH_BUCKET);
-
-                        entries.add(FFItems.OARFISH_SPAWN_EGG);
-                        entries.add(FFItems.OARFISH);
-                        entries.add(FFItems.OARFISH_BUCKET);
-
-                        entries.add(FFItems.TETRA_SPAWN_EGG);
-                        entries.add(FFItems.TETRA);
-                        entries.add(FFItems.TETRA_BUCKET);
-
                         entries.add(FFItems.PARROTFISH_SPAWN_EGG);
                         entries.add(FFItems.PARROTFISH);
                         entries.add(FFItems.PARROTFISH_BUCKET);
@@ -74,6 +67,10 @@ public class FFItemGroups {
                         entries.add(FFItems.SACABAMBASPIS_SPAWN_EGG);
                         entries.add(FFItems.SACABAMBASPIS);
                         entries.add(FFItems.SACABAMBASPIS_BUCKET);
+
+                        entries.add(FFItems.TETRA_SPAWN_EGG);
+                        entries.add(FFItems.TETRA);
+                        entries.add(FFItems.TETRA_BUCKET);
 
                         entries.add(FFItems.MOSSFIN_SPAWN_EGG);
                         entries.add(FFItems.MOSSFIN);
@@ -83,9 +80,13 @@ public class FFItemGroups {
                         entries.add(FFItems.CROWNFISH);
                         entries.add(FFItems.CROWNFISH_BUCKET);
 
-                        entries.add(FFItems.HECTORFISH_SPAWN_EGG);
-                        entries.add(FFItems.HECTORFISH);
-                        entries.add(FFItems.HECTORFISH_BUCKET);
+                        entries.add(FFItems.OARFISH_SPAWN_EGG);
+                        entries.add(FFItems.OARFISH);
+                        entries.add(FFItems.OARFISH_BUCKET);
+
+                        entries.add(FFItems.CORNETFISH_SPAWN_EGG);
+                        entries.add(FFItems.CORNETFISH);
+                        entries.add(FFItems.CORNETFISH_BUCKET);
 
                         entries.add(FFItems.SHRIMP_SPAWN_EGG);
                         entries.add(FFItems.SHRIMP);
@@ -145,52 +146,49 @@ public class FFItemGroups {
                         entries.add(FFBlocks.BLUEPETRA_BRICK_WALL);
 
                         entries.add(FFBlocks.CORALS.get("sun_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("sun_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
-                        entries.add(FFBlocks.CORALS.get("dead_sun_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("dead_sun_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("dead_sun_coral_fan"));
-
                         entries.add(FFBlocks.CORALS.get("hammer_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("hammer_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("hammer_coral_fan"));
-                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("dead_hammer_coral_fan"));
-
                         entries.add(FFBlocks.CORALS.get("leaf_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("leaf_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("leaf_coral_fan"));
-                        entries.add(FFBlocks.CORALS.get("dead_leaf_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("dead_leaf_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("dead_leaf_coral_fan"));
-
                         entries.add(FFBlocks.CORALS.get("flower_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("flower_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("flower_coral_fan"));
-                        entries.add(FFBlocks.CORALS.get("dead_flower_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("dead_flower_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("dead_flower_coral_fan"));
-
                         entries.add(FFBlocks.CORALS.get("pillar_coral_block"));
-                        entries.add(FFBlocks.CORALS.get("pillar_coral"));
-                        entries.add(FFItems.CORAL_ITEMS.get("pillar_coral_fan"));
+
+                        entries.add(FFBlocks.CORALS.get("dead_sun_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_leaf_coral_block"));
+                        entries.add(FFBlocks.CORALS.get("dead_flower_coral_block"));
                         entries.add(FFBlocks.CORALS.get("dead_pillar_coral_block"));
+
+                        entries.add(FFBlocks.CORALS.get("sun_coral"));
+                        entries.add(FFBlocks.CORALS.get("hammer_coral"));
+                        entries.add(FFBlocks.CORALS.get("leaf_coral"));
+                        entries.add(FFBlocks.CORALS.get("flower_coral"));
+                        entries.add(FFBlocks.CORALS.get("pillar_coral"));
+
+                        entries.add(FFBlocks.CORALS.get("dead_sun_coral"));
+                        entries.add(FFBlocks.CORALS.get("dead_hammer_coral"));
+                        entries.add(FFBlocks.CORALS.get("dead_leaf_coral"));
+                        entries.add(FFBlocks.CORALS.get("dead_flower_coral"));
                         entries.add(FFBlocks.CORALS.get("dead_pillar_coral"));
+
+                        entries.add(FFItems.CORAL_ITEMS.get("sun_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("hammer_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("leaf_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("flower_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("pillar_coral_fan"));
+
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_sun_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_hammer_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_leaf_coral_fan"));
+                        entries.add(FFItems.CORAL_ITEMS.get("dead_flower_coral_fan"));
                         entries.add(FFItems.CORAL_ITEMS.get("dead_pillar_coral_fan"));
 
                         entries.add(FFItems.SILVER_PEARL);
                         entries.add(FFBlocks.SILVER_PEARL_BLOCK);
                         entries.add(FFBlocks.SILVER_PEARL_LANTERN);
-                        entries.add(FFItems.MURKY_PEARL);
                         entries.add(FFBlocks.MURKY_PEARL_BLOCK);
                         entries.add(FFBlocks.MURKY_PEARL_LANTERN);
                         entries.add(FFItems.ROSE_PEARL);
                         entries.add(FFBlocks.ROSE_PEARL_BLOCK);
                         entries.add(FFBlocks.ROSE_PEARL_LANTERN);
-
-                        entries.add(FFItems.NETHERITE_FISHING_ROD);
-                        entries.add(FFItems.SWORDFISH);
 
                         entries.add(FFItems.MEANDER_BANNER_PATTERN);
                         entries.add(FFItems.WAVETIDE_POTTERY_SHERD);

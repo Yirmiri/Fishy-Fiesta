@@ -26,6 +26,7 @@ import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.razorback.RazorbackEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.sacabambaspis.SacabambaspisEntityModel;
@@ -50,7 +51,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.block.Block;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
 import net.minecraft.client.render.RenderLayer;
-import net.minecraft.client.render.entity.FishingBobberEntityRenderer;
 import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.random.Random;
@@ -70,7 +70,7 @@ public class FishyFiestaClient implements ClientModInitializer {
         registerCorals();
         registerBlocks();
         registerModelLayers();
-        registerRenderers();
+        registerEntityRenderers();
         registerEvilFish();
     }
 
@@ -115,13 +115,12 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CORNETFISH, CornetfishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAZORBACK, OarfishEntityModel::getTexturedModelData);
     }
 
-    public static void registerRenderers() {
+    public static void registerEntityRenderers() {
         EntityRendererRegistry.register(FFEntities.SACABAMBASPIS, SacabambaspisEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.BRITTLE_BOTTLE, FlyingItemEntityRenderer::new);
-        EntityRendererRegistry.register(FFEntities.SWORDFISH, FlyingItemEntityRenderer::new); //TODO: move to 3d model
-        //EntityRendererRegistry.register(FFEntities.LAVA_FISHING_BOBBER, FishingBobberEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.MACKEREL, MackerelEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.GOLDFISH, GoldfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.JUNE_SUCKER, JuneSuckerEntityRenderer::new);
@@ -140,6 +139,7 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityRendererRegistry.register(FFEntities.BASS, BassEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.CORNETFISH, CornetfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.OARFISH, OarfishEntityRenderer::new);
+        EntityRendererRegistry.register(FFEntities.RAZORBACK, RazorbackEntityRenderer::new);
     }
 
     public static void registerEvilFish() {
