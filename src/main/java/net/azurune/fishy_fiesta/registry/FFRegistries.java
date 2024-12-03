@@ -20,18 +20,18 @@ public class FFRegistries {
         registerBiomeModifications();
     }
 
-    public static void registerBiomeModifications() { //TODO: ADD TETRITE BLOBS
-//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN),
-//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_TEPID_TETRITE);
-//
-//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN),
-//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_CLEMENT_TETRITE);
-//
-//        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN),
-//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_ALGID_TETRITE);
-//
-//        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-//                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
+    public static void registerBiomeModifications() {
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_TEPID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_CLEMENT_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_ALGID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.ORE_MURKY_TETRITE);
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN),
                 GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.BLUEPETRA_BOULDER);
@@ -62,7 +62,7 @@ public class FFRegistries {
         FabricDefaultAttributeRegistry.register(FFEntities.HECTORFISH, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.BASS, FishEntity.createFishAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.CORNETFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 1.2f));
-        FabricDefaultAttributeRegistry.register(FFEntities.OARFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_ARMOR, 3.0f).add(EntityAttributes.GENERIC_MAX_HEALTH, 10.0f).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.6f));
+        FabricDefaultAttributeRegistry.register(FFEntities.OARFISH, FishEntity.createFishAttributes().add(EntityAttributes.GENERIC_ARMOR, 3.0f).add(EntityAttributes.GENERIC_MAX_HEALTH, 30.0f).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.6f));
         FabricDefaultAttributeRegistry.register(FFEntities.RAZORBACK, FishEntity.createFishAttributes());
     }
 }
