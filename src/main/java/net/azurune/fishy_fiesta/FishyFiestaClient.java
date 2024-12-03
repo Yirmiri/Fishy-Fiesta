@@ -26,6 +26,7 @@ import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.parrotfish.ParrotfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.rainbow_trout.RainbowTroutEntityRenderer;
+import net.azurune.fishy_fiesta.entities.fish.razorback.RazorbackEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.razorback.RazorbackEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.red_snapper.RedSnapperEntityRenderer;
@@ -115,7 +116,7 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CORNETFISH, CornetfishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishEntityModel::getTexturedModelData);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAZORBACK, OarfishEntityModel::getTexturedModelData);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAZORBACK, RazorbackEntityModel::getTexturedModelData);
     }
 
     public static void registerEntityRenderers() {

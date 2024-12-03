@@ -264,6 +264,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg63", "The world looks §4RED.");
         build.add("bottle_message.fishy_fiesta.msg64", "The world looks WHITE.");
         build.add("bottle_message.fishy_fiesta.msg65", "Sam deserved it");
+        build.add("bottle_message.fishy_fiesta.msg66", "Download grammar and spelling checker for Swedish");
 
         //PAINTINGS
         build.add("painting.fishy_fiesta.floorfish.title", "Floorfish");
