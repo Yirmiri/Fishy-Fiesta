@@ -155,6 +155,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.JELLYPUNCH_JUICE, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY_BUCKET, Models.GENERATED);
+        generator.register(FFItems.RED_FISH, Models.GENERATED);
         generator.register(FFItems.CARP_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.CARP, Models.GENERATED);
         generator.register(FFItems.COOKED_CARP, Models.GENERATED);

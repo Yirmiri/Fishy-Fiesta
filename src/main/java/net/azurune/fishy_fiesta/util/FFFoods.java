@@ -15,6 +15,9 @@ public class FFFoods {
     public static final FoodComponent JELLYPUNCH = new FoodComponent.Builder()
             .statusEffect(new StatusEffectInstance(FFEffects.SHOCKING, JELLYPUNCH_DURATION, JELLYPUNCH_AMPLIFIER), 1.0F).alwaysEdible().build();
 
+    public static final FoodComponent RED_FISH = new FoodComponent.Builder().nutrition(4).saturationModifier(6.9F)
+            .statusEffect(new StatusEffectInstance(FFEffects.SUGAR_RUSH, 1200, 0), 1.0F).alwaysEdible().build();
+
     //FISH
     public static final FoodComponent MACKEREL = new FoodComponent.Builder().nutrition(2).saturationModifier(0.4F).build();
     public static final FoodComponent COOKED_MACKEREL = new FoodComponent.Builder().nutrition(5).saturationModifier(6.0F).build();

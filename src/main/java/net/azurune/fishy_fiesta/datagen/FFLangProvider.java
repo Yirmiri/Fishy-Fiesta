@@ -48,9 +48,6 @@ public class FFLangProvider extends FabricLanguageProvider {
 
     @Override
     public void generateTranslations(RegistryWrapper.WrapperLookup lookup, TranslationBuilder build) {
-        //ITEM GROUPS
-        generate(build, "itemgroup.feesh", "Fishy Fiesta");
-
         generate(build, FFItems.MACKEREL_BUCKET, "Bucket of Mackerel");
         generate(build, FFItems.GOLDFISH_BUCKET, "Bucket of Goldfish");
         generate(build, FFItems.JUNE_SUCKER_BUCKET, "Bucket of June Sucker");
@@ -89,6 +86,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.FRAGMENTED_UTENSIL, "§7Fragmented Utensil");
         generate(build, FFItems.STAINED_LENS, "§7Stained Lens");
         generate(build, FFItems.IRON_CAN, "§7Iron Can");
+        generate(build, FFItems.RED_FISH, "Swedish Fish");
         generate(build, FFItems.COPPER_CAN, "§7Copper Can");
         generate(build, FFItems.CERAMIC_SHARDS, "§7Ceramic Shards");
         generate(build, FFItems.EMERALD_AMULET, "§7Emerald Amulet");
@@ -110,8 +108,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
         generate(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, "Smithing Template");
 
-        //ENCHANTMENTS
+        //MISC
         build.add("enchantment.fishy_fiesta.misfortune_curse", "Curse of Misfortune");
+        build.add("tooltip.item.forgotten_crown_lydia_egg", "...it means everything.");
+        generate(build, "itemgroup.feesh", "Fishy Fiesta");
+        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
 
         //TRIMS
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
@@ -188,6 +189,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.minecraft.lingering_potion.effect.super_long_luck_potion", "Lingering Potion of Luck");
         build.add("item.minecraft.tipped_arrow.effect.super_long_luck_potion", "Arrow of Luck");
 
+        build.add("effect.fishy_fiesta.sugar_rush", "Sugar Rush");
+        build.add("effect.fishy_fiesta.sugar_rush.description", "Increases movement speed the closer to death the user is, grants immunity to sugar crash but grants it upon ending this effect");
+
+        build.add("effect.fishy_fiesta.sugar_crash", "Sugar Crash");
+        build.add("effect.fishy_fiesta.sugar_crash.description", "Decreases movement speed the closer to death the user is");
+
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
         build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");
@@ -197,13 +204,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("death.attack.fishy_fiesta.shock.player", "%1$s had their heart stopped by %2$s");
 
         //MESSAGES (IN BOTTLES)
+        build.add("bottle_message.fishy_fiesta.red_msg", "Download grammar and spelling checker for Swedish");
         build.add("bottle_message.fishy_fiesta.msg", "This message will never show up in game");
         build.add("bottle_message.fishy_fiesta.msg0", "I forgot this message so now I'll share with the world that I forgot this message");
         build.add("bottle_message.fishy_fiesta.msg1", "You know what that means, FISH");
         build.add("bottle_message.fishy_fiesta.msg2", "So pick up your brush, and paint, the world, §4RED");
         build.add("bottle_message.fishy_fiesta.msg3", "We are gonna need a bigger rod");
         build.add("bottle_message.fishy_fiesta.msg4", "IT'S ME");
-        build.add("bottle_message.fishy_fiesta.msg5", "We are gonna need a bigger rod");
+        build.add("bottle_message.fishy_fiesta.msg5", "Never suggest Swedish");
         build.add("bottle_message.fishy_fiesta.msg6", "According to all known laws of aviation...");
         build.add("bottle_message.fishy_fiesta.msg7", "This sentence is FALSE!");
         build.add("bottle_message.fishy_fiesta.msg8", "Tell em to make it count");
@@ -220,7 +228,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg19", "...so I set sail with a months work of cooked fish, but the waves sank my ship before I could find anything. (3/7)");
         build.add("bottle_message.fishy_fiesta.msg20", "...Set sail towards the big dipper, you will find... (6/7)");
         build.add("bottle_message.fishy_fiesta.msg21", "-2055 42 7009");
-        build.add("bottle_message.fishy_fiesta.msg22", "appledog at 23 62 255");
+        build.add("bottle_message.fishy_fiesta.msg22", "appledog at 256 -69");
         build.add("bottle_message.fishy_fiesta.msg23", "Use your ability and find size 2");
         build.add("bottle_message.fishy_fiesta.msg24", "Did you know squids live between 1 and 3 years?");
         build.add("bottle_message.fishy_fiesta.msg25", "Say, you're good at murder. Could you - ow - murder this bird for me?");
@@ -231,7 +239,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg30", "Welcome back gamer"); //redeyevain.com reference v_v
         build.add("bottle_message.fishy_fiesta.msg31", "https://discord.gg/jmHpajd");
         build.add("bottle_message.fishy_fiesta.msg32", "You're the moron they built to make me an idiot");
-        build.add("bottle_message.fishy_fiesta.msg33", "Sir, I need a weapon");
+        build.add("bottle_message.fishy_fiesta.msg33", "Why do we all have to wear these ridiculous ties!");
         build.add("bottle_message.fishy_fiesta.msg34", "Finish The Fight");
         build.add("bottle_message.fishy_fiesta.msg35", "I'm writing this one during a category 5 hurricane");
         build.add("bottle_message.fishy_fiesta.msg36", "All gamblers quit before their big win");
@@ -239,8 +247,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg38", "Were it so easy...");
         build.add("bottle_message.fishy_fiesta.msg39", "Wake up and… smell the ashes.");
         build.add("bottle_message.fishy_fiesta.msg40", "A Journey's End");
-        build.add("bottle_message.fishy_fiesta.msg41", "Be ready for Freddy");
-        build.add("bottle_message.fishy_fiesta.msg42", "Hello it is me Yirmiri and it's currently 8/24/24 at 12:47AM as I am writing this");
+        build.add("bottle_message.fishy_fiesta.msg41", "Download Swedish.");
+        build.add("bottle_message.fishy_fiesta.msg42", "Appledog content update when?");
         build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
         build.add("bottle_message.fishy_fiesta.msg44", "Snow Pig by Uraneptus is the best mod ever, go download");
         build.add("bottle_message.fishy_fiesta.msg45", "Guess we doin quotes now");
@@ -257,14 +265,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg56", "Psst, inside sources indicate that Aurynium will release 2055");
         build.add("bottle_message.fishy_fiesta.msg57", "My life is my job and im not getting bread from it this is ridiculous!");
         build.add("bottle_message.fishy_fiesta.msg58", "There aren’t any cheese and crackers in jail, gromit");
-        build.add("bottle_message.fishy_fiesta.msg59", "Rebel was here.");
+        build.add("bottle_message.fishy_fiesta.msg59", "Rebel is coming.");
         build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
         build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
         build.add("bottle_message.fishy_fiesta.msg62", "Fish mod names isn't so easy");
         build.add("bottle_message.fishy_fiesta.msg63", "The world looks §4RED.");
         build.add("bottle_message.fishy_fiesta.msg64", "The world looks WHITE.");
         build.add("bottle_message.fishy_fiesta.msg65", "Sam deserved it");
-        build.add("bottle_message.fishy_fiesta.msg66", "Download grammar and spelling checker for Swedish");
 
         //PAINTINGS
         build.add("painting.fishy_fiesta.floorfish.title", "Floorfish");
@@ -276,12 +283,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("painting.fishy_fiesta.bubbles.title", "Bubbles");
         build.add("painting.fishy_fiesta.bubbles.author", "drisfsh");
 
-        //BANNER PATTERNS
-        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
-
-        //TOOLTIPS
-        build.add("tooltip.item.forgotten_crown_lydia_egg", "...it means everything.");
-
         //FISH WEIGHTS
         build.add("item." + ID + "cod.weight", "12lbs");
         build.add("item." + ID + "salmon.weight", "9lbs");
@@ -292,6 +293,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "june_sucker.weight", "7lbs");
         build.add("item." + MOD_ID + "sacabambaspis.weight", "27lbs"); //idk if this is accurate smh
         build.add("item." + MOD_ID + "tetra.weight", "0.2lbs");
+        build.add("item." + MOD_ID + "red_fish.weight", "0.0130073lbs");
         build.add("item." + MOD_ID + "red_snapper.weight", "28lbs");
         build.add("item." + MOD_ID + "crownfish.weight", "17lbs");
         build.add("item." + MOD_ID + "mossfin.weight", "3lbs");

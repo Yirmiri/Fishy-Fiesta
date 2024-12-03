@@ -42,6 +42,10 @@ public class FishyFiestaUtil {
             if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_DESERT)) {
                 return FFLootTables.FISHING_DESERT;
             }
+
+            if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_JUNGLE)) {
+                return FFLootTables.FISHING_JUNGLE;
+            }
         }
         return LootTables.FISHING_GAMEPLAY; //fallback loot table
     }

@@ -6,6 +6,7 @@ import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FFTags;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.damage.DamageSource;
+import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.server.world.ServerWorld;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
@@ -32,6 +33,13 @@ public abstract class LivingEntityMixin {
             if (causedByPlayer && living.getUuidAsString().equals("1cedf927-5c8f-4650-95e9-808fc8f94d00")) {
                 living.dropItem(FFItems.CROWN);
             }
+        }
+    }
+
+    @Inject(at = @At("HEAD"), method = "onStatusEffectRemoved")
+    public void fishyFiesta_onStatusEffectRemoved(StatusEffectInstance effect, CallbackInfo ci) {
+        if (effect.equals(FFEffects.SUGAR_RUSH)) {
+            living.addStatusEffect(new StatusEffectInstance(FFEffects.SUGAR_CRASH, 1200, 0));
         }
     }
 }

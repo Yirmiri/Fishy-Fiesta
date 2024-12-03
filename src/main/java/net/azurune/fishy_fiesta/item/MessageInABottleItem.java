@@ -15,6 +15,7 @@ import net.minecraft.text.Text;
 import net.minecraft.util.Hand;
 import net.minecraft.util.TypedActionResult;
 import net.minecraft.util.UseAction;
+import net.minecraft.util.math.random.Random;
 import net.minecraft.world.World;
 
 public class MessageInABottleItem extends Item {
@@ -28,8 +29,22 @@ public class MessageInABottleItem extends Item {
             Criteria.CONSUME_ITEM.trigger(player, stack);
             player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
-            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
-            player.getItemCooldownManager().set(this, 20);
+            if (Random.create().nextFloat() < 0.069F) {
+                player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.red_msg"), true);
+                player.getItemCooldownManager().set(this, 20);
+
+                PlayerEntity playerEntity = (PlayerEntity) user;
+                if (!playerEntity.isInCreativeMode()) {
+                    ItemStack itemStack = new ItemStack(FFItems.RED_FISH);
+                    if (!playerEntity.getInventory().insertStack(itemStack)) {
+                        playerEntity.dropItem(itemStack, false);
+                    }
+                }
+
+            } else {
+                player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
+                player.getItemCooldownManager().set(this, 20);
+            }
         }
 
         stack.decrementUnlessCreative(1, user);

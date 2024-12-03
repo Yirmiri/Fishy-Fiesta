@@ -44,6 +44,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendClementTetriteGeneratesIn();
         appendTepidTetriteGeneratesIn();
         appendRazorbackSpawnsIn();
+        appendFishingInJungle();
     }
 //TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
     public void appendHasModdedFishingTables() {
@@ -52,6 +53,15 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .addTag(FFTags.BiomeT.FISHING_IN_RIVER)
                 .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
                 .addTag(FFTags.BiomeT.FISHING_IN_DESERT)
+                .addTag(FFTags.BiomeT.FISHING_IN_JUNGLE)
+        ;
+    }
+
+    public void appendFishingInJungle() {
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_JUNGLE)
+                .add(BiomeKeys.JUNGLE)
+                .add(BiomeKeys.SPARSE_JUNGLE)
+                .add(BiomeKeys.BAMBOO_JUNGLE)
         ;
     }
 
