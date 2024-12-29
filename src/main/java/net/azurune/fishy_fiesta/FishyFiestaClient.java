@@ -10,8 +10,6 @@ import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.crownfish.CrownfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.goldfish.GoldfishEntityRenderer;
-import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntityModel;
-import net.azurune.fishy_fiesta.entities.fish.hectorfish.HectorfishEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityModel;
 import net.azurune.fishy_fiesta.entities.fish.june_sucker.JuneSuckerEntityRenderer;
 import net.azurune.fishy_fiesta.entities.fish.koi.KoiEntityModel;
@@ -112,7 +110,6 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.KOI, KoiEntityModel::getTexturedModelData);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.HECTORFISH, HectorfishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CORNETFISH, CornetfishEntityModel::getTexturedModelData);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishEntityModel::getTexturedModelData);
@@ -136,7 +133,6 @@ public class FishyFiestaClient implements ClientModInitializer {
         EntityRendererRegistry.register(FFEntities.PARROTFISH, ParrotfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.SILVER_FISH, SilverFishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.KOI, KoiEntityRenderer::new);
-        EntityRendererRegistry.register(FFEntities.HECTORFISH, HectorfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.BASS, BassEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.CORNETFISH, CornetfishEntityRenderer::new);
         EntityRendererRegistry.register(FFEntities.OARFISH, OarfishEntityRenderer::new);

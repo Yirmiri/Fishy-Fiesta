@@ -46,7 +46,7 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendRazorbackSpawnsIn();
         appendFishingInJungle();
     }
-//TODO: ADD OTHER BIOME MOD'S BIOMES TO TAGS
+//TODO - Add compatibility with other biome mods (via adding their biomes to tags)
     public void appendHasModdedFishingTables() {
         getOrCreateTagBuilder(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)
                 .addTag(FFTags.BiomeT.FISHING_IN_FOREST)

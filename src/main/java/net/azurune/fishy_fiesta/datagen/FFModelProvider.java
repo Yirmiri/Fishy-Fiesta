@@ -169,9 +169,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.KOI_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.KOI, Models.GENERATED);
         generator.register(FFItems.KOI_BUCKET, Models.GENERATED);
-        generator.register(FFItems.HECTORFISH_SPAWN_EGG, SPAWN_EGG);
-        generator.register(FFItems.HECTORFISH, Models.GENERATED);
-        generator.register(FFItems.HECTORFISH_BUCKET, Models.GENERATED);
         generator.register(FFItems.BASS_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.BASS, Models.GENERATED);
         generator.register(FFItems.COOKED_BASS, Models.GENERATED);

@@ -134,7 +134,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.PARROTFISH)
                 .add(FFItems.SILVER_FISH)
                 .add(FFItems.KOI)
-                .add(FFItems.HECTORFISH)
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
                 .add(FFItems.OARFISH)
@@ -162,7 +161,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.PARROTFISH)
                 .add(FFItems.SILVER_FISH)
                 .add(FFItems.KOI)
-                .add(FFItems.HECTORFISH)
                 .add(FFItems.BASS)
                 .add(FFItems.CORNETFISH)
                 .add(FFItems.OARFISH)
@@ -173,7 +171,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     public void appendAxolotlFood() {
         getOrCreateTagBuilder(ItemTags.AXOLOTL_FOOD)
                 .add(FFItems.MOSSFIN_BUCKET)
-                .add(FFItems.HECTORFISH_BUCKET)
         ;
     }
 

@@ -21,10 +21,13 @@ public abstract class FishingBobberEntityMixin {
     @ModifyArg(at = @At(value = "INVOKE", target = "Lnet/minecraft/registry/ReloadableRegistries$Lookup;getLootTable(Lnet/minecraft/registry/RegistryKey;)Lnet/minecraft/loot/LootTable;"), method = "use")
     private RegistryKey<LootTable> fishyFiesta_use(RegistryKey<LootTable> key) {
         PlayerEntity player = getPlayerOwner();
-        BlockPos pos = player.getBlockPos();
-        World world = player.getWorld();
-        if (FishyFiestaUtil.canGetModdedFishingLoot(world, pos)) {
-            return FishyFiestaUtil.getModdedFishingLoot(world, pos);
-        } else return key;
+        if (player != null) {
+            BlockPos pos = player.getBlockPos();
+            World world = player.getWorld();
+            if (FishyFiestaUtil.canGetModdedFishingLoot(world, pos)) {
+                return FishyFiestaUtil.getModdedFishingLoot(world, pos);
+            } else return key;
+        }
+        else return key;
     }
 }

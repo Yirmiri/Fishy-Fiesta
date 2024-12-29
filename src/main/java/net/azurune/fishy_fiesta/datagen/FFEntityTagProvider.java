@@ -63,8 +63,7 @@ public class FFEntityTagProvider extends FabricTagProvider.EntityTypeTagProvider
                 .addTag(FFTags.EntityT.MOD_FISH)
                 .add(FFEntities.SHRIMP)
                 .add(FFEntities.NOVAJELLY)
-                .add(FFEntities.HECTORFISH) //not in mod_fish cuz hector is half axolotl which would cause it to be harmed by axos
-                .add(FFEntities.OARFISH) //same reason, too big :(
+                .add(FFEntities.OARFISH) //too big to eat :(
         ;
     }
 
