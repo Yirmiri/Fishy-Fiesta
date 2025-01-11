@@ -23,9 +23,11 @@ public class RedSnapperEntityModel<T extends RedSnapperEntity> extends EntityMod
         this.right_body_fin = root.getChild("right_body_fin");
         this.left_body_fin = root.getChild("left_body_fin");
     }
+
     public static TexturedModelData getTexturedModelData() {
         ModelData modelData = new ModelData();
         ModelPartData modelPartData = modelData.getRoot();
+
         modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-1.5F, -3.5F, -5.0F, 3.0F, 7.0F, 10.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.5F, 0.0F));
 
         ModelPartData tail = modelPartData.addChild("tail", ModelPartBuilder.create().uv(0, 17).cuboid(-1.0F, -1.5F, 0.0F, 2.0F, 3.0F, 3.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 20.5F, 5.0F));
@@ -45,6 +47,7 @@ public class RedSnapperEntityModel<T extends RedSnapperEntity> extends EntityMod
         modelPartData.addChild("under_fin", ModelPartBuilder.create().uv(7, 11).cuboid(0.0F, -1.5F, -3.0F, 0.0F, 3.0F, 6.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 24.5F, 5.0F));
 
         modelPartData.addChild("head", ModelPartBuilder.create().uv(16, 0).cuboid(-1.5F, -2.5F, -1.5F, 3.0F, 5.0F, 3.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 21.5F, -6.5F));
+
         return TexturedModelData.of(modelData, 32, 32);
     }
 
@@ -57,6 +60,7 @@ public class RedSnapperEntityModel<T extends RedSnapperEntity> extends EntityMod
         if (!entity.isTouchingWater()) {
             f = 1.5F;
         }
+
         this.tail.yaw = -f * 0.3F * MathHelper.sin(0.6F * animationProgress);
         this.tail_fin.yaw = -f * 0.45F * MathHelper.sin(0.6F * animationProgress);
 

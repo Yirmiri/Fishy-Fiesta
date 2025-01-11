@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(BrewingRecipeRegistry.class)
 public abstract class BrewingRecipeRegistryMixin {
     @Inject(method = "registerDefaults", at = @At("TAIL"))
-    private static void fishyFiesta_registerDefaults(BrewingRecipeRegistry.Builder builder, CallbackInfo ci) {
+    private static void fishyFiesta$registerDefaults(BrewingRecipeRegistry.Builder builder, CallbackInfo ci) {
         //MUNDANE
         builder.registerPotionRecipe(Potions.WATER, FFItems.NOVAJELLY, Potions.MUNDANE);
         builder.registerPotionRecipe(Potions.WATER, FFItems.SILVER_PEARL, Potions.MUNDANE);

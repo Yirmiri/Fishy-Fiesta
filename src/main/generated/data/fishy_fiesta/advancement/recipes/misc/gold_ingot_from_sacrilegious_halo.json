@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sacrilegious_halo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sacrilegious_halo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:gold_ingot_from_sacrilegious_halo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sacrilegious_halo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:gold_ingot_from_sacrilegious_halo"
+    ]
+  }
+}

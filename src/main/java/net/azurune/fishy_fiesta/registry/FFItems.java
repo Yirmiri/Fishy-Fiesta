@@ -111,16 +111,17 @@ public class FFItems {
 
     //MISC
     public static final Item JELLYPUNCH_JUICE = register("jellypunch_juice", new JellypunchJuiceItem(FFProperties.ItemP.JELLYPUNCH, 32, FFFoods.JELLYPUNCH_DURATION, FFFoods.JELLYPUNCH_AMPLIFIER));
+    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
+    public static final Item BRITTLE_BOTTLE = register("brittle_bottle", new BrittleBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", new MessageInABottleItem(FFProperties.ItemP.MESSAGE_IN_A_BOTTLE));
     public static final Item WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", SmithingTemplateItem.of(FFArmorTrimPatterns.WAVE));
     public static final Item WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MEANDER_BANNER_PATTERN = register("meander_banner_pattern", new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNSTACKABLE_UNCOMMON));
     public static final Item RED_FISH = register("red_fish", new Item(FFProperties.ItemP.RED_FISH));
-    public static final Item CROWN = register("crown", new HatItem(FFProperties.ItemP.UNSTACKABLE));
+    public static final Item CROWN = register("crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
+    public static final Item FORGOTTEN_CROWN = register("forgotten_crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
 
     //JUNK
-    public static final Item CLUMP_OF_MOSS = register("clump_of_moss", new Item(FFProperties.ItemP.GENERIC));
-    public static final Item BRITTLE_BOTTLE = register("brittle_bottle", new BrittleBottleItem(FFProperties.ItemP.GENERIC));
     public static final Item ANCIENT_GADGET = register("ancient_gadget", new Item(FFProperties.ItemP.GENERIC));
     public static final Item ANOMALOUS_DEVICE = register("anomalous_device", new Item(FFProperties.ItemP.GENERIC));
     public static final Item FRAGMENTED_UTENSIL = register("fragmented_utensil", new Item(FFProperties.ItemP.GENERIC));
@@ -134,7 +135,7 @@ public class FFItems {
     public static final Item FRAGMENTED_STAFF = register("fragmented_staff", new Item(FFProperties.ItemP.GENERIC));
     public static final Item BIZARRE_CD = register("bizarre_cd", new BizarreCDItem(FFProperties.ItemP.GENERIC));
     public static final Item TWISTED_BEAK = register("twisted_beak", new Item(FFProperties.ItemP.GENERIC));
-    public static final Item FORGOTTEN_CROWN = register("forgotten_crown", new ForgottenCrownItem(FFProperties.ItemP.UNSTACKABLE));
+    public static final Item SACRILEGIOUS_HALO = register("sacrilegious_halo", new Item(FFProperties.ItemP.GENERIC));
 
     public static Item register(String id, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(FishyFiesta.MOD_ID, id), item);

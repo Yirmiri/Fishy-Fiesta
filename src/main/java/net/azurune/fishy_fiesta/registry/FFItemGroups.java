@@ -206,21 +206,25 @@ public class FFItemGroups {
                             entries.add(FFBlocks.FISHING_CRATES.get("chained_" + string + "_crate"));
                         }
 
-                        entries.add(FFItems.CROWN);
-                        entries.add(FFItems.FORGOTTEN_CROWN);
+                        //COMMON JUNK (no order)
                         entries.add(FFItems.IRON_CAN);
                         entries.add(FFItems.COPPER_CAN);
                         entries.add(FFItems.EMERALD_AMULET);
                         entries.add(FFItems.CERAMIC_SHARDS);
                         entries.add(FFItems.CLUMP_OF_MOSS);
-                        entries.add(FFItems.BIZARRE_CD);
-                        entries.add(FFItems.STAINED_LENS);
-                        entries.add(FFItems.ANOMALOUS_DEVICE);
-                        entries.add(FFItems.FRAGMENTED_UTENSIL);
+
+                        //UNCOMMON JUNK (mostly alphabetical order)
                         entries.add(FFItems.ANCIENT_GADGET);
+                        entries.add(FFItems.ANOMALOUS_DEVICE);
+                        entries.add(FFItems.BIZARRE_CD);
+                        entries.add(FFItems.CROWN);
+                        entries.add(FFItems.FORGOTTEN_CROWN);
                         entries.add(FFItems.FRACTURED_BLADE);
+                        entries.add(FFItems.FRAGMENTED_UTENSIL);
                         entries.add(FFItems.FRAGMENTED_STAFF);
+                        entries.add(FFItems.SACRILEGIOUS_HALO);
                         entries.add(FFItems.SHATTERED_PIKE);
+                        entries.add(FFItems.STAINED_LENS);
                         entries.add(FFItems.TWISTED_BEAK);
                     }).build());
 

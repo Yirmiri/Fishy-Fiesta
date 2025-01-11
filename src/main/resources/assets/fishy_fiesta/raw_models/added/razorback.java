@@ -27,17 +27,17 @@ public class razorback extends EntityModel<Entity> {
 
 		ModelPartData left_fin = head.addChild("left_fin", ModelPartBuilder.create().uv(15, 14).cuboid(0.0F, 0.0F, -1.0F, 3.0F, 0.0F, 4.0F, new Dilation(0.0F)), ModelTransform.pivot(1.5F, 2.0F, -3.0F));
 
-		ModelPartData body = modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-1.25F, -1.5F, -4.0F, 3.0F, 4.0F, 7.0F, new Dilation(0.0F))
-		.uv(6, 23).cuboid(-0.75F, -3.5F, -4.0F, 2.0F, 2.0F, 4.0F, new Dilation(0.0F))
-		.uv(13, 5).cuboid(0.25F, -4.5F, -3.0F, 0.0F, 3.0F, 6.0F, new Dilation(0.0F)), ModelTransform.pivot(-0.75F, 21.5F, 3.0F));
+		ModelPartData body = modelPartData.addChild("body", ModelPartBuilder.create().uv(0, 0).cuboid(-1.25F, -1.5F, 0.0F, 3.0F, 4.0F, 7.0F, new Dilation(0.0F))
+		.uv(6, 23).cuboid(-0.75F, -3.5F, 0.0F, 2.0F, 2.0F, 4.0F, new Dilation(0.0F))
+		.uv(13, 5).cuboid(0.25F, -4.5F, 1.0F, 0.0F, 3.0F, 6.0F, new Dilation(0.0F)), ModelTransform.pivot(-0.75F, 21.5F, -1.0F));
 
-		ModelPartData cube_r1 = body.addChild("cube_r1", ModelPartBuilder.create().uv(0, 0).cuboid(-2.0F, 0.0F, -1.0F, 2.0F, 0.0F, 2.0F, new Dilation(0.0F)), ModelTransform.of(-1.25F, 2.5F, 1.0F, 0.0F, 0.0F, -0.7854F));
+		ModelPartData cube_r1 = body.addChild("cube_r1", ModelPartBuilder.create().uv(0, 0).cuboid(-2.0F, 0.0F, -1.0F, 2.0F, 0.0F, 2.0F, new Dilation(0.0F)), ModelTransform.of(-1.25F, 2.5F, 5.0F, 0.0F, 0.0F, -0.7854F));
 
-		ModelPartData cube_r2 = body.addChild("cube_r2", ModelPartBuilder.create().uv(0, 5).cuboid(0.0F, 0.0F, -1.0F, 2.0F, 0.0F, 2.0F, new Dilation(0.0F)), ModelTransform.of(1.75F, 2.5F, 1.0F, 0.0F, 0.0F, 0.7854F));
+		ModelPartData cube_r2 = body.addChild("cube_r2", ModelPartBuilder.create().uv(0, 5).cuboid(0.0F, 0.0F, -1.0F, 2.0F, 0.0F, 2.0F, new Dilation(0.0F)), ModelTransform.of(1.75F, 2.5F, 5.0F, 0.0F, 0.0F, 0.7854F));
 
-		ModelPartData tail = modelPartData.addChild("tail", ModelPartBuilder.create().uv(0, 17).cuboid(0.0F, -2.5F, 4.0F, 0.0F, 5.0F, 5.0F, new Dilation(0.0F))
+		ModelPartData tail = body.addChild("tail", ModelPartBuilder.create().uv(0, 17).cuboid(0.0F, -2.5F, 4.0F, 0.0F, 5.0F, 5.0F, new Dilation(0.0F))
 		.uv(13, 0).cuboid(-1.5F, -1.5F, 0.0F, 3.0F, 3.0F, 4.0F, new Dilation(0.0F))
-		.uv(0, 0).cuboid(0.0F, 1.5F, 0.0F, 0.0F, 2.0F, 3.0F, new Dilation(0.0F)), ModelTransform.pivot(-0.5F, 21.5F, 6.0F));
+		.uv(0, 0).cuboid(0.0F, 1.5F, 0.0F, 0.0F, 2.0F, 3.0F, new Dilation(0.0F)), ModelTransform.pivot(0.25F, 0.0F, 7.0F));
 		return TexturedModelData.of(modelData, 32, 32);
 	}
 	@Override
@@ -47,6 +47,5 @@ public class razorback extends EntityModel<Entity> {
 	public void render(MatrixStack matrices, VertexConsumer vertexConsumer, int light, int overlay, float red, float green, float blue, float alpha) {
 		head.render(matrices, vertexConsumer, light, overlay, red, green, blue, alpha);
 		body.render(matrices, vertexConsumer, light, overlay, red, green, blue, alpha);
-		tail.render(matrices, vertexConsumer, light, overlay, red, green, blue, alpha);
 	}
 }

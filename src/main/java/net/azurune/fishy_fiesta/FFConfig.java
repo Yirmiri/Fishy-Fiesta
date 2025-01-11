@@ -31,7 +31,7 @@ public class FFConfig {
 
         BOTTLED_MESSAGES_COUNT = BUILDER
                 .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 65)")
-                .defineInRange("bottledMessagesCount", 65, 0,1024);
+                .defineInRange("bottledMessagesCount", 67, 0,2048);
 
         BUILDER.pop();
 
@@ -43,7 +43,7 @@ public class FFConfig {
                 .define("highShrimpStacks", true);
 
         SHOCKING_ACTIVATE_CHANCE = BUILDER
-                .comment("What percent chance should the Shocking effect have to activate? (default: 0.75 | 75%)")
+                .comment("What percent chance should the Shocking effect have to activate? (default: 0.75 / 75%)")
                 .defineInRange("shockingActivateChance", 0.75F, 0.0F, 1.0F);
 
         SHOCKING_MAIN_DAMAGE = BUILDER

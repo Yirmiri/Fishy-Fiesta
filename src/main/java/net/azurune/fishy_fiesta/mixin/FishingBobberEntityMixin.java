@@ -19,7 +19,7 @@ public abstract class FishingBobberEntityMixin {
     @Shadow public abstract @Nullable PlayerEntity getPlayerOwner();
 
     @ModifyArg(at = @At(value = "INVOKE", target = "Lnet/minecraft/registry/ReloadableRegistries$Lookup;getLootTable(Lnet/minecraft/registry/RegistryKey;)Lnet/minecraft/loot/LootTable;"), method = "use")
-    private RegistryKey<LootTable> fishyFiesta_use(RegistryKey<LootTable> key) {
+    private RegistryKey<LootTable> fishyFiesta$use(RegistryKey<LootTable> key) {
         PlayerEntity player = getPlayerOwner();
         if (player != null) {
             BlockPos pos = player.getBlockPos();

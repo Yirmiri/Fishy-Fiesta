@@ -21,14 +21,14 @@ public abstract class LivingEntityMixin {
     @Unique @Final LivingEntity living = (LivingEntity) (Object) this;
 
     @Inject(at = @At("HEAD"), method = "damage", cancellable = true)
-    public void fishyFiesta_damage(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
+    public void fishyFiesta$damage(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
         if (living.getType().isIn(FFTags.EntityT.SHOCKING_IMMUNE) && source.isOf(FFDamageTypes.SHOCK)) {
             cir.setReturnValue(false);
         }
     }
 
     @Inject(at = @At("TAIL"), method = "dropEquipment")
-    private void fishyFiesta_dropEquipment(ServerWorld world, DamageSource source, boolean causedByPlayer, CallbackInfo ci) {
+    private void fishyFiesta$dropEquipment(ServerWorld world, DamageSource source, boolean causedByPlayer, CallbackInfo ci) {
         if (living.isPlayer()) {
             if (causedByPlayer && living.getUuidAsString().equals("1cedf927-5c8f-4650-95e9-808fc8f94d00")) {
                 living.dropItem(FFItems.CROWN);
@@ -37,7 +37,7 @@ public abstract class LivingEntityMixin {
     }
 
     @Inject(at = @At("HEAD"), method = "onStatusEffectRemoved")
-    public void fishyFiesta_onStatusEffectRemoved(StatusEffectInstance effect, CallbackInfo ci) {
+    public void fishyFiesta$onStatusEffectRemoved(StatusEffectInstance effect, CallbackInfo ci) {
         if (effect.equals(FFEffects.SUGAR_RUSH)) {
             living.addStatusEffect(new StatusEffectInstance(FFEffects.SUGAR_CRASH, 1200, 0));
         }

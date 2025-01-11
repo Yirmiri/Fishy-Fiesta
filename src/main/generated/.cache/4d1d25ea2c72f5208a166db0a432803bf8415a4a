@@ -1,13 +1,14 @@
-// 1.21	2024-12-29T01:14:10.5905711	Fishy Fiesta/Tags for minecraft:item
-198a2eaeeef84aafa23026f3563c64145780f307 data\minecraft\tags\item\trim_templates.json
-3dfc137337654b2173756664835149289181eaee data\fishy_fiesta\tags\item\fish_above_100lbs.json
-f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_sherds.json
-7e128ab778e755f93c78df2d7d95373afda41320 data\minecraft\tags\item\axolotl_food.json
-09365f2f32bf24799c3a9ac6c7e66b1e717c419c data\fishy_fiesta\tags\item\parrotfish_small_foods.json
-d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\beacon_payment_items.json
+// 1.21	2025-01-11T07:56:06.4938686	Fishy Fiesta/Tags for minecraft:item
 d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json
-f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_ingredients.json
-dfabf76d2913be616f8275d23fa574b4a00b32b0 data\minecraft\tags\item\fishes.json
 08214b0991748951573e0b8c259600a3ed88ca6d data\fishy_fiesta\tags\item\weighted_fish.json
-b57ce2eacc7ce9b41bc60b6095a0ea722797e45e data\fishy_fiesta\tags\item\junk_items.json
+7e128ab778e755f93c78df2d7d95373afda41320 data\minecraft\tags\item\axolotl_food.json
+03fe1091d7c3b619ea71f1d24be744239e3b4072 data\fishy_fiesta\tags\item\crowns.json
+f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_ingredients.json
+09365f2f32bf24799c3a9ac6c7e66b1e717c419c data\fishy_fiesta\tags\item\parrotfish_small_foods.json
+198a2eaeeef84aafa23026f3563c64145780f307 data\minecraft\tags\item\trim_templates.json
 d363c48036f64c54940e3dc81e860f08c8de5aac data\fishy_fiesta\tags\item\parrotfish_large_foods.json
+d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\beacon_payment_items.json
+dfabf76d2913be616f8275d23fa574b4a00b32b0 data\minecraft\tags\item\fishes.json
+f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_sherds.json
+b462278f901cba8398c0bdfb43067543ef0037b3 data\fishy_fiesta\tags\item\junk_items.json
+3dfc137337654b2173756664835149289181eaee data\fishy_fiesta\tags\item\fish_above_100lbs.json

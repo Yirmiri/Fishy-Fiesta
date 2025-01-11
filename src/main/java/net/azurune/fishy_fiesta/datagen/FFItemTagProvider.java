@@ -32,6 +32,14 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendDecoratedPotIngredients();
         appendDecoratedPotSherds();
         appendFishAbove100Lbs();
+        appendCrowns();
+    }
+
+    public void appendCrowns() {
+        getOrCreateTagBuilder(FFTags.ItemT.CROWNS)
+                .add(FFItems.CROWN)
+                .add(FFItems.FORGOTTEN_CROWN)
+        ;
     }
 
     public void appendFishAbove100Lbs() {
@@ -75,6 +83,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.BIZARRE_CD)
                 .add(FFItems.TWISTED_BEAK)
                 .add(FFItems.FORGOTTEN_CROWN)
+                .add(FFItems.SACRILEGIOUS_HALO)
         ;
     }
 

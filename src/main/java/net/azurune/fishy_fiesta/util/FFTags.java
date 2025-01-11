@@ -26,6 +26,7 @@ public class FFTags {
         public static final TagKey<Item> PARROTFISH_SMALL_FOODS = of("parrotfish_small_foods"); //50% chance to get sand from parrotfish
         public static final TagKey<Item> JUNK_ITEMS = of("junk_items"); //used for advancement and categorization
         public static final TagKey<Item> FISH_ABOVE_100LBS = of("fish_above_100lbs"); //used for advancement
+        public static final TagKey<Item> CROWNS = of("crowns"); //changes yirmiri's skin
 
         private static TagKey<Item> of(String id) {
             return TagKey.of(RegistryKeys.ITEM, Identifier.of(FishyFiesta.MOD_ID, id));

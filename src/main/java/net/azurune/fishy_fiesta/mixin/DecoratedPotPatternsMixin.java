@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(DecoratedPotPatterns.class)
 public abstract class DecoratedPotPatternsMixin {
     @Inject(method = "fromSherd", at = @At("RETURN"), cancellable = true)
-    private static void fishyFiesta_fromSherd(Item item, CallbackInfoReturnable<RegistryKey<DecoratedPotPattern>> cir) {
+    private static void fishyFiesta$fromSherd(Item item, CallbackInfoReturnable<RegistryKey<DecoratedPotPattern>> cir) {
         if (FFDecoratedPotPatterns.SHERD_MAP.containsKey(item)) {
             cir.setReturnValue(FFDecoratedPotPatterns.SHERD_MAP.get(item));
         }

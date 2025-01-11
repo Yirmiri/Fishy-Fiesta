@@ -17,13 +17,13 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 @Mixin(ItemRenderer.class)
 public abstract class ItemRendererMixin {
     @ModifyVariable(method = "renderItem", at = @At(value = "HEAD"), argsOnly = true)
-    public BakedModel renderItemTexture(BakedModel value, ItemStack stack, ModelTransformationMode renderMode, boolean leftHanded, MatrixStack matrices, VertexConsumerProvider vertexConsumers, int light, int overlay) {
+    public BakedModel fishyFiesta$renderItem(BakedModel value, ItemStack stack, ModelTransformationMode renderMode, boolean leftHanded, MatrixStack matrices, VertexConsumerProvider vertexConsumers, int light, int overlay) {
         if (stack.isOf(FFItems.FORGOTTEN_CROWN) && renderMode == ModelTransformationMode.HEAD) {
-            return ((ItemRendererAccessorMixin) this).getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "forgotten_crown_head")));
+            return ((ItemRendererAccessorMixin) this).fishyFiesta$getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "forgotten_crown_head")));
         }
 
         if (stack.isOf(FFItems.CROWN) && renderMode == ModelTransformationMode.HEAD) {
-            return ((ItemRendererAccessorMixin) this).getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "crown_head")));
+            return ((ItemRendererAccessorMixin) this).fishyFiesta$getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(FishyFiesta.MOD_ID, "crown_head")));
         }
         return value;
     }

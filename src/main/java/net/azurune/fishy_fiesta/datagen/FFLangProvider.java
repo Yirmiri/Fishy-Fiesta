@@ -2,7 +2,6 @@ package net.azurune.fishy_fiesta.datagen;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.azurune.fishy_fiesta.registry.FFBlocks;
-import net.azurune.fishy_fiesta.registry.FFEffects;
 import net.azurune.fishy_fiesta.registry.FFItems;
 import net.azurune.fishy_fiesta.util.FishyFiestaUtil;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -48,6 +47,7 @@ public class FFLangProvider extends FabricLanguageProvider {
 
     @Override
     public void generateTranslations(RegistryWrapper.WrapperLookup lookup, TranslationBuilder build) {
+        //BUCKETS
         generate(build, FFItems.MACKEREL_BUCKET, "Bucket of Mackerel");
         generate(build, FFItems.GOLDFISH_BUCKET, "Bucket of Goldfish");
         generate(build, FFItems.JUNE_SUCKER_BUCKET, "Bucket of June Sucker");
@@ -79,7 +79,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.RAZORBACK, "Raw Razorback");
 
         //fake rarities cuz too much effort
-        generate(build, FFItems.CLUMP_OF_MOSS, "§7Clump of Moss");
         generate(build, FFItems.ANCIENT_GADGET, "§7Ancient Gadget");
         generate(build, FFItems.ANOMALOUS_DEVICE, "§7Anomalous Device");
         generate(build, FFItems.FRAGMENTED_UTENSIL, "§7Fragmented Utensil");
@@ -95,33 +94,37 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.BIZARRE_CD, "§7Bizarre CD");
         generate(build, FFItems.TWISTED_BEAK, "§7Twisted Beak");
         generate(build, FFItems.FORGOTTEN_CROWN, "§7Forgotten Crown");
+        generate(build, FFItems.SACRILEGIOUS_HALO, "§7Sacrilegious Halo");
 
-        generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
-        generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
-        generate(build, "trim_material.fishy_fiesta.rose_pearl", "Rose Material");
-
+        //EVERYTHING ELSE
         generate(build, FFBlocks.SILVER_PEARL_BLOCK, "Block of Silver Pearls");
         generate(build, FFBlocks.MURKY_PEARL_BLOCK, "Block of Murky Pearls");
         generate(build, FFBlocks.ROSE_PEARL_BLOCK, "Block of Rose Pearls");
 
+        generate(build, FFItems.CLUMP_OF_MOSS, "Clump of Moss");
         generate(build, FFItems.MESSAGE_IN_A_BOTTLE, "Message in a Bottle");
         generate(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE, "Smithing Template");
 
         //MISC
         build.add("enchantment.fishy_fiesta.misfortune_curse", "Curse of Misfortune");
-        build.add("tooltip.item.forgotten_crown_lydia_egg", "...it means everything.");
+        build.add("tooltip.item.crown_lydia_birthday", "Happy Birthday Yirmiri!");
         generate(build, "itemgroup.feesh", "Fishy Fiesta");
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
 
         //TRIMS
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
 
+        generate(build, "trim_material.fishy_fiesta.silver_pearl", "Silver Material");
+        generate(build, "trim_material.fishy_fiesta.murky_pearl", "Murky Material");
+        generate(build, "trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+
         //BANNER PATTERNS
         for (String color : FishyFiestaUtil.VANILLA_COLORS) {
             build.add("block.fishy_fiesta.banner.meander." + color, toSentanceCase(color) + " Meander");
         }
 
-        generate(build, "entity.fishy_fiesta.glass_bottle", "Glass Bottle");
+        //ENTITY
+        generate(build, "entity.fishy_fiesta.glass_bottle", "Brittle Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
         generate(build, "entity.fishy_fiesta.goldfish", "Goldfish");
@@ -146,7 +149,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         for (Identifier id : FishyFiestaUtil.allBlockIdsInNamespace(FishyFiesta.MOD_ID)) {
             String key = Registries.BLOCK.get(id).getTranslationKey();
-            if (usedTranslationKeys.contains(key)) { continue; }
+            if (usedTranslationKeys.contains(key)) {
+                continue;
+            }
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }
@@ -251,11 +256,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg43", "EkelCretions when Parts & Rafts creative tab");
         build.add("bottle_message.fishy_fiesta.msg44", "Snow Pig by Uraneptus is the best mod ever, go download");
         build.add("bottle_message.fishy_fiesta.msg45", "Guess we doin quotes now");
-        build.add("bottle_message.fishy_fiesta.msg46", "Also try Bountiful Fares!");
-        build.add("bottle_message.fishy_fiesta.msg47", "Also try Excessive Building!");
-        build.add("bottle_message.fishy_fiesta.msg48", "Also try Urban Decor!");
-        build.add("bottle_message.fishy_fiesta.msg49", "Also try Fishy Fiesta!");
-        build.add("bottle_message.fishy_fiesta.msg50", "One man's trash is another man's treasure");
+        build.add("bottle_message.fishy_fiesta.msg46", "Yummers");
+        build.add("bottle_message.fishy_fiesta.msg47", "One man's trash is another man's treasure");
+        build.add("bottle_message.fishy_fiesta.msg48", "The world looks §4RED.");
+        build.add("bottle_message.fishy_fiesta.msg49", "The world looks WHITE.");
+        build.add("bottle_message.fishy_fiesta.msg50", "Sam deserved it");
         build.add("bottle_message.fishy_fiesta.msg51", "It's only been a week, but it feels like a year");
         build.add("bottle_message.fishy_fiesta.msg52", "You are no god, but i shall feed on your essence regardless");
         build.add("bottle_message.fishy_fiesta.msg53", "Just give me one more day...");
@@ -265,12 +270,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg57", "My life is my job and im not getting bread from it this is ridiculous!");
         build.add("bottle_message.fishy_fiesta.msg58", "There aren’t any cheese and crackers in jail, gromit");
         build.add("bottle_message.fishy_fiesta.msg59", "Rebel is coming.");
-        build.add("bottle_message.fishy_fiesta.msg60", "Yummers");
-        build.add("bottle_message.fishy_fiesta.msg61", "Jay is the best");
-        build.add("bottle_message.fishy_fiesta.msg62", "Fish mod names isn't so easy");
-        build.add("bottle_message.fishy_fiesta.msg63", "The world looks §4RED.");
-        build.add("bottle_message.fishy_fiesta.msg64", "The world looks WHITE.");
-        build.add("bottle_message.fishy_fiesta.msg65", "Sam deserved it");
+        build.add("bottle_message.fishy_fiesta.msg60", "Jay is the best");
+        build.add("bottle_message.fishy_fiesta.msg61", "Also try Bountiful Fares!");
+        build.add("bottle_message.fishy_fiesta.msg62", "Also try Excessive Building!");
+        build.add("bottle_message.fishy_fiesta.msg63", "Also try El's n L's Dye Mod!");
+        build.add("bottle_message.fishy_fiesta.msg64", "Also try Fishy Fiesta... wait");
+        build.add("bottle_message.fishy_fiesta.msg65", "Also try Hexed!");
+        build.add("bottle_message.fishy_fiesta.msg66", "Also try Secure Craft Protect!");
+        build.add("bottle_message.fishy_fiesta.msg67", "Would you like a bitter brew with that?");
 
         //PAINTINGS
         build.add("painting.fishy_fiesta.floorfish.title", "Floorfish");

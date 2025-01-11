@@ -330,6 +330,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerFoodCookingRecipe(exporter, "campfire", RecipeSerializer.CAMPFIRE_COOKING, CampfireCookingRecipe::new, 600,
                 FFItems.RAZORBACK, FFItems.COOKED_RAZORBACK, 0F);
+
+        offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SACRILEGIOUS_HALO, "sacrilegious_halo");
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
