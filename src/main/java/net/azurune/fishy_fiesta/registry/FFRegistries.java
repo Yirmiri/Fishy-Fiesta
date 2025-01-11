@@ -35,12 +35,13 @@ public class FFRegistries {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN),
                 GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.BLUEPETRA_BOULDER);
+
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_DEEP_OCEAN),
                 GenerationStep.Feature.UNDERGROUND_ORES, FFFeatures.PlacedFeatures.LARGE_BLUEPETRA_BOULDER);
     }
 
     private static void registerCompostables() {
-        ITEM_TO_LEVEL_INCREASE_CHANCE.put(FFItems.CLUMP_OF_MOSS.asItem(), 0.16f); //65 / 4 = 16.5 (4 clump of moss = 1 moss block)
+        ITEM_TO_LEVEL_INCREASE_CHANCE.put(FFItems.CLUMP_OF_MOSS.asItem(), 0.165f); //65 (moss chance) / 4 (amount of clumps a moss is worth) = 16.5
     }
 
     private static void registerAttributes() {

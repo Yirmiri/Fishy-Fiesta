@@ -124,7 +124,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         }
 
         //ENTITY
-        generate(build, "entity.fishy_fiesta.glass_bottle", "Brittle Bottle");
+        generate(build, "entity.fishy_fiesta.brittle_bottle", "Brittle Bottle");
         generate(build, "entity.fishy_fiesta.swordfish", "Swordfish");
         generate(build, "entity.fishy_fiesta.mackerel", "Mackerel");
         generate(build, "entity.fishy_fiesta.goldfish", "Goldfish");
@@ -152,6 +152,7 @@ public class FFLangProvider extends FabricLanguageProvider {
             if (usedTranslationKeys.contains(key)) {
                 continue;
             }
+
             usedTranslationKeys.add(key);
             build.add(key, toSentanceCase(id.getPath()));
         }

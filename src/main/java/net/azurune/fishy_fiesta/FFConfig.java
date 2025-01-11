@@ -13,7 +13,7 @@ public class FFConfig {
     //BALANCE
     public static final ForgeConfigSpec.BooleanValue HIGH_SHRIMP_STACKS;
     public static final ForgeConfigSpec.FloatValue SHOCKING_ACTIVATE_CHANCE;
-    public static final ForgeConfigSpec.IntValue SHOCKING_MAIN_DAMAGE;
+    public static final ForgeConfigSpec.IntValue SHOCKING_DIRECT_DAMAGE;
     public static final ForgeConfigSpec.IntValue SHOCKING_AOE_DAMAGE;
     public static final ForgeConfigSpec.IntValue LUCK_I_POTION_DURATION;
     public static final ForgeConfigSpec.IntValue LUCK_II_POTION_DURATION;
@@ -30,7 +30,7 @@ public class FFConfig {
                 .define("enableWeightTooltips", true);
 
         BOTTLED_MESSAGES_COUNT = BUILDER
-                .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 65)")
+                .comment("How many messages should the message in a bottle contain? Only add more than the default if you are adding custom messages. (default: 67)")
                 .defineInRange("bottledMessagesCount", 67, 0,2048);
 
         BUILDER.pop();
@@ -46,9 +46,9 @@ public class FFConfig {
                 .comment("What percent chance should the Shocking effect have to activate? (default: 0.75 / 75%)")
                 .defineInRange("shockingActivateChance", 0.75F, 0.0F, 1.0F);
 
-        SHOCKING_MAIN_DAMAGE = BUILDER
-                .comment("How much damage should be done to the main target of Shocking? (default: 4)")
-                .defineInRange("shockingMainDamage", 4, 0, 1024);
+        SHOCKING_DIRECT_DAMAGE = BUILDER
+                .comment("How much damage should be done to the direct target of Shocking? (default: 4)")
+                .defineInRange("shockingDirectDamage", 4, 0, 1024);
 
         SHOCKING_AOE_DAMAGE = BUILDER
                 .comment("How much damage should be done to nearby targets of Shocking? (default: 2)")
@@ -67,8 +67,8 @@ public class FFConfig {
                 .defineInRange("luckIIIPotionDuration", 6000, 0, 72000);
 
         JELLYPUNCH_DURATION = BUILDER
-                .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 5200)")
-                .defineInRange("jellypunchDuration", 5200, 0, 72000);
+                .comment("How long in ticks should Jellypunch grant the Shocking effect for? (default: 2600)")
+                .defineInRange("jellypunchDuration", 2600, 0, 72000);
 
         JELLYPUNCH_LEVEL = BUILDER
                 .comment("What level of the Shocking effect should Jellypunch grant? (default: 1)")

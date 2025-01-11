@@ -332,6 +332,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 FFItems.RAZORBACK, FFItems.COOKED_RAZORBACK, 0F);
 
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SACRILEGIOUS_HALO, "sacrilegious_halo");
+
+        offerJellypunchRecipe(FFItems.JELLYPUNCH_JUICE, FFItems.NOVAJELLY);
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {
@@ -373,5 +375,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .input('P', input)
                 .input('#', Items.IRON_INGOT);
+    }
+
+    public void offerJellypunchRecipe(ItemConvertible output, Item input) {
+        ShapedRecipeJsonBuilder.create(RecipeCategory.BREWING, output, 1)
+                .pattern("#P#")
+                .pattern("#P#")
+                .pattern("###")
+                .input('P', input)
+                .input('#', Items.GLASS);
     }
 }
