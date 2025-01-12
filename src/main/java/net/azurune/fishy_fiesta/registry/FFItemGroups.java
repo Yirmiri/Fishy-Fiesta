@@ -2,10 +2,16 @@ package net.azurune.fishy_fiesta.registry;
 
 import net.azurune.fishy_fiesta.FishyFiesta;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.component.type.PotionContentsComponent;
+import net.minecraft.enchantment.Enchantment;
+import net.minecraft.enchantment.EnchantmentLevelEntry;
+import net.minecraft.item.EnchantedBookItem;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
+import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 
@@ -93,9 +99,16 @@ public class FFItemGroups {
                         entries.add(FFItems.FRIED_SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
 
+                        //entries.add(FFItems.HORSESHOE_CRAB_SPAWN_EGG);
+                        entries.add(FFItems.HORSESHOE_CRAB_BLOOD);
+                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.ANTIDOTE));
+                        //entries.add(FFItems.HORSESHOE_CRAB_BUCKET);
+
                         entries.add(FFItems.NOVAJELLY_SPAWN_EGG);
                         entries.add(FFItems.NOVAJELLY);
+                        entries.add(FFBlocks.NOVAJELLY_BLOCK);
                         entries.add(FFItems.JELLYPUNCH_JUICE);
+                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.SHOCKING));
                         entries.add(FFItems.NOVAJELLY_BUCKET);
 
                         entries.add(FFBlocks.TEPID_TETRITE);
@@ -190,6 +203,10 @@ public class FFItemGroups {
                         entries.add(FFItems.ROSE_PEARL);
                         entries.add(FFBlocks.ROSE_PEARL_BLOCK);
                         entries.add(FFBlocks.ROSE_PEARL_LANTERN);
+
+                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.LUCK));
+                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.LONG_LUCK));
+                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.SUPER_LONG_LUCK));
 
                         entries.add(FFItems.MEANDER_BANNER_PATTERN);
                         entries.add(FFItems.WAVETIDE_POTTERY_SHERD);

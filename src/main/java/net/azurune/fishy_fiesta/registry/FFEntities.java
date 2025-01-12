@@ -51,9 +51,6 @@ public class FFEntities {
     public static final EntityType<RedSnapperEntity> RED_SNAPPER = register("red_snapper", EntityType.Builder.create(RedSnapperEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.4F).build("red_snapper"));
 
-    public static final EntityType<CrownfishEntity> CROWNFISH = register("crownfish", EntityType.Builder.create(CrownfishEntity::new, SpawnGroup.WATER_AMBIENT)
-            .maxTrackingRange(4).spawnableFarFromPlayer().dimensions(0.5F, 0.3F).build("crownfish"));
-
     public static final EntityType<MossfinEntity> MOSSFIN = register("mossfin", EntityType.Builder.create(MossfinEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("mossfin"));
 
@@ -65,9 +62,6 @@ public class FFEntities {
 
     public static final EntityType<ParrotfishEntity> PARROTFISH = register("parrotfish", EntityType.Builder.create(ParrotfishEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(1.0F, 0.7F).build("parrotfish"));
-
-    public static final EntityType<SilverFishEntity> SILVER_FISH = register("silver_fish", EntityType.Builder.create(SilverFishEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
-            .maxTrackingRange(4).dimensions(1.0F, 0.4F).build("silver_fish"));
 
     public static final EntityType<KoiEntity> KOI = register("koi", EntityType.Builder.create(KoiEntity::new, SpawnGroup.WATER_AMBIENT)
             .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("koi"));
@@ -82,7 +76,13 @@ public class FFEntities {
             .maxTrackingRange(8).dimensions(2.0F, 0.7F).build("oarfish"));
 
     public static final EntityType<NovajellyEntity> NOVAJELLY = register("novajelly", EntityType.Builder.create(NovajellyEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
-            .maxTrackingRange(16).dimensions(1.0F, 1.0F).build("novajelly"));
+            .maxTrackingRange(16).spawnableFarFromPlayer().dimensions(1.0F, 1.0F).build("novajelly"));
+
+    public static final EntityType<SilverFishEntity> SILVER_FISH = register("silver_fish", EntityType.Builder.create(SilverFishEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
+            .maxTrackingRange(4).dimensions(1.0F, 0.4F).build("silver_fish"));
+
+    public static final EntityType<CrownfishEntity> CROWNFISH = register("crownfish", EntityType.Builder.create(CrownfishEntity::new, SpawnGroup.UNDERGROUND_WATER_CREATURE)
+            .maxTrackingRange(4).dimensions(0.5F, 0.3F).build("crownfish"));
 
     public static final EntityType<BrittleBottleEntity> BRITTLE_BOTTLE = register("brittle_bottle", EntityType.Builder.<BrittleBottleEntity>create(BrittleBottleEntity::new, SpawnGroup.MISC)
             .maxTrackingRange(4).dimensions(0.25F, 0.25F).build("brittle_bottle"));

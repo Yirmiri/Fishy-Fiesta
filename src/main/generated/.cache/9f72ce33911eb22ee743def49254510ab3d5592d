@@ -1,8 +1,8 @@
-// 1.21	2025-01-11T09:06:52.6385981	Fishy Fiesta/Tags for minecraft:entity_type
-e6d63d1de629027ec747d25287b3a27226e86431 data\fishy_fiesta\tags\entity_type\shocking_immune.json
+// 1.21	2025-01-12T08:19:59.447024	Fishy Fiesta/Tags for minecraft:entity_type
 34eb17df82f6d90387cf56a63ce6fae093cb48cc data\minecraft\tags\entity_type\aquatic.json
+e6d63d1de629027ec747d25287b3a27226e86431 data\fishy_fiesta\tags\entity_type\shocking_immune.json
 2d086b18359b5b279e9244965c52203bd8792cd1 data\minecraft\tags\entity_type\impact_projectiles.json
 902533cd80889e47dbdc65ffb50923641bdc191c data\minecraft\tags\entity_type\sensitive_to_bane_of_arthropods.json
-fab578c3fade57a9cf9e26360716bfaa23d649ee data\fishy_fiesta\tags\entity_type\mod_fish.json
 ae2698e82a784e761ff2d050799696f1e8360446 data\minecraft\tags\entity_type\axolotl_hunt_targets.json
+fab578c3fade57a9cf9e26360716bfaa23d649ee data\fishy_fiesta\tags\entity_type\mod_fish.json
 e4b13d43f1eec547c307e9f4acbfa523dc9914a6 data\minecraft\tags\entity_type\fall_damage_immune.json

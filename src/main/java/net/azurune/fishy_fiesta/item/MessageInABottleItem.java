@@ -29,9 +29,10 @@ public class MessageInABottleItem extends Item {
             Criteria.CONSUME_ITEM.trigger(player, stack);
             player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
+            player.getItemCooldownManager().set(this, 10);
+
             if (Random.create().nextFloat() < 0.069F) {
                 player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.red_msg"), true);
-                player.getItemCooldownManager().set(this, 20);
 
                 PlayerEntity playerEntity = (PlayerEntity) user;
                 if (!playerEntity.isInCreativeMode()) {
@@ -40,10 +41,8 @@ public class MessageInABottleItem extends Item {
                         playerEntity.dropItem(itemStack, false);
                     }
                 }
-
             } else {
                 player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
-                player.getItemCooldownManager().set(this, 20);
             }
         }
 
@@ -70,7 +69,7 @@ public class MessageInABottleItem extends Item {
 
     @Override
     public UseAction getUseAction(ItemStack stack) {
-        return UseAction.NONE;
+        return UseAction.BOW;
     }
 
     @Override

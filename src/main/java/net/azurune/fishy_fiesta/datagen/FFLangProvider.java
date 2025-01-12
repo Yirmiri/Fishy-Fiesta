@@ -200,6 +200,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("effect.fishy_fiesta.sugar_crash", "Sugar Crash");
         build.add("effect.fishy_fiesta.sugar_crash.description", "Decreases movement speed the closer to death the user is");
 
+        build.add("effect.fishy_fiesta.immunity", "Immunity");
+        build.add("effect.fishy_fiesta.immunity.description", "Grants immunity to any effects in the immunity_removes tag (default: hunger, nausea, blindness, poison, and wither)");
+
+        build.add("item.minecraft.potion.effect.antidote_potion", "Potion of Antidote");
+        build.add("item.minecraft.splash_potion.effect.antidote_potion", "Splash Potion of Antidote");
+        build.add("item.minecraft.lingering_potion.effect.antidote_potion", "Lingering Potion of Antidote");
+        build.add("item.minecraft.tipped_arrow.effect.antidote_potion", "Arrow of Antidote");
+        
         //DAMAGE
         build.add("death.attack.fishy_fiesta.bottle", "%1$s was filled with broken glass shards");
         build.add("death.attack.fishy_fiesta.bottle.player", "%2$s filled %1$s with broken glass shards");

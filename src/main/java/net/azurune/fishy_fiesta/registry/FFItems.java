@@ -120,6 +120,7 @@ public class FFItems {
     public static final Item RED_FISH = register("red_fish", new Item(FFProperties.ItemP.RED_FISH));
     public static final Item CROWN = register("crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
     public static final Item FORGOTTEN_CROWN = register("forgotten_crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
+    public static final Item HORSESHOE_CRAB_BLOOD = register("horseshoe_crab_blood", new Item(FFProperties.ItemP.GENERIC));
 
     //COMMON JUNK
     public static final Item IRON_CAN = register("iron_can", new Item(FFProperties.ItemP.GENERIC));

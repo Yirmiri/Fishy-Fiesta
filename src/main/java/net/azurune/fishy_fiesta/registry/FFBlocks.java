@@ -28,6 +28,7 @@ public class FFBlocks {
 
     //MISC
     public static final Block PUFFER_BLOCK = register("puffer_block", new PufferBlockBlock(AbstractBlock.Settings.create().nonOpaque().mapColor(MapColor.YELLOW).strength(0.25F, 2F).sounds(FFSounds.PUFFER_BLOCK)), new Item.Settings().rarity(Rarity.EPIC));
+    public static final Block NOVAJELLY_BLOCK = register("novajelly_block", new NovajellyBlock(FFProperties.BlockP.NOVAJELLY_BLOCK), true);
 
     //PEARL
     public static final Block SILVER_PEARL_BLOCK = register("silver_pearl_block", new Block(FFProperties.BlockP.PEARL_BLOCK.mapColor(MapColor.WHITE)), FFProperties.ItemP.GENERIC);

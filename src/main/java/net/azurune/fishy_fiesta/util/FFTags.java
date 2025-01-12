@@ -4,6 +4,7 @@ import net.azurune.fishy_fiesta.FishyFiesta;
 import net.minecraft.block.Block;
 import net.minecraft.block.entity.BannerPattern;
 import net.minecraft.entity.EntityType;
+import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
@@ -88,6 +89,14 @@ public class FFTags {
 
         private static TagKey<EntityType<?>> of(String id) {
             return TagKey.of(RegistryKeys.ENTITY_TYPE, Identifier.of(FishyFiesta.MOD_ID, id));
+        }
+    }
+
+    public static class EffectT {
+        public static final TagKey<StatusEffect> IMMUNITY_REMOVES = of("immunity_removes"); //effects that are removed by immunity
+
+        private static TagKey<StatusEffect> of(String id) {
+            return TagKey.of(RegistryKeys.STATUS_EFFECT, Identifier.of(FishyFiesta.MOD_ID, id));
         }
     }
 }

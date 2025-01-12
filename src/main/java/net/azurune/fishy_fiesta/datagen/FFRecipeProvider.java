@@ -334,6 +334,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerJunkSmeltingRecipe(RecipeCategory.MISC, exporter, Items.GOLD_INGOT, FFItems.SACRILEGIOUS_HALO, "sacrilegious_halo");
 
         offerJellypunchRecipe(FFItems.JELLYPUNCH_JUICE, FFItems.NOVAJELLY);
+
+        offerReversibleCompactingRecipes(exporter, RecipeCategory.MISC, FFItems.NOVAJELLY, RecipeCategory.REDSTONE, FFBlocks.NOVAJELLY_BLOCK, "novajelly_block", "novajelly_block", "novajelly_from_block", "novajelly");
     }
 //yes this only exists so i can name it four for four wendys meal... there is no need for this recipe builder
     public static ShapedRecipeJsonBuilder createFourForFourWendysMealRecipe(ItemConvertible output, Ingredient input) {

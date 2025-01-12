@@ -32,5 +32,7 @@ public class FishyFiesta implements ModInitializer {
 		FFDecoratedPotPatterns.loadPotteryPatterns();
 		FFBannerPatterns.loadBannerPatterns();
 		FFFeatureTypes.loadFeatures();
+
+		LOGGER.atInfo().log("We are gonna need a bigger rod...");
 	}
 }

@@ -92,6 +92,8 @@ public class FishyFiestaClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.SILVER_PEARL_LANTERN, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.MURKY_PEARL_LANTERN, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.ROSE_PEARL_LANTERN, RenderLayer.getCutout());
+
+        BlockRenderLayerMap.INSTANCE.putBlock(FFBlocks.NOVAJELLY_BLOCK, RenderLayer.getCutout());
     }
 
     public static void registerModelLayers() {

@@ -1,4 +1,4 @@
-// 1.21	2025-01-11T09:06:52.63062	Fishy Fiesta/minecraft:entity Loot Table
+// 1.21	2025-01-12T08:19:59.4400423	Fishy Fiesta/minecraft:entity Loot Table
 aa6711a57d652702cd12265b1e0d46633f9b9481 data\fishy_fiesta\loot_table\entities\koi.json
 fcdda6e8a792ef86517c2b38523eb4f945580efe data\fishy_fiesta\loot_table\entities\novajelly.json
 387d1de641737dabab9257f83b7a5b43e541a201 data\fishy_fiesta\loot_table\entities\red_snapper.json
@@ -13,8 +13,8 @@ c7151a98d57e6d1aad8b65e1cc0e1cf18cdaedf0 data\fishy_fiesta\loot_table\entities\c
 213fa6efcdb4ebed8597e4bbf91bf812dd610469 data\fishy_fiesta\loot_table\entities\june_sucker.json
 31cacdd893c00300dbe52cb0e84d7893298a6e2a data\fishy_fiesta\loot_table\entities\sacabambaspis.json
 d6fe35f9465fc31334aa556670f6c67d08691304 data\fishy_fiesta\loot_table\entities\crownfish.json
-18d75a153a8e0a21f65169566cb0a5b035f81ae6 data\fishy_fiesta\loot_table\entities\mackerel.json
 aade603d22e1e78f04fad1414176693658b5e305 data\fishy_fiesta\loot_table\entities\parrotfish.json
+18d75a153a8e0a21f65169566cb0a5b035f81ae6 data\fishy_fiesta\loot_table\entities\mackerel.json
 9dbfc69eb198d6c1c9683e1f36e2a57713d84151 data\fishy_fiesta\loot_table\entities\mossfin.json
 4bba2cc71cc26f64ecf1af83f01362b188dda3e1 data\fishy_fiesta\loot_table\entities\goldfish.json
 d5cfaf98e856a335ff1c157dc2f4becea7355656 data\fishy_fiesta\loot_table\entities\tetra.json

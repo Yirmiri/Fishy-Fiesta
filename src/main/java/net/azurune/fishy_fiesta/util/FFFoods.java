@@ -12,6 +12,7 @@ public class FFFoods {
 
     //MISC
     public static final FoodComponent NOTHING = new FoodComponent.Builder().build();
+
     public static final FoodComponent JELLYPUNCH = new FoodComponent.Builder()
             .statusEffect(new StatusEffectInstance(FFEffects.SHOCKING, JELLYPUNCH_DURATION, JELLYPUNCH_AMPLIFIER), 1.0F).alwaysEdible().build();
 

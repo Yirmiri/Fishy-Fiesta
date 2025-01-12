@@ -184,6 +184,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.COOKED_RAZORBACK, Models.GENERATED);
         generator.register(FFItems.RAZORBACK_BUCKET, Models.GENERATED);
         generator.register(FFItems.SACRILEGIOUS_HALO, Models.HANDHELD);
+        generator.register(FFItems.HORSESHOE_CRAB_BLOOD, Models.GENERATED);
     }
 
     public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);

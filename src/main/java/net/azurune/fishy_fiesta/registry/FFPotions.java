@@ -16,6 +16,9 @@ public class FFPotions {
     public static final RegistryEntry<Potion> SHOCKING = Registry.registerReference(Registries.POTION, Identifier.of(FishyFiesta.MOD_ID, "shocking_potion"),
             new Potion(new StatusEffectInstance(FFEffects.SHOCKING, FFConfig.JELLYPUNCH_DURATION.get() * 2, JELLYPUNCH_AMPLIFIER)));
 
+    public static final RegistryEntry<Potion> ANTIDOTE = Registry.registerReference(Registries.POTION, Identifier.of(FishyFiesta.MOD_ID, "antidote_potion"),
+            new Potion(new StatusEffectInstance(FFEffects.IMMUNITY, FFConfig.ANTIDOTE_POTION_DURATION.get(), 0)));
+
     public static final RegistryEntry<Potion> LUCK = Registry.registerReference(Registries.POTION, Identifier.of(FishyFiesta.MOD_ID, "luck_potion"),
             new Potion(new StatusEffectInstance(StatusEffects.LUCK, FFConfig.LUCK_I_POTION_DURATION.get(), 0)));
 

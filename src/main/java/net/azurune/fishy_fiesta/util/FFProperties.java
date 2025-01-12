@@ -18,7 +18,8 @@ public class FFProperties {
         public static final BooleanProperty LAVALOGGED = BooleanProperty.of("lavalogged");
 
         //MISC
-        public static final Block.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
+        public static final AbstractBlock.Settings CRATE = AbstractBlock.Settings.copy(Blocks.OAK_PLANKS).sounds(BlockSoundGroup.WOOD);
+        public static final AbstractBlock.Settings NOVAJELLY_BLOCK = AbstractBlock.Settings.copy(Blocks.SLIME_BLOCK).mapColor(MapColor.BLACK).emissiveLighting((state, world, pos) -> true).luminance(s -> 10).nonOpaque().blockVision(Blocks::never);
 
         public static final AbstractBlock.Settings PEARL_BLOCK = AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK);
         public static final AbstractBlock.Settings PEARL_LANTERN = AbstractBlock.Settings.create().mapColor(MapColor.IRON_GRAY).solid().requiresTool().strength(3.5F).sounds(BlockSoundGroup.LANTERN).nonOpaque().pistonBehavior(PistonBehavior.DESTROY).luminance(PearlLanternBlock.STATE_TO_LUMINANCE);

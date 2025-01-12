@@ -20,6 +20,7 @@ public class FFConfig {
     public static final ForgeConfigSpec.IntValue LUCK_III_POTION_DURATION;
     public static final ForgeConfigSpec.IntValue JELLYPUNCH_DURATION;
     public static final ForgeConfigSpec.IntValue JELLYPUNCH_LEVEL;
+    public static final ForgeConfigSpec.IntValue ANTIDOTE_POTION_DURATION;
 
     static {
         //CONTENT CONFIGURATION
@@ -73,6 +74,10 @@ public class FFConfig {
         JELLYPUNCH_LEVEL = BUILDER
                 .comment("What level of the Shocking effect should Jellypunch grant? (default: 1)")
                 .defineInRange("jellypunchLevel", 1, 1, 256);
+
+        ANTIDOTE_POTION_DURATION = BUILDER
+                .comment("How long in ticks should Antidote potions grant the Immunity effect for? (default: 6000)")
+                .defineInRange("antidotePotionDuration", 6000, 0, 72000);
 
         BUILDER.pop();
 

@@ -52,11 +52,6 @@ public class FFEntitySpawns {
                 SpawnGroup.WATER_AMBIENT, FFEntities.RED_SNAPPER, 10, 2, 4);
         SpawnRestriction.register(FFEntities.RED_SNAPPER, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
-        //CROWNFISH
-        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
-                SpawnGroup.WATER_AMBIENT, FFEntities.CROWNFISH, 2, 1, 1);
-        SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, CrownfishEntity::canSpawn);
-
         //MOSSFIN
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MOSSFIN_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.MOSSFIN, 16, 4, 8);
@@ -67,20 +62,10 @@ public class FFEntitySpawns {
                 SpawnGroup.WATER_AMBIENT, FFEntities.RAINBOW_TROUT, 6, 4, 6);
         SpawnRestriction.register(FFEntities.RAINBOW_TROUT, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
 
-        //NOVAJELLY
-        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
-                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 4, 2, 4);
-        SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.OCEAN_FLOOR, NovajellyEntity::canSpawn);
-
         //PARROTFISH
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.PARROTFISH_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.PARROTFISH, 3, 2, 3);
         SpawnRestriction.register(FFEntities.PARROTFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ParrotfishEntity::canSpawn);
-
-        //SILVER FISH
-        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
-                SpawnGroup.WATER_AMBIENT, FFEntities.SILVER_FISH, 3, 1, 2);
-        SpawnRestriction.register(FFEntities.SILVER_FISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, SilverFishEntity::canSpawn);
 
         //KOI
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.KOI_SPAWNS_IN),
@@ -106,5 +91,20 @@ public class FFEntitySpawns {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAZORBACK_SPAWNS_IN),
                 SpawnGroup.WATER_AMBIENT, FFEntities.RAZORBACK, 6, 1, 4);
         SpawnRestriction.register(FFEntities.RAZORBACK, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, WaterCreatureEntity::canSpawn);
+
+        //NOVAJELLY
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.NOVAJELLY, 4, 2, 4);
+        SpawnRestriction.register(FFEntities.NOVAJELLY, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, NovajellyEntity::canSpawn);
+
+        //CROWNFISH
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.CROWNFISH, 2, 1, 1);
+        SpawnRestriction.register(FFEntities.CROWNFISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, CrownfishEntity::canSpawn);
+
+        //SILVER FISH
+        BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(),
+                SpawnGroup.UNDERGROUND_WATER_CREATURE, FFEntities.SILVER_FISH, 5, 1, 2);
+        SpawnRestriction.register(FFEntities.SILVER_FISH, SpawnLocationTypes.IN_WATER, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, SilverFishEntity::canSpawn);
     }
 }

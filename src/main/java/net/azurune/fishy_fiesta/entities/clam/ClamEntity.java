@@ -12,6 +12,7 @@ import net.minecraft.world.World;
 
 public class ClamEntity extends MobEntity {
     private static final TrackedData<Boolean> OPEN = DataTracker.registerData(ClamEntity.class, TrackedDataHandlerRegistry.BOOLEAN);
+
     public ClamEntity(EntityType<? extends ClamEntity> entityType, World world) {
         super(entityType, world);
     }
@@ -38,6 +39,9 @@ public class ClamEntity extends MobEntity {
     }
 
     public static DefaultAttributeContainer.Builder createClamAttributes() {
-        return MobEntity.createMobAttributes().add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0f).add(EntityAttributes.GENERIC_MAX_HEALTH, 12.0).add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 100);
+        return MobEntity.createMobAttributes().add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.0F)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 12.0F)
+                .add(EntityAttributes.GENERIC_ARMOR, 10.0F)
+                .add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 100.0F);
     }
 }

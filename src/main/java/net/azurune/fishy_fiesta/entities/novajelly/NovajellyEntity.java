@@ -85,7 +85,8 @@ public class NovajellyEntity extends WaterCreatureEntity implements Bucketable {
         Entity attacker = damageSource.getAttacker();
         DamageSource shockDamage = FFDamageTypes.of(getWorld(), FFDamageTypes.SHOCK);
         int darkTicksRemaining = getDarkTicksRemaining();
-        if (attacker != null && darkTicksRemaining == 0 && attacker.isTouchingWaterOrRain()) {
+
+        if (attacker != null && darkTicksRemaining == 0 && attacker.isTouchingWaterOrRain() && amount > 2) {
             attacker.damage(shockDamage, 6);
             attacker.playSound(SoundEvents.BLOCK_FIRE_EXTINGUISH, 1.0F, 1.0F);
             if (attacker.isTouchingWaterOrRain()) {
