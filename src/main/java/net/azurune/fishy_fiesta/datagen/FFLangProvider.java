@@ -323,7 +323,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item." + MOD_ID + "razorback.weight", "15lbs");
 
         //YAPPING TOOLTIPS COMPAT
-        build.add(YT_ID + "item." + MOD_ID + "crown.desc", "Fit for a Queen!");
+        build.add(YT_ID + "item." + MOD_ID + "crown.desc", "Heavy is the crown...");
         build.add(YT_ID + "item." + MOD_ID + "mackerel_spawn_egg.desc", "A size 1 fish that lives in forest lakes");
         build.add(YT_ID + "item." + MOD_ID + "mackerel.desc", "A common size 1 fish found in forest lakes");
         build.add(YT_ID + "item." + MOD_ID + "cooked_mackerel.desc", "A small searing piece of delicious meat");
