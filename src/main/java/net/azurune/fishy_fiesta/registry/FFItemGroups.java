@@ -87,8 +87,8 @@ public class FFItemGroups {
                         entries.add(FFItems.CROWNFISH_BUCKET);
 
                         entries.add(FFItems.OARFISH_SPAWN_EGG);
-                        entries.add(FFItems.OARFISH);
-                        entries.add(FFItems.OARFISH_BUCKET);
+                        //entries.add(FFItems.OARFISH);
+                        //entries.add(FFItems.OARFISH_BUCKET);
 
                         entries.add(FFItems.CORNETFISH_SPAWN_EGG);
                         entries.add(FFItems.CORNETFISH);
@@ -99,15 +99,10 @@ public class FFItemGroups {
                         entries.add(FFItems.FRIED_SHRIMP);
                         entries.add(FFItems.SHRIMP_BUCKET);
 
-                        //entries.add(FFItems.HORSESHOE_CRAB_SPAWN_EGG);
-                        entries.add(FFItems.HORSESHOE_CRAB_BLOOD);
-                        entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.ANTIDOTE));
-                        //entries.add(FFItems.HORSESHOE_CRAB_BUCKET);
-
                         entries.add(FFItems.NOVAJELLY_SPAWN_EGG);
                         entries.add(FFItems.NOVAJELLY);
                         entries.add(FFBlocks.NOVAJELLY_BLOCK);
-                        entries.add(FFItems.JELLYPUNCH_JUICE);
+                        //entries.add(FFItems.JELLYPUNCH_JUICE);
                         entries.add(PotionContentsComponent.createStack(Items.POTION, FFPotions.SHOCKING));
                         entries.add(FFItems.NOVAJELLY_BUCKET);
 

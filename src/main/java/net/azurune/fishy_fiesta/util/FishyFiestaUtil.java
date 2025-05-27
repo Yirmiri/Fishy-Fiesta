@@ -23,13 +23,13 @@ public class FishyFiestaUtil {
     }
 
     public static RegistryKey<LootTable> getModdedFishingLoot(World world, BlockPos pos) {
-        boolean skyLayer = pos.getY() > 256;
-        boolean surfaceLayer = pos.getY() > 256;
-        boolean cavernLayer = pos.getY() < 52;
-        boolean deepslateLayer = pos.getY() < 0;
+//        boolean skyLayer = pos.getY() > 256;
+//        boolean surfaceLayer = pos.getY() > 256;
+//        boolean cavernLayer = pos.getY() < 52;
+//        boolean deepslateLayer = pos.getY() < 0;
 
         if (world.getRegistryKey() == World.OVERWORLD) {
-            if (surfaceLayer) {
+            //if (surfaceLayer) {
                 if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_FOREST)) {
                     return FFLootTables.FISHING_FOREST;
                 }
@@ -45,7 +45,10 @@ public class FishyFiestaUtil {
                 if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_JUNGLE)) {
                     return FFLootTables.FISHING_JUNGLE;
                 }
-            }
+                if (world.getBiome(pos).isIn(FFTags.BiomeT.FISHING_IN_OCEAN)) {
+                    return FFLootTables.FISHING_FOREST;
+                }
+            //}
         }
         return LootTables.FISHING_GAMEPLAY; //Return fallback loot table
     }

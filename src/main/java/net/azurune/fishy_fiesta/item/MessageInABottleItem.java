@@ -30,20 +30,7 @@ public class MessageInABottleItem extends Item {
             player.incrementStat(Stats.USED.getOrCreateStat(this));
             world.playSound(null, user.getBlockPos(), SoundEvents.BLOCK_GLASS_BREAK, user.getSoundCategory(), 0.8F, -0.5F);
             player.getItemCooldownManager().set(this, 10);
-
-            if (Random.create().nextFloat() < 0.069F) {
-                player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.red_msg"), true);
-
-                PlayerEntity playerEntity = (PlayerEntity) user;
-                if (!playerEntity.isInCreativeMode()) {
-                    ItemStack itemStack = new ItemStack(FFItems.RED_FISH);
-                    if (!playerEntity.getInventory().insertStack(itemStack)) {
-                        playerEntity.dropItem(itemStack, false);
-                    }
-                }
-            } else {
-                player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
-            }
+            player.sendMessage(Text.translatable("bottle_message.fishy_fiesta.msg" + world.random.nextInt(FFConfig.BOTTLED_MESSAGES_COUNT.get())), true);
         }
 
         stack.decrementUnlessCreative(1, user);

@@ -45,6 +45,8 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         appendTepidTetriteGeneratesIn();
         appendRazorbackSpawnsIn();
         appendFishingInJungle();
+        appendFishingInOcean();
+        appendFishingInTundra();
     }
 //TODO - Add compatibility with other biome mods (via adding their biomes to tags)
     public void appendHasModdedFishingTables() {
@@ -54,6 +56,33 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .addTag(FFTags.BiomeT.FISHING_IN_SWAMP)
                 .addTag(FFTags.BiomeT.FISHING_IN_DESERT)
                 .addTag(FFTags.BiomeT.FISHING_IN_JUNGLE)
+        ;
+    }
+
+    public void appendFishingInOcean() {
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_OCEAN)
+                .add(BiomeKeys.OCEAN)
+                .add(BiomeKeys.COLD_OCEAN)
+                .add(BiomeKeys.DEEP_OCEAN)
+                .add(BiomeKeys.LUKEWARM_OCEAN)
+                .add(BiomeKeys.WARM_OCEAN)
+                .add(BiomeKeys.DEEP_LUKEWARM_OCEAN)
+                .add(BiomeKeys.DEEP_COLD_OCEAN)
+                .add(BiomeKeys.FROZEN_OCEAN)
+                .add(BiomeKeys.DEEP_FROZEN_OCEAN)
+                .add(BiomeKeys.BEACH)
+        ;
+    }
+
+    public void appendFishingInTundra() { //also icey ig
+        getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_TUNDRA)
+                .add(BiomeKeys.SNOWY_BEACH)
+                .add(BiomeKeys.SNOWY_PLAINS)
+                .add(BiomeKeys.SNOWY_SLOPES)
+                .add(BiomeKeys.SNOWY_TAIGA)
+                .add(BiomeKeys.ICE_SPIKES)
+                .add(BiomeKeys.FROZEN_PEAKS)
+                .add(BiomeKeys.JAGGED_PEAKS)
         ;
     }
 
@@ -80,12 +109,16 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
                 .add(BiomeKeys.BADLANDS)
                 .add(BiomeKeys.ERODED_BADLANDS)
                 .add(BiomeKeys.WOODED_BADLANDS)
+                .add(BiomeKeys.SAVANNA)
+                .add(BiomeKeys.SAVANNA_PLATEAU)
+                .add(BiomeKeys.WINDSWEPT_SAVANNA)
         ;
     }
 
     public void appendFishingInSwamp() {
         getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_SWAMP)
                 .add(BiomeKeys.SWAMP)
+                .add(BiomeKeys.MANGROVE_SWAMP)
         ;
     }
 
@@ -102,6 +135,13 @@ public class FFBiomeTagProvider extends TagProvider<Biome> {
         getOrCreateTagBuilder(FFTags.BiomeT.FISHING_IN_FOREST)
                 .add(BiomeKeys.FOREST)
                 .add(BiomeKeys.FLOWER_FOREST)
+                .add(BiomeKeys.DARK_FOREST)
+                .add(BiomeKeys.BIRCH_FOREST)
+                .add(BiomeKeys.OLD_GROWTH_BIRCH_FOREST)
+                .add(BiomeKeys.WINDSWEPT_FOREST)
+                .add(BiomeKeys.TAIGA)
+                .add(BiomeKeys.OLD_GROWTH_PINE_TAIGA)
+                .add(BiomeKeys.OLD_GROWTH_SPRUCE_TAIGA)
         ;
     }
 

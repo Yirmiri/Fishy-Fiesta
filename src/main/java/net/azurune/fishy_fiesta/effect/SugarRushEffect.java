@@ -17,9 +17,9 @@ public class SugarRushEffect extends StatusEffect {
 
     @Override
     public boolean applyUpdateEffect(LivingEntity living, int amplifier) {
-        if (living.hasStatusEffect(FFEffects.SUGAR_CRASH)) {
-            living.removeStatusEffect(FFEffects.SUGAR_CRASH);
-        }
+//        if (living.hasStatusEffect(FFEffects.SUGAR_CRASH)) {
+//            living.removeStatusEffect(FFEffects.SUGAR_CRASH);
+//        }
 
         float speedModifier = 1.0F - living.getHealth() / living.getMaxHealth();
 

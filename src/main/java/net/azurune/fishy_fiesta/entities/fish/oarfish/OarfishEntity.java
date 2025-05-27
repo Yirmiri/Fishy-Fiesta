@@ -20,7 +20,7 @@ public class OarfishEntity extends SchoolingFishEntity {
     }
 
     public ItemStack getBucketItem() {
-        return new ItemStack(FFItems.MACKEREL_BUCKET);
+        return null;
     }
 
     protected SoundEvent getAmbientSound() {

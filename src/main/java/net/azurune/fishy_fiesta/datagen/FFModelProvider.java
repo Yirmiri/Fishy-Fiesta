@@ -155,7 +155,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.JELLYPUNCH_JUICE, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY, Models.GENERATED);
         generator.register(FFItems.NOVAJELLY_BUCKET, Models.GENERATED);
-        generator.register(FFItems.RED_FISH, Models.GENERATED);
         generator.register(FFItems.CARP_SPAWN_EGG, SPAWN_EGG);
         generator.register(FFItems.CARP, Models.GENERATED);
         generator.register(FFItems.COOKED_CARP, Models.GENERATED);
@@ -184,7 +183,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.register(FFItems.COOKED_RAZORBACK, Models.GENERATED);
         generator.register(FFItems.RAZORBACK_BUCKET, Models.GENERATED);
         generator.register(FFItems.SACRILEGIOUS_HALO, Models.HANDHELD);
-        generator.register(FFItems.HORSESHOE_CRAB_BLOOD, Models.GENERATED);
     }
 
     public static final Model TEMPLATE_MOSSY_CRATE = new Model(Optional.of(Identifier.of(FishyFiesta.MOD_ID, "template_mossy_crate").withPrefixedPath("block/")), Optional.empty(), TextureKey.TEXTURE, TextureKey.PARTICLE);

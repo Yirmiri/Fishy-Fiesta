@@ -83,7 +83,7 @@ public class FFProperties {
         public static final Item.Settings COOKED_BASS = new Item.Settings().food(FFFoods.COOKED_BASS);
         public static final Item.Settings RAZORBACK = new Item.Settings().food(FFFoods.RAZORBACK);
         public static final Item.Settings COOKED_RAZORBACK = new Item.Settings().food(FFFoods.COOKED_RAZORBACK);
-        public static final Item.Settings RED_FISH = new Item.Settings().food(FFFoods.RED_FISH);
+        //public static final Item.Settings RED_FISH = new Item.Settings().food(FFFoods.RED_FISH);
 
         public static final Item.Settings CORNETFISH = new Item.Settings().food(FFFoods.CORNETFISH);
         public static final Item.Settings OARFISH = new Item.Settings();

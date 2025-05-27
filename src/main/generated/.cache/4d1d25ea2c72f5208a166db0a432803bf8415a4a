@@ -1,6 +1,6 @@
-// 1.21	2025-01-12T08:19:59.4530078	Fishy Fiesta/Tags for minecraft:item
+// 1.21	2025-05-27T03:27:15.9600838	Fishy Fiesta/Tags for minecraft:item
 d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json
-08214b0991748951573e0b8c259600a3ed88ca6d data\fishy_fiesta\tags\item\weighted_fish.json
+00be2f61dae1264e90e134805d79d27b43152110 data\fishy_fiesta\tags\item\weighted_fish.json
 7e128ab778e755f93c78df2d7d95373afda41320 data\minecraft\tags\item\axolotl_food.json
 03fe1091d7c3b619ea71f1d24be744239e3b4072 data\fishy_fiesta\tags\item\crowns.json
 f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_ingredients.json

@@ -38,8 +38,8 @@ public abstract class LivingEntityMixin {
 
     @Inject(at = @At("HEAD"), method = "onStatusEffectRemoved")
     public void fishyFiesta$onStatusEffectRemoved(StatusEffectInstance effect, CallbackInfo ci) {
-        if (effect.equals(FFEffects.SUGAR_RUSH)) {
-            living.addStatusEffect(new StatusEffectInstance(FFEffects.SUGAR_CRASH, 1200, 0));
-        }
+//        if (effect.equals(FFEffects.SUGAR_RUSH)) {
+//            living.addStatusEffect(new StatusEffectInstance(FFEffects.SUGAR_CRASH, 1200, 0));
+//        }
     }
 }

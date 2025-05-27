@@ -117,10 +117,8 @@ public class FFItems {
     public static final Item WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", SmithingTemplateItem.of(FFArmorTrimPatterns.WAVE));
     public static final Item WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", new Item(FFProperties.ItemP.GENERIC));
     public static final Item MEANDER_BANNER_PATTERN = register("meander_banner_pattern", new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNSTACKABLE_UNCOMMON));
-    public static final Item RED_FISH = register("red_fish", new Item(FFProperties.ItemP.RED_FISH));
     public static final Item CROWN = register("crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
     public static final Item FORGOTTEN_CROWN = register("forgotten_crown", new CrownItem(FFProperties.ItemP.UNSTACKABLE));
-    public static final Item HORSESHOE_CRAB_BLOOD = register("horseshoe_crab_blood", new Item(FFProperties.ItemP.GENERIC));
 
     //COMMON JUNK
     public static final Item IRON_CAN = register("iron_can", new Item(FFProperties.ItemP.GENERIC));

@@ -217,11 +217,11 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .conditionally(RandomChanceLootCondition.builder(0.05F))
                 ));
         //OARFISH
-        builder.accept(FFEntities.OARFISH.getLootTableId(), LootTable.builder()
-                .pool(LootPool.builder()
-                        .rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(ItemEntry.builder(FFItems.OARFISH))
-                ));
+//        builder.accept(FFEntities.OARFISH.getLootTableId(), LootTable.builder()
+//                .pool(LootPool.builder()
+//                        .rolls(ConstantLootNumberProvider.create(1.0F))
+//                        .with(ItemEntry.builder(FFItems.OARFISH))
+//                ));
         //RAZORBACK
         builder.accept(FFEntities.RAZORBACK.getLootTableId(), LootTable.builder()
                 .pool(LootPool.builder()

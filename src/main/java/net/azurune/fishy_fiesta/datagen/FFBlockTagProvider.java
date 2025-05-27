@@ -37,6 +37,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     public void appendPickaxeMineable() {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .addTag(FFTags.BlockT.PEARL_BLOCKS)
+                .addTag(BlockTags.CORAL_BLOCKS)
                 .add(FFBlocks.BLUEPETRA)
                 .add(FFBlocks.BLUEPETRA_STAIRS)
                 .add(FFBlocks.BLUEPETRA_SLAB)

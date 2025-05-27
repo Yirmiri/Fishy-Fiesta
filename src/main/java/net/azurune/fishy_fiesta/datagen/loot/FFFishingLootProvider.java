@@ -70,6 +70,28 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("mossy_cherry_crate")).weight(70).quality(0))
                 .with(ItemEntry.builder(FFBlocks.FISHING_CRATES.get("chained_cherry_crate")).weight(30).quality(0)).build()));
 
+        //---CRATE LOOT (itself)---
+        builder.accept(FFLootTables.COMMON_CRATE, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(2.0F))
+                .with(ItemEntry.builder(Items.BOOK).weight(7).quality(2).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F))))
+                .with(ItemEntry.builder(Items.DIAMOND).weight(5).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
+                .with(ItemEntry.builder(Items.FISHING_ROD).weight(7).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
+                .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(5).quality(1)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(3.0F, 16.0F)))
+                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(6).quality(2))
+                .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(5).quality(-1))
+                .with(ItemEntry.builder(FFItems.MURKY_PEARL).weight(5).quality(3)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 8.0F)))
+                .with(ItemEntry.builder(FFItems.ROSE_PEARL).weight(3).quality(5)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 1.0F)))
+        ));
+
+        builder.accept(FFLootTables.RARE_CRATE, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(3.0F))
+                .with(ItemEntry.builder(Items.BOOK).weight(6).quality(2).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F))))
+                .with(ItemEntry.builder(Items.DIAMOND).weight(5).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
+                .with(ItemEntry.builder(Items.FISHING_ROD).weight(6).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
+                .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(4).quality(1)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(3.0F, 16.0F)))
+                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(7).quality(2))
+                .with(ItemEntry.builder(FFItems.MURKY_PEARL).weight(5).quality(3)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 8.0F)))
+                .with(ItemEntry.builder(FFItems.ROSE_PEARL).weight(4).quality(5)).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 1.0F)))
+        ));
+
         //---FOREST FISHING---
         builder.accept(FFLootTables.FISHING_FOREST, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
                 .with(LootTableEntry.builder(FFLootTables.FISHING_FOREST_FISH).weight(84).quality(-1))
@@ -107,7 +129,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
                 .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(7).quality(1))
-                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(8).quality(-1))
                 .build()
         ));
@@ -151,7 +172,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
                 .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(7).quality(1))
-                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(8).quality(-1))
                 .build()
         ));
@@ -196,7 +216,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
                 .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(8).quality(1))
-                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(7).quality(-1))
                 .build()
         ));
@@ -234,7 +253,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(Items.DIAMOND).weight(8).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
                 .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
-                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(6).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(10).quality(-1))
                 .build()
         ));
@@ -277,8 +295,50 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
                 .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(7).quality(1))
                 .with(ItemEntry.builder(Items.EMERALD).weight(6).quality(-1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(8.0F, 14.0F))))
-                .with(ItemEntry.builder(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE).weight(5).quality(2))
                 .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(8).quality(-1))
+                .build()
+        ));
+
+        //---OCEAN FISHING---
+        builder.accept(FFLootTables.FISHING_OCEAN, LootTable.builder().pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_OCEAN_FISH).weight(84).quality(-1))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_OCEAN_JUNK).weight(10).quality(-2))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_OCEAN_TREASURE).weight(4).quality(2).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true)))))
+                .with(LootTableEntry.builder(FFLootTables.FISHING_CRATES_DARK_OAK).weight(2).quality(2).conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS, EntityPredicate.Builder.create().typeSpecific(FishingHookPredicate.of(true)))))
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_OCEAN_FISH, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(FFItems.SHRIMP).weight(60).quality(-1))
+                .with(ItemEntry.builder(FFItems.PARROTFISH).weight(45).quality(0))
+                .with(ItemEntry.builder(Items.TROPICAL_FISH).weight(42).quality(0))
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_OCEAN_JUNK, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(Items.BOWL).weight(20).quality(-1))
+                .with(ItemEntry.builder(Items.BAMBOO).weight(20).quality(-1))
+                .with(ItemEntry.builder(Items.NAUTILUS_SHELL).weight(16).quality(1))
+                .with(ItemEntry.builder(Items.NAME_TAG).weight(18).quality(1))
+                .with(ItemEntry.builder(Items.SADDLE).weight(18).quality(0))
+                .with(ItemEntry.builder(Items.BONE).weight(20).quality(0))
+                .with(ItemEntry.builder(Items.INK_SAC).weight(1).quality(0).apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(10.0F))))
+                .with(ItemEntry.builder(FFItems.IRON_CAN).weight(16).quality(1))
+                .with(ItemEntry.builder(FFItems.COPPER_CAN).weight(16).quality(1))
+                .with(ItemEntry.builder(FFItems.BIZARRE_CD).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.EMERALD_AMULET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.ANCIENT_GADGET).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.FRACTURED_BLADE).weight(13).quality(2))
+                .with(ItemEntry.builder(FFItems.STAINED_LENS).weight(13).quality(2))
+                .build()
+        ));
+        builder.accept(FFLootTables.FISHING_OCEAN_TREASURE, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(Items.BOOK).weight(9).quality(2).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F))))
+                .with(ItemEntry.builder(Items.DIAMOND).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 3.0F))))
+                .with(ItemEntry.builder(Items.FISHING_ROD).weight(8).quality(0).apply(EnchantWithLevelsLootFunction.builder(registries, ConstantLootNumberProvider.create(30.0F)))).apply(SetDamageLootFunction.builder(UniformLootNumberProvider.create(0.0F, 0.25F)))
+                .with(ItemEntry.builder(FFItems.WAVETIDE_POTTERY_SHERD).weight(7).quality(1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 3.0F))))
+                .with(ItemEntry.builder(FFItems.SILVER_PEARL).weight(7).quality(1))
+                .with(ItemEntry.builder(Items.EMERALD).weight(6).quality(-1).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(8.0F, 14.0F))))
+                .with(ItemEntry.builder(FFItems.MESSAGE_IN_A_BOTTLE).weight(8).quality(-1))
+                .with(ItemEntry.builder(FFItems.MURKY_PEARL).weight(3).quality(3))
                 .build()
         ));
     }

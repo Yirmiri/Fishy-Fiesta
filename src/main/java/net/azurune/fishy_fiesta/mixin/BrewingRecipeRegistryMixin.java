@@ -22,7 +22,7 @@ public abstract class BrewingRecipeRegistryMixin {
         //ACTUAL RECIPES
         builder.registerPotionRecipe(Potions.AWKWARD, FFItems.NOVAJELLY, FFPotions.SHOCKING);
 
-        builder.registerPotionRecipe(Potions.AWKWARD, FFItems.HORSESHOE_CRAB_BLOOD, FFPotions.ANTIDOTE);
+        //builder.registerPotionRecipe(Potions.AWKWARD, FFItems.HORSESHOE_CRAB_BLOOD, FFPotions.ANTIDOTE);
 
         builder.registerPotionRecipe(Potions.AWKWARD, FFItems.SILVER_PEARL, FFPotions.LUCK);
         builder.registerPotionRecipe(Potions.AWKWARD, FFItems.MURKY_PEARL, FFPotions.LONG_LUCK);

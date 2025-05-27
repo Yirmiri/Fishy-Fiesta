@@ -84,7 +84,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         generate(build, FFItems.FRAGMENTED_UTENSIL, "§7Fragmented Utensil");
         generate(build, FFItems.STAINED_LENS, "§7Stained Lens");
         generate(build, FFItems.IRON_CAN, "§7Iron Can");
-        generate(build, FFItems.RED_FISH, "Swedish Fish");
         generate(build, FFItems.COPPER_CAN, "§7Copper Can");
         generate(build, FFItems.CERAMIC_SHARDS, "§7Ceramic Shards");
         generate(build, FFItems.EMERALD_AMULET, "§7Emerald Amulet");
@@ -241,7 +240,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg19", "...so I set sail with a months work of cooked fish, but the waves sank my ship before I could find anything. (3/7)");
         build.add("bottle_message.fishy_fiesta.msg20", "...Set sail towards the big dipper, you will find... (6/7)");
         build.add("bottle_message.fishy_fiesta.msg21", "-2055 42 7009");
-        build.add("bottle_message.fishy_fiesta.msg22", "appledog at 256 -69");
+        build.add("bottle_message.fishy_fiesta.msg22", "appledog at 255 -69");
         build.add("bottle_message.fishy_fiesta.msg23", "Use your ability and find size 2");
         build.add("bottle_message.fishy_fiesta.msg24", "Did you know squids live between 1 and 3 years?");
         build.add("bottle_message.fishy_fiesta.msg25", "Say, you're good at murder. Could you - ow - murder this bird for me?");
@@ -284,7 +283,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("bottle_message.fishy_fiesta.msg62", "Also try Excessive Building!");
         build.add("bottle_message.fishy_fiesta.msg63", "Also try El's n L's Dye Mod!");
         build.add("bottle_message.fishy_fiesta.msg64", "Also try Fishy Fiesta... wait");
-        build.add("bottle_message.fishy_fiesta.msg65", "Also try Hexed!");
+        build.add("bottle_message.fishy_fiesta.msg65", "Also try Dungeon's Delight!");
         build.add("bottle_message.fishy_fiesta.msg66", "Also try Secure Craft Protect!");
         build.add("bottle_message.fishy_fiesta.msg67", "Would you like a bitter brew with that?");
 

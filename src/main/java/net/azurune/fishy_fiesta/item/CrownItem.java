@@ -36,7 +36,7 @@ public class CrownItem extends Item implements Equipment {
     public void appendTooltip(ItemStack stack, Item.TooltipContext context, List<Text> tooltip, TooltipType options) {
         super.appendTooltip(stack, context, tooltip, options);
         if (lydiasBirthday) {
-            tooltip.add(ScreenTexts.space().append(Text.translatable("tooltip.item.crown_lydia_birthday").formatted(Formatting.GOLD)));
+            tooltip.add(ScreenTexts.space().append(Text.translatable("tooltip.item.crown_lydia_birthday").formatted().withColor(0xed1e5c)));
         }
     }
 }

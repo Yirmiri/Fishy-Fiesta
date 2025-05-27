@@ -42,6 +42,9 @@ public class FFTags {
         public static final TagKey<Biome> FISHING_IN_SWAMP = of("fishing_in_swamp"); //has normal swamp fishing loot
         public static final TagKey<Biome> FISHING_IN_DESERT = of("fishing_in_desert"); //has desert fishing loot
         public static final TagKey<Biome> FISHING_IN_JUNGLE = of("fishing_in_jungle"); //has jungle fishing loot
+        //post fishy fiesta depression arc tags (so i can keep track of stuff)
+        public static final TagKey<Biome> FISHING_IN_OCEAN = of("fishing_in_ocean");
+        public static final TagKey<Biome> FISHING_IN_TUNDRA = of("fishing_in_tundra");
 
         //FEATURES
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = of("bluepetra_boulder_generates_in"); //biomes bluepetra boulders generate
