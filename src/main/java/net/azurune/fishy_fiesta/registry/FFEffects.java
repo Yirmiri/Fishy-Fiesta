@@ -16,7 +16,7 @@ import net.minecraft.util.Identifier;
 
 public class FFEffects {
     //BENEFICIAL
-    public static final RegistryEntry<StatusEffect> SHOCKING = register("shocking", new ShockingEffect(StatusEffectCategory.BENEFICIAL, 0x29d2b0));
+    public static final RegistryEntry<StatusEffect> SHOCKING = register("shocking", new ShockingEffect(StatusEffectCategory.NEUTRAL, 0x29d2b0));
 
     private static RegistryEntry<StatusEffect> register(String id, StatusEffect effect) {
         return Registry.registerReference(Registries.STATUS_EFFECT, Identifier.of(FishyFiesta.MOD_ID, id), effect);
