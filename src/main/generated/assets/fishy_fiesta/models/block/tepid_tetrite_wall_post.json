@@ -1,8 +1,0 @@
-{
-  "parent": "fishy_fiesta:block/template_wall_post_bottom_top",
-  "textures": {
-    "bottom": "fishy_fiesta:block/tepid_tetrite_top",
-    "side": "fishy_fiesta:block/tepid_tetrite",
-    "top": "fishy_fiesta:block/tepid_tetrite_top"
-  }
-}

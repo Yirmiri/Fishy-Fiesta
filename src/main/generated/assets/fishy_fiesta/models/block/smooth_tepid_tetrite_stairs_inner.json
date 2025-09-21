@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "fishy_fiesta:block/smooth_tepid_tetrite",
-    "side": "fishy_fiesta:block/smooth_tepid_tetrite",
-    "top": "fishy_fiesta:block/smooth_tepid_tetrite"
-  }
-}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "fishy_fiesta:item/meander_banner_pattern"
-  }
-}

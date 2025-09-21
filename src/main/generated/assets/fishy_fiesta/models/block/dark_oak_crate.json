@@ -1,7 +1,0 @@
-{
-  "parent": "fishy_fiesta:block/template_crate",
-  "textures": {
-    "particle": "fishy_fiesta:block/dark_oak_crate_particle",
-    "texture": "fishy_fiesta:block/dark_oak_crate"
-  }
-}

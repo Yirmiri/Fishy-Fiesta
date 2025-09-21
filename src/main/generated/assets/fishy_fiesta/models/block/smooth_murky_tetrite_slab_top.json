@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "fishy_fiesta:block/smooth_murky_tetrite",
-    "side": "fishy_fiesta:block/smooth_murky_tetrite",
-    "top": "fishy_fiesta:block/smooth_murky_tetrite"
-  }
-}

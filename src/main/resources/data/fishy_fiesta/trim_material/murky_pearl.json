@@ -1,9 +1,0 @@
-{
-  "asset_name": "murky_pearl",
-  "description": {
-    "color": "#3a4089",
-    "translate": "trim_material.fishy_fiesta.murky_pearl"
-  },
-  "ingredient": "fishy_fiesta:murky_pearl",
-  "item_model_index": 0.102
-}

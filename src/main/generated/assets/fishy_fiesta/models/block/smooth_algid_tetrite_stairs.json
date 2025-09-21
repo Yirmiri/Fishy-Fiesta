@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "fishy_fiesta:block/smooth_algid_tetrite",
-    "side": "fishy_fiesta:block/smooth_algid_tetrite",
-    "top": "fishy_fiesta:block/smooth_algid_tetrite"
-  }
-}
