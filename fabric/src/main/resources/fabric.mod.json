@@ -8,15 +8,21 @@
         "${mod_author}"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+        "homepage": "*",
+        "sources": "*"
     },
     "license": "${license}",
     "icon": "${mod_id}.png",
     "environment": "*",
     "entrypoints": {
         "main": [
-            "com.example.examplemod.ExampleMod"
+            "net.yirmiri.fishy_fiesta.FabricFishyFiesta"
+        ],
+        "client": [
+            "net.yirmiri.fishy_fiesta.FabricFishyFiestaClient"
+        ],
+        "fabric-datagen": [
+            "net.yirmiri.fishy_fiesta.FabricFishyFiestaDatagen"
         ]
     },
     "mixins": [
@@ -27,7 +33,8 @@
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
         "minecraft": "${minecraft_version}",
-        "java": ">=${java_version}"
+        "java": ">=${java_version}",
+        "runiclib": ">=4.3.7"
     },
     "suggests": {
         "another-mod": "*"

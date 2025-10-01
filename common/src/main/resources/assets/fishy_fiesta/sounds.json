@@ -1,0 +1,45 @@
+{
+  "block.soft_rock.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/place1",
+      "fishy_fiesta:block/soft_rock/place2",
+      "fishy_fiesta:block/soft_rock/place3"
+    ]
+  },
+
+  "block.soft_rock.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  },
+
+  "block.soft_rock.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/place1",
+      "fishy_fiesta:block/soft_rock/place2",
+      "fishy_fiesta:block/soft_rock/place3"
+    ]
+  },
+
+  "block.soft_rock.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  },
+
+  "block.soft_rock.fall": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  }
+}

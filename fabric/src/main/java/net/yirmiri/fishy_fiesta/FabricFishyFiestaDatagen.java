@@ -1,0 +1,18 @@
+package net.yirmiri.fishy_fiesta;
+
+import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.yirmiri.fishy_fiesta.datagen.*;
+
+public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
+    @Override
+    public void onInitializeDataGenerator(FabricDataGenerator generator) {
+        FabricDataGenerator.Pack pack = generator.createPack();
+        pack.addProvider(FFLangProvider::new);
+        pack.addProvider(FFBlockTagProvider::new);
+        pack.addProvider(FFItemTagProvider::new);
+        pack.addProvider(FFLootTableProvider::new);
+        pack.addProvider(FFModelProvider::new);
+        pack.addProvider(FFRecipeProvider::new);
+    }
+}
