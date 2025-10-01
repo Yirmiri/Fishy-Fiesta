@@ -14,8 +14,9 @@ public class FFCreativeTabs {
     public static final Supplier<CreativeModeTab> FISHY_FIESTA = Services.REGISTRY.registerCreativeModeTab(
             FishyFiesta.MOD_ID, "fishy_fiesta", () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                     .title(Component.translatable("itemgroup.fishy_fiesta"))
-                    .icon(() -> new ItemStack(FFBlocks.RIVER_ROCKS.get().asItem()))
+                    .icon(() -> new ItemStack(FFItems.CROWN.get()))
                     .displayItems((displayParameters, entry) -> {
+                        //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.WHITE.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.LIGHT_GRAY.getId()).get());
@@ -33,6 +34,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PURPLE.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.MAGENTA.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
+
+                        //MISC
+                        entry.accept(FFItems.CROWN.get());
                     }).build());
 
     public static void loadItemGroups() {

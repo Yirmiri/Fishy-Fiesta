@@ -1,0 +1,35 @@
+package net.yirmiri.fishy_fiesta.core.mixin;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import net.azurune.runiclib.RunicLib;
+import net.minecraft.client.renderer.ItemModelShaper;
+import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.entity.ItemRenderer;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.client.resources.model.ModelResourceLocation;
+import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.world.item.ItemStack;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.ModifyVariable;
+
+
+@Mixin(ItemRenderer.class)
+public class ItemRendererMixin {
+
+    @Shadow
+    @Final
+    private ItemModelShaper itemModelShaper;
+
+    @ModifyVariable(method = "render", at = @At(value = "HEAD"), argsOnly = true)
+    public BakedModel fishyFiesta$render(BakedModel value, ItemStack stack, ItemDisplayContext renderMode, boolean leftHanded, PoseStack matrices, MultiBufferSource vertexConsumers, int light, int overlay) {
+        if (stack.is(FFItems.CROWN.get()) && renderMode == ItemDisplayContext.HEAD) {
+            return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "crown_head")));
+        }
+        return value;
+    }
+}

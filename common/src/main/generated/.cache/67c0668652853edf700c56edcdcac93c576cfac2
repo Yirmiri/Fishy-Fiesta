@@ -1,4 +1,4 @@
-// 1.21.1	2025-10-01T14:15:56.0313088	Fishy Fiesta/Model Definitions
+// 1.21.1	2025-10-01T15:48:29.2723442	Fishy Fiesta/Model Definitions
 40b3bc588edd40c83023154ea649c4df3210b0c0 assets\fishy_fiesta\blockstates\light_gray_river_rocks.json
 437a880b832fe588dddd04ca52314d10de56d347 assets\fishy_fiesta\blockstates\blue_river_rocks.json
 ab79525453e515220769cabd7f2c6ac7ef5a8833 assets\fishy_fiesta\models\item\black_river_rocks.json
@@ -44,6 +44,7 @@ c4dd82e5f47f503548b8c152a3d34b7cd2bcba4e assets\fishy_fiesta\models\item\river_r
 f8aea768793ade236ab3af61e7cedc51780fe1ed assets\fishy_fiesta\models\item\blue_river_rocks.json
 247c64eae1e7616d2e94afa9846b334ba9766c8f assets\fishy_fiesta\models\item\light_blue_river_rocks.json
 f0191dce79dd8173c885af268a87474bdeac9789 assets\fishy_fiesta\models\item\cyan_river_rocks.json
+9beacce1005e0d7eec8d0d7bb9c4cae8e0c22640 assets\fishy_fiesta\models\item\crown.json
 1471996ae336405d6516768f27366d19e7258fc6 assets\fishy_fiesta\models\block\brown_river_rocks.json
 203350ad90d5f3b6eb46b6ce2016a78f47394713 assets\fishy_fiesta\models\item\magenta_river_rocks.json
 da6c619874c296f0fbf94bb277571136a9036433 assets\fishy_fiesta\blockstates\river_rocks.json

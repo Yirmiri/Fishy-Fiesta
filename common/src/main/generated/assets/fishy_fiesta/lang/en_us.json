@@ -16,6 +16,8 @@
   "block.fishy_fiesta.river_rocks": "River Rocks",
   "block.fishy_fiesta.white_river_rocks": "White River Rocks",
   "block.fishy_fiesta.yellow_river_rocks": "Yellow River Rocks",
+  "item.fishy_fiesta.crown": "Crown",
+  "itemgroup.fishy_fiesta": "Fishy Fiesta",
   "yapping_tooltips.block.fishy_fiesta.black_river_rocks.desc": "Not safe for consumption",
   "yapping_tooltips.block.fishy_fiesta.blue_river_rocks.desc": "Not safe for consumption",
   "yapping_tooltips.block.fishy_fiesta.brown_river_rocks.desc": "Not safe for consumption",
@@ -32,5 +34,6 @@
   "yapping_tooltips.block.fishy_fiesta.red_river_rocks.desc": "Not safe for consumption",
   "yapping_tooltips.block.fishy_fiesta.river_rocks.desc": "Not safe for consumption",
   "yapping_tooltips.block.fishy_fiesta.white_river_rocks.desc": "Not safe for consumption",
-  "yapping_tooltips.block.fishy_fiesta.yellow_river_rocks.desc": "Not safe for consumption"
+  "yapping_tooltips.block.fishy_fiesta.yellow_river_rocks.desc": "Not safe for consumption",
+  "yapping_tooltips.item.fishy_fiesta.crown.desc": "Fit for a queen!"
 }

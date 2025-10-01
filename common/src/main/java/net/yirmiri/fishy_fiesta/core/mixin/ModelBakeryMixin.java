@@ -1,0 +1,22 @@
+package net.yirmiri.fishy_fiesta.core.mixin;
+
+import net.azurune.runiclib.RunicLib;
+import net.minecraft.client.resources.model.ModelBakery;
+import net.minecraft.client.resources.model.ModelResourceLocation;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(ModelBakery.class)
+public abstract class ModelBakeryMixin {
+
+    @Shadow protected abstract void loadSpecialItemModelAndDependencies(ModelResourceLocation modelLocation);
+
+    @Inject(method = "<init>", at = {@At(value = "INVOKE", ordinal = 0, target = "net/minecraft/client/resources/model/ModelBakery.loadSpecialItemModelAndDependencies (Lnet/minecraft/client/resources/model/ModelResourceLocation;)V")})
+    private void fishyFiesta$addModels(CallbackInfo info) {
+        this.loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "crown_head")));
+    }
+}
