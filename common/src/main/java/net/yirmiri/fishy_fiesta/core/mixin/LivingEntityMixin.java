@@ -1,0 +1,25 @@
+package net.yirmiri.fishy_fiesta.core.mixin;
+
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(LivingEntity.class)
+public abstract class LivingEntityMixin {
+    @Final LivingEntity living = (LivingEntity) (Object) this;
+
+    @Inject(at = @At("TAIL"), method = "dropFromLootTable")
+    private void fishyFiesta$dropEquipment(DamageSource damageSource, boolean hitByPlayer, CallbackInfo ci) {
+        if (living instanceof Player player) {
+            if (hitByPlayer && player.getStringUUID().equals("1cedf927-5c8f-4650-95e9-808fc8f94d00")) {
+                living.spawnAtLocation(FFItems.CROWN.get());
+            }
+        }
+    }
+}
