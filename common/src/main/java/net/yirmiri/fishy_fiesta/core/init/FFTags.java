@@ -1,0 +1,27 @@
+package net.yirmiri.fishy_fiesta.core.init;
+
+import net.azurune.runiclib.RunicLib;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+
+public class FFTags {
+    public static class BlockT {
+        //MISC
+
+        private static TagKey<Block> create(String id) {
+            return TagKey.create(Registries.BLOCK, RunicLib.customid(FishyFiesta.MOD_ID, id));
+        }
+    }
+
+    public static class ItemT {
+        //MISC
+        public static final TagKey<Item> FISHING_HOOKS = create("fishing_hooks");
+
+        private static TagKey<Item> create(String id) {
+            return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));
+        }
+    }
+}

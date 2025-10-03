@@ -17,15 +17,39 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     @Override
     protected void addTags(HolderLookup.Provider arg) {
         appendMineableWithPickaxe();
+        appendWalls();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(FFBlocks.RIVER_ROCKS.get())
+
+                .add(FFBlocks.BLUEPETRA.get())
+                .add(FFBlocks.BLUEPETRA_STAIRS.get())
+                .add(FFBlocks.BLUEPETRA_SLAB.get())
+                .add(FFBlocks.BLUEPETRA_WALL.get())
+
+                .add(FFBlocks.POLISHED_BLUEPETRA.get())
+                .add(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get())
+                .add(FFBlocks.POLISHED_BLUEPETRA_SLAB.get())
+                .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get())
+
+                .add(FFBlocks.BLUEPETRA_BRICKS.get())
+                .add(FFBlocks.BLUEPETRA_BRICK_STAIRS.get())
+                .add(FFBlocks.BLUEPETRA_BRICK_SLAB.get())
+                .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
             getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedRiverRocks(colors.getId()).get());
         }
+    }
+
+    private void appendWalls() {
+        getOrCreateTagBuilder(BlockTags.WALLS)
+                .add(FFBlocks.BLUEPETRA_WALL.get())
+                .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get())
+                .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
+        ;
     }
 }

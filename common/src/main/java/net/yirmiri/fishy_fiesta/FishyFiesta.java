@@ -1,9 +1,6 @@
 package net.yirmiri.fishy_fiesta;
 
-import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
-import net.yirmiri.fishy_fiesta.core.registry.FFCreativeTabs;
-import net.yirmiri.fishy_fiesta.core.registry.FFItems;
-import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
+import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -16,5 +13,7 @@ public class FishyFiesta {
         FFItems.loadItems();
         FFCreativeTabs.loadItemGroups();
         FFSounds.loadSounds();
+        FFComponents.loadComponents();
+        FFFeatures.loadFeatures();
     }
 }

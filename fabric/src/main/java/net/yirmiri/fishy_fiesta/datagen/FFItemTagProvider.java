@@ -3,6 +3,11 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.DyeColor;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -13,6 +18,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider arg) {
+        appendFishingHooks();
+    }
 
+    private void appendFishingHooks() {
+        getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
+                .add(FFItems.IRON_HOOK.get())
+                .add(FFItems.GOLDEN_HOOK.get())
+        ;
     }
 }

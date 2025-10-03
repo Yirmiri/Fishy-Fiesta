@@ -1,6 +1,18 @@
 {
   "values": [
     "fishy_fiesta:river_rocks",
+    "fishy_fiesta:bluepetra",
+    "fishy_fiesta:bluepetra_stairs",
+    "fishy_fiesta:bluepetra_slab",
+    "fishy_fiesta:bluepetra_wall",
+    "fishy_fiesta:polished_bluepetra",
+    "fishy_fiesta:polished_bluepetra_stairs",
+    "fishy_fiesta:polished_bluepetra_slab",
+    "fishy_fiesta:polished_bluepetra_wall",
+    "fishy_fiesta:bluepetra_bricks",
+    "fishy_fiesta:bluepetra_brick_stairs",
+    "fishy_fiesta:bluepetra_brick_slab",
+    "fishy_fiesta:bluepetra_brick_wall",
     "fishy_fiesta:white_river_rocks",
     "fishy_fiesta:orange_river_rocks",
     "fishy_fiesta:magenta_river_rocks",

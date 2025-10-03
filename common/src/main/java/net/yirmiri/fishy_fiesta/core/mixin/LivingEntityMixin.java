@@ -15,7 +15,7 @@ public abstract class LivingEntityMixin {
     @Final LivingEntity living = (LivingEntity) (Object) this;
 
     @Inject(at = @At("TAIL"), method = "dropFromLootTable")
-    private void fishyFiesta$dropEquipment(DamageSource damageSource, boolean hitByPlayer, CallbackInfo ci) {
+    private void fishyFiesta$dropFromLootTable(DamageSource damageSource, boolean hitByPlayer, CallbackInfo ci) {
         if (living instanceof Player player) {
             if (hitByPlayer && player.getStringUUID().equals("1cedf927-5c8f-4650-95e9-808fc8f94d00")) {
                 living.spawnAtLocation(FFItems.CROWN.get());

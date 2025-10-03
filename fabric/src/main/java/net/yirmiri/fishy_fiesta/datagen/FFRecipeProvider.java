@@ -11,10 +11,13 @@ import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.DyeItem;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -30,13 +33,83 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("#@")
                 .pattern("@#")
                 .unlockedBy(getHasName(Items.GRAVEL), has(Items.GRAVEL))
-                .save(exporter, ResourceLocation.tryBuild(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.RIVER_ROCKS.get())));
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.RIVER_ROCKS.get())));
 
         for (DyeColor colors : DyeColor.values()) {
             createEightDyeRecipe(FFBlocks.getDyedRiverRocks(colors.getId()).get(), FFBlocks.RIVER_ROCKS.get(), DyeItem.byColor(colors).getDyeColor())
                     .unlockedBy(getHasName(FFBlocks.RIVER_ROCKS.get()), has(FFBlocks.RIVER_ROCKS.get()))
-                    .save(exporter, ResourceLocation.tryBuild(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedRiverRocks(colors.getId()).get()) + "_from_dye"));
+                    .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedRiverRocks(colors.getId()).get()) + "_from_dye"));
         }
+
+        createGenericHook(FFItems.IRON_HOOK.get(), Items.IRON_INGOT)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.IRON_HOOK.get())));
+
+        createGenericHook(FFItems.GOLDEN_HOOK.get(), Items.GOLD_INGOT)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.GOLDEN_HOOK.get())));
+
+        stairBuilder(FFBlocks.BLUEPETRA_STAIRS.get(), Ingredient.of(FFBlocks.BLUEPETRA.get()))
+                .unlockedBy(getHasName(FFBlocks.BLUEPETRA.get()), has(FFBlocks.BLUEPETRA.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_SLAB.get(), Ingredient.of(FFBlocks.BLUEPETRA.get()))
+                .unlockedBy(getHasName(FFBlocks.BLUEPETRA.get()), has(FFBlocks.BLUEPETRA.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.BLUEPETRA_WALL.get(), FFBlocks.BLUEPETRA.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_STAIRS.get(), FFBlocks.BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_SLAB.get(), FFBlocks.BLUEPETRA.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_WALL.get(), FFBlocks.BLUEPETRA.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA.get(), FFBlocks.BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_STAIRS.get(), FFBlocks.BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_SLAB.get(), FFBlocks.BLUEPETRA.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_WALL.get(), FFBlocks.BLUEPETRA.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICKS.get(), FFBlocks.BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), FFBlocks.BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), FFBlocks.BLUEPETRA.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.BLUEPETRA.get());
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA.get(), FFBlocks.BLUEPETRA.get());
+
+        stairBuilder(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get(), Ingredient.of(FFBlocks.POLISHED_BLUEPETRA.get()))
+                .unlockedBy(getHasName(FFBlocks.POLISHED_BLUEPETRA.get()), has(FFBlocks.POLISHED_BLUEPETRA.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_SLAB.get(), Ingredient.of(FFBlocks.POLISHED_BLUEPETRA.get()))
+                .unlockedBy(getHasName(FFBlocks.POLISHED_BLUEPETRA.get()), has(FFBlocks.POLISHED_BLUEPETRA.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.POLISHED_BLUEPETRA_WALL.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_STAIRS.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_SLAB.get(), FFBlocks.POLISHED_BLUEPETRA.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.POLISHED_BLUEPETRA_WALL.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICKS.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), FFBlocks.POLISHED_BLUEPETRA.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICKS.get(), FFBlocks.POLISHED_BLUEPETRA.get());
+
+        stairBuilder(FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.BLUEPETRA_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), FFBlocks.BLUEPETRA_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), FFBlocks.BLUEPETRA_BRICKS.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.BLUEPETRA_BRICKS.get());
+    }
+
+    public static ShapedRecipeBuilder createGenericHook(ItemLike output, ItemLike ingredient) {
+        return ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, output, 1)
+                .define('#', ingredient)
+                .pattern("  #")
+                .pattern("# #")
+                .pattern("## ")
+                .unlockedBy(getHasName(ingredient), has(ingredient));
     }
 
     public static ShapedRecipeBuilder createEightDyeRecipe(ItemLike output, ItemLike ingredient, DyeColor color) {

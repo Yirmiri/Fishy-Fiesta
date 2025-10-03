@@ -1,8 +1,11 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
+import net.azurune.runiclib.common.publicized.PublicStairBlock;
 import net.azurune.runiclib.core.platform.Services;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.WallBlock;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
@@ -10,10 +13,25 @@ import java.util.HashMap;
 import java.util.function.Supplier;
 
 public class FFBlocks {
+    //BLUEPETRA
+    public static final Supplier<Block> BLUEPETRA = register("bluepetra", () -> new Block(FFProperties.BlockP.BLUEPETRA), true);
+    public static final Supplier<Block> BLUEPETRA_STAIRS = register("bluepetra_stairs", () -> new PublicStairBlock(BLUEPETRA.get().defaultBlockState(), FFProperties.BlockP.BLUEPETRA), true);
+    public static final Supplier<Block> BLUEPETRA_SLAB = register("bluepetra_slab", () -> new SlabBlock(FFProperties.BlockP.BLUEPETRA), true);
+    public static final Supplier<Block> BLUEPETRA_WALL = register("bluepetra_wall", () -> new WallBlock(FFProperties.BlockP.BLUEPETRA), true);
 
-    public static final HashMap<DyeColor, Supplier<Block>> DYED_RIVER_ROCKS = new HashMap<>();
+    public static final Supplier<Block> POLISHED_BLUEPETRA = register("polished_bluepetra", () -> new Block(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Supplier<Block> POLISHED_BLUEPETRA_STAIRS = register("polished_bluepetra_stairs", () -> new PublicStairBlock(POLISHED_BLUEPETRA.get().defaultBlockState(), FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Supplier<Block> POLISHED_BLUEPETRA_SLAB = register("polished_bluepetra_slab", () -> new SlabBlock(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Supplier<Block> POLISHED_BLUEPETRA_WALL = register("polished_bluepetra_wall", () -> new WallBlock(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
 
+    public static final Supplier<Block> BLUEPETRA_BRICKS = register("bluepetra_bricks", () -> new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Supplier<Block> BLUEPETRA_BRICK_STAIRS = register("bluepetra_brick_stairs", () -> new PublicStairBlock(BLUEPETRA_BRICKS.get().defaultBlockState(), FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Supplier<Block> BLUEPETRA_BRICK_SLAB = register("bluepetra_brick_slab", () -> new SlabBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Supplier<Block> BLUEPETRA_BRICK_WALL = register("bluepetra_brick_wall", () -> new WallBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+
+    //RIVER ROCKS
     public static final Supplier<Block> RIVER_ROCKS = register("river_rocks", () -> new Block(FFProperties.BlockP.RIVER_ROCKS), true);
+    public static final HashMap<DyeColor, Supplier<Block>> DYED_RIVER_ROCKS = new HashMap<>();
 
     static {
         for (DyeColor colors : DyeColor.values()) {

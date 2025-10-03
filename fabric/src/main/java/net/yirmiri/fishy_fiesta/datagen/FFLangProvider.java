@@ -32,9 +32,23 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
+        build.add(FFBlocks.BLUEPETRA.get(), "Bluepetra");
+        build.add(FFBlocks.BLUEPETRA_STAIRS.get(), "Bluepetra Stairs");
+        build.add(FFBlocks.BLUEPETRA_SLAB.get(), "Bluepetra Slab");
+        build.add(FFBlocks.BLUEPETRA_WALL.get(), "Bluepetra Wall");
+        build.add(FFBlocks.POLISHED_BLUEPETRA.get(), "Polished Bluepetra");
+        build.add(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get(), "Polished Bluepetra Stairs");
+        build.add(FFBlocks.POLISHED_BLUEPETRA_SLAB.get(), "Polished Bluepetra Slab");
+        build.add(FFBlocks.POLISHED_BLUEPETRA_WALL.get(), "Polished Bluepetra Wall");
+        build.add(FFBlocks.BLUEPETRA_BRICKS.get(), "Bluepetra Bricks");
+        build.add(FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), "Bluepetra Brick Stairs");
+        build.add(FFBlocks.BLUEPETRA_BRICK_SLAB.get(), "Bluepetra Brick Slab");
+        build.add(FFBlocks.BLUEPETRA_BRICK_WALL.get(), "Bluepetra Brick Wall");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
+        build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
+        build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -46,6 +60,20 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         addYT(build, FFBlocks.RIVER_ROCKS.get(), "Not safe for consumption");
         addYT(build, FFItems.CROWN.get(), "Fit for a queen!");
+        addYT(build, FFItems.IRON_HOOK.get(), "An iron attachment to improve a fishing rod"); //todo maybe add proper description?
+        addYT(build, FFItems.GOLDEN_HOOK.get(), "A golden attachment to improve a fishing rod");
+        addYT(build, FFBlocks.BLUEPETRA.get(), "A tough pale rock found within boulders underwater");
+        addYT(build, FFBlocks.BLUEPETRA_STAIRS.get(), "Tough stairs constructed from bluepetra");
+        addYT(build, FFBlocks.BLUEPETRA_SLAB.get(), "Tough slabs constructed from bluepetra");
+        addYT(build, FFBlocks.BLUEPETRA_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFBlocks.POLISHED_BLUEPETRA.get(), "A block of bluepetra that has been polished");
+        addYT(build, FFBlocks.POLISHED_BLUEPETRA_STAIRS.get(), "Tough stairs constructed from polished bluepetra");
+        addYT(build, FFBlocks.POLISHED_BLUEPETRA_SLAB.get(), "Tough slabs constructed from polished bluepetra");
+        addYT(build, FFBlocks.POLISHED_BLUEPETRA_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFBlocks.BLUEPETRA_BRICKS.get(), "Bluepetra compacted into bricks");
+        addYT(build, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), "Tough stairs constructed from bluepetra bricks");
+        addYT(build, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), "Tough slabs constructed from bluepetra bricks");
+        addYT(build, FFBlocks.BLUEPETRA_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
     }
 
     public static void addYT(FabricLanguageProvider.TranslationBuilder build, Block block, String tooltip) {

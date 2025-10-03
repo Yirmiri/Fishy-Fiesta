@@ -21,10 +21,27 @@ public class FFModelProvider extends FabricModelProvider {
         for (DyeColor colors : DyeColor.values()) {
             generator.family(FFBlocks.getDyedRiverRocks(colors.getId()).get());
         }
+
+        BlockModelGenerators.BlockFamilyProvider bluepetra = generator.family(FFBlocks.BLUEPETRA.get());
+        bluepetra.stairs(FFBlocks.BLUEPETRA_STAIRS.get());
+        bluepetra.slab(FFBlocks.BLUEPETRA_SLAB.get());
+        bluepetra.wall(FFBlocks.BLUEPETRA_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider polishedBluepetra = generator.family(FFBlocks.POLISHED_BLUEPETRA.get());
+        polishedBluepetra.stairs(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get());
+        polishedBluepetra.slab(FFBlocks.POLISHED_BLUEPETRA_SLAB.get());
+        polishedBluepetra.wall(FFBlocks.POLISHED_BLUEPETRA_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider bluepetraBricks = generator.family(FFBlocks.BLUEPETRA_BRICKS.get());
+        bluepetraBricks.stairs(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
+        bluepetraBricks.slab(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
+        bluepetraBricks.wall(FFBlocks.BLUEPETRA_BRICK_WALL.get());
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
     }
 }

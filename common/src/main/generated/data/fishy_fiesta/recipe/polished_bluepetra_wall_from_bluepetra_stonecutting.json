@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:bluepetra"
+  },
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:polished_bluepetra_wall"
+  }
+}

@@ -14,8 +14,31 @@ public class FFCreativeTabs {
     public static final Supplier<CreativeModeTab> FISHY_FIESTA = Services.REGISTRY.registerCreativeModeTab(
             FishyFiesta.MOD_ID, "fishy_fiesta", () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                     .title(Component.translatable("itemgroup.fishy_fiesta"))
-                    .icon(() -> new ItemStack(FFItems.CROWN.get()))
+                    .icon(() -> new ItemStack(FFItems.IRON_HOOK.get()))
                     .displayItems((displayParameters, entry) -> {
+                        //FISHING HOOKS
+                        entry.accept(FFItems.IRON_HOOK.get());
+                        entry.accept(FFItems.GOLDEN_HOOK.get());
+
+                        //MISC
+                        entry.accept(FFItems.CROWN.get());
+
+                        //BLUEPETRA
+                        entry.accept(FFBlocks.BLUEPETRA.get());
+                        entry.accept(FFBlocks.BLUEPETRA_STAIRS.get());
+                        entry.accept(FFBlocks.BLUEPETRA_SLAB.get());
+                        entry.accept(FFBlocks.BLUEPETRA_WALL.get());
+
+                        entry.accept(FFBlocks.POLISHED_BLUEPETRA.get());
+                        entry.accept(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get());
+                        entry.accept(FFBlocks.POLISHED_BLUEPETRA_SLAB.get());
+                        entry.accept(FFBlocks.POLISHED_BLUEPETRA_WALL.get());
+
+                        entry.accept(FFBlocks.BLUEPETRA_BRICKS.get());
+                        entry.accept(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
+                        entry.accept(FFBlocks.BLUEPETRA_BRICK_WALL.get());
+
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.WHITE.getId()).get());
@@ -34,9 +57,6 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PURPLE.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.MAGENTA.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
-
-                        //MISC
-                        entry.accept(FFItems.CROWN.get());
                     }).build());
 
     public static void loadItemGroups() {
