@@ -1,0 +1,43 @@
+package net.yirmiri.fishy_fiesta.datagen;
+
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.tags.EntityTypeTags;
+import net.minecraft.tags.ItemTags;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+
+import java.util.concurrent.CompletableFuture;
+
+public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProvider {
+    public FFEntityTypeTagProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
+        super(output, completableFuture);
+    }
+
+    @Override
+    protected void addTags(HolderLookup.Provider provider) {
+        appendAquatic();
+        appendFishyFiestaFishes();
+        appendAxolotlHuntTargets();
+    }
+
+    private void appendFishyFiestaFishes() {
+        getOrCreateTagBuilder(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
+                .add(FFEntities.MACKEREL.get())
+        ;
+    }
+
+    private void appendAquatic() {
+        getOrCreateTagBuilder(EntityTypeTags.AQUATIC)
+                .addTag(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
+        ;
+    }
+
+    private void appendAxolotlHuntTargets() {
+        getOrCreateTagBuilder(EntityTypeTags.AXOLOTL_HUNT_TARGETS)
+                .addTag(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
+        ;
+    }
+}

@@ -16,5 +16,6 @@ public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
         pack.addProvider(FFRecipeProvider::new);
         pack.addProvider(FFBiomeTagProvider::new);
         pack.addProvider(FFEntityLootTableProvider::new);
+        pack.addProvider(FFEntityTypeTagProvider::new);
     }
 }

@@ -22,6 +22,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
 
                 .add(FFBlocks.BLUEPETRA.get())

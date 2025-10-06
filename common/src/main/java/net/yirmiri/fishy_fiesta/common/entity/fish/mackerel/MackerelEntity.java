@@ -4,22 +4,37 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.FluidTags;
+import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.animal.AbstractSchoolingFish;
-import net.minecraft.world.entity.animal.Cod;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 public class MackerelEntity extends AbstractSchoolingFish {
-    public MackerelEntity(EntityType<? extends Cod> entityType, Level level) {
-        super(entityType, level);
+    private float previousPitch;
+    private float currentPitch;
+
+    public MackerelEntity(EntityType<MackerelEntity> entityType, Level level) {
+        super(FFEntities.MACKEREL.get(), level);
+    }
+
+    @Override
+    public void tick() {
+        super.tick();
+        this.previousPitch = this.currentPitch;
+        this.currentPitch = Mth.lerp(0.2F, this.currentPitch, (float) Mth.clamp(this.getDeltaMovement().y * 100, -45, 45));
+    }
+
+    public float getPitch(float partialTicks) {
+        return Mth.lerp(partialTicks, this.previousPitch, this.currentPitch);
     }
 
     public ItemStack getBucketItemStack() {

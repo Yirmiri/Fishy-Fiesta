@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.core.init;
 import net.azurune.runiclib.RunicLib;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
@@ -23,6 +24,15 @@ public class FFTags {
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));
+        }
+    }
+
+    public static class EntityTypeT {
+        //MISC
+        public static final TagKey<EntityType<?>> FISHY_FIESTA_FISHES = create("fishy_fiesta_fishes");
+
+        private static TagKey<EntityType<?>> create(String id) {
+            return TagKey.create(Registries.ENTITY_TYPE, RunicLib.customid(FishyFiesta.MOD_ID, id));
         }
     }
 

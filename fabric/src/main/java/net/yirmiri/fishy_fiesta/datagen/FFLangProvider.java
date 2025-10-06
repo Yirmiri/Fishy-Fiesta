@@ -3,9 +3,12 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.damagesource.DamageType;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.apache.commons.lang3.StringUtils;
@@ -44,6 +47,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), "Bluepetra Brick Stairs");
         build.add(FFBlocks.BLUEPETRA_BRICK_SLAB.get(), "Bluepetra Brick Slab");
         build.add(FFBlocks.BLUEPETRA_BRICK_WALL.get(), "Bluepetra Brick Wall");
+        build.add(FFBlocks.CLAM.get(), "Clam");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -56,6 +60,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
+
+        addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
+                "%2$s watched %1$s get their hand bitten off by Clam");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -84,6 +91,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.MACKEREL.get(), "A common size 1 fish found in forest lakes");
         addYT(build, FFItems.COOKED_MACKEREL.get(), "A small searing piece of delicious meat");
         addYT(build, FFItems.MACKEREL_SPAWN_EGG.get(), "A size 1 fish that lives in forest lakes");
+        addYT(build, FFBlocks.CLAM.get(), "Watch your fingers!");
+    }
+
+    private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {
+        build.add(type.location().toLanguageKey(), deathMsg);
+        build.add("death.attack." + type.location().toLanguageKey(), deathMsg);
+        build.add("death.attack." + type.location().toLanguageKey() + ".player", killMsg);
     }
 
     public static void addYT(FabricLanguageProvider.TranslationBuilder build, Block block, String tooltip) {

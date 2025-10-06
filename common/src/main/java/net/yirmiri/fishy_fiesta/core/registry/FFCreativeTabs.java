@@ -27,6 +27,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MACKEREL_SPAWN_EGG.get());
 
                         //MISC
+                        entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.CROWN.get());
 
                         //BLUEPETRA

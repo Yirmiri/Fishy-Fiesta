@@ -32,6 +32,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
         add(FFBlocks.BLUEPETRA_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.BLUEPETRA_BRICK_SLAB.get()));
         dropSelf(FFBlocks.BLUEPETRA_BRICK_WALL.get());
+
+        dropSelf(FFBlocks.CLAM.get());
     }
 
     private void addDyedRiverRocks() {

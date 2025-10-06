@@ -11,7 +11,7 @@ import java.util.function.Supplier;
 public class FFEntities {
     //MISC
     public static final Supplier<EntityType<MackerelEntity>> MACKEREL = register("mackerel", () -> EntityType.Builder.of(MackerelEntity::new,
-            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build());
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "mackerel"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return Services.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

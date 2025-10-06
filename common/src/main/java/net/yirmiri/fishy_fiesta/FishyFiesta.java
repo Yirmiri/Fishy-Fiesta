@@ -17,5 +17,10 @@ public class FishyFiesta {
         FFEntities.loadEntities();
     }
 
-    //TODO ENTITY TYPE TAGS
+    //TODO
+    //Fix entity spawns?
+    //Clam block sounds
+    //Bluepetra sounds
+    //Tetrite sounds
+    //Natural clams + clam sneak to get pearl mechanic
 }

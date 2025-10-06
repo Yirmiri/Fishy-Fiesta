@@ -51,5 +51,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.COOKED_MACKEREL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MACKEREL_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MACKEREL_SPAWN_EGG.get(), new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.CLAM.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 }
