@@ -1,13 +1,17 @@
 package net.yirmiri.fishy_fiesta.datagen;
 
+import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.data.models.BlockModelGenerators;
 import net.minecraft.data.models.ItemModelGenerators;
+import net.minecraft.data.models.model.ModelTemplate;
 import net.minecraft.data.models.model.ModelTemplates;
 import net.minecraft.world.item.DyeColor;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+
+import java.util.Optional;
 
 public class FFModelProvider extends FabricModelProvider {
     public FFModelProvider(FabricDataOutput output) {
@@ -43,5 +47,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MACKEREL.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_MACKEREL.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MACKEREL_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MACKEREL_SPAWN_EGG.get(), new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
     }
 }

@@ -20,6 +20,12 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.IRON_HOOK.get());
                         entry.accept(FFItems.GOLDEN_HOOK.get());
 
+                        //FISH
+                        entry.accept(FFItems.MACKEREL.get());
+                        entry.accept(FFItems.COOKED_MACKEREL.get());
+                        entry.accept(FFItems.MACKEREL_BUCKET.get());
+                        entry.accept(FFItems.MACKEREL_SPAWN_EGG.get());
+
                         //MISC
                         entry.accept(FFItems.CROWN.get());
 

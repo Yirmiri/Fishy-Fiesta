@@ -49,6 +49,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CROWN.get(), "Crown");
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
         build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
+        build.add(FFItems.MACKEREL.get(), "Mackerel");
+        build.add(FFItems.COOKED_MACKEREL.get(), "Cooked Mackerel");
+        build.add(FFItems.MACKEREL_BUCKET.get(), "Mackerel Bucket");
+        build.add(FFItems.MACKEREL_SPAWN_EGG.get(), "Mackerel Spawn Egg");
+
+        //ENTITIES
+        build.add("entity.fishy_fiesta.mackerel", "Mackerel");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -61,7 +68,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.RIVER_ROCKS.get(), "Not safe for consumption");
         addYT(build, FFItems.CROWN.get(), "Fit for a queen!");
         addYT(build, FFItems.IRON_HOOK.get(), "An iron attachment to improve a fishing rod"); //todo maybe add proper description?
-        addYT(build, FFItems.GOLDEN_HOOK.get(), "A golden attachment to improve a fishing rod");
+        addYT(build, FFItems.GOLDEN_HOOK.get(), "A golden attachment to improve a fishing rod"); //todo maybe add proper description?
         addYT(build, FFBlocks.BLUEPETRA.get(), "A tough pale rock found within boulders underwater");
         addYT(build, FFBlocks.BLUEPETRA_STAIRS.get(), "Tough stairs constructed from bluepetra");
         addYT(build, FFBlocks.BLUEPETRA_SLAB.get(), "Tough slabs constructed from bluepetra");
@@ -74,6 +81,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), "Tough stairs constructed from bluepetra bricks");
         addYT(build, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), "Tough slabs constructed from bluepetra bricks");
         addYT(build, FFBlocks.BLUEPETRA_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFItems.MACKEREL.get(), "A common size 1 fish found in forest lakes");
+        addYT(build, FFItems.COOKED_MACKEREL.get(), "A small searing piece of delicious meat");
+        addYT(build, FFItems.MACKEREL_SPAWN_EGG.get(), "A size 1 fish that lives in forest lakes");
     }
 
     public static void addYT(FabricLanguageProvider.TranslationBuilder build, Block block, String tooltip) {

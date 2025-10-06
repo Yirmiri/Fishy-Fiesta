@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -19,9 +20,15 @@ public class FFProperties {
         //MISC
         public static final Item.Properties GENERIC = new Item.Properties();
         public static final Item.Properties GENERIC_UNSTACKABLE = new Item.Properties().stacksTo(1);
+
+        //FISH
+        public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
+        public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
     }
 
     public static class FoodP {
-
+        //FISH
+        public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
+        public static final FoodProperties COOKED_MACKEREL = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
     }
 }

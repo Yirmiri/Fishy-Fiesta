@@ -11,7 +11,7 @@ import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.DyeItem;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.ItemLike;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.world.level.block.Blocks;
@@ -101,6 +101,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_STAIRS.get(), FFBlocks.BLUEPETRA_BRICKS.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), FFBlocks.BLUEPETRA_BRICKS.get(), 2);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.BLUEPETRA_BRICKS.get());
+
+        cookRecipes(exporter, "smoking", RecipeSerializer.SMOKING_RECIPE, SmokingRecipe::new, 100);
+        cookRecipes(exporter, "campfire_cooking", RecipeSerializer.CAMPFIRE_COOKING_RECIPE, CampfireCookingRecipe::new, 600);
+    }
+
+    public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
+        simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
     }
 
     public static ShapedRecipeBuilder createGenericHook(ItemLike output, ItemLike ingredient) {

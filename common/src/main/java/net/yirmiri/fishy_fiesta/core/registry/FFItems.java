@@ -1,7 +1,11 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.Services;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.MobBucketItem;
+import net.minecraft.world.item.SpawnEggItem;
+import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.item.CrownItem;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
@@ -15,6 +19,12 @@ public class FFItems {
 
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //MACKEREL
+    public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> MACKEREL = register("mackerel", () -> new Item(FFProperties.ItemP.MACKEREL));
+    public static final Supplier<Item> COOKED_MACKEREL = register("cooked_mackerel", () -> new Item(FFProperties.ItemP.COOKED_MACKEREL));
+    public static final Supplier<Item> MACKEREL_BUCKET = register("mackerel_bucket", () -> new MobBucketItem(FFEntities.MACKEREL.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return Services.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);

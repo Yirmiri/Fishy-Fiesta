@@ -4,6 +4,7 @@ import net.azurune.runiclib.RunicLib;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
@@ -22,6 +23,15 @@ public class FFTags {
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));
+        }
+    }
+
+    public static class BiomeT {
+        //MISC
+        public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");
+
+        private static TagKey<Biome> create(String id) {
+            return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));
         }
     }
 }

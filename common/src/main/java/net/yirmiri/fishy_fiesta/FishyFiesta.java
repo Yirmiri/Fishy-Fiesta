@@ -13,7 +13,9 @@ public class FishyFiesta {
         FFItems.loadItems();
         FFCreativeTabs.loadItemGroups();
         FFSounds.loadSounds();
-        FFComponents.loadComponents();
         FFFeatures.loadFeatures();
+        FFEntities.loadEntities();
     }
+
+    //TODO ENTITY TYPE TAGS
 }
