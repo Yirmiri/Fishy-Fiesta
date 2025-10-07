@@ -7,6 +7,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.common.block.ClamBlock;
+import net.yirmiri.fishy_fiesta.common.block.PearlState;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 
@@ -36,7 +37,7 @@ public class AllurementHypnosis {
                     BlockPos checkPos = player.blockPosition().offset(dx, dy, dz);
                     BlockState state = player.level().getBlockState(checkPos);
                     if (state.is(FFBlocks.CLAM.get()) && state.getValue(BlockStateProperties.WATERLOGGED)
-                            && state.getValue(ClamBlock.HAS_PEARL)  && state.getValue(ClamBlock.OPEN)) {
+                            && state.getValue(ClamBlock.PEARL_STATE) != PearlState.NONE && state.getValue(ClamBlock.OPEN)) {
                         double distSq = player.position().distanceToSqr(checkPos.getCenter());
                         if (distSq < closestDistanceSq) {
                             closestDistanceSq = distSq;

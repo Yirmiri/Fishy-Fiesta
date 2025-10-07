@@ -24,5 +24,5 @@ public class FishyFiesta {
     //Bluepetra sounds
     //Tetrite sounds
     //Natural clams
-    //Fix allurement affecting ui elements
+    //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
 }

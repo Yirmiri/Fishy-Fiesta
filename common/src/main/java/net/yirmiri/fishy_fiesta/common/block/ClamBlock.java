@@ -15,14 +15,15 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
@@ -34,13 +35,13 @@ import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
     public static final BooleanProperty OPEN = BooleanProperty.create("open");
-    public static final BooleanProperty HAS_PEARL = BooleanProperty.create("has_pearl");
+    public static final EnumProperty<PearlState> PEARL_STATE = EnumProperty.create("pearl_state", PearlState.class);
     private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     protected static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 8, 16);
 
     public ClamBlock(Properties properties) {
         super(properties);
-        registerDefaultState(this.defaultBlockState().setValue(OPEN, false).setValue(HAS_PEARL, false).setValue(WATERLOGGED, false));
+        registerDefaultState(this.defaultBlockState().setValue(OPEN, false).setValue(PEARL_STATE, PearlState.NONE).setValue(WATERLOGGED, false));
     }
 
     public static final MapCodec<ClamBlock> CODEC = simpleCodec(ClamBlock::new);
@@ -62,17 +63,18 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
 
     @Override
     public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
-        if (state.getValue(OPEN) && state.getValue(HAS_PEARL)) {
+        PearlState pearlState = state.getValue(PEARL_STATE);
 
-            BlockState pearlFalse = state.setValue(HAS_PEARL, false);
+        if (state.getValue(OPEN) && !(pearlState == PearlState.NONE)) {
+            BlockState pearlFalse = state.setValue(PEARL_STATE, PearlState.NONE);
             level.setBlock(pos, pearlFalse, 2);
             level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(pearlFalse));
 
             BlockState openFalse = state.setValue(OPEN, false);
             level.setBlock(pos, openFalse, 2);
             level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(openFalse));
+            popResource(level, pos, new ItemStack(pearlState.getStack().getItem()));
 
-            popResource(level, pos, new ItemStack(FFItems.SILVER_PEARL.get()));
             player.playSound(SoundEvents.ITEM_PICKUP);
             if (!player.isCrouching() && !player.onGround() && !player.isCreative()) {
                 player.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.CLAM_BITE), 4.0F);
@@ -143,6 +145,6 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
 
     @Override
     public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(OPEN, HAS_PEARL, WATERLOGGED, FACING);
+        builder.add(OPEN, PEARL_STATE, WATERLOGGED, FACING);
     }
 }

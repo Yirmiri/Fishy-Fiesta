@@ -16,35 +16,67 @@
       "y": 270
     },
 
-    "has_pearl=false,open=true,facing=east": {
+    "pearl_state=none,open=true,facing=east": {
       "model": "fishy_fiesta:block/clam_open",
       "y": 90
     },
-    "has_pearl=false,open=true,facing=north": {
+    "pearl_state=none,open=true,facing=north": {
       "model": "fishy_fiesta:block/clam_open"
     },
-    "has_pearl=false,open=true,facing=south": {
+    "pearl_state=none,open=true,facing=south": {
       "model": "fishy_fiesta:block/clam_open",
       "y": 180
     },
-    "has_pearl=false,open=true,facing=west": {
+    "pearl_state=none,open=true,facing=west": {
       "model": "fishy_fiesta:block/clam_open",
       "y": 270
     },
 
-    "has_pearl=true,open=true,facing=east": {
-      "model": "fishy_fiesta:block/clam_pearl",
+    "pearl_state=silver,open=true,facing=east": {
+      "model": "fishy_fiesta:block/clam_silver_pearl",
       "y": 90
     },
-    "has_pearl=true,open=true,facing=north": {
-      "model": "fishy_fiesta:block/clam_pearl"
+    "pearl_state=silver,open=true,facing=north": {
+      "model": "fishy_fiesta:block/clam_silver_pearl"
     },
-    "has_pearl=true,open=true,facing=south": {
-      "model": "fishy_fiesta:block/clam_pearl",
+    "pearl_state=silver,open=true,facing=south": {
+      "model": "fishy_fiesta:block/clam_silver_pearl",
       "y": 180
     },
-    "has_pearl=true,open=true,facing=west": {
-      "model": "fishy_fiesta:block/clam_pearl",
+    "pearl_state=silver,open=true,facing=west": {
+      "model": "fishy_fiesta:block/clam_silver_pearl",
+      "y": 270
+    },
+
+    "pearl_state=murky,open=true,facing=east": {
+      "model": "fishy_fiesta:block/clam_murky_pearl",
+      "y": 90
+    },
+    "pearl_state=murky,open=true,facing=north": {
+      "model": "fishy_fiesta:block/clam_murky_pearl"
+    },
+    "pearl_state=murky,open=true,facing=south": {
+      "model": "fishy_fiesta:block/clam_murky_pearl",
+      "y": 180
+    },
+    "pearl_state=murky,open=true,facing=west": {
+      "model": "fishy_fiesta:block/clam_murky_pearl",
+      "y": 270
+    },
+
+    "pearl_state=rose,open=true,facing=east": {
+      "model": "fishy_fiesta:block/clam_rose_pearl",
+      "y": 90
+    },
+    "pearl_state=rose,open=true,facing=north": {
+      "model": "fishy_fiesta:block/clam_rose_pearl"
+    },
+    "pearl_state=rose,open=true,facing=south": {
+      "model": "fishy_fiesta:block/clam_rose_pearl",
+      "y": 180
+    },
+    "pearl_state=rose,open=true,facing=west": {
+      "model": "fishy_fiesta:block/clam_rose_pearl",
       "y": 270
     }
   }
