@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.core.mixin;
+package net.yirmiri.fishy_fiesta.core.mixin.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.azurune.runiclib.RunicLib;

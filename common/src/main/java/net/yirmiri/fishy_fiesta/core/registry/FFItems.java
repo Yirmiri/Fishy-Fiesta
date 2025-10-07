@@ -18,6 +18,9 @@ public class FFItems {
     public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new Item(FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //MISC
+    public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
+    public static final Supplier<Item> MURKY_PEARL = register("murky_pearl", () -> new Item(FFProperties.ItemP.RARE));
+    public static final Supplier<Item> ROSE_PEARL = register("rose_pearl", () -> new Item(FFProperties.ItemP.EPIC));
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //MACKEREL

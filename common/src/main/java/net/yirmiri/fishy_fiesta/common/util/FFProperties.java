@@ -2,6 +2,7 @@ package net.yirmiri.fishy_fiesta.common.util;
 
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -23,6 +24,9 @@ public class FFProperties {
         //MISC
         public static final Item.Properties GENERIC = new Item.Properties();
         public static final Item.Properties GENERIC_UNSTACKABLE = new Item.Properties().stacksTo(1);
+        public static final Item.Properties UNCOMMON = new Item.Properties().rarity(Rarity.UNCOMMON);
+        public static final Item.Properties RARE = new Item.Properties().rarity(Rarity.RARE);
+        public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
 
         //FISH
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);

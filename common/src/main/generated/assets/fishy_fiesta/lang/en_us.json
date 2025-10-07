@@ -31,6 +31,8 @@
   "block.fishy_fiesta.yellow_river_rocks": "Yellow River Rocks",
   "death.attack.fishy_fiesta.clam_bite": "%1$s had their hand bitten off by Clam",
   "death.attack.fishy_fiesta.clam_bite.player": "%2$s watched %1$s get their hand bitten off by Clam",
+  "effect.fishy_fiesta.allurement": "Allurement",
+  "effect.fishy_fiesta.allurement.description": "The user's gaze is directed towards clams with pearls.",
   "entity.fishy_fiesta.mackerel": "Mackerel",
   "fishy_fiesta.clam_bite": "%1$s had their hand bitten off by Clam",
   "item.fishy_fiesta.cooked_mackerel": "Cooked Mackerel",
@@ -40,6 +42,9 @@
   "item.fishy_fiesta.mackerel": "Mackerel",
   "item.fishy_fiesta.mackerel_bucket": "Mackerel Bucket",
   "item.fishy_fiesta.mackerel_spawn_egg": "Mackerel Spawn Egg",
+  "item.fishy_fiesta.murky_pearl": "Murky Pearl",
+  "item.fishy_fiesta.rose_pearl": "Rose Pearl",
+  "item.fishy_fiesta.silver_pearl": "Silver Pearl",
   "itemgroup.fishy_fiesta": "Fishy Fiesta",
   "yapping_tooltips.block.fishy_fiesta.black_river_rocks.desc": "Not safe for consumption",
   "yapping_tooltips.block.fishy_fiesta.blue_river_rocks.desc": "Not safe for consumption",
@@ -76,5 +81,8 @@
   "yapping_tooltips.item.fishy_fiesta.golden_hook.desc": "A golden attachment to improve a fishing rod",
   "yapping_tooltips.item.fishy_fiesta.iron_hook.desc": "An iron attachment to improve a fishing rod",
   "yapping_tooltips.item.fishy_fiesta.mackerel.desc": "A common size 1 fish found in forest lakes",
-  "yapping_tooltips.item.fishy_fiesta.mackerel_spawn_egg.desc": "A size 1 fish that lives in forest lakes"
+  "yapping_tooltips.item.fishy_fiesta.mackerel_spawn_egg.desc": "A size 1 fish that lives in forest lakes",
+  "yapping_tooltips.item.fishy_fiesta.murky_pearl.desc": "A cold orb that shimmers adequately in the moonlight",
+  "yapping_tooltips.item.fishy_fiesta.rose_pearl.desc": "A cold orb that shimmers immensely in the moonlight",
+  "yapping_tooltips.item.fishy_fiesta.silver_pearl.desc": "A cold orb that shimmers faintly in the moonlight"
 }

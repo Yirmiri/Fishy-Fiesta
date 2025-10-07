@@ -26,6 +26,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MACKEREL_BUCKET.get());
                         entry.accept(FFItems.MACKEREL_SPAWN_EGG.get());
 
+                        //PEARL
+                        entry.accept(FFItems.SILVER_PEARL.get());
+                        entry.accept(FFItems.MURKY_PEARL.get());
+                        entry.accept(FFItems.ROSE_PEARL.get());
+
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.CROWN.get());

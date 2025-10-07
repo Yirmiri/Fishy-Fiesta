@@ -10,6 +10,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.apache.commons.lang3.StringUtils;
 
@@ -57,10 +58,20 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_MACKEREL.get(), "Cooked Mackerel");
         build.add(FFItems.MACKEREL_BUCKET.get(), "Mackerel Bucket");
         build.add(FFItems.MACKEREL_SPAWN_EGG.get(), "Mackerel Spawn Egg");
+        build.add(FFItems.SILVER_PEARL.get(), "Silver Pearl");
+        build.add(FFItems.MURKY_PEARL.get(), "Murky Pearl");
+        build.add(FFItems.ROSE_PEARL.get(), "Rose Pearl");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
 
+        //EFFECTS
+        build.add(FFEffects.ALLUREMENT.value(), "Allurement");
+
+        //EFFECT DESCRIPTIONS
+        build.add("effect.fishy_fiesta.allurement.description", "The user's gaze is directed towards clams with pearls.");
+
+        //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
                 "%2$s watched %1$s get their hand bitten off by Clam");
 
@@ -92,6 +103,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.COOKED_MACKEREL.get(), "A small searing piece of delicious meat");
         addYT(build, FFItems.MACKEREL_SPAWN_EGG.get(), "A size 1 fish that lives in forest lakes");
         addYT(build, FFBlocks.CLAM.get(), "Watch your fingers!");
+        addYT(build, FFItems.SILVER_PEARL.get(), "A cold orb that shimmers faintly in the moonlight");
+        addYT(build, FFItems.MURKY_PEARL.get(), "A cold orb that shimmers adequately in the moonlight");
+        addYT(build, FFItems.ROSE_PEARL.get(), "A cold orb that shimmers immensely in the moonlight");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

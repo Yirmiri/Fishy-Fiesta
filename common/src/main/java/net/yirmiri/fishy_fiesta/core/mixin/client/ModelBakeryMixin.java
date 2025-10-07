@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.core.mixin;
+package net.yirmiri.fishy_fiesta.core.mixin.client;
 
 import net.azurune.runiclib.RunicLib;
 import net.minecraft.client.resources.model.ModelBakery;

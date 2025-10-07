@@ -8,8 +8,10 @@
     "LivingEntityMixin"
   ],
   "client": [
-    "ItemRendererMixin",
-    "ModelBakeryMixin"
+    "client.GameRendererMixin",
+    "client.GuiMixin",
+    "client.ItemRendererMixin",
+    "client.ModelBakeryMixin"
   ],
   "server": [],
   "injectors": {

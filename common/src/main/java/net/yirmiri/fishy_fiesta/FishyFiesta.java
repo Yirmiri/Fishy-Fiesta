@@ -15,6 +15,7 @@ public class FishyFiesta {
         FFSounds.loadSounds();
         FFFeatures.loadFeatures();
         FFEntities.loadEntities();
+        FFEffects.loadEffects();
     }
 
     //TODO
@@ -22,5 +23,6 @@ public class FishyFiesta {
     //Clam block sounds
     //Bluepetra sounds
     //Tetrite sounds
-    //Natural clams + clam sneak to get pearl mechanic
+    //Natural clams
+    //Fix allurement affecting ui elements
 }

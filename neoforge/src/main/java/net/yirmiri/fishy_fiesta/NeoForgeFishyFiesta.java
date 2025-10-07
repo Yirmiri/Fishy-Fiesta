@@ -1,6 +1,5 @@
 package net.yirmiri.fishy_fiesta;
 
-
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.animal.WaterAnimal;
 import net.minecraft.world.level.levelgen.Heightmap;

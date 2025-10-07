@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.common.block;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
@@ -14,6 +15,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
@@ -70,7 +72,7 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
             level.setBlock(pos, openFalse, 2);
             level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(openFalse));
 
-            popResource(level, pos, new ItemStack(FFItems.MACKEREL.get())); // replace with pearl
+            popResource(level, pos, new ItemStack(FFItems.SILVER_PEARL.get()));
             player.playSound(SoundEvents.ITEM_PICKUP);
             if (!player.isCrouching() && !player.onGround() && !player.isCreative()) {
                 player.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.CLAM_BITE), 4.0F);
@@ -82,22 +84,48 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
 
     @Override
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource source) {
-        if (level.isDay() && state.getValue(WATERLOGGED) && state.getValue(OPEN)) {
+        int moonPhase = level.getMoonPhase();
+
+        if ((moonPhase == 4 || level.isDay()) && state.getValue(WATERLOGGED) && state.getValue(OPEN)) {
             BlockState blockstate = state.setValue(OPEN, false);
             level.setBlock(pos, blockstate, 2);
             level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(blockstate));
             level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
         } else if (level.isNight() && state.getValue(WATERLOGGED)) {
-            BlockState blockstate = state.setValue(OPEN, !state.getValue(OPEN));
-            level.setBlock(pos, blockstate, 2);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(blockstate));
-            level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
+            float moonChance = 1.25F - (moonPhase / 4.0F);
+
+            if (moonPhase != 4 && source.nextFloat() < moonChance) {
+                BlockState blockstate = state.setValue(OPEN, !state.getValue(OPEN));
+                level.setBlock(pos, blockstate, 2);
+                level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(blockstate));
+                level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
+            }
         }
     }
 
     @Override
-    public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());
+    public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
+        if (state.getValue(OPEN) && state.getValue(WATERLOGGED)) {
+            double x = pos.getX() + 0.5;
+            double y = pos.getY() + 0.16;
+            double z = pos.getZ() + 0.61;
+
+            for (int i = 0; i < 2 + random.nextInt(2); i++) {
+                double xOffset = (random.nextDouble() - 0.5) * 0.3;
+                double zOffset = (random.nextDouble() - 0.5) * 0.3;
+                double yOffset = random.nextDouble() * 0.2;
+
+                level.addParticle(ParticleTypes.BUBBLE, x + xOffset, y + 0.3 + yOffset, z + zOffset,
+                        0.0D, 0.05D + random.nextDouble() * 0.05D, 0.0D);
+            }
+        }
+    }
+
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+        return super.getStateForPlacement(ctx)
+                .setValue(WATERLOGGED, Boolean.valueOf(ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER))
+                .setValue(FACING, ctx.getHorizontalDirection().getOpposite());
     }
 
     @Override
