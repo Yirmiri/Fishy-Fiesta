@@ -21,11 +21,18 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         appendMackerelSpawnsIn();
+        appendSacabambaspisSpawnsIn();
     }
 
     private void appendMackerelSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(TagEntry.element(Biomes.FOREST.location()))
+        ;
+    }
+
+    private void appendSacabambaspisSpawnsIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN)
+                //.add(TagEntry.element(FFBiomes.DUNES.location()))
         ;
     }
 }

@@ -34,6 +34,7 @@
   "effect.fishy_fiesta.allurement": "Allurement",
   "effect.fishy_fiesta.allurement.description": "The user's gaze is directed towards clams with pearls.",
   "entity.fishy_fiesta.mackerel": "Mackerel",
+  "entity.fishy_fiesta.sacabambaspis": "Sacabambaspis",
   "fishy_fiesta.clam_bite": "%1$s had their hand bitten off by Clam",
   "item.fishy_fiesta.cooked_mackerel": "Cooked Mackerel",
   "item.fishy_fiesta.crown": "Crown",
@@ -44,6 +45,9 @@
   "item.fishy_fiesta.mackerel_spawn_egg": "Mackerel Spawn Egg",
   "item.fishy_fiesta.murky_pearl": "Murky Pearl",
   "item.fishy_fiesta.rose_pearl": "Rose Pearl",
+  "item.fishy_fiesta.sacabambaspis": "Sacabambaspis",
+  "item.fishy_fiesta.sacabambaspis_bucket": "Sacabambaspis Bucket",
+  "item.fishy_fiesta.sacabambaspis_spawn_egg": "Sacabambaspis Spawn Egg",
   "item.fishy_fiesta.silver_pearl": "Silver Pearl",
   "itemgroup.fishy_fiesta": "Fishy Fiesta",
   "yapping_tooltips.block.fishy_fiesta.black_river_rocks.desc": "Not safe for consumption",
@@ -84,5 +88,7 @@
   "yapping_tooltips.item.fishy_fiesta.mackerel_spawn_egg.desc": "A size 1 fish that lives in forest lakes",
   "yapping_tooltips.item.fishy_fiesta.murky_pearl.desc": "A cold orb that shimmers adequately in the moonlight",
   "yapping_tooltips.item.fishy_fiesta.rose_pearl.desc": "A cold orb that shimmers immensely in the moonlight",
+  "yapping_tooltips.item.fishy_fiesta.sacabambaspis.desc": "A thought to be lost size 1 fish found in deep ancient oceans",
+  "yapping_tooltips.item.fishy_fiesta.sacabambaspis_spawn_egg.desc": "A size 1 fish that lives in deep ancient oceans",
   "yapping_tooltips.item.fishy_fiesta.silver_pearl.desc": "A cold orb that shimmers faintly in the moonlight"
 }

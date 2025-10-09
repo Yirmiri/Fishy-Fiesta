@@ -26,6 +26,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
     private void appendFishyFiestaFishes() {
         getOrCreateTagBuilder(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
                 .add(FFEntities.MACKEREL.get())
+                .add(FFEntities.SACABAMBASPIS.get())
         ;
     }
 

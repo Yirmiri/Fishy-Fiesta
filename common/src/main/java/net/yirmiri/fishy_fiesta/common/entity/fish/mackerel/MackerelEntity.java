@@ -37,6 +37,11 @@ public class MackerelEntity extends AbstractSchoolingFish {
         return Mth.lerp(partialTicks, this.previousPitch, this.currentPitch);
     }
 
+    public static boolean canSpawn(EntityType<MackerelEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
+        return level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER)
+                && (level.getBiome(pos).is(FFTags.BiomeT.MACKEREL_SPAWNS_IN));
+    }
+
     public ItemStack getBucketItemStack() {
         return new ItemStack(FFItems.MACKEREL_BUCKET.get());
     }
@@ -55,10 +60,5 @@ public class MackerelEntity extends AbstractSchoolingFish {
 
     protected SoundEvent getFlopSound() {
         return SoundEvents.COD_FLOP;
-    }
-
-    public static boolean canSpawn(EntityType<MackerelEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
-        return level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER)
-                && (level.getBiome(pos).is(FFTags.BiomeT.MACKEREL_SPAWNS_IN));
     }
 }

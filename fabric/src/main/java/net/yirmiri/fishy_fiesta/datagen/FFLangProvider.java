@@ -61,9 +61,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SILVER_PEARL.get(), "Silver Pearl");
         build.add(FFItems.MURKY_PEARL.get(), "Murky Pearl");
         build.add(FFItems.ROSE_PEARL.get(), "Rose Pearl");
+        build.add(FFItems.SACABAMBASPIS.get(), "Sacabambaspis");
+        build.add(FFItems.SACABAMBASPIS_BUCKET.get(), "Sacabambaspis Bucket");
+        build.add(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "Sacabambaspis Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
+        build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
 
         //EFFECTS
         build.add(FFEffects.ALLUREMENT.value(), "Allurement");
@@ -106,6 +110,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.SILVER_PEARL.get(), "A cold orb that shimmers faintly in the moonlight");
         addYT(build, FFItems.MURKY_PEARL.get(), "A cold orb that shimmers adequately in the moonlight");
         addYT(build, FFItems.ROSE_PEARL.get(), "A cold orb that shimmers immensely in the moonlight");
+        addYT(build, FFItems.SACABAMBASPIS.get(), "A thought to be lost size 1 fish found in deep ancient oceans");
+        addYT(build, FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "A size 1 fish that lives in deep ancient oceans");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

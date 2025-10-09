@@ -10,6 +10,7 @@ import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 
@@ -21,9 +22,11 @@ public class FabricFishyFiesta implements ModInitializer {
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS.get(), MackerelEntity.createAttributes());
 
         //ENTITY SPAWNS
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
+        SpawnPlacements.register(FFEntities.SACABAMBASPIS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SacabambaspisEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
@@ -31,5 +34,8 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_DEEP_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.LARGE_BLUEPETRA_BOULDER);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_RIVER), GenerationStep.Decoration.TOP_LAYER_MODIFICATION,
+                FFFeatureKeys.PlacedFeatures.DISK_RIVER_ROCKS);
     }
 }

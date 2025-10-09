@@ -32,7 +32,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
 
     @Override
     public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
-        // MACKEREL
+        //MACKEREL
         builder.accept(FFEntities.MACKEREL.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool()
                         .setRolls(ConstantValue.exactly(1.0F))
@@ -44,6 +44,16 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(Items.BONE_MEAL))
                         .when(LootItemRandomChanceCondition.randomChance(0.05F)))
+        );
+
+        //SACABAMBASPIS
+        builder.accept(FFEntities.SACABAMBASPIS.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.SACABAMBASPIS.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
         );
     }
 }

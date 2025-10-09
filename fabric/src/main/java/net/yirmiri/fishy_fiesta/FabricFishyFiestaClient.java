@@ -1,26 +1,44 @@
 package net.yirmiri.fishy_fiesta;
 
+import net.azurune.runiclib.RunicLib;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.common.util.FFModelLayers;
 import net.yirmiri.fishy_fiesta.common.util.misc.AllurementHypnosis;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 @Environment(EnvType.CLIENT)
 public class FabricFishyFiestaClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         FishyFiestaClient.init();
+        registerEvilFish();
 
         EntityRendererRegistry.register(FFEntities.MACKEREL.get(), MackerelRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelModel::createModel);
 
+        EntityRendererRegistry.register(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
+
         ClientTickEvents.END_CLIENT_TICK.register(AllurementHypnosis::onTick);
+    }
+
+    public static void registerEvilFish() {
+        ResourceLocation EVIL_ID = RunicLib.customid(FishyFiesta.MOD_ID, "evil");
+        float isEvil = FishyFiestaClient.EVILbool ? 1.0F : 0.0F;
+        ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+        ItemProperties.register(FFItems.SACABAMBASPIS_BUCKET.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+        ItemProperties.register(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
     }
 }
