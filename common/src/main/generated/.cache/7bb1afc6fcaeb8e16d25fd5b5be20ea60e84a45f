@@ -1,11 +1,11 @@
-// 1.21.1	2025-10-09T17:44:42.9487075	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2025-10-10T02:33:51.1713383	Fishy Fiesta/Block Loot Tables
 f148a8d97eedf94412aed540e4303cf2cb6b3c01 data\fishy_fiesta\loot_table\blocks\green_river_rocks.json
 0a768f398ea625bd614107e9372489960cfb81ca data\fishy_fiesta\loot_table\blocks\brown_river_rocks.json
 45b80454b5923521b2cb47af5a798ad3b5a8aa93 data\fishy_fiesta\loot_table\blocks\cyan_river_rocks.json
 1fd6d937d9b3ada53f2087f2a7adf1ca5e6a2f79 data\fishy_fiesta\loot_table\blocks\polished_bluepetra.json
 0e272c6531f5f17406e0b86ef3fb12b97f294dba data\fishy_fiesta\loot_table\blocks\red_river_rocks.json
-70e92f82ff12edd60f848966f3935aa747eba29d data\fishy_fiesta\loot_table\blocks\polished_bluepetra_stairs.json
 cc42067481c6fd73e8c96b50574a5006cbc45ef7 data\fishy_fiesta\loot_table\blocks\black_river_rocks.json
+70e92f82ff12edd60f848966f3935aa747eba29d data\fishy_fiesta\loot_table\blocks\polished_bluepetra_stairs.json
 daa0938454f4c227e33ce39b30e0f5d52872db31 data\fishy_fiesta\loot_table\blocks\pink_river_rocks.json
 85b8f6e97cb1853f47a089f45006f5b6489b5043 data\fishy_fiesta\loot_table\blocks\polished_bluepetra_wall.json
 714c8b813414c3a8138aa1aee169ef4e14c8705a data\fishy_fiesta\loot_table\blocks\bluepetra_slab.json

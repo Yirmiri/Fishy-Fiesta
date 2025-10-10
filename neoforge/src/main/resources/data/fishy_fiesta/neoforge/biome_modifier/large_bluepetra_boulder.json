@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": "#fishy_fiesta:large_bluepetra_boulder_generates_in",
   "features": "fishy_fiesta:large_bluepetra_boulder",
   "step": "underground_ores"
 }

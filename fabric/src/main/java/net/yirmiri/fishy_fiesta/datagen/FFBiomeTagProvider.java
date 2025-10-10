@@ -6,10 +6,12 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.TagsProvider;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.TagEntry;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -22,6 +24,36 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     protected void addTags(HolderLookup.Provider provider) {
         appendMackerelSpawnsIn();
         appendSacabambaspisSpawnsIn();
+        appendIsOcean();
+        appendHasShipwreck();
+        appendPlaysUnderwaterMusic();
+        appendIsDeepOcean();
+        appendBluepetraBoulderGeneratesIn();
+        appendLargeBluepetraBoulderGeneratesIn();
+    }
+
+    private void appendIsOcean() {
+        getOrCreateRawBuilder(BiomeTags.IS_OCEAN)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendIsDeepOcean() {
+        getOrCreateRawBuilder(BiomeTags.IS_DEEP_OCEAN)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendHasShipwreck() {
+        getOrCreateRawBuilder(BiomeTags.HAS_SHIPWRECK)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendPlaysUnderwaterMusic() {
+        getOrCreateRawBuilder(BiomeTags.PLAYS_UNDERWATER_MUSIC)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
     }
 
     private void appendMackerelSpawnsIn() {
@@ -32,7 +64,20 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
 
     private void appendSacabambaspisSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN)
-                //.add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendBluepetraBoulderGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.BLUEPETRA_BOULDER_GENERATES_IN)
+                .addTag(BiomeTags.IS_OCEAN.location())
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendLargeBluepetraBoulderGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.LARGE_BLUEPETRA_BOULDER_GENERATES_IN)
+                .addTag(BiomeTags.IS_DEEP_OCEAN.location())
         ;
     }
 }

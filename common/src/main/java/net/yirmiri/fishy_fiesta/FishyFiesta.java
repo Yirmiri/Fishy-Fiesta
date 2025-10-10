@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta;
 
+import net.yirmiri.fishy_fiesta.core.init.FFBiomePlacements;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -16,6 +17,7 @@ public class FishyFiesta {
         FFFeatures.loadFeatures();
         FFEntities.loadEntities();
         FFEffects.loadEffects();
+        FFBiomePlacements.loadBiomePlacements();
     }
 
     //TODO
