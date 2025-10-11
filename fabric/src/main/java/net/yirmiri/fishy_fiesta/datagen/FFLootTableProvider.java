@@ -34,6 +34,20 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.BLUEPETRA_BRICK_WALL.get());
 
         dropSelf(FFBlocks.CLAM.get());
+
+        dropSelf(FFBlocks.COLD_THERMALSLATE.get());
+        dropSelf(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
+        add(FFBlocks.COLD_THERMALSLATE_SLAB.get(), createSlabItemTable(FFBlocks.COLD_THERMALSLATE_SLAB.get()));
+        dropSelf(FFBlocks.COLD_THERMALSLATE_WALL.get());
+        dropSelf(FFBlocks.COLD_THERMALSLATE_VENT.get());
+
+        dropSelf(FFBlocks.WARM_THERMALSLATE.get());
+        dropSelf(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
+        add(FFBlocks.WARM_THERMALSLATE_SLAB.get(), createSlabItemTable(FFBlocks.WARM_THERMALSLATE_SLAB.get()));
+        dropSelf(FFBlocks.WARM_THERMALSLATE_WALL.get());
+        dropSelf(FFBlocks.WARM_THERMALSLATE_VENT.get());
+
+        add(FFBlocks.DEAD_SEAGRASS.get(), createGrassDrops(FFBlocks.DEAD_SEAGRASS.get()));
     }
 
     private void addDyedRiverRocks() {

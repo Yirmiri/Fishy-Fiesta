@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:cold_thermalslate"
+  },
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:cold_thermalslate_wall"
+  }
+}

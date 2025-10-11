@@ -1,4 +1,4 @@
-// 1.21.1	2025-10-10T02:33:51.1414193	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2025-10-11T01:39:12.1594828	Fishy Fiesta/Tags for minecraft:worldgen/biome
 ec7bbb0c9b5fc5378f8716f54862806404f04360 data\fishy_fiesta\tags\worldgen\biome\large_bluepetra_boulder_generates_in.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\is_deep_ocean.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\has_structure\shipwreck.json
@@ -7,3 +7,4 @@ ec7bbb0c9b5fc5378f8716f54862806404f04360 data\fishy_fiesta\tags\worldgen\biome\l
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\plays_underwater_music.json
 492826e22a96158af6b7a5910100c05c507d27c6 data\fishy_fiesta\tags\worldgen\biome\bluepetra_boulder_generates_in.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\fishy_fiesta\tags\worldgen\biome\sacabambaspis_spawns_in.json
+96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\has_structure\nether_fossil.json

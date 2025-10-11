@@ -2,6 +2,8 @@
   "values": [
     "fishy_fiesta:bluepetra_wall",
     "fishy_fiesta:polished_bluepetra_wall",
-    "fishy_fiesta:bluepetra_brick_wall"
+    "fishy_fiesta:bluepetra_brick_wall",
+    "fishy_fiesta:cold_thermalslate_wall",
+    "fishy_fiesta:warm_thermalslate_wall"
   ]
 }

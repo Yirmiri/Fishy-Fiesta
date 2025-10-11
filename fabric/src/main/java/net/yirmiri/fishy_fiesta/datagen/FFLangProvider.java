@@ -49,6 +49,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.BLUEPETRA_BRICK_SLAB.get(), "Bluepetra Brick Slab");
         build.add(FFBlocks.BLUEPETRA_BRICK_WALL.get(), "Bluepetra Brick Wall");
         build.add(FFBlocks.CLAM.get(), "Clam");
+        build.add(FFBlocks.COLD_THERMALSLATE_VENT.get(), "Cold Thermalslate Vent");
+        build.add(FFBlocks.COLD_THERMALSLATE.get(), "Cold Thermalslate");
+        build.add(FFBlocks.COLD_THERMALSLATE_STAIRS.get(), "Cold Thermalslate Stairs");
+        build.add(FFBlocks.COLD_THERMALSLATE_SLAB.get(), "Cold Thermalslate Slab");
+        build.add(FFBlocks.COLD_THERMALSLATE_WALL.get(), "Cold Thermalslate Wall");
+        build.add(FFBlocks.DEAD_SEAGRASS.get(), "Dead Seagrass");
+        build.add(FFBlocks.WARM_THERMALSLATE_VENT.get(), "Warm Thermalslate Vent");
+        build.add(FFBlocks.WARM_THERMALSLATE.get(), "Warm Thermalslate");
+        build.add(FFBlocks.WARM_THERMALSLATE_STAIRS.get(), "Warm Thermalslate Stairs");
+        build.add(FFBlocks.WARM_THERMALSLATE_SLAB.get(), "Warm Thermalslate Slab");
+        build.add(FFBlocks.WARM_THERMALSLATE_WALL.get(), "Warm Thermalslate Wall");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -112,6 +123,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.ROSE_PEARL.get(), "A cold orb that shimmers immensely in the moonlight");
         addYT(build, FFItems.SACABAMBASPIS.get(), "A thought to be lost size 1 fish found in deep ancient oceans");
         addYT(build, FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "A size 1 fish that lives in deep ancient oceans");
+        addYT(build, FFBlocks.COLD_THERMALSLATE.get(), "A tough rock found forming thermal vents");
+        addYT(build, FFBlocks.COLD_THERMALSLATE_STAIRS.get(), "Tough stairs constructed from thermalslate");
+        addYT(build, FFBlocks.COLD_THERMALSLATE_SLAB.get(), "Tough slabs constructed from thermalslate");
+        addYT(build, FFBlocks.COLD_THERMALSLATE_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFBlocks.COLD_THERMALSLATE_VENT.get(), "Burns to the touch!");
+        addYT(build, FFBlocks.DEAD_SEAGRASS.get(), "Seagrass that has died out and been covered in sand");
+        addYT(build, FFBlocks.WARM_THERMALSLATE.get(), "A tough rock found forming thermal vents");
+        addYT(build, FFBlocks.WARM_THERMALSLATE_STAIRS.get(), "Tough stairs constructed from thermalslate");
+        addYT(build, FFBlocks.WARM_THERMALSLATE_SLAB.get(), "Tough slabs constructed from thermalslate");
+        addYT(build, FFBlocks.WARM_THERMALSLATE_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFBlocks.WARM_THERMALSLATE_VENT.get(), "Burns even more to the touch!!!");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

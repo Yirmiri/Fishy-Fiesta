@@ -18,12 +18,25 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     protected void addTags(HolderLookup.Provider arg) {
         appendMineableWithPickaxe();
         appendWalls();
+        appendReplaceable();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
+
+                .add(FFBlocks.COLD_THERMALSLATE_VENT.get())
+                .add(FFBlocks.COLD_THERMALSLATE.get())
+                .add(FFBlocks.COLD_THERMALSLATE_STAIRS.get())
+                .add(FFBlocks.COLD_THERMALSLATE_SLAB.get())
+                .add(FFBlocks.COLD_THERMALSLATE_WALL.get())
+
+                .add(FFBlocks.WARM_THERMALSLATE_VENT.get())
+                .add(FFBlocks.WARM_THERMALSLATE.get())
+                .add(FFBlocks.WARM_THERMALSLATE_STAIRS.get())
+                .add(FFBlocks.WARM_THERMALSLATE_SLAB.get())
+                .add(FFBlocks.WARM_THERMALSLATE_WALL.get())
 
                 .add(FFBlocks.BLUEPETRA.get())
                 .add(FFBlocks.BLUEPETRA_STAIRS.get())
@@ -51,6 +64,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.BLUEPETRA_WALL.get())
                 .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get())
                 .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
+                .add(FFBlocks.COLD_THERMALSLATE_WALL.get())
+                .add(FFBlocks.WARM_THERMALSLATE_WALL.get())
+        ;
+    }
+
+    private void appendReplaceable() {
+        getOrCreateTagBuilder(BlockTags.REPLACEABLE)
+                .add(FFBlocks.DEAD_SEAGRASS.get())
         ;
     }
 }

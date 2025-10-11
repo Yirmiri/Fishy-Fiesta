@@ -40,6 +40,18 @@ public class FFModelProvider extends FabricModelProvider {
         bluepetraBricks.stairs(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
         bluepetraBricks.slab(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
         bluepetraBricks.wall(FFBlocks.BLUEPETRA_BRICK_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider coldThermalslate = generator.family(FFBlocks.COLD_THERMALSLATE.get());
+        coldThermalslate.stairs(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
+        coldThermalslate.slab(FFBlocks.COLD_THERMALSLATE_SLAB.get());
+        coldThermalslate.wall(FFBlocks.COLD_THERMALSLATE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider warmThermalslate = generator.family(FFBlocks.WARM_THERMALSLATE.get());
+        warmThermalslate.stairs(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
+        warmThermalslate.slab(FFBlocks.WARM_THERMALSLATE_SLAB.get());
+        warmThermalslate.wall(FFBlocks.WARM_THERMALSLATE_WALL.get());
+
+        generator.createCrossBlockWithDefaultItem(FFBlocks.DEAD_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
     }
 
     @Override

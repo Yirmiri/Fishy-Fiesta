@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:warm_thermalslate_stairs_from_warm_thermalslate_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_warm_thermalslate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:warm_thermalslate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_warm_thermalslate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:warm_thermalslate_stairs_from_warm_thermalslate_stonecutting"
+    ]
+  }
+}

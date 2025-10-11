@@ -25,6 +25,8 @@ public class FishyFiesta {
     //Clam block sounds
     //Bluepetra sounds
     //Tetrite sounds
+    //Thermalslate sounds
     //Natural clams
     //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
+    //Fix LightTexture changes in ui
 }

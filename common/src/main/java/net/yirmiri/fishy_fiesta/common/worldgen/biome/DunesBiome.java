@@ -8,7 +8,6 @@ import net.minecraft.sounds.Musics;
 import net.minecraft.world.level.biome.*;
 import net.minecraft.world.level.levelgen.carver.ConfiguredWorldCarver;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
-import net.yirmiri.fishy_fiesta.common.util.FFBiomeFeatures;
 
 public class DunesBiome {
     public static Biome create(BootstrapContext<Biome> ctx) {

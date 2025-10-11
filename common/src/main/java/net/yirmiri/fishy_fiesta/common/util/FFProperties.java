@@ -12,9 +12,12 @@ public class FFProperties {
     public static class BlockP {
         //MISC
         public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DRIPSTONE_BLOCK);
+        public static final BlockBehaviour.Properties DEAD_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS).sound(SoundType.GRASS);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
+        public static final BlockBehaviour.Properties THERMALSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
+
         public static final BlockBehaviour.Properties BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE);
         public static final BlockBehaviour.Properties POLISHED_BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.POLISHED_DEEPSLATE);
         public static final BlockBehaviour.Properties BLUEPETRA_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE_BRICKS);

@@ -39,6 +39,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.CROWN.get());
 
+                        //NATURE
+                        entry.accept(FFBlocks.DEAD_SEAGRASS.get());
+
                         //BLUEPETRA
                         entry.accept(FFBlocks.BLUEPETRA.get());
                         entry.accept(FFBlocks.BLUEPETRA_STAIRS.get());
@@ -54,6 +57,19 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_WALL.get());
+
+                        //THERMALSLATE
+                        entry.accept(FFBlocks.COLD_THERMALSLATE.get());
+                        entry.accept(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
+                        entry.accept(FFBlocks.COLD_THERMALSLATE_SLAB.get());
+                        entry.accept(FFBlocks.COLD_THERMALSLATE_WALL.get());
+                        entry.accept(FFBlocks.COLD_THERMALSLATE_VENT.get());
+
+                        entry.accept(FFBlocks.WARM_THERMALSLATE.get());
+                        entry.accept(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
+                        entry.accept(FFBlocks.WARM_THERMALSLATE_SLAB.get());
+                        entry.accept(FFBlocks.WARM_THERMALSLATE_WALL.get());
+                        entry.accept(FFBlocks.WARM_THERMALSLATE_VENT.get());
 
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());
