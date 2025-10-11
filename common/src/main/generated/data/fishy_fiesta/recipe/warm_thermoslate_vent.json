@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "fishy_fiesta:warm_thermoslate"
+    },
+    "@": {
+      "item": "minecraft:fire_charge"
+    }
+  },
+  "pattern": [
+    "# #",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "fishy_fiesta:warm_thermoslate_vent"
+  }
+}

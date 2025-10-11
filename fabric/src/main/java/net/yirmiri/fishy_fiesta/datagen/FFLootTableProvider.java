@@ -35,19 +35,22 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
         dropSelf(FFBlocks.CLAM.get());
 
-        dropSelf(FFBlocks.COLD_THERMALSLATE.get());
-        dropSelf(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
-        add(FFBlocks.COLD_THERMALSLATE_SLAB.get(), createSlabItemTable(FFBlocks.COLD_THERMALSLATE_SLAB.get()));
-        dropSelf(FFBlocks.COLD_THERMALSLATE_WALL.get());
-        dropSelf(FFBlocks.COLD_THERMALSLATE_VENT.get());
+        dropSelf(FFBlocks.COLD_THERMOSLATE.get());
+        dropSelf(FFBlocks.COLD_THERMOSLATE_STAIRS.get());
+        add(FFBlocks.COLD_THERMOSLATE_SLAB.get(), createSlabItemTable(FFBlocks.COLD_THERMOSLATE_SLAB.get()));
+        dropSelf(FFBlocks.COLD_THERMOSLATE_WALL.get());
+        dropSelf(FFBlocks.COLD_THERMOSLATE_VENT.get());
 
-        dropSelf(FFBlocks.WARM_THERMALSLATE.get());
-        dropSelf(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
-        add(FFBlocks.WARM_THERMALSLATE_SLAB.get(), createSlabItemTable(FFBlocks.WARM_THERMALSLATE_SLAB.get()));
-        dropSelf(FFBlocks.WARM_THERMALSLATE_WALL.get());
-        dropSelf(FFBlocks.WARM_THERMALSLATE_VENT.get());
+        dropSelf(FFBlocks.WARM_THERMOSLATE.get());
+        dropSelf(FFBlocks.WARM_THERMOSLATE_STAIRS.get());
+        add(FFBlocks.WARM_THERMOSLATE_SLAB.get(), createSlabItemTable(FFBlocks.WARM_THERMOSLATE_SLAB.get()));
+        dropSelf(FFBlocks.WARM_THERMOSLATE_WALL.get());
+        dropSelf(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
         add(FFBlocks.DEAD_SEAGRASS.get(), createGrassDrops(FFBlocks.DEAD_SEAGRASS.get()));
+        dropSelf(FFBlocks.DUNE_SAND.get());
+        dropSelf(FFBlocks.MOSSY_SANDSTONE.get());
+        dropSelf(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
     }
 
     private void addDyedRiverRocks() {

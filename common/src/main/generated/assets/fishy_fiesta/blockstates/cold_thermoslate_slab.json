@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "fishy_fiesta:block/cold_thermoslate_slab"
+    },
+    "type=double": {
+      "model": "fishy_fiesta:block/cold_thermoslate"
+    },
+    "type=top": {
+      "model": "fishy_fiesta:block/cold_thermoslate_slab_top"
+    }
+  }
+}

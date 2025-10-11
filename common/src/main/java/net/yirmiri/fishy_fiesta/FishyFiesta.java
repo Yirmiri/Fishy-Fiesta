@@ -18,6 +18,7 @@ public class FishyFiesta {
         FFEntities.loadEntities();
         FFEffects.loadEffects();
         FFBiomePlacements.loadBiomePlacements();
+        FFRegistries.loadRegistries();
     }
 
     //TODO
@@ -29,4 +30,5 @@ public class FishyFiesta {
     //Natural clams
     //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
     //Fix LightTexture changes in ui
+    //Thermal vents restore air
 }

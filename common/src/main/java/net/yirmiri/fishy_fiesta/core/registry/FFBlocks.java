@@ -2,14 +2,17 @@ package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.common.publicized.PublicStairBlock;
 import net.azurune.runiclib.core.platform.Services;
+import net.minecraft.util.ColorRGBA;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.ColoredFallingBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.WallBlock;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.ClamBlock;
 import net.yirmiri.fishy_fiesta.common.block.DeadSeagrassBlock;
 import net.yirmiri.fishy_fiesta.common.block.ThermalVentBlock;
+import net.yirmiri.fishy_fiesta.common.block.WaterloggedLayerBlock;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
 import java.util.HashMap;
@@ -19,19 +22,23 @@ public class FFBlocks {
     //MISC
     public static final Supplier<Block> CLAM = register("clam", () -> new ClamBlock(FFProperties.BlockP.CLAM), true);
     public static final Supplier<Block> DEAD_SEAGRASS = register("dead_seagrass", () -> new DeadSeagrassBlock(FFProperties.BlockP.DEAD_SEAGRASS), true);
+    public static final Supplier<Block> DUNE_SAND = register("dune_sand", () -> new ColoredFallingBlock(new ColorRGBA(14406560), FFProperties.BlockP.DUNE_SAND), true);
+    public static final Supplier<Block> DUNE_SAND_LAYER = register("dune_sand_layer", () -> new WaterloggedLayerBlock(FFProperties.BlockP.DUNE_SAND_LAYER), true);
+    public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
+    public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
 
-    //THERMALSLATE
-    public static final Supplier<Block> COLD_THERMALSLATE_VENT = register("cold_thermalslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> COLD_THERMALSLATE = register("cold_thermalslate", () -> new Block(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> COLD_THERMALSLATE_STAIRS = register("cold_thermalslate_stairs", () -> new PublicStairBlock(COLD_THERMALSLATE.get().defaultBlockState(), FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> COLD_THERMALSLATE_SLAB = register("cold_thermalslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> COLD_THERMALSLATE_WALL = register("cold_thermalslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMALSLATE), true);
+    //THERMOSLATE
+    public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> COLD_THERMOSLATE = register("cold_thermoslate", () -> new Block(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_STAIRS = register("cold_thermoslate_stairs", () -> new PublicStairBlock(COLD_THERMOSLATE.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_SLAB = register("cold_thermoslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_WALL = register("cold_thermoslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE), true);
 
-    public static final Supplier<Block> WARM_THERMALSLATE_VENT = register("warm_thermalslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> WARM_THERMALSLATE = register("warm_thermalslate", () -> new Block(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> WARM_THERMALSLATE_STAIRS = register("warm_thermalslate_stairs", () -> new PublicStairBlock(WARM_THERMALSLATE.get().defaultBlockState(), FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> WARM_THERMALSLATE_SLAB = register("warm_thermalslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMALSLATE), true);
-    public static final Supplier<Block> WARM_THERMALSLATE_WALL = register("warm_thermalslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMALSLATE), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_VENT = register("warm_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> WARM_THERMOSLATE = register("warm_thermoslate", () -> new Block(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_STAIRS = register("warm_thermoslate_stairs", () -> new PublicStairBlock(WARM_THERMOSLATE.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_SLAB = register("warm_thermoslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_WALL = register("warm_thermoslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE), true);
     
     //BLUEPETRA
     public static final Supplier<Block> BLUEPETRA = register("bluepetra", () -> new Block(FFProperties.BlockP.BLUEPETRA), true);

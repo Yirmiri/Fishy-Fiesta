@@ -6,6 +6,7 @@ import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 
 public class FFProperties {
@@ -13,10 +14,13 @@ public class FFProperties {
         //MISC
         public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties DEAD_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS).sound(SoundType.GRASS);
+        public static final BlockBehaviour.Properties DUNE_SAND = BlockBehaviour.Properties.ofFullCopy(Blocks.SAND);
+        public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
+        public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
-        public static final BlockBehaviour.Properties THERMALSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
+        public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
 
         public static final BlockBehaviour.Properties BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE);
         public static final BlockBehaviour.Properties POLISHED_BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.POLISHED_DEEPSLATE);

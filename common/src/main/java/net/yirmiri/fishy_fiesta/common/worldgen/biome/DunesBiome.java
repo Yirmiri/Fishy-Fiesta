@@ -8,6 +8,7 @@ import net.minecraft.sounds.Musics;
 import net.minecraft.world.level.biome.*;
 import net.minecraft.world.level.levelgen.carver.ConfiguredWorldCarver;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
+import net.yirmiri.fishy_fiesta.common.util.FFFeaturePlacements;
 
 public class DunesBiome {
     public static Biome create(BootstrapContext<Biome> ctx) {
@@ -29,12 +30,13 @@ public class DunesBiome {
         BiomeDefaultFeatures.addDefaultMushrooms(generation);
         BiomeDefaultFeatures.addDefaultExtraVegetation(generation);
         BiomeDefaultFeatures.addDefaultSeagrass(generation);
+        FFFeaturePlacements.addSeagrassWarm(generation);
 
         //EFFECTS
         BiomeSpecialEffects effects = new BiomeSpecialEffects.Builder()
                 .fogColor(12638463)
-                .grassColorOverride(0xb6c453)
-                .foliageColorOverride(0xa2b328)
+                //.grassColorOverride(0xb6c453)
+                //.foliageColorOverride(0xa2b328)
                 .waterColor(0x3f3eb3)
                 .waterFogColor(0x050521)
                 .skyColor(0x7484fb)
@@ -44,7 +46,7 @@ public class DunesBiome {
 
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(true)
-                .temperature(0.4F)
+                .temperature(0.5F)
                 .downfall(0.5F)
                 .specialEffects(effects)
                 .mobSpawnSettings(spawns.build())

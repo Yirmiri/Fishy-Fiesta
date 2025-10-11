@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "fishy_fiesta:block/warm_thermoslate",
+    "side": "fishy_fiesta:block/warm_thermoslate",
+    "top": "fishy_fiesta:block/warm_thermoslate"
+  }
+}

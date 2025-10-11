@@ -4,9 +4,12 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -46,9 +49,15 @@ public class ThermalVentBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public void stepOn(Level level, BlockPos pos, BlockState state, Entity entity) {
-        if (!entity.isSteppingCarefully() && entity instanceof LivingEntity) {
-            if (state.getValue(WATERLOGGED)) {
-                entity.hurt(level.damageSources().hotFloor(), 2.0F);
+        if (entity instanceof LivingEntity living) {
+            if (!living.isSteppingCarefully()) {
+                if (state.getValue(WATERLOGGED)) {
+                    living.hurt(level.damageSources().hotFloor(), 2.0F);
+                }
+            }
+
+            if (living.getAirSupply() != living.getMaxAirSupply() || !living.hasEffect(MobEffects.WATER_BREATHING) || !living.canBreatheUnderwater()) {
+                living.setAirSupply(living.getAirSupply() + 2);
             }
         }
         super.stepOn(level, pos, state, entity);

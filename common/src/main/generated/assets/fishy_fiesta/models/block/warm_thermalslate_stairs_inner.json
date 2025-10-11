@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "fishy_fiesta:block/warm_thermalslate",
-    "side": "fishy_fiesta:block/warm_thermalslate",
-    "top": "fishy_fiesta:block/warm_thermalslate"
-  }
-}

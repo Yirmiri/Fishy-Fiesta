@@ -39,6 +39,11 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.CROWN.get());
 
+                        entry.accept(FFBlocks.DUNE_SAND.get());
+                        entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
+                        entry.accept(FFBlocks.MOSSY_SANDSTONE.get());
+                        entry.accept(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
+
                         //NATURE
                         entry.accept(FFBlocks.DEAD_SEAGRASS.get());
 
@@ -59,17 +64,17 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_WALL.get());
 
                         //THERMALSLATE
-                        entry.accept(FFBlocks.COLD_THERMALSLATE.get());
-                        entry.accept(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
-                        entry.accept(FFBlocks.COLD_THERMALSLATE_SLAB.get());
-                        entry.accept(FFBlocks.COLD_THERMALSLATE_WALL.get());
-                        entry.accept(FFBlocks.COLD_THERMALSLATE_VENT.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_STAIRS.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_SLAB.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_WALL.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_VENT.get());
 
-                        entry.accept(FFBlocks.WARM_THERMALSLATE.get());
-                        entry.accept(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
-                        entry.accept(FFBlocks.WARM_THERMALSLATE_SLAB.get());
-                        entry.accept(FFBlocks.WARM_THERMALSLATE_WALL.get());
-                        entry.accept(FFBlocks.WARM_THERMALSLATE_VENT.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_STAIRS.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_SLAB.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_WALL.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());

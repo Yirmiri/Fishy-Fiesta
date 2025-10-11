@@ -41,17 +41,20 @@ public class FFModelProvider extends FabricModelProvider {
         bluepetraBricks.slab(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
         bluepetraBricks.wall(FFBlocks.BLUEPETRA_BRICK_WALL.get());
 
-        BlockModelGenerators.BlockFamilyProvider coldThermalslate = generator.family(FFBlocks.COLD_THERMALSLATE.get());
-        coldThermalslate.stairs(FFBlocks.COLD_THERMALSLATE_STAIRS.get());
-        coldThermalslate.slab(FFBlocks.COLD_THERMALSLATE_SLAB.get());
-        coldThermalslate.wall(FFBlocks.COLD_THERMALSLATE_WALL.get());
+        BlockModelGenerators.BlockFamilyProvider coldThermalslate = generator.family(FFBlocks.COLD_THERMOSLATE.get());
+        coldThermalslate.stairs(FFBlocks.COLD_THERMOSLATE_STAIRS.get());
+        coldThermalslate.slab(FFBlocks.COLD_THERMOSLATE_SLAB.get());
+        coldThermalslate.wall(FFBlocks.COLD_THERMOSLATE_WALL.get());
 
-        BlockModelGenerators.BlockFamilyProvider warmThermalslate = generator.family(FFBlocks.WARM_THERMALSLATE.get());
-        warmThermalslate.stairs(FFBlocks.WARM_THERMALSLATE_STAIRS.get());
-        warmThermalslate.slab(FFBlocks.WARM_THERMALSLATE_SLAB.get());
-        warmThermalslate.wall(FFBlocks.WARM_THERMALSLATE_WALL.get());
+        BlockModelGenerators.BlockFamilyProvider warmThermalslate = generator.family(FFBlocks.WARM_THERMOSLATE.get());
+        warmThermalslate.stairs(FFBlocks.WARM_THERMOSLATE_STAIRS.get());
+        warmThermalslate.slab(FFBlocks.WARM_THERMOSLATE_SLAB.get());
+        warmThermalslate.wall(FFBlocks.WARM_THERMOSLATE_WALL.get());
 
         generator.createCrossBlockWithDefaultItem(FFBlocks.DEAD_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
+        generator.family(FFBlocks.DUNE_SAND.get());
+
+        //createDuneSandBlocks(generator);
     }
 
     @Override
@@ -73,4 +76,25 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SACABAMBASPIS_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
     }
+
+//    private void createDuneSandBlocks(BlockModelGenerators generator) {
+//        TextureMapping textureMapping = TextureMapping.cube(FFBlocks.DUNE_SAND_LAYER.get());
+//        ResourceLocation resourceLocation = ModelTemplates.CUBE_ALL.create(FFBlocks.DUNE_SAND.get(), textureMapping, generator.modelOutput);
+//        generator.blockStateOutput.accept(MultiVariantGenerator.multiVariant(FFBlocks.DUNE_SAND_LAYER.get()).with(PropertyDispatch.property(BlockStateProperties.LAYERS).generate((integer) -> {
+//            Variant var10000 = Variant.variant();
+//            VariantProperty var10001 = VariantProperties.MODEL;
+//            ResourceLocation var2;
+//            if (integer < 8) {
+//                Block var10002 = FFBlocks.DUNE_SAND_LAYER.get();
+//                int var10003 = integer;
+//                var2 = ModelLocationUtils.getModelLocation(var10002, "_height" + var10003 * 2);
+//            } else {
+//                var2 = resourceLocation;
+//            }
+//
+//            return var10000.with(var10001, var2);
+//        })));
+//        generator.delegateItemModel(FFBlocks.DUNE_SAND_LAYER.get(), ModelLocationUtils.getModelLocation(FFBlocks.DUNE_SAND_LAYER.get(), "_height2"));
+//        generator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(FFBlocks.DUNE_SAND.get(), resourceLocation));
+//    }
 }

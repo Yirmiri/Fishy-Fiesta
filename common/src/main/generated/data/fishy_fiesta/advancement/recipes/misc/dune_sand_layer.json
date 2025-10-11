@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dune_sand": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:dune_sand"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "fishy_fiesta:dune_sand_layer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dune_sand"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "fishy_fiesta:dune_sand_layer"
+    ]
+  }
+}
