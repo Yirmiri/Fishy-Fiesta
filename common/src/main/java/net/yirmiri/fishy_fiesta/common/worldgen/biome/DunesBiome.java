@@ -22,6 +22,8 @@ public class DunesBiome {
         //GENERATION
         BiomeGenerationSettings.Builder generation = new BiomeGenerationSettings.Builder(placedFeatures, worldCarvers);
 
+        BiomeDefaultFeatures.addDefaultCarversAndLakes(generation);
+        BiomeDefaultFeatures.addDefaultUndergroundVariety(generation);
         BiomeDefaultFeatures.addDefaultOres(generation);
         BiomeDefaultFeatures.addDefaultSoftDisks(generation);
         //BiomeDefaultFeatures.addWaterTrees(generation);
@@ -37,8 +39,8 @@ public class DunesBiome {
                 .fogColor(12638463)
                 //.grassColorOverride(0xb6c453)
                 //.foliageColorOverride(0xa2b328)
-                .waterColor(0x3f3eb3)
-                .waterFogColor(0x050521)
+                .waterColor(0x3e46b3)
+                .waterFogColor(0x251b17)
                 .skyColor(0x7484fb)
                 .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
                 .backgroundMusic(Musics.UNDER_WATER)

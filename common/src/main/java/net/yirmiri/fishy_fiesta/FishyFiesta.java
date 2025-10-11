@@ -22,11 +22,13 @@ public class FishyFiesta {
     }
 
     //TODO
-    //Fix entity spawns?
+    //Fix entity spawns NeoForge?
     //Clam block sounds
     //Bluepetra sounds
+    //Bluepetra brick sounds
     //Tetrite sounds
     //Thermalslate sounds
+    //Thermalslate brick sounds
     //Natural clams
     //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
     //Fix LightTexture changes in ui

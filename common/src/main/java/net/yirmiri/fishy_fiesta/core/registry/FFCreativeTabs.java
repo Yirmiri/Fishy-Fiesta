@@ -59,6 +59,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.POLISHED_BLUEPETRA_WALL.get());
 
                         entry.accept(FFBlocks.BLUEPETRA_BRICKS.get());
+                        entry.accept(FFBlocks.CRACKED_BLUEPETRA_BRICKS.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_STAIRS.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_WALL.get());
@@ -70,11 +71,21 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.COLD_THERMOSLATE_WALL.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_VENT.get());
 
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_BRICKS.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get());
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get());
+
                         entry.accept(FFBlocks.WARM_THERMOSLATE.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_STAIRS.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_SLAB.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_WALL.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_VENT.get());
+
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_BRICKS.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get());
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get());
 
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());

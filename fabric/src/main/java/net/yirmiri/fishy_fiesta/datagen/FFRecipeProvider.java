@@ -3,10 +3,7 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.ShapedRecipeBuilder;
-import net.minecraft.data.recipes.ShapelessRecipeBuilder;
+import net.minecraft.data.recipes.*;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.DyeItem;
@@ -177,6 +174,47 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("###")
                 .unlockedBy(getHasName(FFBlocks.DUNE_SAND.get()), has(FFBlocks.DUNE_SAND.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.DUNE_SAND_LAYER.get())));
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()), RecipeCategory.BUILDING_BLOCKS, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(),
+                        0.1F, 200).unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICKS.get(), FFBlocks.COLD_THERMOSLATE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.COLD_THERMOSLATE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.COLD_THERMOSLATE.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get(), FFBlocks.COLD_THERMOSLATE.get());
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICKS.get(), FFBlocks.COLD_THERMOSLATE.get());
+
+        stairBuilder(FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.COLD_THERMOSLATE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.COLD_THERMOSLATE_BRICKS.get()), has(FFBlocks.COLD_THERMOSLATE_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.COLD_THERMOSLATE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.COLD_THERMOSLATE_BRICKS.get()), has(FFBlocks.COLD_THERMOSLATE_BRICKS.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get(), FFBlocks.COLD_THERMOSLATE_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.COLD_THERMOSLATE_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.COLD_THERMOSLATE_BRICKS.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get(), FFBlocks.COLD_THERMOSLATE_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICKS.get(), FFBlocks.WARM_THERMOSLATE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.WARM_THERMOSLATE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.WARM_THERMOSLATE.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), FFBlocks.WARM_THERMOSLATE.get());
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICKS.get(), FFBlocks.WARM_THERMOSLATE.get());
+
+        stairBuilder(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.WARM_THERMOSLATE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.WARM_THERMOSLATE_BRICKS.get()), has(FFBlocks.WARM_THERMOSLATE_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.WARM_THERMOSLATE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.WARM_THERMOSLATE_BRICKS.get()), has(FFBlocks.WARM_THERMOSLATE_BRICKS.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {

@@ -30,7 +30,7 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendIsDeepOcean();
         appendBluepetraBoulderGeneratesIn();
         appendLargeBluepetraBoulderGeneratesIn();
-        appendHasNetherFossil();
+        appendHasRuinedPortalNether();
     }
 
     private void appendIsOcean() {
@@ -51,8 +51,8 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         ;
     }
 
-    private void appendHasNetherFossil() {
-        getOrCreateRawBuilder(BiomeTags.HAS_NETHER_FOSSIL)
+    private void appendHasRuinedPortalNether() {
+        getOrCreateRawBuilder(BiomeTags.HAS_RUINED_PORTAL_NETHER)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
         ;
     }
@@ -66,6 +66,7 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     private void appendMackerelSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(TagEntry.element(Biomes.FOREST.location()))
+                .add(TagEntry.element(Biomes.RIVER.location()))
         ;
     }
 

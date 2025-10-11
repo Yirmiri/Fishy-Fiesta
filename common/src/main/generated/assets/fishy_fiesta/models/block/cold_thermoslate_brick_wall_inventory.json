@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "fishy_fiesta:block/cold_thermoslate_bricks"
+  }
+}

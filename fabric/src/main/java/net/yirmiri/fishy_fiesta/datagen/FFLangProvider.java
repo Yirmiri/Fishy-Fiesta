@@ -64,6 +64,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DUNE_SAND_LAYER.get(), "Dune Sand Layer");
         build.add(FFBlocks.MOSSY_SANDSTONE.get(), "Mossy Sandstone");
         build.add(FFBlocks.MOSSY_CHISELED_SANDSTONE.get(), "Mossy Chiseled Sandstone");
+        build.add(FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(), "Cracked Bluepetra Bricks");
+        build.add(FFBlocks.COLD_THERMOSLATE_BRICKS.get(), "Cold Thermalslate Bricks");
+        build.add(FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), "Cold Thermalslate Brick Stairs");
+        build.add(FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get(), "Cold Thermalslate Brick Slab");
+        build.add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get(), "Cold Thermalslate Brick Wall");
+        build.add(FFBlocks.WARM_THERMOSLATE_BRICKS.get(), "Warm Thermalslate Bricks");
+        build.add(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), "Warm Thermalslate Brick Stairs");
+        build.add(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), "Warm Thermalslate Brick Slab");
+        build.add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "Warm Thermalslate Brick Wall");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -128,20 +137,29 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.SACABAMBASPIS.get(), "A thought to be lost size 1 fish found in deep ancient oceans");
         addYT(build, FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "A size 1 fish that lives in deep ancient oceans");
         addYT(build, FFBlocks.COLD_THERMOSLATE.get(), "A tough rock found forming thermal vents");
-        addYT(build, FFBlocks.COLD_THERMOSLATE_STAIRS.get(), "Tough stairs constructed from thermalslate");
-        addYT(build, FFBlocks.COLD_THERMOSLATE_SLAB.get(), "Tough slabs constructed from thermalslate");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_STAIRS.get(), "Tough stairs constructed from cold thermoslate");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_SLAB.get(), "Tough slabs constructed from cold thermoslate");
         addYT(build, FFBlocks.COLD_THERMOSLATE_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
         addYT(build, FFBlocks.COLD_THERMOSLATE_VENT.get(), "Burns to the touch!");
         addYT(build, FFBlocks.DEAD_SEAGRASS.get(), "Seagrass that has died out and been covered in sand");
         addYT(build, FFBlocks.WARM_THERMOSLATE.get(), "A tough rock found forming thermal vents");
-        addYT(build, FFBlocks.WARM_THERMOSLATE_STAIRS.get(), "Tough stairs constructed from thermalslate");
-        addYT(build, FFBlocks.WARM_THERMOSLATE_SLAB.get(), "Tough slabs constructed from thermalslate");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_STAIRS.get(), "Tough stairs constructed from warm thermoslate");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_SLAB.get(), "Tough slabs constructed from warm thermoslate");
         addYT(build, FFBlocks.WARM_THERMOSLATE_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
         addYT(build, FFBlocks.WARM_THERMOSLATE_VENT.get(), "Burns even more to the touch!!!");
         addYT(build, FFBlocks.DUNE_SAND.get(), "Sand that has been pushed into wavy patterns");
         addYT(build, FFBlocks.DUNE_SAND_LAYER.get(), "Wavy sand that has built up in a layer");
         addYT(build, FFBlocks.MOSSY_SANDSTONE.get(), "Yet another mossy block");
         addYT(build, FFBlocks.MOSSY_CHISELED_SANDSTONE.get(), "Yet another yet another mossy block");
+        addYT(build, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(), "Bluepetra bricks that took a beating");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_BRICKS.get(), "Cold thermoslate compacted into bricks");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), "Tough stairs constructed from cold thermoslate bricks");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get(), "Tough slabs constructed from cold thermoslate bricks");
+        addYT(build, FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_BRICKS.get(), "Warm thermoslate compacted into bricks");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), "Tough stairs constructed from warm thermoslate bricks");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), "Tough slabs constructed from warm thermoslate bricks");
+        addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

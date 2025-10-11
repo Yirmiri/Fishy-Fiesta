@@ -23,7 +23,7 @@ public abstract class LightTextureMixin {
     private static int ticksSinceUpdate = 0;
     private static final int UPDATE_INTERVAL = 10;
 
-    @Inject(method = {"getBrightness(Lnet/minecraft/world/level/dimension/DimensionType;I)F"}, cancellable = true, at = @At(value = "TAIL"))
+    @Inject(method = "getBrightness(Lnet/minecraft/world/level/dimension/DimensionType;I)F", cancellable = true, at = @At(value = "TAIL"))
     private static void fishyFiesta$getBrightness(DimensionType dimensionType, int lightLevel, CallbackInfoReturnable<Float> cir) {
         Minecraft minecraft = Minecraft.getInstance();
         ClientLevel clientlevel = minecraft.level;

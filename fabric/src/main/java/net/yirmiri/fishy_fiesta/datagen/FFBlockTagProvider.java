@@ -33,12 +33,22 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.COLD_THERMOSLATE_STAIRS.get())
                 .add(FFBlocks.COLD_THERMOSLATE_SLAB.get())
                 .add(FFBlocks.COLD_THERMOSLATE_WALL.get())
+                
+                .add(FFBlocks.COLD_THERMOSLATE_BRICKS.get())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
 
                 .add(FFBlocks.WARM_THERMOSLATE_VENT.get())
                 .add(FFBlocks.WARM_THERMOSLATE.get())
                 .add(FFBlocks.WARM_THERMOSLATE_STAIRS.get())
                 .add(FFBlocks.WARM_THERMOSLATE_SLAB.get())
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
+
+                .add(FFBlocks.WARM_THERMOSLATE_BRICKS.get())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
 
                 .add(FFBlocks.BLUEPETRA.get())
                 .add(FFBlocks.BLUEPETRA_STAIRS.get())
@@ -54,6 +64,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.BLUEPETRA_BRICK_STAIRS.get())
                 .add(FFBlocks.BLUEPETRA_BRICK_SLAB.get())
                 .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
+                .add(FFBlocks.CRACKED_BLUEPETRA_BRICKS.get())
 
                 .add(FFBlocks.MOSSY_SANDSTONE.get())
                 .add(FFBlocks.MOSSY_CHISELED_SANDSTONE.get())
@@ -78,6 +89,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
                 .add(FFBlocks.COLD_THERMOSLATE_WALL.get())
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
         ;
     }
 

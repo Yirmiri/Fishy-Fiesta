@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:warm_thermoslate_brick_wall_from_warm_thermoslate_bricks_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_warm_thermoslate_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:warm_thermoslate_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_warm_thermoslate_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:warm_thermoslate_brick_wall_from_warm_thermoslate_bricks_stonecutting"
+    ]
+  }
+}

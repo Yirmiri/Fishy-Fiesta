@@ -21,6 +21,7 @@ public class FFProperties {
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
         public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
+        public static final BlockBehaviour.Properties THERMOSLATE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
 
         public static final BlockBehaviour.Properties BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE);
         public static final BlockBehaviour.Properties POLISHED_BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.POLISHED_DEEPSLATE);

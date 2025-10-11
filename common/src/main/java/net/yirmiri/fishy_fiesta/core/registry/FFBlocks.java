@@ -34,11 +34,21 @@ public class FFBlocks {
     public static final Supplier<Block> COLD_THERMOSLATE_SLAB = register("cold_thermoslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> COLD_THERMOSLATE_WALL = register("cold_thermoslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE), true);
 
+    public static final Supplier<Block> COLD_THERMOSLATE_BRICKS = register("cold_thermoslate_bricks", () -> new Block(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_BRICK_STAIRS = register("cold_thermoslate_brick_stairs", () -> new PublicStairBlock(COLD_THERMOSLATE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_BRICK_SLAB = register("cold_thermoslate_brick_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> COLD_THERMOSLATE_BRICK_WALL = register("cold_thermoslate_brick_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+
     public static final Supplier<Block> WARM_THERMOSLATE_VENT = register("warm_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> WARM_THERMOSLATE = register("warm_thermoslate", () -> new Block(FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> WARM_THERMOSLATE_STAIRS = register("warm_thermoslate_stairs", () -> new PublicStairBlock(WARM_THERMOSLATE.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> WARM_THERMOSLATE_SLAB = register("warm_thermoslate_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> WARM_THERMOSLATE_WALL = register("warm_thermoslate_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE), true);
+
+    public static final Supplier<Block> WARM_THERMOSLATE_BRICKS = register("warm_thermoslate_bricks", () -> new Block(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_BRICK_STAIRS = register("warm_thermoslate_brick_stairs", () -> new PublicStairBlock(WARM_THERMOSLATE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_BRICK_SLAB = register("warm_thermoslate_brick_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
+    public static final Supplier<Block> WARM_THERMOSLATE_BRICK_WALL = register("warm_thermoslate_brick_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
     
     //BLUEPETRA
     public static final Supplier<Block> BLUEPETRA = register("bluepetra", () -> new Block(FFProperties.BlockP.BLUEPETRA), true);
@@ -55,6 +65,7 @@ public class FFBlocks {
     public static final Supplier<Block> BLUEPETRA_BRICK_STAIRS = register("bluepetra_brick_stairs", () -> new PublicStairBlock(BLUEPETRA_BRICKS.get().defaultBlockState(), FFProperties.BlockP.BLUEPETRA_BRICKS), true);
     public static final Supplier<Block> BLUEPETRA_BRICK_SLAB = register("bluepetra_brick_slab", () -> new SlabBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
     public static final Supplier<Block> BLUEPETRA_BRICK_WALL = register("bluepetra_brick_wall", () -> new WallBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+    public static final Supplier<Block> CRACKED_BLUEPETRA_BRICKS = register("cracked_bluepetra_bricks", () -> new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
 
     //RIVER ROCKS
     public static final Supplier<Block> RIVER_ROCKS = register("river_rocks", () -> new Block(FFProperties.BlockP.RIVER_ROCKS), true);
