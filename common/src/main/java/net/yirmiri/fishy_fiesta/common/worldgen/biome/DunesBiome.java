@@ -36,11 +36,11 @@ public class DunesBiome {
 
         //EFFECTS
         BiomeSpecialEffects effects = new BiomeSpecialEffects.Builder()
-                .fogColor(12638463)
+                //.fogColor(12638463)
                 //.grassColorOverride(0xb6c453)
                 //.foliageColorOverride(0xa2b328)
-                .waterColor(0x3e46b3)
-                .waterFogColor(0x251b17)
+                .waterColor(0x47518c)
+                .waterFogColor(0x0e0b09)
                 .skyColor(0x7484fb)
                 .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
                 .backgroundMusic(Musics.UNDER_WATER)

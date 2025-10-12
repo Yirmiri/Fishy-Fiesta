@@ -13,7 +13,9 @@
     "client.GuiMixin",
     "client.ItemRendererMixin",
     "client.LightTextureMixin",
-    "client.ModelBakeryMixin"
+    "client.LocalPlayerMixin",
+    "client.ModelBakeryMixin",
+    "client.UnderwaterAmbientSoundHandlerMixin"
   ],
   "server": [],
   "injectors": {

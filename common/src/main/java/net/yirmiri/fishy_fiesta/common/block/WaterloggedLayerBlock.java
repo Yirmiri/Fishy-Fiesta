@@ -31,9 +31,10 @@ public class WaterloggedLayerBlock extends SnowLayerBlock implements SimpleWater
         super(properties);
     }
 
-    @Override //maybe keep in line with snow layer??
+    @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
-        return true;
+        return state.is(BlockTags.SNOW_LAYER_CAN_SURVIVE_ON) || Block.isFaceFull(state.getCollisionShape(level, pos.below()), Direction.UP)
+                || state.is(this) && state.getValue(LAYERS) == 8;
     }
 
     @Override
