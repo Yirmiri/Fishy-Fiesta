@@ -16,34 +16,22 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Blocks;
+import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
-public class MackerelEntity extends AbstractSchoolingFish {
-    private float previousPitch;
-    private float currentPitch;
-
+public class MackerelEntity extends AbstractCoolerFish {
     public MackerelEntity(EntityType<MackerelEntity> entityType, Level level) {
-        super(FFEntities.MACKEREL.get(), level);
-    }
-
-    @Override
-    public void tick() {
-        super.tick();
-        this.previousPitch = this.currentPitch;
-        this.currentPitch = Mth.lerp(0.2F, this.currentPitch, (float) Mth.clamp(this.getDeltaMovement().y * 100, -45, 45));
-    }
-
-    public float getPitch(float partialTicks) {
-        return Mth.lerp(partialTicks, this.previousPitch, this.currentPitch);
+        super(45, FFEntities.MACKEREL.get(), level);
     }
 
     public static boolean canSpawn(EntityType<MackerelEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
-        boolean biomeCondition = biome.is(FFTags.BiomeT.MACKEREL_SPAWNS_IN);
+        boolean biomeCondition = biome.is(FFTags.BiomeT.MACKEREL_SPAWNS_IN) || biome.is(Biomes.FOREST);
 
         return basicCondition && biomeCondition;
     }

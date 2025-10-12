@@ -9,6 +9,8 @@
   "downfall": 0.5,
   "effects": {
     "fog_color": 12638463,
+    "foliage_color": 10662696,
+    "grass_color": 11977811,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -22,8 +24,8 @@
       "sound": "minecraft:music.under_water"
     },
     "sky_color": 7636219,
-    "water_color": 4081331,
-    "water_fog_color": 2431767
+    "water_color": 4673932,
+    "water_fog_color": 920329
   },
   "features": [
     [],

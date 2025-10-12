@@ -8,6 +8,7 @@ import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.item.CrownItem;
+import net.yirmiri.fishy_fiesta.common.item.UseTimeItem;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
 import java.util.function.Supplier;
@@ -29,10 +30,15 @@ public class FFItems {
     public static final Supplier<Item> COOKED_MACKEREL = register("cooked_mackerel", () -> new Item(FFProperties.ItemP.COOKED_MACKEREL));
     public static final Supplier<Item> MACKEREL_BUCKET = register("mackerel_bucket", () -> new MobBucketItem(FFEntities.MACKEREL.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    //MACKEREL
-    public static final Supplier<Item> SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", () -> new SpawnEggItem(FFEntities.SACABAMBASPIS.get(), 0x4f423a, 0xb9a78b, FFProperties.ItemP.GENERIC));
+    //SACABAMBASPIS
+    public static final Supplier<Item> SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", () -> new SpawnEggItem(FFEntities.SACABAMBASPIS.get(), 0x68564b, 0xb9a78b, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SACABAMBASPIS = register("sacabambaspis", () -> new Item(FFProperties.ItemP.SACABAMBASPIS));
     public static final Supplier<Item> SACABAMBASPIS_BUCKET = register("sacabambaspis_bucket", () -> new MobBucketItem(FFEntities.SACABAMBASPIS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //GOLDFISH
+    public static final Supplier<Item> GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", () -> new SpawnEggItem(FFEntities.GOLDFISH.get(), 0xf6721e, 0xffaa21, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> GOLDFISH = register("goldfish", () -> new UseTimeItem(48, FFProperties.ItemP.GOLDFISH));
+    public static final Supplier<Item> GOLDFISH_BUCKET = register("goldfish_bucket", () -> new MobBucketItem(FFEntities.GOLDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return Services.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);

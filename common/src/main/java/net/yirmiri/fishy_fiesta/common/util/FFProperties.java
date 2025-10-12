@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -40,6 +41,7 @@ public class FFProperties {
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
         public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
+        public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
     }
 
     public static class FoodP {
@@ -47,5 +49,6 @@ public class FFProperties {
         public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
         public static final FoodProperties COOKED_MACKEREL = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties SACABAMBASPIS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build();
+        public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
     }
 }

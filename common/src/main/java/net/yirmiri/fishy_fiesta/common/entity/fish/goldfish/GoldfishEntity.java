@@ -1,0 +1,126 @@
+package net.yirmiri.fishy_fiesta.common.entity.fish.goldfish;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.FluidTags;
+import net.minecraft.util.Mth;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.DifficultyInstance;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.MobSpawnType;
+import net.minecraft.world.entity.SpawnGroupData;
+import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.animal.AbstractSchoolingFish;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.Blocks;
+import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+import org.jetbrains.annotations.NotNull;
+
+public class GoldfishEntity extends AbstractCoolerFish {
+    public GoldfishEntity(EntityType<GoldfishEntity> entityType, Level level) {
+        super(60, FFEntities.GOLDFISH.get(), level);
+    }
+
+    public static AttributeSupplier.Builder createAttributes() {
+        return Mob.createMobAttributes()
+                .add(Attributes.MAX_HEALTH, 8.0)
+                .add(Attributes.KNOCKBACK_RESISTANCE, 0.4)
+                .add(Attributes.SCALE, 1.0)
+                ;
+    }
+
+    public static boolean canSpawn(EntityType<GoldfishEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
+        Holder<Biome> biome = level.getBiome(pos);
+        boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
+        boolean biomeCondition = biome.is(FFTags.BiomeT.GOLDFISH_SPAWNS_IN);
+
+        return basicCondition && biomeCondition;
+    }
+
+    @Override
+    public int getMaxSchoolSize() {
+        return 2;
+    }
+
+    @Override
+    public ItemStack getBucketItemStack() {
+        return new ItemStack(FFItems.GOLDFISH_BUCKET.get());
+    }
+
+    @Override
+    protected SoundEvent getAmbientSound() {
+        return SoundEvents.SALMON_AMBIENT;
+    }
+
+    @Override
+    protected SoundEvent getDeathSound() {
+        return SoundEvents.SALMON_DEATH;
+    }
+
+    @Override
+    protected SoundEvent getHurtSound(DamageSource source) {
+        return SoundEvents.SALMON_HURT;
+    }
+
+    @Override
+    protected SoundEvent getFlopSound() {
+        return SoundEvents.SALMON_FLOP;
+    }
+
+    @Override
+    public void aiStep() {
+        if (RandomSource.create().nextFloat() < 0.02F) {
+            verticalCollision = true;
+        }
+        super.aiStep();
+        verticalCollision = false;
+    }
+
+    @Override
+    public SpawnGroupData finalizeSpawn(ServerLevelAccessor world, DifficultyInstance difficulty, MobSpawnType spawnReason, SpawnGroupData entityData) {
+        if (spawnReason == MobSpawnType.BUCKET) {
+            return entityData;
+        } else if (this.getAttribute(Attributes.SCALE) != null) {
+            this.getAttribute(Attributes.SCALE).setBaseValue(1.0F + (random.nextFloat() < 0.1F ? 1.0F : 0.0F));
+            return super.finalizeSpawn(world, difficulty, spawnReason, entityData);
+        } else {
+            return super.finalizeSpawn(world, difficulty, spawnReason, entityData);
+        }
+    }
+
+    @Override
+    public void saveToBucketTag(ItemStack stack) {
+        super.saveToBucketTag(stack);
+        if (this.getAttribute(Attributes.SCALE) != null) {
+            CustomData.update(DataComponents.BUCKET_ENTITY_DATA, stack, (tag) -> tag.putInt("Scale", (int) this.getAttribute(Attributes.SCALE).getValue()));
+        }
+    }
+
+    @Override
+    public void loadFromBucketTag(CompoundTag tag) {
+        super.loadFromBucketTag(tag);
+        if (tag.contains("Scale")) {
+            this.getAttribute(Attributes.SCALE).setBaseValue(tag.getDouble("Scale"));
+        }
+    }
+
+    @Override
+    public int getMaxAirSupply() {
+        return 800;
+    }
+}

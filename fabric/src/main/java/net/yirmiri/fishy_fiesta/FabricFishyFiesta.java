@@ -9,8 +9,10 @@ import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacementType;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.SpawnPlacements;
+import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
@@ -25,18 +27,23 @@ public class FabricFishyFiesta implements ModInitializer {
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());
-        FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS.get(), MackerelEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SACABAMBASPIS.get(), SacabambaspisEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes());
 
         //ENTITY SPAWNS
         //SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
 
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.MACKEREL.get(), 2, 2, 4);
+                MobCategory.WATER_AMBIENT, FFEntities.MACKEREL.get(), 3, 2, 4);
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
 
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN),
                 MobCategory.WATER_AMBIENT, FFEntities.SACABAMBASPIS.get(), 3, 1, 3);
         SpawnPlacements.register(FFEntities.SACABAMBASPIS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SacabambaspisEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN),
+                MobCategory.WATER_AMBIENT, FFEntities.GOLDFISH.get(), 2, 1, 1);
+        SpawnPlacements.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, GoldfishEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.BLUEPETRA_BOULDER_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

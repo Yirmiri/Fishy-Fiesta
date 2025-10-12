@@ -1,10 +1,11 @@
-// 1.21.1	2025-10-12T01:15:23.7158201	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2025-10-12T16:08:17.8023992	Fishy Fiesta/Tags for minecraft:worldgen/biome
 ec7bbb0c9b5fc5378f8716f54862806404f04360 data\fishy_fiesta\tags\worldgen\biome\large_bluepetra_boulder_generates_in.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\is_deep_ocean.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\has_structure\shipwreck.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\has_structure\ruined_portal_nether.json
-09207fb54234a254a7f6687d2c6c41dbc15ccac4 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
+d0700d316a229c4f2b2bea5f22b15945fce6ec87 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\is_ocean.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\minecraft\tags\worldgen\biome\plays_underwater_music.json
 492826e22a96158af6b7a5910100c05c507d27c6 data\fishy_fiesta\tags\worldgen\biome\bluepetra_boulder_generates_in.json
+d33a23eee88c57cb9b48923b3b8dab7d76698705 data\fishy_fiesta\tags\worldgen\biome\goldfish_spawns_in.json
 96105efd2affa03e4dbae1ddf7e902ae4c7a3cef data\fishy_fiesta\tags\worldgen\biome\sacabambaspis_spawns_in.json

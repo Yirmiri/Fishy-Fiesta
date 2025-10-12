@@ -9,11 +9,13 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
-import net.yirmiri.fishy_fiesta.common.util.FFModelLayers;
+import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.common.util.misc.AllurementHypnosis;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -30,6 +32,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
+
+        EntityRendererRegistry.register(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
 
         ClientTickEvents.END_CLIENT_TICK.register(AllurementHypnosis::onTick);
     }

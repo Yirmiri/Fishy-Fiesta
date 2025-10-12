@@ -31,6 +31,7 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendBluepetraBoulderGeneratesIn();
         appendLargeBluepetraBoulderGeneratesIn();
         appendHasRuinedPortalNether();
+        appendGoldfishSpawnsIn();
     }
 
     private void appendIsOcean() {
@@ -63,9 +64,17 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         ;
     }
 
+    private void appendGoldfishSpawnsIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
+                .add(TagEntry.element(Biomes.RIVER.location()))
+                .add(TagEntry.element(Biomes.SWAMP.location()))
+                .add(TagEntry.element(Biomes.MANGROVE_SWAMP.location()))
+        ;
+    }
+
     private void appendMackerelSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
-                .add(TagEntry.element(Biomes.FOREST.location()))
+                //Forest isn't here as it's hard defined due to them spawning like mad !!!
                 .add(TagEntry.element(Biomes.RIVER.location()))
         ;
     }

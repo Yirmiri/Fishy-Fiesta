@@ -26,6 +26,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MACKEREL_BUCKET.get());
                         entry.accept(FFItems.MACKEREL_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.GOLDFISH.get());
+                        entry.accept(FFItems.GOLDFISH_BUCKET.get());
+                        entry.accept(FFItems.GOLDFISH_SPAWN_EGG.get());
+
                         entry.accept(FFItems.SACABAMBASPIS.get());
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());

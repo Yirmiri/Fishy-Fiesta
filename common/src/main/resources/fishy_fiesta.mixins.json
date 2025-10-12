@@ -15,7 +15,7 @@
     "client.LightTextureMixin",
     "client.LocalPlayerMixin",
     "client.ModelBakeryMixin",
-    "client.UnderwaterAmbientSoundHandlerMixin"
+    "client.UnderwaterAmbientSoundInstancesMixin"
   ],
   "server": [],
   "injectors": {

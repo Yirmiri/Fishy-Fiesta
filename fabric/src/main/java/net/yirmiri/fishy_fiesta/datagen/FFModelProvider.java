@@ -84,5 +84,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SACABAMBASPIS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SACABAMBASPIS_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.GOLDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.GOLDFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
     }
 }

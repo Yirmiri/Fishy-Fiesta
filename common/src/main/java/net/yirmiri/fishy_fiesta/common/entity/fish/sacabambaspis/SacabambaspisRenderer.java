@@ -9,7 +9,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.FishyFiestaClient;
-import net.yirmiri.fishy_fiesta.common.util.FFModelLayers;
+import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 public class SacabambaspisRenderer extends MobRenderer<SacabambaspisEntity, SacabambaspisModel<SacabambaspisEntity>> {
     public SacabambaspisRenderer(EntityRendererProvider.Context context) {

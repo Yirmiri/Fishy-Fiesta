@@ -88,6 +88,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SACABAMBASPIS.get(), "Sacabambaspis");
         build.add(FFItems.SACABAMBASPIS_BUCKET.get(), "Sacabambaspis Bucket");
         build.add(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "Sacabambaspis Spawn Egg");
+        build.add(FFItems.GOLDFISH.get(), "Goldfish");
+        build.add(FFItems.GOLDFISH_BUCKET.get(), "Goldfish Bucket");
+        build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -160,6 +163,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), "Tough stairs constructed from warm thermoslate bricks");
         addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), "Tough slabs constructed from warm thermoslate bricks");
         addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
+        addYT(build, FFItems.GOLDFISH.get(), "A large size 1 fish found in rivers");
+        addYT(build, FFItems.GOLDFISH_SPAWN_EGG.get(), "A large size 1 fish that lives in rivers");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

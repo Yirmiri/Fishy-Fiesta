@@ -8,6 +8,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -26,11 +27,15 @@ public class NeoForgeFishyFiesta {
 
         event.register(FFEntities.SACABAMBASPIS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SacabambaspisEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                GoldfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 
     @SubscribeEvent
     public static void registerEntityAttributes(final EntityAttributeCreationEvent event) {
         event.put(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes().build());
-        event.put(FFEntities.SACABAMBASPIS.get(), MackerelEntity.createAttributes().build());
+        event.put(FFEntities.SACABAMBASPIS.get(), SacabambaspisEntity.createAttributes().build());
+        event.put(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes().build());
     }
 }

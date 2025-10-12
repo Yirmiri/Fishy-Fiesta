@@ -10,11 +10,13 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
-import net.yirmiri.fishy_fiesta.common.util.FFModelLayers;
+import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.common.util.misc.AllurementHypnosis;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -43,12 +45,14 @@ public class NeoForgeFishyFiestaClient {
     public static void onRegisterRenderersEvent(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(FFEntities.MACKEREL.get(), MackerelRenderer::new);
         event.registerEntityRenderer(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
+        event.registerEntityRenderer(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
     }
 
     @SubscribeEvent
     public static void onRegisterLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
         event.registerLayerDefinition(FFModelLayers.MACKEREL, MackerelModel::createModel);
         event.registerLayerDefinition(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
+        event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
     }
 
     @SubscribeEvent

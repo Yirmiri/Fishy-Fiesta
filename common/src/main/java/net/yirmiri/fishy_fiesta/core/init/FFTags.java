@@ -44,6 +44,7 @@ public class FFTags {
         //FISH SPAWNS
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");
         public static final TagKey<Biome> SACABAMBASPIS_SPAWNS_IN = create("sacabambaspis_spawns_in");
+        public static final TagKey<Biome> GOLDFISH_SPAWNS_IN = create("goldfish_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

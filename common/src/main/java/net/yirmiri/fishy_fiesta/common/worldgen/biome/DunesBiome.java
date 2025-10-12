@@ -36,9 +36,9 @@ public class DunesBiome {
 
         //EFFECTS
         BiomeSpecialEffects effects = new BiomeSpecialEffects.Builder()
-                //.fogColor(12638463)
-                //.grassColorOverride(0xb6c453)
-                //.foliageColorOverride(0xa2b328)
+                .fogColor(12638463)
+                .grassColorOverride(0xb6c453)
+                .foliageColorOverride(0xa2b328)
                 .waterColor(0x47518c)
                 .waterFogColor(0x0e0b09)
                 .skyColor(0x7484fb)
