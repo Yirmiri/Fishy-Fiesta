@@ -32,6 +32,8 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendLargeBluepetraBoulderGeneratesIn();
         appendHasRuinedPortalNether();
         appendGoldfishSpawnsIn();
+        appendColdThermalVentGeneratesIn();
+        appendExtraBluepetraBoulderGeneratesIn();
     }
 
     private void appendIsOcean() {
@@ -85,16 +87,28 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         ;
     }
 
+    private void appendColdThermalVentGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
     private void appendBluepetraBoulderGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.BLUEPETRA_BOULDER_GENERATES_IN)
                 .addTag(BiomeTags.IS_OCEAN.location())
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .addTag(BiomeTags.IS_DEEP_OCEAN.location())
         ;
     }
 
     private void appendLargeBluepetraBoulderGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.LARGE_BLUEPETRA_BOULDER_GENERATES_IN)
                 .addTag(BiomeTags.IS_DEEP_OCEAN.location())
+        ;
+    }
+
+    private void appendExtraBluepetraBoulderGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.EXTRA_BLUEPETRA_BOULDER_GENERATES_IN)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
         ;
     }
 }

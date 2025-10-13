@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "fishy_fiesta:dunes",
+  "features": "fishy_fiesta:dune_slope",
+  "step": "vegetal_decoration"
+}

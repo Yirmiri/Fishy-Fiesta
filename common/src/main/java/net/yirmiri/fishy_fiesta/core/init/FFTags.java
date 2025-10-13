@@ -40,6 +40,8 @@ public class FFTags {
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");
         public static final TagKey<Biome> LARGE_BLUEPETRA_BOULDER_GENERATES_IN = create("large_bluepetra_boulder_generates_in");
+        public static final TagKey<Biome> EXTRA_BLUEPETRA_BOULDER_GENERATES_IN = create("extra_bluepetra_boulder_generates_in");
+        public static final TagKey<Biome> COLD_THERMAL_VENT_GENERATES_IN = create("cold_thermal_vent_generates_in");
 
         //FISH SPAWNS
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");

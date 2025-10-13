@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": "#minecraft:is_river",
   "features": "fishy_fiesta:disk_river_rocks",
   "step": "top_layer_modification"
 }

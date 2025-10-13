@@ -1,6 +1,6 @@
 {
   "values": [
     "#minecraft:is_ocean",
-    "fishy_fiesta:dunes"
+    "#minecraft:is_deep_ocean"
   ]
 }

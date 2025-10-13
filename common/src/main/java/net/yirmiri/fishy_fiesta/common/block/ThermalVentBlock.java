@@ -17,6 +17,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.MagmaBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.state.BlockState;
@@ -31,7 +32,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class ThermalVentBlock extends Block implements SimpleWaterloggedBlock {
     public static final MapCodec<ThermalVentBlock> CODEC = simpleCodec(ThermalVentBlock::new);
 
-    private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
+    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     protected static final VoxelShape SHAPE = Block.box(3, 0, 3, 13, 16, 13);
 
     public ThermalVentBlock(Properties properties) {
@@ -65,30 +66,32 @@ public class ThermalVentBlock extends Block implements SimpleWaterloggedBlock {
 
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
-        if (state.getValue(WATERLOGGED)) {
-            double x = (double) pos.getX() + 0.5;
-            double y = (double) pos.getY() + 1.0;
-            double z = (double) pos.getZ() + 0.5;
+        if (level.getBlockState(pos.above()).isAir() || level.getBlockState(pos.above()).is(Blocks.WATER) || level.getBlockState(pos.above()).is(Blocks.LAVA)) {
+            if (state.getValue(WATERLOGGED)) {
+                double x = (double) pos.getX() + 0.5;
+                double y = (double) pos.getY() + 1.0;
+                double z = (double) pos.getZ() + 0.5;
 
-            if (random.nextInt(10) == 0) {
-                level.playLocalSound(x, y, z, SoundEvents.BUBBLE_COLUMN_WHIRLPOOL_AMBIENT, SoundSource.BLOCKS, 0.5F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F, false);
-            }
+                if (random.nextInt(10) == 0) {
+                    level.playLocalSound(x, y, z, SoundEvents.BUBBLE_COLUMN_WHIRLPOOL_AMBIENT, SoundSource.BLOCKS, 0.5F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F, false);
+                }
 
-            for (int i = 0; i < 6; i++) {
-                double tiltStrength = 0.03;
-                double dx = tiltStrength + random.nextGaussian() * 0.005;
-                double dy = 0.05 + random.nextDouble() * 0.02;
-                double dz = tiltStrength + random.nextGaussian() * 0.005;
-                level.addParticle(ParticleTypes.CAMPFIRE_SIGNAL_SMOKE, x, y, z, dx, dy, dz);
-            }
+                for (int i = 0; i < 6; i++) {
+                    double tiltStrength = 0.03;
+                    double dx = tiltStrength + random.nextGaussian() * 0.005;
+                    double dy = 0.05 + random.nextDouble() * 0.02;
+                    double dz = tiltStrength + random.nextGaussian() * 0.005;
+                    level.addParticle(ParticleTypes.CAMPFIRE_SIGNAL_SMOKE, x, y, z, dx, dy, dz);
+                }
 
-            for (int i = 0; i < 6; i++) {
-                double bx = x + (random.nextDouble() - 0.5) * 0.3;
-                double bz = z + (random.nextDouble() - 0.5) * 0.3;
-                double bvx = 0.0;
-                double bvy = 0.1 + random.nextDouble() * 0.1;
-                double bvz = 0.0;
-                level.addParticle(ParticleTypes.BUBBLE, bx, y, bz, bvx, bvy, bvz);
+                for (int i = 0; i < 6; i++) {
+                    double bx = x + (random.nextDouble() - 0.5) * 0.3;
+                    double bz = z + (random.nextDouble() - 0.5) * 0.3;
+                    double bvx = 0.0;
+                    double bvy = 0.1 + random.nextDouble() * 0.1;
+                    double bvz = 0.0;
+                    level.addParticle(ParticleTypes.BUBBLE, bx, y, bz, bvx, bvy, bvz);
+                }
             }
         }
     }

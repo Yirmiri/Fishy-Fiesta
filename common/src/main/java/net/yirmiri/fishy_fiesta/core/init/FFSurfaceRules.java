@@ -15,10 +15,12 @@ public class FFSurfaceRules {
     }
 
     public static SurfaceRules.RuleSource loadSurfaceRules() {
-        SurfaceRules.RuleSource dunesRule = SurfaceRules.ifTrue(
-                SurfaceRules.isBiome(FFBiomes.DUNES),
-                SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE), DUNE_SAND)
-        );
-        return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), SurfaceRules.sequence(dunesRule));
+        SurfaceRules.RuleSource duneRules = SurfaceRules.ifTrue(SurfaceRules.isBiome(FFBiomes.DUNES), SurfaceRules.sequence(
+                SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, DUNE_SAND),
+                SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE),
+                SurfaceRules.ifTrue(SurfaceRules.DEEP_UNDER_FLOOR, SANDSTONE),
+                SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR, SANDSTONE)
+        ));
+        return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), duneRules);
     }
 }

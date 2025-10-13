@@ -15,19 +15,19 @@ public class BluepetraBoulderFeature extends Feature<BluepetraBoulderFeatureConf
     }
 
     @Override
-    public boolean place(FeaturePlaceContext<BluepetraBoulderFeatureConfig> context) {
-        BluepetraBoulderFeatureConfig config = context.config();
-        BlockPos pos = context.origin();
-        RandomSource random = context.random();
-        WorldGenLevel world = context.level();
+    public boolean place(FeaturePlaceContext<BluepetraBoulderFeatureConfig> ctx) {
+        BluepetraBoulderFeatureConfig config = ctx.config();
+        BlockPos pos = ctx.origin();
+        RandomSource random = ctx.random();
+        WorldGenLevel level = ctx.level();
 
         pos = pos.below(random.nextInt(3));
         float size = config.size + (random.nextFloat() - 0.5f);
 
-        createSphere(world, pos, size);
-        createSphere(world, pos.offset(random.nextInt(2), -random.nextInt(2), random.nextInt(2)), size - random.nextFloat());
-        createSphere(world, pos.offset(-random.nextInt(3), -random.nextInt(2), random.nextInt(2)), size - random.nextFloat());
-        createSphere(world, pos.offset(-random.nextInt(2), -random.nextInt(2), -random.nextInt(3)), size - random.nextFloat());
+        createSphere(level, pos, size);
+        createSphere(level, pos.offset(random.nextInt(2), -random.nextInt(2), random.nextInt(2)), size - random.nextFloat());
+        createSphere(level, pos.offset(-random.nextInt(3), -random.nextInt(2), random.nextInt(2)), size - random.nextFloat());
+        createSphere(level, pos.offset(-random.nextInt(2), -random.nextInt(2), -random.nextInt(3)), size - random.nextFloat());
 
         return true;
     }

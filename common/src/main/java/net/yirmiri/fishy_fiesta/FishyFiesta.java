@@ -33,4 +33,8 @@ public class FishyFiesta {
     //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
     //Fix LightTexture changes in ui
     //Fix sounds not returning underwater when leaving dunes
+    //Goldfish named bubbles can be fed to grow size
+    //Goldfish will follow biggest fish and leave if new big fish is near
+    //Sacabambaspis will prefer darker water
+    //Sandstone under dune sand in dunes biome
 }

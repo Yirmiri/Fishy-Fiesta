@@ -1,0 +1,13 @@
+{
+  "type": "fishy_fiesta:hydrothermal_vent",
+  "config": {
+    "block": {
+      "Name": "fishy_fiesta:cold_thermoslate",
+      "Properties": {}
+    },
+    "vent_block": {
+      "Name": "fishy_fiesta:cold_thermoslate_vent",
+      "Properties": {}
+    }
+  }
+}

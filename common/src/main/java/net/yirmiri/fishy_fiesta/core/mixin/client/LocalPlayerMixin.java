@@ -13,7 +13,7 @@ public class LocalPlayerMixin {
 
     @Inject(method = "getWaterVision", at = @At(value = "HEAD"), cancellable = true)
     private void fishyFiesta$getWaterVision(CallbackInfoReturnable<Float> cir) {
-        if (localPlayer.level().getBiome(localPlayer.blockPosition()).is(FFBiomes.DUNES)) {
+        if (localPlayer.level().getBiome(localPlayer.blockPosition()).is(FFBiomes.DUNES) && !localPlayer.isSpectator()) {
             cir.setReturnValue(0.45F);
         }
     }

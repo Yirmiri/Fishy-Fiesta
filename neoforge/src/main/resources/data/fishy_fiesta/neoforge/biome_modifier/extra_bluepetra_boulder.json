@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:extra_bluepetra_boulder_generates_in",
+  "features": "fishy_fiesta:extra_bluepetra_boulder",
+  "step": "underground_ores"
+}
