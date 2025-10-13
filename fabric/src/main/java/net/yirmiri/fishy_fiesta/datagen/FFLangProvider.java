@@ -73,6 +73,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), "Warm Thermoslate Brick Stairs");
         build.add(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), "Warm Thermoslate Brick Slab");
         build.add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "Warm Thermoslate Brick Wall");
+        build.add(FFBlocks.SILVER_PEARL_LANTERN.get(), "Silver Pearl Lantern");
+        build.add(FFBlocks.MURKY_PEARL_LANTERN.get(), "Murky Pearl Lantern");
+        build.add(FFBlocks.ROSE_PEARL_LANTERN.get(), "Rose Pearl Lantern");
+        build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearl");
+        build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
+        build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -165,6 +171,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
         addYT(build, FFItems.GOLDFISH.get(), "A large size 1 fish found in rivers");
         addYT(build, FFItems.GOLDFISH_SPAWN_EGG.get(), "A large size 1 fish that lives in rivers");
+        addYT(build, FFBlocks.SILVER_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
+        addYT(build, FFBlocks.MURKY_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
+        addYT(build, FFBlocks.ROSE_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
+        addYT(build, FFBlocks.SILVER_PEARL_BLOCK.get(), "A heap of cold orbs that faintly shimmer in the moonlight");
+        addYT(build, FFBlocks.MURKY_PEARL_BLOCK.get(), "A heap of cold orbs that adequately shimmer in the moonlight");
+        addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

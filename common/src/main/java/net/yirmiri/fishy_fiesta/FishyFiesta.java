@@ -19,6 +19,7 @@ public class FishyFiesta {
         FFEffects.loadEffects();
         FFBiomePlacements.loadBiomePlacements();
         FFRegistries.loadRegistries();
+        FFBlockEntities.loadBlockEntities();
     }
 
     //TODO
@@ -36,5 +37,7 @@ public class FishyFiesta {
     //Goldfish named bubbles can be fed to grow size
     //Goldfish will follow biggest fish and leave if new big fish is near
     //Sacabambaspis will prefer darker water
-    //Sandstone under dune sand in dunes biome
+    //Fix dune sand buggy when placed on stacked dune sand or falling
+    //Pearl block rarity
+    //Thermal vents move to lowest point (check around it)
 }

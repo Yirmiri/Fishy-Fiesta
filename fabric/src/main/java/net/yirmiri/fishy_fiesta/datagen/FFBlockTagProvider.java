@@ -28,6 +28,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
 
+                .add(FFBlocks.SILVER_PEARL_LANTERN.get())
+                .add(FFBlocks.MURKY_PEARL_LANTERN.get())
+                .add(FFBlocks.ROSE_PEARL_LANTERN.get())
+                .add(FFBlocks.SILVER_PEARL_BLOCK.get())
+                .add(FFBlocks.MURKY_PEARL_BLOCK.get())
+                .add(FFBlocks.ROSE_PEARL_BLOCK.get())
+
                 .add(FFBlocks.COLD_THERMOSLATE_VENT.get())
                 .add(FFBlocks.COLD_THERMOSLATE.get())
                 .add(FFBlocks.COLD_THERMOSLATE_STAIRS.get())

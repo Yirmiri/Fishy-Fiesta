@@ -15,5 +15,8 @@ public class FishyFiestaClient {
         //CUTOUT
         Services.loadClient().registerBlockRenderType(FFBlocks.CLAM.get(), RenderType.cutout());
         Services.loadClient().registerBlockRenderType(FFBlocks.DEAD_SEAGRASS.get(), RenderType.cutout());
+        Services.loadClient().registerBlockRenderType(FFBlocks.SILVER_PEARL_LANTERN.get(), RenderType.cutout());
+        Services.loadClient().registerBlockRenderType(FFBlocks.MURKY_PEARL_LANTERN.get(), RenderType.cutout());
+        Services.loadClient().registerBlockRenderType(FFBlocks.ROSE_PEARL_LANTERN.get(), RenderType.cutout());
     }
 }

@@ -64,6 +64,10 @@ public class FFModelProvider extends FabricModelProvider {
         warmThermalslateBricks.stairs(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get());
         warmThermalslateBricks.slab(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get());
         warmThermalslateBricks.wall(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get());
+
+        generator.family(FFBlocks.SILVER_PEARL_BLOCK.get());
+        generator.family(FFBlocks.MURKY_PEARL_BLOCK.get());
+        generator.family(FFBlocks.ROSE_PEARL_BLOCK.get());
     }
 
     @Override
@@ -88,5 +92,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.GOLDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.SILVER_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.MURKY_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.ROSE_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 }

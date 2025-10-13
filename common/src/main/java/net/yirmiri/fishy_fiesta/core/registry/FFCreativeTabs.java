@@ -36,8 +36,16 @@ public class FFCreativeTabs {
 
                         //PEARL
                         entry.accept(FFItems.SILVER_PEARL.get());
+                        entry.accept(FFBlocks.SILVER_PEARL_BLOCK.get());
+                        entry.accept(FFBlocks.SILVER_PEARL_LANTERN.get());
+
                         entry.accept(FFItems.MURKY_PEARL.get());
+                        entry.accept(FFBlocks.MURKY_PEARL_BLOCK.get());
+                        entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
+
                         entry.accept(FFItems.ROSE_PEARL.get());
+                        entry.accept(FFBlocks.ROSE_PEARL_BLOCK.get());
+                        entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());

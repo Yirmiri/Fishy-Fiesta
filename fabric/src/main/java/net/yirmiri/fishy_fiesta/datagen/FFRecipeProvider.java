@@ -7,6 +7,7 @@ import net.minecraft.data.recipes.*;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.DyeItem;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.ItemLike;
@@ -215,6 +216,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get(), 2);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
+
+        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.SILVER_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.SILVER_PEARL_BLOCK.get(), "silver_pearl_block", "silver_pearl_block", "silver_pearl_from_block", "silver_pearl");
+        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.MURKY_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.MURKY_PEARL_BLOCK.get(), "murky_pearl_block", "murky_pearl_block", "murky_pearl_from_block", "murky_pearl");
+        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.ROSE_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.ROSE_PEARL_BLOCK.get(), "rose_pearl_block", "rose_pearl_block", "rose_pearl_from_block", "rose_pearl");
+
+        offerPearlLanternRecipe(FFBlocks.SILVER_PEARL_LANTERN.get(), FFItems.SILVER_PEARL.get());
+        offerPearlLanternRecipe(FFBlocks.MURKY_PEARL_LANTERN.get(), FFItems.MURKY_PEARL.get());
+        offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN.get(), FFItems.ROSE_PEARL.get());
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
@@ -236,5 +245,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("###")
                 .pattern("#@#")
                 .pattern("###");
+    }
+
+    public void offerPearlLanternRecipe(ItemLike output, Item input) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
+                .pattern(" P ")
+                .pattern("P#P")
+                .pattern(" # ")
+                .define('P', input)
+                .define('#', Items.IRON_INGOT);
     }
 }

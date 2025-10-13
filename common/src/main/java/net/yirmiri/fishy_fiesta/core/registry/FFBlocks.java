@@ -9,10 +9,7 @@ import net.minecraft.world.level.block.ColoredFallingBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.WallBlock;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.block.ClamBlock;
-import net.yirmiri.fishy_fiesta.common.block.DeadSeagrassBlock;
-import net.yirmiri.fishy_fiesta.common.block.ThermalVentBlock;
-import net.yirmiri.fishy_fiesta.common.block.WaterloggedLayerBlock;
+import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
 import java.util.HashMap;
@@ -26,6 +23,14 @@ public class FFBlocks {
     public static final Supplier<Block> DUNE_SAND_LAYER = register("dune_sand_layer", () -> new WaterloggedLayerBlock(FFProperties.BlockP.DUNE_SAND_LAYER), true);
     public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
+
+    //PEARL
+    public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
+    public static final Supplier<Block> MURKY_PEARL_LANTERN = register("murky_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
+    public static final Supplier<Block> ROSE_PEARL_LANTERN = register("rose_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
+    public static final Supplier<Block> SILVER_PEARL_BLOCK = register("silver_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
+    public static final Supplier<Block> MURKY_PEARL_BLOCK = register("murky_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
+    public static final Supplier<Block> ROSE_PEARL_BLOCK = register("rose_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
