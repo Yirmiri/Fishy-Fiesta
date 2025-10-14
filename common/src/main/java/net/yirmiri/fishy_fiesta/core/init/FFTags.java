@@ -7,6 +7,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BannerPattern;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFTags {
@@ -50,6 +51,15 @@ public class FFTags {
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));
+        }
+    }
+
+    public static class BannerT {
+        //WHY ARE THESE TAGS
+        public static final TagKey<BannerPattern> MEANDER = create("pattern_item/meander");
+
+        private static TagKey<BannerPattern> create(String id) {
+            return TagKey.create(Registries.BANNER_PATTERN, RunicLib.customid(FishyFiesta.MOD_ID, id));
         }
     }
 }

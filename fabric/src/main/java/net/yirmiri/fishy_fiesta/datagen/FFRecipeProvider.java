@@ -4,6 +4,7 @@ import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.*;
+import net.minecraft.data.recipes.packs.VanillaRecipeProvider;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.DyeItem;
@@ -18,6 +19,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.concurrent.CompletableFuture;
+import java.util.stream.Stream;
 
 public class FFRecipeProvider extends FabricRecipeProvider {
     public FFRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
@@ -217,17 +219,35 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get(), 2);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), FFBlocks.WARM_THERMOSLATE_BRICKS.get());
 
-        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.SILVER_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.SILVER_PEARL_BLOCK.get(), "silver_pearl_block", "silver_pearl_block", "silver_pearl_from_block", "silver_pearl");
-        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.MURKY_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.MURKY_PEARL_BLOCK.get(), "murky_pearl_block", "murky_pearl_block", "murky_pearl_from_block", "murky_pearl");
-        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.ROSE_PEARL.get(), RecipeCategory.DECORATIONS, FFBlocks.ROSE_PEARL_BLOCK.get(), "rose_pearl_block", "rose_pearl_block", "rose_pearl_from_block", "rose_pearl");
+        offerPearlLanternRecipe(exporter, FFBlocks.SILVER_PEARL_LANTERN.get(), FFItems.SILVER_PEARL.get());
+        offerPearlLanternRecipe(exporter, FFBlocks.MURKY_PEARL_LANTERN.get(), FFItems.MURKY_PEARL.get());
+        offerPearlLanternRecipe(exporter, FFBlocks.ROSE_PEARL_LANTERN.get(), FFItems.ROSE_PEARL.get());
 
-        offerPearlLanternRecipe(FFBlocks.SILVER_PEARL_LANTERN.get(), FFItems.SILVER_PEARL.get());
-        offerPearlLanternRecipe(FFBlocks.MURKY_PEARL_LANTERN.get(), FFItems.MURKY_PEARL.get());
-        offerPearlLanternRecipe(FFBlocks.ROSE_PEARL_LANTERN.get(), FFItems.ROSE_PEARL.get());
+        createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFItems.SILVER_PEARL.get())
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
+
+        fishyTrims().forEach(trimTemplate -> trimSmithing(exporter, trimTemplate.template(), trimTemplate.id()));
+
+        twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SILVER_PEARL_BLOCK.get(), FFItems.SILVER_PEARL.get());
+        twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_PEARL_BLOCK.get(), FFItems.MURKY_PEARL.get());
+        twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ROSE_PEARL_BLOCK.get(), FFItems.ROSE_PEARL.get());
+
+        offerEnameledGlassRecipe(exporter, FFBlocks.SILVER_ENAMELED_GLASS.get(), FFItems.SILVER_PEARL.get());
+        offerEnameledGlassRecipe(exporter, FFBlocks.MURKY_ENAMELED_GLASS.get(), FFItems.MURKY_PEARL.get());
+        offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
         simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
+    }
+
+    public static ShapedRecipeBuilder createTrimDupe(ItemLike output, ItemLike ingredient) {
+        return ShapedRecipeBuilder.shaped(RecipeCategory.MISC, output, 1)
+                .define('#', ingredient).define('!', output).define('@', Items.DIAMOND)
+                .pattern("@!@")
+                .pattern("@#@")
+                .pattern("@@@")
+                .unlockedBy(getHasName(ingredient), has(ingredient));
     }
 
     public static ShapedRecipeBuilder createGenericHook(ItemLike output, ItemLike ingredient) {
@@ -244,15 +264,33 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .define('#', ingredient).define('@', DyeItem.byColor(color))
                 .pattern("###")
                 .pattern("#@#")
-                .pattern("###");
+                .pattern("###")
+                .unlockedBy(getHasName(ingredient), has(ingredient));
     }
 
-    public void offerPearlLanternRecipe(ItemLike output, Item input) {
+    public void offerPearlLanternRecipe(RecipeOutput exporter, ItemLike output, Item input) {
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
+                .define('P', input).define('#', Items.IRON_INGOT)
                 .pattern(" P ")
                 .pattern("P#P")
                 .pattern(" # ")
-                .define('P', input)
-                .define('#', Items.IRON_INGOT);
+                .unlockedBy(getHasName(input), has(input))
+                .save(exporter);
+    }
+
+    public void offerEnameledGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 8)
+                .define('@', Items.GLASS).define('#', input)
+                .pattern("@@@")
+                .pattern("@#@")
+                .pattern("@@@")
+                .unlockedBy(getHasName(input), has(input))
+                .save(exporter);
+    }
+
+    public static Stream<VanillaRecipeProvider.TrimTemplate> fishyTrims() {
+        return Stream.of(
+                        FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get()
+        ).map(item -> new VanillaRecipeProvider.TrimTemplate(item, RunicLib.customid(FishyFiesta.MOD_ID, getItemName(item) + "_smithing_trim")));
     }
 }

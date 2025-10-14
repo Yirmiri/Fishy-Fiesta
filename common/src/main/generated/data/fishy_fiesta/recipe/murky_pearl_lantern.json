@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "fishy_fiesta:murky_pearl"
+    }
+  },
+  "pattern": [
+    " P ",
+    "P#P",
+    " # "
+  ],
+  "result": {
+    "count": 4,
+    "id": "fishy_fiesta:murky_pearl_lantern"
+  }
+}

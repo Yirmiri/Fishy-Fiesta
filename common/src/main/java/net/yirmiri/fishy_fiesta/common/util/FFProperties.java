@@ -15,13 +15,14 @@ import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 public class FFProperties {
     public static class BlockP {
         //MISC
-        public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DRIPSTONE_BLOCK);
+        public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(6F, 12F).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties PEARL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DIAMOND_BLOCK);
         public static final BlockBehaviour.Properties PEARL_LANTERN = BlockBehaviour.Properties.of().mapColor(MapColor.METAL).forceSolidOn().requiresCorrectToolForDrops().strength(3.5F).sound(SoundType.LANTERN).noOcclusion().pushReaction(PushReaction.DESTROY).lightLevel(PearlLanternBlock.STATE_TO_LUMINANCE);
         public static final BlockBehaviour.Properties DEAD_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS).sound(SoundType.GRASS);
         public static final BlockBehaviour.Properties DUNE_SAND = BlockBehaviour.Properties.ofFullCopy(Blocks.SAND);
         public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
+        public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(0.6F);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
@@ -38,8 +39,11 @@ public class FFProperties {
         public static final Item.Properties GENERIC = new Item.Properties();
         public static final Item.Properties GENERIC_UNSTACKABLE = new Item.Properties().stacksTo(1);
         public static final Item.Properties UNCOMMON = new Item.Properties().rarity(Rarity.UNCOMMON);
+        public static final Item.Properties UNCOMMON_UNSTACKABLE = new Item.Properties().rarity(Rarity.UNCOMMON).stacksTo(1);
         public static final Item.Properties RARE = new Item.Properties().rarity(Rarity.RARE);
+        public static final Item.Properties RARE_UNSTACKABLE = new Item.Properties().rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
+        public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
 
         //FISH
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);

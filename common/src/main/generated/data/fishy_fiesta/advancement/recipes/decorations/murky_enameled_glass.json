@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_silver_pearl": {
+    "has_murky_pearl": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:silver_pearl"
+            "items": "fishy_fiesta:murky_pearl"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:silver_pearl_block"
+        "recipe": "fishy_fiesta:murky_enameled_glass"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_silver_pearl"
+      "has_murky_pearl"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:silver_pearl_block"
+      "fishy_fiesta:murky_enameled_glass"
     ]
   }
 }

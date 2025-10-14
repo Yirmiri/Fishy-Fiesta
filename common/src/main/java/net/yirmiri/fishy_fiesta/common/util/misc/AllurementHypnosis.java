@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.common.block.ClamBlock;
-import net.yirmiri.fishy_fiesta.common.block.PearlState;
+import net.yirmiri.fishy_fiesta.common.block.enums.PearlState;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 

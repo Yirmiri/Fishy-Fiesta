@@ -40,4 +40,7 @@ public class FishyFiesta {
     //Fix dune sand buggy when placed on stacked dune sand or falling
     //Pearl block rarity
     //Thermal vents move to lowest point (check around it)
+    //Reorganize Creative
+    //Top texture of glass
+    //Add pearls to armor trim texture in table
 }

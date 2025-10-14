@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "connection=single": {
+      "model": "fishy_fiesta:block/rose_enameled_glass"
+    },
+    "connection=top": {
+      "model": "fishy_fiesta:block/rose_enameled_glass_top"
+    },
+    "connection=middle": {
+      "model": "fishy_fiesta:block/rose_enameled_glass_middle"
+    },
+    "connection=bottom": {
+      "model": "fishy_fiesta:block/rose_enameled_glass_bottom"
+    }
+  }
+}

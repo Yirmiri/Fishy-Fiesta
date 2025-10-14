@@ -33,6 +33,26 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //MISC
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
+        build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
+        build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
+        build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
+        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
+        build.add("block.fishy_fiesta.banner.meander.white", "White Meander");
+        build.add("block.fishy_fiesta.banner.meander.light_gray", "Light Gray Meander");
+        build.add("block.fishy_fiesta.banner.meander.gray", "Gray Meander");
+        build.add("block.fishy_fiesta.banner.meander.black", "Black Meander");
+        build.add("block.fishy_fiesta.banner.meander.brown", "Brown Meander");
+        build.add("block.fishy_fiesta.banner.meander.red", "Red Meander");
+        build.add("block.fishy_fiesta.banner.meander.orange", "Orange Meander");
+        build.add("block.fishy_fiesta.banner.meander.yellow", "Yellow Meander");
+        build.add("block.fishy_fiesta.banner.meander.lime", "Lime Meander");
+        build.add("block.fishy_fiesta.banner.meander.green", "Green Meander");
+        build.add("block.fishy_fiesta.banner.meander.cyan", "Cyan Meander");
+        build.add("block.fishy_fiesta.banner.meander.light_blue", "Light Blue Meander");
+        build.add("block.fishy_fiesta.banner.meander.blue", "Blue Meander");
+        build.add("block.fishy_fiesta.banner.meander.purple", "Purple Meander");
+        build.add("block.fishy_fiesta.banner.meander.magenta", "Magenta Meander");
+        build.add("block.fishy_fiesta.banner.meander.pink", "Pink Meander");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -79,6 +99,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearl");
         build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
         build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
+        build.add(FFBlocks.BLUEPETRA_STATUE.get(), "Bluepetra Statue");
+        build.add(FFBlocks.SILVER_ENAMELED_GLASS.get(), "Silver Enameled Glass");
+        build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
+        build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
+        build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -97,6 +122,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.GOLDFISH.get(), "Goldfish");
         build.add(FFItems.GOLDFISH_BUCKET.get(), "Goldfish Bucket");
         build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
+        build.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -177,6 +203,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.SILVER_PEARL_BLOCK.get(), "A heap of cold orbs that faintly shimmer in the moonlight");
         addYT(build, FFBlocks.MURKY_PEARL_BLOCK.get(), "A heap of cold orbs that adequately shimmer in the moonlight");
         addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");
+        addYT(build, FFBlocks.BLUEPETRA_STATUE.get(), "An ancient statue from an unknown civilization");
+        addYT(build, FFBlocks.SILVER_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
+        addYT(build, FFBlocks.MURKY_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
+        addYT(build, FFBlocks.ROSE_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
+        addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
+        addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

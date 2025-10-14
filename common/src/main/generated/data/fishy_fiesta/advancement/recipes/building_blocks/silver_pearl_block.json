@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_rose_pearl": {
+    "has_silver_pearl": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:rose_pearl"
+            "items": "fishy_fiesta:silver_pearl"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:rose_pearl_block"
+        "recipe": "fishy_fiesta:silver_pearl_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_rose_pearl"
+      "has_silver_pearl"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:rose_pearl_block"
+      "fishy_fiesta:silver_pearl_block"
     ]
   }
 }

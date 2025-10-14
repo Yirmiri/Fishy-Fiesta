@@ -95,5 +95,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.SILVER_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.MURKY_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.ROSE_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.BLUEPETRA_STATUE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MEANDER_BANNER_PATTERN.get(), ModelTemplates.FLAT_ITEM);
     }
 }

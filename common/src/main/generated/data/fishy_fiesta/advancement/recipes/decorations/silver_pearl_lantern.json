@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_murky_pearl_block": {
+    "has_silver_pearl": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:murky_pearl_block"
+            "items": "fishy_fiesta:silver_pearl"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:murky_pearl_from_block"
+        "recipe": "fishy_fiesta:silver_pearl_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_murky_pearl_block"
+      "has_silver_pearl"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:murky_pearl_from_block"
+      "fishy_fiesta:silver_pearl_lantern"
     ]
   }
 }

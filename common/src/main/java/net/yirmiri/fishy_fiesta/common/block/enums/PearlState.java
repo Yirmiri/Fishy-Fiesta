@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.common.block;
+package net.yirmiri.fishy_fiesta.common.block.enums;
 
 import net.minecraft.util.StringRepresentable;
 import net.minecraft.world.item.ItemStack;

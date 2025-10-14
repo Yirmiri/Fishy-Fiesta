@@ -21,6 +21,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     protected void addTags(HolderLookup.Provider arg) {
         appendFishingHooks();
         appendFishes();
+        appendTrimMaterials();
+        appendTrimTemplates();
     }
 
     private void appendFishingHooks() {
@@ -35,6 +37,20 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MACKEREL.get())
                 .add(FFItems.SACABAMBASPIS.get())
                 .add(FFItems.GOLDFISH.get())
+        ;
+    }
+
+    private void appendTrimTemplates() {
+        getOrCreateTagBuilder(ItemTags.TRIM_TEMPLATES)
+                .add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())
+        ;
+    }
+
+    private void appendTrimMaterials() {
+        getOrCreateTagBuilder(ItemTags.TRIM_MATERIALS)
+                .add(FFItems.SILVER_PEARL.get())
+                .add(FFItems.MURKY_PEARL.get())
+                .add(FFItems.ROSE_PEARL.get())
         ;
     }
 }

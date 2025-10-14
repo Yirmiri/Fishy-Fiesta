@@ -1,16 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "silver_pearl_block",
+  "category": "building",
   "key": {
     "#": {
       "item": "fishy_fiesta:silver_pearl"
     }
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "##",
+    "##"
   ],
   "result": {
     "count": 1,

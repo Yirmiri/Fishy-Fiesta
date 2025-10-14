@@ -36,19 +36,28 @@ public class FFCreativeTabs {
 
                         //PEARL
                         entry.accept(FFItems.SILVER_PEARL.get());
-                        entry.accept(FFBlocks.SILVER_PEARL_BLOCK.get());
-                        entry.accept(FFBlocks.SILVER_PEARL_LANTERN.get());
-
                         entry.accept(FFItems.MURKY_PEARL.get());
-                        entry.accept(FFBlocks.MURKY_PEARL_BLOCK.get());
-                        entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
-
                         entry.accept(FFItems.ROSE_PEARL.get());
+
+                        entry.accept(FFBlocks.SILVER_PEARL_BLOCK.get());
+                        entry.accept(FFBlocks.MURKY_PEARL_BLOCK.get());
                         entry.accept(FFBlocks.ROSE_PEARL_BLOCK.get());
+
+                        entry.accept(FFBlocks.SILVER_PEARL_LANTERN.get());
+                        entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
+
+                        entry.accept(FFBlocks.SILVER_ENAMELED_GLASS.get());
+                        entry.accept(FFBlocks.MURKY_ENAMELED_GLASS.get());
+                        entry.accept(FFBlocks.ROSE_ENAMELED_GLASS.get());
+
+                        //COLLECTABLES
+                        entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+                        entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());
+                        entry.accept(FFBlocks.BLUEPETRA_STATUE.get());
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFBlocks.DUNE_SAND.get());

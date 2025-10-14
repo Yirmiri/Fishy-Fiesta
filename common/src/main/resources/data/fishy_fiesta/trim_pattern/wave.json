@@ -1,0 +1,8 @@
+{
+  "asset_id": "fishy_fiesta:wave",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.fishy_fiesta.wave"
+  },
+  "template_item": "fishy_fiesta:wave_armor_trim_smithing_template"
+}

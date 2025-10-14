@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "fishy_fiesta:block/silver_enameled_glass",
+    "side": "fishy_fiesta:block/silver_enameled_glass_top",
+    "top": "fishy_fiesta:block/silver_enameled_glass"
+  }
+}
