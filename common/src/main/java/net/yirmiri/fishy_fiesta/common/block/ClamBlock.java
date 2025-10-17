@@ -72,7 +72,7 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
             BlockState openFalse = state.setValue(OPEN, false);
             level.setBlock(pos, openFalse, 2);
             level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(openFalse));
-            popResource(level, pos, new ItemStack(pearlState.getStack().getItem()));
+            popResource(level, pos, new ItemStack(pearlState.getStack().get().getItem()));
 
             player.playSound(SoundEvents.ITEM_PICKUP);
             if (!player.isCrouching() && !player.onGround() && !player.isCreative()) {

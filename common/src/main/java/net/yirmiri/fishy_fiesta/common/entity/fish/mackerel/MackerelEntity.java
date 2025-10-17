@@ -24,7 +24,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 public class MackerelEntity extends AbstractCoolerFish {
-    public MackerelEntity(EntityType<MackerelEntity> entityType, Level level) {
+    public MackerelEntity(int tilt, EntityType<MackerelEntity> entityType, Level level) {
         super(45, FFEntities.MACKEREL.get(), level);
     }
 

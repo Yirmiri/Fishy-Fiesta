@@ -4,17 +4,19 @@ import net.minecraft.util.StringRepresentable;
 import net.minecraft.world.item.ItemStack;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
+import java.util.function.Supplier;
+
 public enum PearlState implements StringRepresentable {
-    NONE("none", null),
-    SILVER("silver", FFItems.SILVER_PEARL.get().getDefaultInstance()),
-    MURKY("murky", FFItems.MURKY_PEARL.get().getDefaultInstance()),
-    ROSE("rose", FFItems.ROSE_PEARL.get().getDefaultInstance()),
+    NONE("none", () -> ItemStack.EMPTY),
+    SILVER("silver", () -> new ItemStack(FFItems.SILVER_PEARL.get())),
+    MURKY("murky", () -> new ItemStack(FFItems.MURKY_PEARL.get())),
+    ROSE("rose", () -> new ItemStack(FFItems.ROSE_PEARL.get())),
     ;
 
     private final String id;
-    private final ItemStack stack;
+    private final Supplier<ItemStack> stack;
 
-    PearlState(String id, ItemStack stack) {
+    PearlState(String id, Supplier<ItemStack> stack) {
         this.id = id;
         this.stack = stack;
     }
@@ -27,7 +29,7 @@ public enum PearlState implements StringRepresentable {
         return this.id;
     }
 
-    public ItemStack getStack() {
+    public Supplier<ItemStack> getStack() {
         return this.stack;
     }
 }

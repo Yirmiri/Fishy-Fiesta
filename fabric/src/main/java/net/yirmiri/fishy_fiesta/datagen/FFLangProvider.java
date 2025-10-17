@@ -36,6 +36,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
+        build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
         build.add("block.fishy_fiesta.banner.meander.white", "White Meander");
         build.add("block.fishy_fiesta.banner.meander.light_gray", "Light Gray Meander");

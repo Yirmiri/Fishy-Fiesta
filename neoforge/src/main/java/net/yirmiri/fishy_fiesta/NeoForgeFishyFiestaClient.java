@@ -24,7 +24,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 @EventBusSubscriber(modid = FishyFiesta.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class NeoForgeFishyFiestaClient {
     @SubscribeEvent
-    public void clientSetup(FMLClientSetupEvent event) {
+    public static void clientSetup(FMLClientSetupEvent event) {
         FishyFiestaClient.init();
 
         event.enqueueWork(() -> {
@@ -55,8 +55,8 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
     }
 
-    @SubscribeEvent
-    public static void onClientTick(ClientTickEvent event) {
-        AllurementHypnosis.onTick(Minecraft.getInstance());
-    }
+//    @SubscribeEvent
+//    public static void onClientTick(ClientTickEvent event) {
+//        AllurementHypnosis.onTick(Minecraft.getInstance());
+//    }
 }

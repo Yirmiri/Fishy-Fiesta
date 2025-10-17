@@ -10,16 +10,14 @@ public class FishyFiesta {
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     public static void init() {
-        FFBlocks.loadBlocks();
         FFItems.loadItems();
+        FFBlocks.loadBlocks();
         FFCreativeTabs.loadItemGroups();
         FFSounds.loadSounds();
         FFFeatures.loadFeatures();
         FFEntities.loadEntities();
         FFEffects.loadEffects();
-        FFBiomePlacements.loadBiomePlacements();
-        FFRegistries.loadRegistries();
-        FFBlockEntities.loadBlockEntities();
+        //FFRegistries.loadRegistries();
     }
 
     //TODO
@@ -42,5 +40,7 @@ public class FishyFiesta {
     //Thermal vents move to lowest point (check around it)
     //Reorganize Creative
     //Top texture of glass
-    //Add pearls to armor trim texture in table
+    //Add pearls to armor trim texture in smithing table
+    //fix allurement neo
+    //fix attributes neo
 }

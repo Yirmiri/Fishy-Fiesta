@@ -15,9 +15,11 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
+import net.yirmiri.fishy_fiesta.core.init.FFBiomePlacements;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 
 public class FabricFishyFiesta implements ModInitializer {
@@ -25,6 +27,8 @@ public class FabricFishyFiesta implements ModInitializer {
     @Override
     public void onInitialize() {
         FishyFiesta.init();
+        FFBlockEntities.loadBlockEntities();
+        FFBiomePlacements.loadBiomePlacements();
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());

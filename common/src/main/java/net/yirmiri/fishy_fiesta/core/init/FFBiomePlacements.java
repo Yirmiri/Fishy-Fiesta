@@ -6,6 +6,7 @@ import net.azurune.runiclib.RunicLib;
 import net.minecraft.world.level.biome.Biomes;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 public class FFBiomePlacements {
     public static void loadBiomePlacements() {

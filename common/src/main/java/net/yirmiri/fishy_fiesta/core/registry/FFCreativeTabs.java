@@ -56,7 +56,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
                         //MISC
-                        entry.accept(FFBlocks.CLAM.get());
+                        //entry.accept(FFBlocks.CLAM.get()); //TODO
                         entry.accept(FFBlocks.BLUEPETRA_STATUE.get());
                         entry.accept(FFItems.CROWN.get());
 
