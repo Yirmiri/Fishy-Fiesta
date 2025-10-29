@@ -17,10 +17,13 @@ public class FishyFiesta {
         FFFeatures.loadFeatures();
         FFEntities.loadEntities();
         FFEffects.loadEffects();
+        FFBlockEntities.loadBlockEntities();
+        FFBiomePlacements.loadBiomePlacements();
         //FFRegistries.loadRegistries();
     }
 
     //TODO
+    //Biome placements neoforge
     //Fix entity spawns NeoForge?
     //Clam block sounds
     //Bluepetra sounds
@@ -43,4 +46,5 @@ public class FishyFiesta {
     //Add pearls to armor trim texture in smithing table
     //fix allurement neo
     //fix attributes neo
+    //Carved Pumpkin immunity to allurement
 }

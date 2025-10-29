@@ -20,7 +20,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 public class SacabambaspisEntity extends AbstractCoolerFish {
-    public SacabambaspisEntity(int tilt, EntityType<SacabambaspisEntity> entityType, Level world) {
+    public SacabambaspisEntity(EntityType<SacabambaspisEntity> entityType, Level world) {
         super(60, FFEntities.SACABAMBASPIS.get(), world);
     }
 

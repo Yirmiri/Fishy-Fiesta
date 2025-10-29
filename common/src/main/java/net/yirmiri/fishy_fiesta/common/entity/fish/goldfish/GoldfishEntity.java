@@ -32,7 +32,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.jetbrains.annotations.NotNull;
 
 public class GoldfishEntity extends AbstractCoolerFish {
-    public GoldfishEntity(int tilt, EntityType<GoldfishEntity> entityType, Level level) {
+    public GoldfishEntity(EntityType<GoldfishEntity> entityType, Level level) {
         super(60, FFEntities.GOLDFISH.get(), level);
     }
 

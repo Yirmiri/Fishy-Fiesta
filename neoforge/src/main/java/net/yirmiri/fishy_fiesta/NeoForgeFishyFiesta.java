@@ -24,9 +24,8 @@ public class NeoForgeFishyFiesta {
     }
 
     @SubscribeEvent
-    public void commonSetup(final FMLCommonSetupEvent event) {
-        event.enqueueWork(FFBlockEntities::loadBlockEntities);
-        event.enqueueWork(FFBiomePlacements::loadBiomePlacements);
+    public void commonSetup(FMLCommonSetupEvent event) {
+
     }
 
     @SubscribeEvent

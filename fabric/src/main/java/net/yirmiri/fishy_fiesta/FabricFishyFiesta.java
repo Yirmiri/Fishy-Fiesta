@@ -27,8 +27,6 @@ public class FabricFishyFiesta implements ModInitializer {
     @Override
     public void onInitialize() {
         FishyFiesta.init();
-        FFBlockEntities.loadBlockEntities();
-        FFBiomePlacements.loadBiomePlacements();
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());
