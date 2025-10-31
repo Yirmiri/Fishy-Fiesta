@@ -40,13 +40,6 @@
         "trims/models/armor/flow",
         "trims/models/armor/flow_leggings",
 
-        "frontiers:trims/models/armor/pulse",
-        "frontiers:trims/models/armor/pulse_leggings",
-        "frontiers:trims/models/armor/sludge",
-        "frontiers:trims/models/armor/sludge_leggings",
-        "frontiers:trims/models/armor/photon",
-        "frontiers:trims/models/armor/photon_leggings",
-
         "fishy_fiesta:trims/models/armor/wave",
         "fishy_fiesta:trims/models/armor/wave_leggings"
       ],
@@ -69,22 +62,7 @@
         "iron_darker": "minecraft:trims/color_palettes/iron_darker",
         "gold_darker": "minecraft:trims/color_palettes/gold_darker",
         "diamond_darker": "minecraft:trims/color_palettes/diamond_darker",
-        "netherite_darker": "minecraft:trims/color_palettes/netherite_darker",
-
-        "stained_scrap": "dungeonsdelight:trims/color_palettes/stained_scrap",
-
-        "cobalt": "frontiers:trims/color_palettes/cobalt",
-        "cobalt_darker": "frontiers:trims/color_palettes/cobalt_darker",
-        "verdinite": "frontiers:trims/color_palettes/verdinite",
-        "verdinite_darker": "frontiers:trims/color_palettes/verdinite_darker",
-        "vivulite": "frontiers:trims/color_palettes/vivulite",
-        "vivulite_darker": "frontiers:trims/color_palettes/vivulite_darker",
-        "frostite": "frontiers:trims/color_palettes/frostite",
-        "frostite_darker": "frontiers:trims/color_palettes/frostite_darker",
-        "mourning_gold": "frontiers:trims/color_palettes/mourning_gold",
-        "mourning_gold_darker": "frontiers:trims/color_palettes/mourning_gold_darker",
-        "brimtan": "frontiers:trims/color_palettes/brimtan",
-        "brimtan_darker": "frontiers:trims/color_palettes/brimtan_darker"
+        "netherite_darker": "minecraft:trims/color_palettes/netherite_darker"
       }
     }
   ]

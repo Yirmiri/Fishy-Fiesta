@@ -6,6 +6,8 @@ import net.minecraft.world.level.levelgen.SurfaceRules;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
+import java.util.function.Supplier;
+
 public class FFSurfaceRules {
     private static final SurfaceRules.RuleSource DUNE_SAND = makeStateRule(FFBlocks.DUNE_SAND.get());
     private static final SurfaceRules.RuleSource SANDSTONE = makeStateRule(Blocks.SANDSTONE);

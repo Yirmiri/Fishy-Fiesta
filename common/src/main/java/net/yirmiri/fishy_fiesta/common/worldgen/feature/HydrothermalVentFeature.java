@@ -1,14 +1,14 @@
 package net.yirmiri.fishy_fiesta.common.worldgen.feature;
 
+import net.minecraft.core.Direction;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.yirmiri.fishy_fiesta.common.block.ThermalVentBlock;
-import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 public class HydrothermalVentFeature extends Feature<HydrothermalVentFeatureConfig> {
     public HydrothermalVentFeature() {
@@ -59,7 +59,10 @@ public class HydrothermalVentFeature extends Feature<HydrothermalVentFeatureConf
             for (int dz = -baseLayerRadius; dz <= baseLayerRadius; dz++) {
                 double dist = Math.sqrt(dx * dx + dz * dz);
                 if (dist <= baseRadius) {
-                    level.setBlock(pos.offset(dx, 0, dz), block.getBlock().defaultBlockState(), 3);
+                    BlockPos below = pos.offset(dx, -1, dz);
+                    if (!level.getBlockState(below).isAir() && level.getBlockState(below).isFaceSturdy(level, pos, Direction.UP) && level.getBlockState(below).getBlock() != Blocks.WATER) {
+                        level.setBlock(pos.offset(dx, 0, dz), block.getBlock().defaultBlockState(), 3);
+                    }
                 }
             }
         }

@@ -1,6 +1,10 @@
 package net.yirmiri.fishy_fiesta;
 
-import net.yirmiri.fishy_fiesta.core.init.FFBiomePlacements;
+import com.terraformersmc.biolith.api.biome.BiomePlacement;
+import com.terraformersmc.biolith.api.surface.SurfaceGeneration;
+import net.azurune.runiclib.RunicLib;
+import net.minecraft.world.level.biome.Biomes;
+import net.yirmiri.fishy_fiesta.core.init.FFSurfaceRules;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -18,33 +22,40 @@ public class FishyFiesta {
         FFEntities.loadEntities();
         FFEffects.loadEffects();
         FFBlockEntities.loadBlockEntities();
-        FFBiomePlacements.loadBiomePlacements();
-        //FFRegistries.loadRegistries();
     }
 
-    //TODO
-    //Biome placements neoforge
+    public static void loadBiomePlacements() {
+        BiomePlacement.replaceOverworld(Biomes.DEEP_OCEAN, FFBiomes.DUNES, 0.3);
+    }
+
+    public static void loadSurfaceRules() {
+        SurfaceGeneration.addOverworldSurfaceRules(RunicLib.customid(FishyFiesta.MOD_ID, "ff_surface_rules"), FFSurfaceRules.loadSurfaceRules());
+    }
+
+    //PRIORITY TODO
+    //fix allurement neo
     //Fix entity spawns NeoForge?
+
+    //MAIN TODO
+    //Natural clams
+    //Fix LightTexture changes in ui
+    //Fix sounds not returning underwater when leaving dunes
+    //Fix dune sand layer disappearing when stacking above a full block
+
+    //MISC/LATER TODO
     //Clam block sounds
     //Bluepetra sounds
     //Bluepetra brick sounds
     //Tetrite sounds
     //Thermalslate sounds
     //Thermalslate brick sounds
-    //Natural clams
-    //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams)
-    //Fix LightTexture changes in ui
-    //Fix sounds not returning underwater when leaving dunes
+    //Indiana Jones the pearl on clam (place silver/murky pearl? to get rose pearl?, rose pearl is gated behind clams) or it just drags and hurts
     //Goldfish named bubbles can be fed to grow size
     //Goldfish will follow biggest fish and leave if new big fish is near
     //Sacabambaspis will prefer darker water
-    //Fix dune sand buggy when placed on stacked dune sand or falling
     //Pearl block rarity
-    //Thermal vents move to lowest point (check around it)
     //Reorganize Creative
-    //Top texture of glass
     //Add pearls to armor trim texture in smithing table
-    //fix allurement neo
-    //fix attributes neo
     //Carved Pumpkin immunity to allurement
+    //Switch to multinoise biomegen (possibly later though i hate worldgen holyyyyy)
 }
