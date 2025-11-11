@@ -1,6 +1,7 @@
-// 1.21.1	2025-10-13T22:18:50.2253017	Fishy Fiesta/Tags for minecraft:block
-932b46f1a190a0988fef6466ddda7b74ba25d36c data\minecraft\tags\block\sand.json
-4fb1b0a54500dee612709dc113e150cc319343cc data\minecraft\tags\block\mineable\pickaxe.json
+// 1.21.1	2025-11-11T17:06:48.1451927	Fishy Fiesta/Tags for minecraft:block
+0c9945331518a8d3efabd87a88f09110a72d8c67 data\minecraft\tags\block\mineable\hoe.json
 cf2b1229f31074194997280113e2641e1e06328c data\minecraft\tags\block\mineable\shovel.json
-c075b7063dc34db07ea0b87293997081e286aea4 data\minecraft\tags\block\replaceable.json
+4fb1b0a54500dee612709dc113e150cc319343cc data\minecraft\tags\block\mineable\pickaxe.json
+93f5d0873e21694b53ef92f06ebd13a8c85758ad data\minecraft\tags\block\replaceable.json
+932b46f1a190a0988fef6466ddda7b74ba25d36c data\minecraft\tags\block\sand.json
 8bb5cfc198e707b02c9d719c50d77efcb4d6dc5b data\minecraft\tags\block\walls.json

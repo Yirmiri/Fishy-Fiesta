@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_seagrass",
+  "textures": {
+    "texture": "fishy_fiesta:block/tall_red_seagrass_bottom"
+  }
+}

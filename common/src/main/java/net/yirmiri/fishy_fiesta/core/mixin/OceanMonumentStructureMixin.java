@@ -4,6 +4,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.structures.OceanMonumentStructure;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -17,11 +18,11 @@ public class OceanMonumentStructureMixin {
 
     @Inject(method = "findGenerationPoint(Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;", at = @At(value = "HEAD"), cancellable = true)
     private void fishyFiesta$findGenerationPoint(Structure.GenerationContext ctx, CallbackInfoReturnable<Optional<Structure.GenerationStub>> cir) {
-        int i = ctx.chunkPos().getBlockX(9);
-        int j = ctx.chunkPos().getBlockZ(9);
+        int chunkX = ctx.chunkPos().getBlockX(9);
+        int chunkZ = ctx.chunkPos().getBlockZ(9);
 
-        for (Holder<Biome> holder : ctx.biomeSource().getBiomesWithin(i, ctx.chunkGenerator().getSeaLevel(), j, 29, ctx.randomState().sampler())) {
-            if (holder.is(FFBiomes.DUNES)) {
+        for (Holder<Biome> biome : ctx.biomeSource().getBiomesWithin(chunkX, ctx.chunkGenerator().getSeaLevel(), chunkZ, 29, ctx.randomState().sampler())) {
+            if (biome.is(FFTags.BiomeT.DISABLES_OCEAN_MONUMENTS)) {
                 cir.setReturnValue(Optional.empty());
             }
         }

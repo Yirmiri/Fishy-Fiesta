@@ -21,6 +21,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendReplaceable();
         appendMineableWithShovel();
         appendSand();
+        appendMineableWithHoe();
     }
 
     private void appendMineableWithPickaxe() {
@@ -90,6 +91,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         ;
     }
 
+    private void appendMineableWithHoe() {
+        getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
+                .add(FFBlocks.RED_MOSS_BLOCK.get())
+                .add(FFBlocks.RED_MOSS_CARPET.get())
+        ;
+    }
+
     private void appendWalls() {
         getOrCreateTagBuilder(BlockTags.WALLS)
                 .add(FFBlocks.BLUEPETRA_WALL.get())
@@ -111,6 +119,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendReplaceable() {
         getOrCreateTagBuilder(BlockTags.REPLACEABLE)
                 .add(FFBlocks.DEAD_SEAGRASS.get())
+                .add(FFBlocks.RED_SEAGRASS.get())
+                .add(FFBlocks.TALL_RED_SEAGRASS.get())
         ;
     }
 }

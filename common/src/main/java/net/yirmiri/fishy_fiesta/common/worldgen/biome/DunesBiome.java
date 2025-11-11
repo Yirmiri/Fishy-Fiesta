@@ -18,6 +18,7 @@ public class DunesBiome {
 
         //SPAWNS
         BiomeDefaultFeatures.caveSpawns(spawns);
+        FFFeaturePlacements.dunesSpawns(spawns);
 
         //GENERATION
         BiomeGenerationSettings.Builder generation = new BiomeGenerationSettings.Builder(placedFeatures, worldCarvers);

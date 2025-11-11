@@ -16,5 +16,8 @@ public class LocalPlayerMixin {
         if (localPlayer.level().getBiome(localPlayer.blockPosition()).is(FFBiomes.DUNES) && !localPlayer.isSpectator()) {
             cir.setReturnValue(0.45F);
         }
+        if (localPlayer.level().getBiome(localPlayer.blockPosition()).is(FFBiomes.SCARLET_SHALLOWS) && !localPlayer.isSpectator()) {
+            cir.setReturnValue(1.0F);
+        }
     }
 }

@@ -105,7 +105,14 @@
         "weight": 10
       }
     ],
-    "water_ambient": [],
+    "water_ambient": [
+      {
+        "type": "fishy_fiesta:sacabambaspis",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 3
+      }
+    ],
     "water_creature": []
   },
   "temperature": 0.5

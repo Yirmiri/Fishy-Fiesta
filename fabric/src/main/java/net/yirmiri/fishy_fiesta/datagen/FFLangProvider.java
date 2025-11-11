@@ -105,6 +105,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
         build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
+        build.add(FFBlocks.RED_SEAGRASS.get(), "Red Seagrass");
+        build.add(FFBlocks.TALL_RED_SEAGRASS.get(), "Tall Red Seagrass");
+        build.add(FFBlocks.RED_KELP.get(), "Red Kelp");
+        build.add(FFBlocks.RED_KELP_PLANT.get(), "Red Kelp Plant");
+        build.add(FFBlocks.RED_MOSS_BLOCK.get(), "Red Moss Block");
+        build.add(FFBlocks.RED_MOSS_CARPET.get(), "Red Moss Carpet");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -210,6 +216,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.ROSE_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
         addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
         addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
+        addYT(build, FFBlocks.RED_SEAGRASS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_KELP.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSS_BLOCK.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSS_CARPET.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

@@ -56,7 +56,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
                         //MISC
-                        //entry.accept(FFBlocks.CLAM.get()); //TODO
+                        entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFBlocks.BLUEPETRA_STATUE.get());
                         entry.accept(FFItems.CROWN.get());
 
@@ -66,6 +66,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
 
                         //NATURE
+                        entry.accept(FFBlocks.RED_MOSS_BLOCK.get());
+                        entry.accept(FFBlocks.RED_MOSS_CARPET.get());
+                        entry.accept(FFBlocks.RED_KELP.get());
+                        entry.accept(FFBlocks.RED_SEAGRASS.get());
                         entry.accept(FFBlocks.DEAD_SEAGRASS.get());
 
                         //BLUEPETRA

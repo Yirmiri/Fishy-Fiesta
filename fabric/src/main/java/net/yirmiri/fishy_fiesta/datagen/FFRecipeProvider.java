@@ -235,10 +235,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerEnameledGlassRecipe(exporter, FFBlocks.SILVER_ENAMELED_GLASS.get(), FFItems.SILVER_PEARL.get());
         offerEnameledGlassRecipe(exporter, FFBlocks.MURKY_ENAMELED_GLASS.get(), FFItems.MURKY_PEARL.get());
         offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
+
+        carpet(exporter, FFBlocks.RED_MOSS_CARPET.get(), FFBlocks.RED_MOSS_BLOCK.get());
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
         simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
+        simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFBlocks.RED_KELP.get().asItem(), Items.DRIED_KELP, 0.35F); //todo fix
     }
 
     public static ShapedRecipeBuilder createTrimDupe(ItemLike output, ItemLike ingredient) {

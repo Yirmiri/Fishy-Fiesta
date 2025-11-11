@@ -24,6 +24,14 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(0.6F);
 
+        //NATURAL
+        public static final BlockBehaviour.Properties SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS);
+        public static final BlockBehaviour.Properties TALL_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.TALL_SEAGRASS);
+        public static final BlockBehaviour.Properties KELP = BlockBehaviour.Properties.ofFullCopy(Blocks.KELP);
+        public static final BlockBehaviour.Properties KELP_PLANT = BlockBehaviour.Properties.ofFullCopy(Blocks.KELP_PLANT);
+        public static final BlockBehaviour.Properties MOSS_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSS_BLOCK);
+        public static final BlockBehaviour.Properties MOSS_CARPET = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSS_CARPET).noOcclusion();
+
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
         public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);

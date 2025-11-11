@@ -25,7 +25,8 @@ public class FishyFiesta {
     }
 
     public static void loadBiomePlacements() {
-        BiomePlacement.replaceOverworld(Biomes.DEEP_OCEAN, FFBiomes.DUNES, 0.3);
+        BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, FFBiomes.DUNES, 0.3);
+        BiomePlacement.replaceOverworld(Biomes.OCEAN, FFBiomes.SCARLET_SHALLOWS, 0.15);
     }
 
     public static void loadSurfaceRules() {
@@ -43,6 +44,12 @@ public class FishyFiesta {
     //Fix dune sand layer disappearing when stacking above a full block
 
     //MISC/LATER TODO
+    //mossy sandstone more common
+    //glowing moss side at specific y level
+    //red moss bonemealed
+    //fix broken recipes for cook items
+    //fix broken loot tables for red seagrass and red kelp
+    //Pearl maybe regenerates inside of Clam?
     //Clam block sounds
     //Bluepetra sounds
     //Bluepetra brick sounds

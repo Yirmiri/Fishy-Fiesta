@@ -38,6 +38,9 @@ public class FFTags {
     }
 
     public static class BiomeT {
+        //MISC
+        public static final TagKey<Biome> DISABLES_OCEAN_MONUMENTS = create("disables_ocean_monuments");
+
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");
         public static final TagKey<Biome> LARGE_BLUEPETRA_BOULDER_GENERATES_IN = create("large_bluepetra_boulder_generates_in");

@@ -74,6 +74,14 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropWhenSilkTouch(FFBlocks.SILVER_ENAMELED_GLASS.get());
         dropWhenSilkTouch(FFBlocks.MURKY_ENAMELED_GLASS.get());
         dropWhenSilkTouch(FFBlocks.ROSE_ENAMELED_GLASS.get());
+
+        add(FFBlocks.RED_SEAGRASS.get(), createGrassDrops(FFBlocks.RED_SEAGRASS.get()));
+        add(FFBlocks.TALL_RED_SEAGRASS.get(), createGrassDrops(FFBlocks.RED_SEAGRASS.get())); //todo
+
+        addNetherVinesDropTable(FFBlocks.RED_KELP.get(), FFBlocks.RED_KELP_PLANT.get());
+
+        dropSelf(FFBlocks.RED_MOSS_BLOCK.get());
+        dropSelf(FFBlocks.RED_MOSS_CARPET.get());
     }
 
     private void addDyedRiverRocks() {

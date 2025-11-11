@@ -1,6 +1,5 @@
 package net.yirmiri.fishy_fiesta.core.mixin.client;
 
-import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.LightTexture;
@@ -24,7 +23,48 @@ public abstract class LightTextureMixin {
     private static final int UPDATE_INTERVAL = 10;
 
     @Inject(method = "getBrightness(Lnet/minecraft/world/level/dimension/DimensionType;I)F", cancellable = true, at = @At(value = "TAIL"))
-    private static void fishyFiesta$getBrightness(DimensionType dimensionType, int lightLevel, CallbackInfoReturnable<Float> cir) {
+    private static void fishyFiesta$getBrightnessKelpForest(DimensionType dimensionType, int lightLevel, CallbackInfoReturnable<Float> cir) {
+        Minecraft minecraft = Minecraft.getInstance();
+        ClientLevel clientlevel = minecraft.level;
+        Player player = minecraft.player;
+
+        if (clientlevel != null && player != null && player.isUnderWater()) {
+            int x = player.blockPosition().getX();
+            int z = player.blockPosition().getZ();
+
+            ticksSinceUpdate++;
+            if (ticksSinceUpdate > UPDATE_INTERVAL || x != lastX || z != lastZ) {
+                lastX = x;
+                lastZ = z;
+                ticksSinceUpdate = 0;
+
+                int radius = 8;
+                int dunesCount = 0;
+                int total = 0;
+
+                for (int dx = -radius; dx <= radius; dx++) {
+                    for (int dz = -radius; dz <= radius; dz++) {
+                        ResourceKey<Biome> biomeKey = minecraft.level.getBiome(player.blockPosition().offset(dx, 0, dz)).unwrapKey().orElse(null);
+                        if (biomeKey == FFBiomes.SCARLET_SHALLOWS) {
+                            dunesCount++;
+                        }
+                        total++;
+                    }
+                }
+                cachedBrightnessMultiplier = Mth.lerp((float) dunesCount / (float) total, 1.0F, 2.0F);
+            }
+
+            float f = (float) lightLevel / 15.0F;
+            float f1 = f / (4.0F - 3.0F * f);
+            float ambientLight = dimensionType.ambientLight();
+            float baseBrightness = Mth.lerp(ambientLight, f1, 1.0F);
+
+            cir.setReturnValue(baseBrightness * cachedBrightnessMultiplier);
+        }
+    }
+
+    @Inject(method = "getBrightness(Lnet/minecraft/world/level/dimension/DimensionType;I)F", cancellable = true, at = @At(value = "TAIL"))
+    private static void fishyFiesta$getBrightnessDunes(DimensionType dimensionType, int lightLevel, CallbackInfoReturnable<Float> cir) {
         Minecraft minecraft = Minecraft.getInstance();
         ClientLevel clientlevel = minecraft.level;
         Player player = minecraft.player;

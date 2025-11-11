@@ -1,11 +1,9 @@
 package net.yirmiri.fishy_fiesta.datagen;
 
 import net.minecraft.core.HolderLookup;
-import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.TagsProvider;
-import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.TagEntry;
 import net.minecraft.world.level.biome.Biome;
@@ -34,11 +32,20 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendGoldfishSpawnsIn();
         appendColdThermalVentGeneratesIn();
         appendExtraBluepetraBoulderGeneratesIn();
+        appendDisablesOceanMonuments();
     }
 
     private void appendIsOcean() {
         getOrCreateRawBuilder(BiomeTags.IS_OCEAN)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
+        ;
+    }
+
+    private void appendDisablesOceanMonuments() {
+        getOrCreateRawBuilder(FFTags.BiomeT.DISABLES_OCEAN_MONUMENTS)
+                .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
         ;
     }
 
@@ -51,18 +58,21 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     private void appendHasShipwreck() {
         getOrCreateRawBuilder(BiomeTags.HAS_SHIPWRECK)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
         ;
     }
 
     private void appendHasRuinedPortalNether() {
         getOrCreateRawBuilder(BiomeTags.HAS_RUINED_PORTAL_NETHER)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
         ;
     }
 
     private void appendPlaysUnderwaterMusic() {
         getOrCreateRawBuilder(BiomeTags.PLAYS_UNDERWATER_MUSIC)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
         ;
     }
 

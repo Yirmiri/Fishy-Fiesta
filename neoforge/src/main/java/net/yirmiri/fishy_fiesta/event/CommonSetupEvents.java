@@ -35,9 +35,6 @@ public class CommonSetupEvents {
         event.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 MackerelEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(FFEntities.SACABAMBASPIS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
-                SacabambaspisEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
-
         event.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 GoldfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }

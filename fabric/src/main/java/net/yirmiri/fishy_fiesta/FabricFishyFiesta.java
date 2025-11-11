@@ -40,10 +40,6 @@ public class FabricFishyFiesta implements ModInitializer {
                 MobCategory.WATER_AMBIENT, FFEntities.MACKEREL.get(), 3, 2, 4);
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
 
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.SACABAMBASPIS.get(), 3, 1, 3);
-        SpawnPlacements.register(FFEntities.SACABAMBASPIS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SacabambaspisEntity::canSpawn);
-
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN),
                 MobCategory.WATER_AMBIENT, FFEntities.GOLDFISH.get(), 2, 1, 1);
         SpawnPlacements.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, GoldfishEntity::canSpawn);
@@ -66,5 +62,23 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.DUNES), GenerationStep.Decoration.VEGETAL_DECORATION,
                 FFFeatureKeys.PlacedFeatures.DUNE_SLOPE);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.RED_KELP_WARM);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.RED_SEAGRASS_NORMAL);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.RED_SEAGRASS_WARM);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.TOP_LAYER_MODIFICATION,
+                FFFeatureKeys.PlacedFeatures.ORE_MOSSY_SANDSTONE);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.RED_MOSS_CARPET);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.SANDSTONE_BOULDER);
     }
 }

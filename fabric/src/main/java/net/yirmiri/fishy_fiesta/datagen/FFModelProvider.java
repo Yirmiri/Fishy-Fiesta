@@ -7,7 +7,12 @@ import net.minecraft.data.models.BlockModelGenerators;
 import net.minecraft.data.models.ItemModelGenerators;
 import net.minecraft.data.models.model.ModelTemplate;
 import net.minecraft.data.models.model.ModelTemplates;
+import net.minecraft.data.models.model.TextureMapping;
+import net.minecraft.data.models.model.TexturedModel;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -68,6 +73,17 @@ public class FFModelProvider extends FabricModelProvider {
         generator.family(FFBlocks.SILVER_PEARL_BLOCK.get());
         generator.family(FFBlocks.MURKY_PEARL_BLOCK.get());
         generator.family(FFBlocks.ROSE_PEARL_BLOCK.get());
+
+        createTallSeagrass(generator);
+        generator.createTrivialBlock(FFBlocks.RED_SEAGRASS.get(), TexturedModel.SEAGRASS);
+        generator.createSimpleFlatItemModel(FFBlocks.RED_SEAGRASS.get().asItem());
+
+        generator.createGrowingPlant(FFBlocks.RED_KELP.get(), FFBlocks.RED_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
+        generator.createSimpleFlatItemModel(FFBlocks.RED_KELP.get().asItem());
+        generator.skipAutoItemBlock(FFBlocks.RED_KELP_PLANT.get());
+
+        generator.family(FFBlocks.RED_MOSS_BLOCK.get());
+        //generator.createFullAndCarpetBlocks(FFBlocks.RED_MOSS_BLOCK.get(), FFBlocks.RED_MOSS_CARPET.get());
     }
 
     @Override
@@ -98,5 +114,11 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.BLUEPETRA_STATUE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MEANDER_BANNER_PATTERN.get(), ModelTemplates.FLAT_ITEM);
+    }
+
+    private void createTallSeagrass(BlockModelGenerators generator) {
+        ResourceLocation resourceLocation = generator.createSuffixedVariant(FFBlocks.TALL_RED_SEAGRASS.get(), "_top", ModelTemplates.SEAGRASS, TextureMapping::defaultTexture);
+        ResourceLocation resourceLocation2 = generator.createSuffixedVariant(FFBlocks.TALL_RED_SEAGRASS.get(), "_bottom", ModelTemplates.SEAGRASS, TextureMapping::defaultTexture);
+        generator.createDoubleBlock(FFBlocks.TALL_RED_SEAGRASS.get(), resourceLocation, resourceLocation2);
     }
 }
