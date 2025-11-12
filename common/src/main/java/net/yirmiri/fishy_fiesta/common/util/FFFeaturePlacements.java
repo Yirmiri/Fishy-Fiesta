@@ -10,6 +10,10 @@ import net.minecraft.world.level.levelgen.GenerationStep;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 
 public class FFFeaturePlacements {
+    public static void addScarletVegetation(BiomeGenerationSettings.Builder builder) {
+        builder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, AquaticPlacements.SEA_PICKLE);
+    }
+
     public static void addSeagrassWarm(BiomeGenerationSettings.Builder builder) {
         builder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION, AquaticPlacements.SEAGRASS_WARM);
     }

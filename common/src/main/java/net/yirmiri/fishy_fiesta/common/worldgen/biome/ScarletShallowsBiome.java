@@ -27,14 +27,11 @@ public class ScarletShallowsBiome {
         BiomeDefaultFeatures.addDefaultUndergroundVariety(generation);
         BiomeDefaultFeatures.addDefaultOres(generation);
         BiomeDefaultFeatures.addDefaultSoftDisks(generation);
-        //BiomeDefaultFeatures.addWaterTrees(generation);
         BiomeDefaultFeatures.addDefaultFlowers(generation);
         BiomeDefaultFeatures.addDefaultGrass(generation);
         BiomeDefaultFeatures.addDefaultMushrooms(generation);
         BiomeDefaultFeatures.addDefaultExtraVegetation(generation);
-        //BiomeDefaultFeatures.addDefaultSeagrass(generation);
-        //FFFeaturePlacements.addSeagrassWarm(generation);
-        //FFFeaturePlacements.addAllKelp(generation);
+        FFFeaturePlacements.addScarletVegetation(generation);
 
         //EFFECTS
         BiomeSpecialEffects effects = new BiomeSpecialEffects.Builder()
@@ -42,7 +39,7 @@ public class ScarletShallowsBiome {
                 .grassColorOverride(0xb6c453)
                 .foliageColorOverride(0xa2b328)
                 .waterColor(0x55bdb6)
-                .waterFogColor(0x1b4c49)
+                .waterFogColor(0x112e2d)
                 .skyColor(0x7484fb)
                 .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
                 .backgroundMusic(Musics.UNDER_WATER)
@@ -50,7 +47,7 @@ public class ScarletShallowsBiome {
 
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(true)
-                .temperature(0.5F)
+                .temperature(0.6F)
                 .downfall(0.5F)
                 .specialEffects(effects)
                 .mobSpawnSettings(spawns.build())

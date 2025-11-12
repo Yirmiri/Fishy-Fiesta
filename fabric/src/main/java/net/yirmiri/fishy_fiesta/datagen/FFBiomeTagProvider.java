@@ -33,6 +33,8 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendColdThermalVentGeneratesIn();
         appendExtraBluepetraBoulderGeneratesIn();
         appendDisablesOceanMonuments();
+        appendHasOceanRuinWarm();
+        appendProducesCoralsFromBonemeal();
     }
 
     private void appendIsOcean() {
@@ -65,6 +67,18 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     private void appendHasRuinedPortalNether() {
         getOrCreateRawBuilder(BiomeTags.HAS_RUINED_PORTAL_NETHER)
                 .add(TagEntry.element(FFBiomes.DUNES.location()))
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
+        ;
+    }
+
+    private void appendProducesCoralsFromBonemeal() {
+        getOrCreateRawBuilder(BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL)
+                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
+        ;
+    }
+
+    private void appendHasOceanRuinWarm() {
+        getOrCreateRawBuilder(BiomeTags.HAS_OCEAN_RUIN_WARM)
                 .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
         ;
     }

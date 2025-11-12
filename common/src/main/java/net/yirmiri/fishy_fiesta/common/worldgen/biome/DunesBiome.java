@@ -49,7 +49,7 @@ public class DunesBiome {
 
         return new Biome.BiomeBuilder()
                 .hasPrecipitation(true)
-                .temperature(0.5F)
+                .temperature(0.3F)
                 .downfall(0.5F)
                 .specialEffects(effects)
                 .mobSpawnSettings(spawns.build())
