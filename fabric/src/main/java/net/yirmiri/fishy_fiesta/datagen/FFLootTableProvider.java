@@ -82,6 +82,16 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
         dropSelf(FFBlocks.RED_MOSS_BLOCK.get());
         dropSelf(FFBlocks.RED_MOSS_CARPET.get());
+
+        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE.get());
+        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
+        add(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), createSlabItemTable(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get()));
+        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
+
+        dropSelf(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
+        dropSelf(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
+        add(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get()));
+        add(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), noDrop());
     }
 
     private void addDyedRiverRocks() {

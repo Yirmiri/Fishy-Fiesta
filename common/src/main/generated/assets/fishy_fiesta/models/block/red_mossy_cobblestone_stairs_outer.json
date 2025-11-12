@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "fishy_fiesta:block/red_mossy_cobblestone",
+    "side": "fishy_fiesta:block/red_mossy_cobblestone",
+    "top": "fishy_fiesta:block/red_mossy_cobblestone"
+  }
+}

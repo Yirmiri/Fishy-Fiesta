@@ -23,6 +23,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendFishes();
         appendTrimMaterials();
         appendTrimTemplates();
+        appendWalls();
     }
 
     private void appendFishingHooks() {
@@ -37,6 +38,19 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MACKEREL.get())
                 .add(FFItems.SACABAMBASPIS.get())
                 .add(FFItems.GOLDFISH.get())
+        ;
+    }
+
+    private void appendWalls() {
+        getOrCreateTagBuilder(ItemTags.WALLS)
+                .add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get().asItem())
+                .add(FFBlocks.BLUEPETRA_BRICK_WALL.get().asItem())
+                .add(FFBlocks.WARM_THERMOSLATE_WALL.get().asItem())
+                .add(FFBlocks.COLD_THERMOSLATE_WALL.get().asItem())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get().asItem())
+                .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get().asItem())
+                .add(FFBlocks.BLUEPETRA_WALL.get().asItem())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get().asItem())
         ;
     }
 

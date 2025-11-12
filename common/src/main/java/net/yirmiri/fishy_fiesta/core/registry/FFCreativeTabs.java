@@ -65,6 +65,15 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MOSSY_SANDSTONE.get());
                         entry.accept(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
 
+                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE.get());
+                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
+                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get());
+                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
+                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
+                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get());
+                        entry.accept(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get());
+
                         //NATURE
                         entry.accept(FFBlocks.RED_MOSS_BLOCK.get());
                         entry.accept(FFBlocks.RED_MOSS_CARPET.get());

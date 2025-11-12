@@ -1,5 +1,5 @@
 {
-	"credit": "Made with Blockbench",
+	"credit": "Made with Blockbench by Yirmiri",
 	"parent": "block/thin_block",
 	"textures": {
 		"0": "fishy_fiesta:block/red_moss_carpet_side",
@@ -29,7 +29,8 @@
 				"west": {"uv": [0, 0, 0, 9], "texture": "#0"},
 				"up": {"uv": [0, 0, 16, 0], "texture": "#0"},
 				"down": {"uv": [0, 0, 16, 0], "texture": "#0"}
-			}
+			},
+			"shade": false
 		},
 		{
 			"from": [0, -8, 16.01],
@@ -42,7 +43,8 @@
 				"west": {"uv": [0, 0, 0, 9], "texture": "#0"},
 				"up": {"uv": [0, 0, 16, 0], "rotation": 180, "texture": "#0"},
 				"down": {"uv": [0, 0, 16, 0], "rotation": 180, "texture": "#0"}
-			}
+			},
+			"shade": false
 		},
 		{
 			"from": [16.01, -8, 0],
@@ -54,7 +56,8 @@
 				"west": {"uv": [0, 0, 16, 8], "texture": "#0"},
 				"up": {"uv": [0, 0, 0, 16], "texture": "#0"},
 				"down": {"uv": [0, 0, 0, 16], "texture": "#0"}
-			}
+			},
+			"shade": false
 		},
 		{
 			"from": [-0.01, -8, 0],
@@ -66,7 +69,8 @@
 				"west": {"uv": [0, 0, 16, 9], "texture": "#0"},
 				"up": {"uv": [0, 0, 0, 16], "texture": "#0"},
 				"down": {"uv": [0, 0, 0, 16], "texture": "#0"}
-			}
+			},
+			"shade": false
 		}
 	]
 }

@@ -84,6 +84,16 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.family(FFBlocks.RED_MOSS_BLOCK.get());
         //generator.createFullAndCarpetBlocks(FFBlocks.RED_MOSS_BLOCK.get(), FFBlocks.RED_MOSS_CARPET.get());
+
+        BlockModelGenerators.BlockFamilyProvider redMossyCobblestone = generator.family(FFBlocks.RED_MOSSY_COBBLESTONE.get());
+        redMossyCobblestone.stairs(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
+        redMossyCobblestone.slab(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get());
+        redMossyCobblestone.wall(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider redMossyStoneBricks = generator.family(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
+        redMossyStoneBricks.stairs(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
+        redMossyStoneBricks.slab(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get());
+        redMossyStoneBricks.fullBlock(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), ModelTemplates.CUBE_ALL);
     }
 
     @Override

@@ -237,6 +237,33 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
 
         carpet(exporter, FFBlocks.RED_MOSS_CARPET.get(), FFBlocks.RED_MOSS_BLOCK.get());
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE.get(), 1)
+                .requires(Blocks.COBBLESTONE).requires(FFBlocks.RED_MOSS_BLOCK.get()).unlockedBy(getHasName(FFBlocks.RED_MOSS_BLOCK.get()), has(FFBlocks.RED_MOSS_BLOCK.get())).save(exporter);
+
+        stairBuilder(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), Ingredient.of(FFBlocks.RED_MOSSY_COBBLESTONE.get()))
+                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_COBBLESTONE.get()), has(FFBlocks.RED_MOSSY_COBBLESTONE.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), Ingredient.of(FFBlocks.RED_MOSSY_COBBLESTONE.get()))
+                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_COBBLESTONE.get()), has(FFBlocks.RED_MOSSY_COBBLESTONE.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICKS.get(), 1)
+                .requires(Blocks.STONE_BRICKS).requires(FFBlocks.RED_MOSS_BLOCK.get()).unlockedBy(getHasName(FFBlocks.RED_MOSS_BLOCK.get()), has(FFBlocks.RED_MOSS_BLOCK.get())).save(exporter);
+
+        stairBuilder(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.RED_MOSSY_STONE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_STONE_BRICKS.get()), has(FFBlocks.RED_MOSSY_STONE_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.RED_MOSSY_STONE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_STONE_BRICKS.get()), has(FFBlocks.RED_MOSSY_STONE_BRICKS.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), FFBlocks.RED_MOSSY_STONE_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), FFBlocks.RED_MOSSY_STONE_BRICKS.get(), 2);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {

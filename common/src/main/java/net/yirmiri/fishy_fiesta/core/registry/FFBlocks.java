@@ -20,6 +20,14 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> BLUEPETRA_STATUE = register("bluepetra_statue", () -> new StatueBlock(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
+    public static final Supplier<Block> RED_MOSSY_COBBLESTONE = register("red_mossy_cobblestone", () -> new Block(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
+    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_STAIRS = register("red_mossy_cobblestone_stairs", () -> new PublicStairBlock(RED_MOSSY_COBBLESTONE.get().defaultBlockState(), FFProperties.BlockP.MOSSY_COBBLESTONE), true);
+    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_SLAB = register("red_mossy_cobblestone_slab", () -> new SlabBlock(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
+    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_WALL = register("red_mossy_cobblestone_wall", () -> new WallBlock(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
+    public static final Supplier<Block> RED_MOSSY_STONE_BRICKS = register("red_mossy_stone_bricks", () -> new Block(FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
+    public static final Supplier<Block> RED_MOSSY_STONE_BRICK_STAIRS = register("red_mossy_stone_brick_stairs", () -> new PublicStairBlock(RED_MOSSY_STONE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
+    public static final Supplier<Block> RED_MOSSY_STONE_BRICK_SLAB = register("red_mossy_stone_brick_slab", () -> new SlabBlock(FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
+    public static final Supplier<Block> INFESTED_RED_MOSSY_STONE_BRICKS = register("infested_red_mossy_stone_bricks", () -> new InfestedBlock(RED_MOSSY_STONE_BRICKS.get(), FFProperties.BlockP.INFESTED_MOSSY_STONE_BRICKS), true);
 
     //NATURAL
     public static final Supplier<Block> DEAD_SEAGRASS = register("dead_seagrass", () -> new DeadSeagrassBlock(FFProperties.BlockP.DEAD_SEAGRASS), true);

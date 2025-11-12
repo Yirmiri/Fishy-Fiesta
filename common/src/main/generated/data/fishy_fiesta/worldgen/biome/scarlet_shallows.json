@@ -24,7 +24,7 @@
       "sound": "minecraft:music.under_water"
     },
     "sky_color": 7636219,
-    "water_color": 5619126,
+    "water_color": 5223086,
     "water_fog_color": 1125933
   },
   "features": [
@@ -100,7 +100,7 @@
         "type": "minecraft:drowned",
         "maxCount": 1,
         "minCount": 1,
-        "weight": 5
+        "weight": 2
       }
     ],
     "underground_water_creature": [

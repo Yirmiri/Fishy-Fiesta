@@ -26,7 +26,7 @@ public class FishyFiesta {
 
     public static void loadBiomePlacements() {
         BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, FFBiomes.DUNES, 0.3);
-        BiomePlacement.replaceOverworld(Biomes.OCEAN, FFBiomes.SCARLET_SHALLOWS, 0.15);
+        BiomePlacement.replaceOverworld(Biomes.WARM_OCEAN, FFBiomes.SCARLET_SHALLOWS, 0.2);
     }
 
     public static void loadSurfaceRules() {
@@ -44,6 +44,7 @@ public class FishyFiesta {
     //Fix dune sand layer disappearing when stacking above a full block
 
     //MISC/LATER TODO
+    //infested mossy bricks dont drop correct item(?)
     //mossy sandstone more common
     //glowing moss side at specific y level
     //red moss bonemealed

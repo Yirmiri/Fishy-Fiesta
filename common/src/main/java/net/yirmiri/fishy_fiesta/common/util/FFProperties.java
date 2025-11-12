@@ -23,6 +23,9 @@ public class FFProperties {
         public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(0.6F);
+        public static final BlockBehaviour.Properties MOSSY_COBBLESTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_COBBLESTONE);
+        public static final BlockBehaviour.Properties MOSSY_STONE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_STONE_BRICKS);
+        public static final BlockBehaviour.Properties INFESTED_MOSSY_STONE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.INFESTED_MOSSY_STONE_BRICKS);
 
         //NATURAL
         public static final BlockBehaviour.Properties SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS);

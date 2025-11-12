@@ -111,6 +111,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.RED_KELP_PLANT.get(), "Red Kelp Plant");
         build.add(FFBlocks.RED_MOSS_BLOCK.get(), "Red Moss Block");
         build.add(FFBlocks.RED_MOSS_CARPET.get(), "Red Moss Carpet");
+        build.add(FFBlocks.RED_MOSSY_COBBLESTONE.get(), "Red Mossy Cobblestone");
+        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), "Red Mossy Cobblestone Stairs");
+        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), "Red Mossy Cobblestone Slab");
+        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), "Red Mossy Cobblestone Wall");
+        build.add(FFBlocks.RED_MOSSY_STONE_BRICKS.get(), "Red Mossy Stone Bricks");
+        build.add(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), "Red Mossy Stone Brick Stairs");
+        build.add(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), "Red Mossy Stone Brick Slab");
+        build.add(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), "Infested Red Mossy Stone Bricks");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -220,6 +228,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.RED_KELP.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
         addYT(build, FFBlocks.RED_MOSS_BLOCK.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
         addYT(build, FFBlocks.RED_MOSS_CARPET.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICKS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
+        addYT(build, FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

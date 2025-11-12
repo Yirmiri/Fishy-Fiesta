@@ -38,7 +38,7 @@ public class ScarletShallowsBiome {
                 .fogColor(12638463)
                 .grassColorOverride(0xb6c453)
                 .foliageColorOverride(0xa2b328)
-                .waterColor(0x55bdb6)
+                .waterColor(0x4fb2ae)
                 .waterFogColor(0x112e2d)
                 .skyColor(0x7484fb)
                 .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
