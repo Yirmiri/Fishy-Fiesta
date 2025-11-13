@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "fishy_fiesta:scarlet_shallows",
+  "features": "fishy_fiesta:red_kelp_tall",
+  "step": "vegetal_decoration"
+}

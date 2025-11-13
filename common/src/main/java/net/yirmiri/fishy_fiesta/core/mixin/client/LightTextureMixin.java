@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class LightTextureMixin {
     private static int lastX = Integer.MIN_VALUE;
     private static int lastZ = Integer.MIN_VALUE;
-    private static float cachedBrightnessMultiplier = 1.0F;
+    private static float brightnessMultiplier = 1.0F;
     private static int ticksSinceUpdate = 0;
     private static final int UPDATE_INTERVAL = 10;
 
@@ -39,19 +39,19 @@ public abstract class LightTextureMixin {
                 ticksSinceUpdate = 0;
 
                 int radius = 8;
-                int dunesCount = 0;
+                int scarletCount = 0;
                 int total = 0;
 
                 for (int dx = -radius; dx <= radius; dx++) {
                     for (int dz = -radius; dz <= radius; dz++) {
                         ResourceKey<Biome> biomeKey = minecraft.level.getBiome(player.blockPosition().offset(dx, 0, dz)).unwrapKey().orElse(null);
                         if (biomeKey == FFBiomes.SCARLET_SHALLOWS) {
-                            dunesCount++;
+                            scarletCount++;
                         }
                         total++;
                     }
                 }
-                cachedBrightnessMultiplier = Mth.lerp((float) dunesCount / (float) total, 1.0F, 2.0F);
+                brightnessMultiplier = Mth.lerp((float) scarletCount / (float) total, 1.0F, 2.0F);
             }
 
             float f = (float) lightLevel / 15.0F;
@@ -59,7 +59,11 @@ public abstract class LightTextureMixin {
             float ambientLight = dimensionType.ambientLight();
             float baseBrightness = Mth.lerp(ambientLight, f1, 1.0F);
 
-            cir.setReturnValue(baseBrightness * cachedBrightnessMultiplier);
+            if (clientlevel.getBiome(player.blockPosition()).unwrapKey().orElse(null) == FFBiomes.SCARLET_SHALLOWS) {
+                baseBrightness *= brightnessMultiplier;
+                baseBrightness = Math.max(baseBrightness, 0.02F);
+            }
+            cir.setReturnValue(baseBrightness);
         }
     }
 
@@ -92,7 +96,7 @@ public abstract class LightTextureMixin {
                         total++;
                     }
                 }
-                cachedBrightnessMultiplier = Mth.lerp((float) dunesCount / (float) total, 1.0F, 0.4F);
+                brightnessMultiplier = Mth.lerp((float) dunesCount / (float) total, 1.0F, 0.4F);
             }
 
             float f = (float) lightLevel / 15.0F;
@@ -100,7 +104,7 @@ public abstract class LightTextureMixin {
             float ambientLight = dimensionType.ambientLight();
             float baseBrightness = Mth.lerp(ambientLight, f1, 1.0F);
 
-            cir.setReturnValue(baseBrightness * cachedBrightnessMultiplier);
+            cir.setReturnValue(baseBrightness * brightnessMultiplier);
         }
     }
 }

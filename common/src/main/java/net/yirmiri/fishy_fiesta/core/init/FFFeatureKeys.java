@@ -26,6 +26,7 @@ public class FFFeatureKeys {
 
         //NATURE
         public static final ResourceKey<PlacedFeature> RED_KELP_WARM = createKey("red_kelp_warm");
+        public static final ResourceKey<PlacedFeature> RED_KELP_TALL = createKey("red_kelp_tall");
         public static final ResourceKey<PlacedFeature> RED_SEAGRASS_NORMAL = createKey("red_seagrass_normal");
         public static final ResourceKey<PlacedFeature> RED_SEAGRASS_WARM = createKey("red_seagrass_warm");
         public static final ResourceKey<PlacedFeature> RED_MOSS_CARPET = createKey("red_moss_carpet");

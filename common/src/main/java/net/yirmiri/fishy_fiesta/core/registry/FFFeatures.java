@@ -16,6 +16,7 @@ public class FFFeatures {
     //NATURE
     public static final Supplier<Feature<?>> RED_SEAGRASS = register("red_seagrass", RedSeagrassFeature::new);
     public static final Supplier<Feature<?>> RED_KELP = register("red_kelp", RedKelpFeature::new);
+    public static final Supplier<Feature<?>> RED_KELP_TALL = register("red_kelp_tall", RedKelpTallFeature::new);
     public static final Supplier<Feature<?>> RED_MOSS_CARPET = register("red_moss_carpet", RedMossCarpetFeature::new);
 
     //BOULDER

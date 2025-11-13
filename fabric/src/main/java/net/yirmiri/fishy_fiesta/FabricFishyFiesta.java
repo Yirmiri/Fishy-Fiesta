@@ -67,6 +67,9 @@ public class FabricFishyFiesta implements ModInitializer {
                 FFFeatureKeys.PlacedFeatures.RED_KELP_WARM);
 
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.RED_KELP_TALL);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
                 FFFeatureKeys.PlacedFeatures.RED_SEAGRASS_NORMAL);
 
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,

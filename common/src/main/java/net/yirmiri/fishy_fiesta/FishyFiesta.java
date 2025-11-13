@@ -4,6 +4,7 @@ import com.terraformersmc.biolith.api.biome.BiomePlacement;
 import com.terraformersmc.biolith.api.surface.SurfaceGeneration;
 import net.azurune.runiclib.RunicLib;
 import net.minecraft.world.level.biome.Biomes;
+import net.minecraft.world.level.biome.Climate;
 import net.yirmiri.fishy_fiesta.core.init.FFSurfaceRules;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
@@ -25,8 +26,8 @@ public class FishyFiesta {
     }
 
     public static void loadBiomePlacements() {
-        BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, FFBiomes.DUNES, 0.3);
-        BiomePlacement.replaceOverworld(Biomes.WARM_OCEAN, FFBiomes.SCARLET_SHALLOWS, 0.2);
+        BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, FFBiomes.DUNES, 0.24);
+        BiomePlacement.replaceOverworld(Biomes.DEEP_OCEAN, FFBiomes.SCARLET_SHALLOWS, 0.11);
     }
 
     public static void loadSurfaceRules() {
@@ -38,6 +39,8 @@ public class FishyFiesta {
     //Fix entity spawns NeoForge?
 
     //MAIN TODO
+    //cool features in scarlet shallows
+    //drowned skeleton (sunken)
     //Natural clams
     //Fix LightTexture changes in ui
     //Fix sounds not returning underwater when leaving dunes
