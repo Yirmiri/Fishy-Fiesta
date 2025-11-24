@@ -2,6 +2,7 @@ package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.platform.Services;
+import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -9,15 +10,18 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import java.util.function.Supplier;
 
 public class FFSounds {
-    //SOFT ROCK
-    public static final Supplier<SoundEvent> SOFT_ROCK_PLACE = register("block.soft_rock.place");
-    public static final Supplier<SoundEvent> SOFT_ROCK_STEP = register("block.soft_rock.step");
-    public static final Supplier<SoundEvent> SOFT_ROCK_BREAK = register("block.soft_rock.break");
-    public static final Supplier<SoundEvent> SOFT_ROCK_FALL = register("block.soft_rock.fall");
-    public static final Supplier<SoundEvent> SOFT_ROCK_HIT = register("block.soft_rock.hit");
+    //BIOME MUSIC
+    public static final Holder<SoundEvent> SCARLET_SHALLOWS = register("music.biome.scarlet_shallows");
 
-    private static Supplier<SoundEvent> register(String id) {
-        return Services.REGISTRY.register(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, () -> SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
+    //SOFT ROCK
+    public static final Holder<SoundEvent> SOFT_ROCK_PLACE = register("block.soft_rock.place");
+    public static final Holder<SoundEvent> SOFT_ROCK_STEP = register("block.soft_rock.step");
+    public static final Holder<SoundEvent> SOFT_ROCK_BREAK = register("block.soft_rock.break");
+    public static final Holder<SoundEvent> SOFT_ROCK_FALL = register("block.soft_rock.fall");
+    public static final Holder<SoundEvent> SOFT_ROCK_HIT = register("block.soft_rock.hit");
+
+    private static Holder<SoundEvent> register(String id) {
+        return Services.REGISTRY.registerForHolder(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
     }
 
     public static void loadSounds() {

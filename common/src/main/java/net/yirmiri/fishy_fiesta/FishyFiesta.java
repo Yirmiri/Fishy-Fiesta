@@ -23,6 +23,7 @@ public class FishyFiesta {
         FFEntities.loadEntities();
         FFEffects.loadEffects();
         FFBlockEntities.loadBlockEntities();
+        FFMusics.loadMusics();
     }
 
     public static void loadBiomePlacements() {
@@ -47,6 +48,8 @@ public class FishyFiesta {
     //Fix dune sand layer disappearing when stacking above a full block
 
     //MISC/LATER TODO
+    //betafish
+    //boulders in icebergs
     //infested mossy bricks dont drop correct item(?)
     //mossy sandstone more common
     //glowing moss side at specific y level

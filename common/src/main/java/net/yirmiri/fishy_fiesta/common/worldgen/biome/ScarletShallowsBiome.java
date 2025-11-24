@@ -9,6 +9,7 @@ import net.minecraft.world.level.biome.*;
 import net.minecraft.world.level.levelgen.carver.ConfiguredWorldCarver;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.yirmiri.fishy_fiesta.common.util.FFFeaturePlacements;
+import net.yirmiri.fishy_fiesta.core.registry.FFMusics;
 
 public class ScarletShallowsBiome {
     public static Biome create(BootstrapContext<Biome> ctx) {
@@ -42,7 +43,7 @@ public class ScarletShallowsBiome {
                 .waterFogColor(0x112e2d)
                 .skyColor(0x7484fb)
                 .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
-                .backgroundMusic(Musics.UNDER_WATER)
+                .backgroundMusic(FFMusics.MUSIC_SCARLET_SHALLOWS)
                 .build();
 
         return new Biome.BiomeBuilder()

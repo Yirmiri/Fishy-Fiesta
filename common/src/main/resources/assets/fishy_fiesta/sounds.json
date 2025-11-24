@@ -1,4 +1,10 @@
 {
+  "music.biome.scarlet_shallows": {
+    "sounds": [
+      "fishy_fiesta:music/biome/siren"
+    ]
+  },
+
   "block.soft_rock.break": {
     "subtitle": "subtitles.block.generic.break",
     "sounds": [
