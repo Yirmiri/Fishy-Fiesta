@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.material.Fluids;
@@ -55,7 +55,7 @@ public class FFItems {
     public static final Supplier<Item> GOLDFISH_BUCKET = register("goldfish_bucket", () -> new MobBucketItem(FFEntities.GOLDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
-        return Services.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
+        return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }
 
     public static void loadItems() {

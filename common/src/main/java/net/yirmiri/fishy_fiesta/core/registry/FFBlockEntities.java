@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.entity.PearlLanternBlockEntity;
@@ -8,8 +8,8 @@ import net.yirmiri.fishy_fiesta.common.block.entity.PearlLanternBlockEntity;
 import java.util.function.Supplier;
 
 public class FFBlockEntities {
-    public static final Supplier<BlockEntityType<PearlLanternBlockEntity>> PEARL_LANTERN = Services.REGISTRY.registerBlockEntityType(
-            FishyFiesta.MOD_ID, "pearl_lantern", () -> Services.REGISTRY.createBlockEntity(PearlLanternBlockEntity::new,
+    public static final Supplier<BlockEntityType<PearlLanternBlockEntity>> PEARL_LANTERN = RLServices.REGISTRY.registerBlockEntityType(
+            FishyFiesta.MOD_ID, "pearl_lantern", () -> RLServices.REGISTRY.createBlockEntity(PearlLanternBlockEntity::new,
                     FFBlocks.SILVER_PEARL_LANTERN.get(), FFBlocks.MURKY_PEARL_LANTERN.get(), FFBlocks.ROSE_PEARL_LANTERN.get()));
 
     public static void loadBlockEntities() {

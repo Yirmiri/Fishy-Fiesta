@@ -1,7 +1,7 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.RunicLib;
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
@@ -21,7 +21,7 @@ public class FFSounds {
     public static final Holder<SoundEvent> SOFT_ROCK_HIT = register("block.soft_rock.hit");
 
     private static Holder<SoundEvent> register(String id) {
-        return Services.REGISTRY.registerForHolder(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
+        return RLServices.REGISTRY.registerForHolder(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
     }
 
     public static void loadSounds() {

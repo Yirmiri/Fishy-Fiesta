@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -25,7 +25,7 @@ public class FFFeatures {
     public static final Supplier<Feature<?>> LARGE_BLUEPETRA_BOULDER = register("large_bluepetra_boulder", BluepetraBoulderFeature::new);
 
     public static Supplier<Feature<?>> register(String id, Supplier<Feature<?>> supplier) {
-        return Services.REGISTRY.register(BuiltInRegistries.FEATURE, FishyFiesta.MOD_ID, id, supplier);
+        return RLServices.REGISTRY.register(BuiltInRegistries.FEATURE, FishyFiesta.MOD_ID, id, supplier);
     }
 
     public static void loadFeatures() {

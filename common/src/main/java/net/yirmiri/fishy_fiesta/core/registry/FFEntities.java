@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -22,7 +22,7 @@ public class FFEntities {
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(1.0F, 0.8F).build(FishyFiesta.MOD_ID + ":" + "goldfish"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
-        return Services.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);
+        return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);
     }
 
     public static void loadEntities() {

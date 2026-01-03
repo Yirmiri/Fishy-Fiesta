@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.common.util.RLToolActions;
+import net.azurune.runiclib.core.library.misc.RLToolActions;
 import net.minecraft.world.level.block.Blocks;
 
 public class FFRegistries {

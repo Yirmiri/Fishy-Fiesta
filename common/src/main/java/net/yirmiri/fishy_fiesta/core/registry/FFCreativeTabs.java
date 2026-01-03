@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.DyeColor;
@@ -11,7 +11,7 @@ import java.util.function.Supplier;
 
 public class FFCreativeTabs {
 
-    public static final Supplier<CreativeModeTab> FISHY_FIESTA = Services.REGISTRY.registerCreativeModeTab(
+    public static final Supplier<CreativeModeTab> FISHY_FIESTA = RLServices.REGISTRY.registerCreativeModeTab(
             FishyFiesta.MOD_ID, "fishy_fiesta", () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                     .title(Component.translatable("itemgroup.fishy_fiesta"))
                     .icon(() -> new ItemStack(FFItems.IRON_HOOK.get()))

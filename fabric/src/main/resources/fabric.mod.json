@@ -34,7 +34,7 @@
         "fabric-api": "*",
         "minecraft": "${minecraft_version}",
         "java": ">=${java_version}",
-        "runiclib": ">=4.3.7"
+        "runiclib": ">=5.0.0"
     },
     "suggests": {
         "another-mod": "*"

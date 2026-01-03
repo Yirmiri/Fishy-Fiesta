@@ -43,7 +43,7 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId="runiclib"
 type="required"
-versionRange="[4.3.7,)"
+versionRange="[5.0.0,)"
 ordering="AFTER"
 side="BOTH"
 

@@ -1,7 +1,7 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.common.publicized.PublicStairBlock;
-import net.azurune.runiclib.core.platform.Services;
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.util.ColorRGBA;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.*;
@@ -104,7 +104,7 @@ public class FFBlocks {
     }
 
     public static Supplier<Block> register(String id, Supplier<Block> supplier, boolean hasItem) {
-        return Services.REGISTRY.registerBlock(FishyFiesta.MOD_ID, id, supplier, hasItem);
+        return RLServices.REGISTRY.registerBlock(FishyFiesta.MOD_ID, id, supplier, hasItem);
     }
 
     public static void loadBlocks() {
