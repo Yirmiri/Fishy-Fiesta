@@ -5,7 +5,6 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.structures.OceanMonumentStructure;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
-import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;

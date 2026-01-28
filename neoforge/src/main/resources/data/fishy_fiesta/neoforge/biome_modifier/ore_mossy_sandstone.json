@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "fishy_fiesta:scarlet_shallows",
-  "features": "fishy_fiesta:ore_mossy_sandstone",
-  "step": "top_layer_modification"
-}

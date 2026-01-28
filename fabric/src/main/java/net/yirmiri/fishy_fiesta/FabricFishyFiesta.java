@@ -15,7 +15,6 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
-import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 
@@ -25,8 +24,6 @@ public class FabricFishyFiesta implements ModInitializer {
     public void onInitialize() {
         FishyFiesta.init();
         FFRegistries.loadRegistries();
-        FishyFiesta.loadBiomePlacements();
-        FishyFiesta.loadSurfaceRules();
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());
@@ -59,29 +56,5 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_RIVER), GenerationStep.Decoration.TOP_LAYER_MODIFICATION,
                 FFFeatureKeys.PlacedFeatures.DISK_RIVER_ROCKS);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.DUNES), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.DUNE_SLOPE);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.RED_KELP_WARM);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.RED_KELP_TALL);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.RED_SEAGRASS_NORMAL);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.RED_SEAGRASS_WARM);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.TOP_LAYER_MODIFICATION,
-                FFFeatureKeys.PlacedFeatures.ORE_MOSSY_SANDSTONE);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.RED_MOSS_CARPET);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(FFBiomes.SCARLET_SHALLOWS), GenerationStep.Decoration.UNDERGROUND_ORES,
-                FFFeatureKeys.PlacedFeatures.SANDSTONE_BOULDER);
     }
 }

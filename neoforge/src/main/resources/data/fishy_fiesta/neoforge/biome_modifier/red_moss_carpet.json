@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "fishy_fiesta:scarlet_shallows",
-  "features": "fishy_fiesta:red_moss_carpet",
-  "step": "vegetal_decoration"
-}

@@ -19,8 +19,6 @@ public class CommonSetupEvents {
     @SubscribeEvent
     public static void commonSetup(final FMLCommonSetupEvent event) {
         FFRegistries.loadRegistries();
-        FishyFiesta.loadBiomePlacements();
-        FishyFiesta.loadSurfaceRules();
     }
 
     @SubscribeEvent

@@ -9,7 +9,6 @@ import net.minecraft.tags.TagEntry;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
-import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -37,59 +36,6 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendProducesCoralsFromBonemeal();
     }
 
-    private void appendIsOcean() {
-        getOrCreateRawBuilder(BiomeTags.IS_OCEAN)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendDisablesOceanMonuments() {
-        getOrCreateRawBuilder(FFTags.BiomeT.DISABLES_OCEAN_MONUMENTS)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendIsDeepOcean() {
-        getOrCreateRawBuilder(BiomeTags.IS_DEEP_OCEAN)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-        ;
-    }
-
-    private void appendHasShipwreck() {
-        getOrCreateRawBuilder(BiomeTags.HAS_SHIPWRECK)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendHasRuinedPortalNether() {
-        getOrCreateRawBuilder(BiomeTags.HAS_RUINED_PORTAL_NETHER)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendProducesCoralsFromBonemeal() {
-        getOrCreateRawBuilder(BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL)
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendHasOceanRuinWarm() {
-        getOrCreateRawBuilder(BiomeTags.HAS_OCEAN_RUIN_WARM)
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
-    private void appendPlaysUnderwaterMusic() {
-        getOrCreateRawBuilder(BiomeTags.PLAYS_UNDERWATER_MUSIC)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
-                .add(TagEntry.element(FFBiomes.SCARLET_SHALLOWS.location()))
-        ;
-    }
-
     private void appendGoldfishSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
                 .add(TagEntry.element(Biomes.RIVER.location()))
@@ -100,20 +46,57 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
 
     private void appendMackerelSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
-                //Forest isn't here as it's hard defined due to them spawning like mad !!!
                 .add(TagEntry.element(Biomes.RIVER.location()))
         ;
     }
 
     private void appendSacabambaspisSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
+        ;
+    }
+
+    private void appendIsOcean() {
+        getOrCreateRawBuilder(BiomeTags.IS_OCEAN)
+        ;
+    }
+
+    private void appendDisablesOceanMonuments() {
+        getOrCreateRawBuilder(FFTags.BiomeT.DISABLES_OCEAN_MONUMENTS)
+        ;
+    }
+
+    private void appendIsDeepOcean() {
+        getOrCreateRawBuilder(BiomeTags.IS_DEEP_OCEAN)
+        ;
+    }
+
+    private void appendHasShipwreck() {
+        getOrCreateRawBuilder(BiomeTags.HAS_SHIPWRECK)
+        ;
+    }
+
+    private void appendHasRuinedPortalNether() {
+        getOrCreateRawBuilder(BiomeTags.HAS_RUINED_PORTAL_NETHER)
+        ;
+    }
+
+    private void appendProducesCoralsFromBonemeal() {
+        getOrCreateRawBuilder(BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL)
+        ;
+    }
+
+    private void appendHasOceanRuinWarm() {
+        getOrCreateRawBuilder(BiomeTags.HAS_OCEAN_RUIN_WARM)
+        ;
+    }
+
+    private void appendPlaysUnderwaterMusic() {
+        getOrCreateRawBuilder(BiomeTags.PLAYS_UNDERWATER_MUSIC)
         ;
     }
 
     private void appendColdThermalVentGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
         ;
     }
 
@@ -132,7 +115,6 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
 
     private void appendExtraBluepetraBoulderGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.EXTRA_BLUEPETRA_BOULDER_GENERATES_IN)
-                .add(TagEntry.element(FFBiomes.DUNES.location()))
         ;
     }
 }
