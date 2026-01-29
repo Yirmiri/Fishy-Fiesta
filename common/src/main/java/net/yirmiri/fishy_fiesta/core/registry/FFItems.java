@@ -27,16 +27,8 @@ public class FFItems {
 
     //PEARL
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
-//    public static final Supplier<Item> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new BlockItem(FFBlocks.SILVER_PEARL_LANTERN.get(), FFProperties.ItemP.UNCOMMON));
-//    public static final Supplier<Item> SILVER_PEARL_BLOCK = register("silver_pearl_block", () -> new BlockItem(FFBlocks.SILVER_PEARL_BLOCK.get(), FFProperties.ItemP.UNCOMMON));
-
     public static final Supplier<Item> MURKY_PEARL = register("murky_pearl", () -> new Item(FFProperties.ItemP.RARE));
-//    public static final Supplier<Item> MURKY_PEARL_LANTERN = register("murky_pearl_lantern", () -> new BlockItem(FFBlocks.MURKY_PEARL_LANTERN.get(), FFProperties.ItemP.RARE));
-//    public static final Supplier<Item> MURKY_PEARL_BLOCK = register("murky_pearl_block", () -> new BlockItem(FFBlocks.MURKY_PEARL_BLOCK.get(), FFProperties.ItemP.RARE));
-
     public static final Supplier<Item> ROSE_PEARL = register("rose_pearl", () -> new Item(FFProperties.ItemP.EPIC));
-//    public static final Supplier<Item> ROSE_PEARL_LANTERN = register("rose_pearl_lantern", () -> new BlockItem(FFBlocks.ROSE_PEARL_LANTERN.get(), FFProperties.ItemP.EPIC));
-//    public static final Supplier<Item> ROSE_PEARL_BLOCK = register("rose_pearl_block", () -> new BlockItem(FFBlocks.ROSE_PEARL_BLOCK.get(), FFProperties.ItemP.EPIC));
 
     //MACKEREL
     public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));

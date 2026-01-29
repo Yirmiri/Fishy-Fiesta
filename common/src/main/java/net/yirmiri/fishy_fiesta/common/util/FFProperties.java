@@ -18,22 +18,10 @@ public class FFProperties {
         public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(6F, 12F).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties PEARL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DIAMOND_BLOCK);
         public static final BlockBehaviour.Properties PEARL_LANTERN = BlockBehaviour.Properties.of().mapColor(MapColor.METAL).forceSolidOn().requiresCorrectToolForDrops().strength(3.5F).sound(SoundType.LANTERN).noOcclusion().pushReaction(PushReaction.DESTROY).lightLevel(PearlLanternBlock.STATE_TO_LUMINANCE);
-        public static final BlockBehaviour.Properties DEAD_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS).sound(SoundType.GRASS);
         public static final BlockBehaviour.Properties DUNE_SAND = BlockBehaviour.Properties.ofFullCopy(Blocks.SAND);
         public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
-        public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(0.6F);
-        public static final BlockBehaviour.Properties MOSSY_COBBLESTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_COBBLESTONE);
-        public static final BlockBehaviour.Properties MOSSY_STONE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_STONE_BRICKS);
-        public static final BlockBehaviour.Properties INFESTED_MOSSY_STONE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.INFESTED_MOSSY_STONE_BRICKS);
-
-        //NATURAL
-        public static final BlockBehaviour.Properties SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS);
-        public static final BlockBehaviour.Properties TALL_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.TALL_SEAGRASS);
-        public static final BlockBehaviour.Properties KELP = BlockBehaviour.Properties.ofFullCopy(Blocks.KELP);
-        public static final BlockBehaviour.Properties KELP_PLANT = BlockBehaviour.Properties.ofFullCopy(Blocks.KELP_PLANT);
-        public static final BlockBehaviour.Properties MOSS_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSS_BLOCK);
-        public static final BlockBehaviour.Properties MOSS_CARPET = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSS_CARPET).noOcclusion();
+        public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

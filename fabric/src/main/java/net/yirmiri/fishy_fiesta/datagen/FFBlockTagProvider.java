@@ -92,7 +92,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithHoe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
-
+                .add(FFBlocks.PUFFER_BLOCK.get())
         ;
     }
 

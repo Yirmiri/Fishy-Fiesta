@@ -17,6 +17,9 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SILVER_PEARL_LANTERN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.MURKY_PEARL_LANTERN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ROSE_PEARL_LANTERN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PUFFER_BLOCK.get(), RenderType.cutout());
+
+        //CUTOUT MIPPED
 
         //TRANSLUCENT
     }

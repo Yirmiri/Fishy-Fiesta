@@ -53,6 +53,7 @@ public class FFCreativeTabs {
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());
+                        entry.accept(FFBlocks.PUFFER_BLOCK.get());
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFBlocks.DUNE_SAND.get());

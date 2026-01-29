@@ -99,9 +99,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearl");
         build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
         build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
-        build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
+        build.add(FFBlocks.PUFFER_BLOCK.get(), "Puffer Block");
 
         //ITEMS
+        build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.CROWN.get(), "Crown");
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
         build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
@@ -133,6 +134,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
                 "%2$s watched %1$s get their hand bitten off by Clam");
+
+        //SUBTITLES
+        build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -200,6 +204,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");
         addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
         addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
+        addYT(build, FFBlocks.PUFFER_BLOCK.get(), "They are yellow because they are hungry for carrots");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

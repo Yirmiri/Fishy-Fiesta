@@ -10,4 +10,12 @@ public class FFSoundTypes {
             FFSounds.SOFT_ROCK_HIT.value(),
             FFSounds.SOFT_ROCK_FALL.value()
     );
+
+    public static final SoundType PUFFER_BLOCK = new SoundType(1.0F, 1.0F,
+            FFSounds.PUFFER_BLOCK_BREAK.value(),
+            FFSounds.PUFFER_BLOCK_STEP.value(),
+            FFSounds.PUFFER_BLOCK_PLACE.value(),
+            FFSounds.PUFFER_BLOCK_HIT.value(),
+            FFSounds.PUFFER_BLOCK_FALL.value()
+    );
 }

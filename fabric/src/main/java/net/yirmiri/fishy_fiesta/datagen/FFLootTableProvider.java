@@ -68,6 +68,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.SILVER_PEARL_BLOCK.get());
         dropSelf(FFBlocks.MURKY_PEARL_BLOCK.get());
         dropSelf(FFBlocks.ROSE_PEARL_BLOCK.get());
+
+        dropSelf(FFBlocks.PUFFER_BLOCK.get());
     }
 
     private void addDyedRiverRocks() {
