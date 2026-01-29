@@ -47,7 +47,6 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.WARM_THERMOSLATE_WALL.get());
         dropSelf(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
-        add(FFBlocks.DEAD_SEAGRASS.get(), createGrassDrops(FFBlocks.DEAD_SEAGRASS.get()));
         dropSelf(FFBlocks.DUNE_SAND.get());
         dropSelf(FFBlocks.MOSSY_SANDSTONE.get());
         dropSelf(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
@@ -69,29 +68,6 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.SILVER_PEARL_BLOCK.get());
         dropSelf(FFBlocks.MURKY_PEARL_BLOCK.get());
         dropSelf(FFBlocks.ROSE_PEARL_BLOCK.get());
-
-        dropSelf(FFBlocks.BLUEPETRA_STATUE.get());
-        dropWhenSilkTouch(FFBlocks.SILVER_ENAMELED_GLASS.get());
-        dropWhenSilkTouch(FFBlocks.MURKY_ENAMELED_GLASS.get());
-        dropWhenSilkTouch(FFBlocks.ROSE_ENAMELED_GLASS.get());
-
-        add(FFBlocks.RED_SEAGRASS.get(), createGrassDrops(FFBlocks.RED_SEAGRASS.get()));
-        add(FFBlocks.TALL_RED_SEAGRASS.get(), createGrassDrops(FFBlocks.RED_SEAGRASS.get())); //todo
-
-        addNetherVinesDropTable(FFBlocks.RED_KELP.get(), FFBlocks.RED_KELP_PLANT.get());
-
-        dropSelf(FFBlocks.RED_MOSS_BLOCK.get());
-        dropSelf(FFBlocks.RED_MOSS_CARPET.get());
-
-        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE.get());
-        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
-        add(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), createSlabItemTable(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get()));
-        dropSelf(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
-
-        dropSelf(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
-        dropSelf(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
-        add(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get()));
-        add(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), noDrop());
     }
 
     private void addDyedRiverRocks() {

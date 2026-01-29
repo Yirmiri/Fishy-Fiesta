@@ -47,39 +47,18 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
 
-                        entry.accept(FFBlocks.SILVER_ENAMELED_GLASS.get());
-                        entry.accept(FFBlocks.MURKY_ENAMELED_GLASS.get());
-                        entry.accept(FFBlocks.ROSE_ENAMELED_GLASS.get());
-
                         //COLLECTABLES
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());
-                        entry.accept(FFBlocks.BLUEPETRA_STATUE.get());
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFBlocks.DUNE_SAND.get());
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
                         entry.accept(FFBlocks.MOSSY_SANDSTONE.get());
                         entry.accept(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
-
-                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE.get());
-                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
-                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get());
-                        entry.accept(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
-                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
-                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
-                        entry.accept(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get());
-                        entry.accept(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get());
-
-                        //NATURE
-                        entry.accept(FFBlocks.RED_MOSS_BLOCK.get());
-                        entry.accept(FFBlocks.RED_MOSS_CARPET.get());
-                        entry.accept(FFBlocks.RED_KELP.get());
-                        entry.accept(FFBlocks.RED_SEAGRASS.get());
-                        entry.accept(FFBlocks.DEAD_SEAGRASS.get());
 
                         //BLUEPETRA
                         entry.accept(FFBlocks.BLUEPETRA.get());

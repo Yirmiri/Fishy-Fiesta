@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:sacabambaspis_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:sacabambaspis",
+    "minCount": 2,
+    "maxCount": 4,
+    "weight": 8
+  }
+}

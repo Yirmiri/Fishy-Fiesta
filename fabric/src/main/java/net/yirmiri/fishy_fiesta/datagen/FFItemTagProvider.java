@@ -43,7 +43,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     private void appendWalls() {
         getOrCreateTagBuilder(ItemTags.WALLS)
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get().asItem())
                 .add(FFBlocks.BLUEPETRA_BRICK_WALL.get().asItem())
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get().asItem())
                 .add(FFBlocks.COLD_THERMOSLATE_WALL.get().asItem())

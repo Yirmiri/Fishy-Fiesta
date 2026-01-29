@@ -26,7 +26,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(FFBlocks.BLUEPETRA_STATUE.get())
                 .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
 
@@ -77,15 +76,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
                 .add(FFBlocks.MOSSY_SANDSTONE.get())
                 .add(FFBlocks.MOSSY_CHISELED_SANDSTONE.get())
-
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE.get())
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get())
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get())
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get())
-                .add(FFBlocks.RED_MOSSY_STONE_BRICKS.get())
-                .add(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get())
-                .add(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get())
-                .add(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -102,8 +92,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithHoe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
-                .add(FFBlocks.RED_MOSS_BLOCK.get())
-                .add(FFBlocks.RED_MOSS_CARPET.get())
+
         ;
     }
 
@@ -116,7 +105,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
                 .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
                 .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
-                .add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get())
         ;
     }
 
@@ -128,9 +116,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendReplaceable() {
         getOrCreateTagBuilder(BlockTags.REPLACEABLE)
-                .add(FFBlocks.DEAD_SEAGRASS.get())
-                .add(FFBlocks.RED_SEAGRASS.get())
-                .add(FFBlocks.TALL_RED_SEAGRASS.get())
+
         ;
     }
 }

@@ -75,7 +75,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.COLD_THERMOSLATE_STAIRS.get(), "Cold Thermoslate Stairs");
         build.add(FFBlocks.COLD_THERMOSLATE_SLAB.get(), "Cold Thermoslate Slab");
         build.add(FFBlocks.COLD_THERMOSLATE_WALL.get(), "Cold Thermoslate Wall");
-        build.add(FFBlocks.DEAD_SEAGRASS.get(), "Dead Seagrass");
         build.add(FFBlocks.WARM_THERMOSLATE_VENT.get(), "Warm Thermoslate Vent");
         build.add(FFBlocks.WARM_THERMOSLATE.get(), "Warm Thermoslate");
         build.add(FFBlocks.WARM_THERMOSLATE_STAIRS.get(), "Warm Thermoslate Stairs");
@@ -100,25 +99,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearl");
         build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
         build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
-        build.add(FFBlocks.BLUEPETRA_STATUE.get(), "Bluepetra Statue");
-        build.add(FFBlocks.SILVER_ENAMELED_GLASS.get(), "Silver Enameled Glass");
-        build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
-        build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
-        build.add(FFBlocks.RED_SEAGRASS.get(), "Red Seagrass");
-        build.add(FFBlocks.TALL_RED_SEAGRASS.get(), "Tall Red Seagrass");
-        build.add(FFBlocks.RED_KELP.get(), "Red Kelp");
-        build.add(FFBlocks.RED_KELP_PLANT.get(), "Red Kelp Plant");
-        build.add(FFBlocks.RED_MOSS_BLOCK.get(), "Red Moss Block");
-        build.add(FFBlocks.RED_MOSS_CARPET.get(), "Red Moss Carpet");
-        build.add(FFBlocks.RED_MOSSY_COBBLESTONE.get(), "Red Mossy Cobblestone");
-        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), "Red Mossy Cobblestone Stairs");
-        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), "Red Mossy Cobblestone Slab");
-        build.add(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), "Red Mossy Cobblestone Wall");
-        build.add(FFBlocks.RED_MOSSY_STONE_BRICKS.get(), "Red Mossy Stone Bricks");
-        build.add(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), "Red Mossy Stone Brick Stairs");
-        build.add(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), "Red Mossy Stone Brick Slab");
-        build.add(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), "Infested Red Mossy Stone Bricks");
 
         //ITEMS
         build.add(FFItems.CROWN.get(), "Crown");
@@ -191,7 +172,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.COLD_THERMOSLATE_SLAB.get(), "Tough slabs constructed from cold thermoslate");
         addYT(build, FFBlocks.COLD_THERMOSLATE_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
         addYT(build, FFBlocks.COLD_THERMOSLATE_VENT.get(), "Burns to the touch!");
-        addYT(build, FFBlocks.DEAD_SEAGRASS.get(), "Seagrass that has died out and been covered in sand");
         addYT(build, FFBlocks.WARM_THERMOSLATE.get(), "A tough rock found forming thermal vents");
         addYT(build, FFBlocks.WARM_THERMOSLATE_STAIRS.get(), "Tough stairs constructed from warm thermoslate");
         addYT(build, FFBlocks.WARM_THERMOSLATE_SLAB.get(), "Tough slabs constructed from warm thermoslate");
@@ -218,24 +198,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.SILVER_PEARL_BLOCK.get(), "A heap of cold orbs that faintly shimmer in the moonlight");
         addYT(build, FFBlocks.MURKY_PEARL_BLOCK.get(), "A heap of cold orbs that adequately shimmer in the moonlight");
         addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");
-        addYT(build, FFBlocks.BLUEPETRA_STATUE.get(), "An ancient statue from an unknown civilization");
-        addYT(build, FFBlocks.SILVER_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
-        addYT(build, FFBlocks.MURKY_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
-        addYT(build, FFBlocks.ROSE_ENAMELED_GLASS.get(), "The light faintly passes through the glimmering stained panels");
         addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
         addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
-        addYT(build, FFBlocks.RED_SEAGRASS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_KELP.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSS_BLOCK.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSS_CARPET.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICKS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
-        addYT(build, FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), "i forgot the tooltip for this, tell yirmiri if u see this"); //todo
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

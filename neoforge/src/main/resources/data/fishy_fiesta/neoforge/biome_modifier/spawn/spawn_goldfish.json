@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:goldfish_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:goldfish",
+    "minCount": 1,
+    "maxCount": 2,
+    "weight": 9
+  }
+}

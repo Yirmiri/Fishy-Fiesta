@@ -19,24 +19,6 @@ public class FFBlocks {
     public static final Supplier<Block> DUNE_SAND_LAYER = register("dune_sand_layer", () -> new WaterloggedLayerBlock(FFProperties.BlockP.DUNE_SAND_LAYER), true);
     public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
-    public static final Supplier<Block> BLUEPETRA_STATUE = register("bluepetra_statue", () -> new StatueBlock(FFProperties.BlockP.POLISHED_BLUEPETRA), true);
-    public static final Supplier<Block> RED_MOSSY_COBBLESTONE = register("red_mossy_cobblestone", () -> new Block(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
-    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_STAIRS = register("red_mossy_cobblestone_stairs", () -> new PublicStairBlock(RED_MOSSY_COBBLESTONE.get().defaultBlockState(), FFProperties.BlockP.MOSSY_COBBLESTONE), true);
-    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_SLAB = register("red_mossy_cobblestone_slab", () -> new SlabBlock(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
-    public static final Supplier<Block> RED_MOSSY_COBBLESTONE_WALL = register("red_mossy_cobblestone_wall", () -> new WallBlock(FFProperties.BlockP.MOSSY_COBBLESTONE), true);
-    public static final Supplier<Block> RED_MOSSY_STONE_BRICKS = register("red_mossy_stone_bricks", () -> new Block(FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
-    public static final Supplier<Block> RED_MOSSY_STONE_BRICK_STAIRS = register("red_mossy_stone_brick_stairs", () -> new PublicStairBlock(RED_MOSSY_STONE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
-    public static final Supplier<Block> RED_MOSSY_STONE_BRICK_SLAB = register("red_mossy_stone_brick_slab", () -> new SlabBlock(FFProperties.BlockP.MOSSY_STONE_BRICKS), true);
-    public static final Supplier<Block> INFESTED_RED_MOSSY_STONE_BRICKS = register("infested_red_mossy_stone_bricks", () -> new InfestedBlock(RED_MOSSY_STONE_BRICKS.get(), FFProperties.BlockP.INFESTED_MOSSY_STONE_BRICKS), true);
-
-    //NATURAL
-    public static final Supplier<Block> DEAD_SEAGRASS = register("dead_seagrass", () -> new DeadSeagrassBlock(FFProperties.BlockP.DEAD_SEAGRASS), true);
-    public static final Supplier<Block> RED_SEAGRASS = register("red_seagrass", () -> new RedSeagrassBlock(FFProperties.BlockP.SEAGRASS), true);
-    public static final Supplier<Block> TALL_RED_SEAGRASS = register("tall_red_seagrass", () -> new TallRedSeagrassBlock(FFProperties.BlockP.TALL_SEAGRASS), false);
-    public static final Supplier<Block> RED_KELP = register("red_kelp", () -> new RedKelpBlock(FFProperties.BlockP.KELP), true);
-    public static final Supplier<Block> RED_KELP_PLANT = register("red_kelp_plant", () -> new RedKelpPlantBlock(FFProperties.BlockP.KELP_PLANT), false);
-    public static final Supplier<Block> RED_MOSS_BLOCK = register("red_moss_block", () -> new RedMossBlock(FFProperties.BlockP.MOSS_BLOCK), true);
-    public static final Supplier<Block> RED_MOSS_CARPET = register("red_moss_carpet", () -> new WaterCarpetBlock(FFProperties.BlockP.MOSS_CARPET), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
@@ -45,9 +27,6 @@ public class FFBlocks {
     public static final Supplier<Block> SILVER_PEARL_BLOCK = register("silver_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
     public static final Supplier<Block> MURKY_PEARL_BLOCK = register("murky_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
     public static final Supplier<Block> ROSE_PEARL_BLOCK = register("rose_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
-    public static final Supplier<Block> SILVER_ENAMELED_GLASS = register("silver_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
-    public static final Supplier<Block> MURKY_ENAMELED_GLASS = register("murky_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
-    public static final Supplier<Block> ROSE_ENAMELED_GLASS = register("rose_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

@@ -231,44 +231,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SILVER_PEARL_BLOCK.get(), FFItems.SILVER_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_PEARL_BLOCK.get(), FFItems.MURKY_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ROSE_PEARL_BLOCK.get(), FFItems.ROSE_PEARL.get());
-
-        offerEnameledGlassRecipe(exporter, FFBlocks.SILVER_ENAMELED_GLASS.get(), FFItems.SILVER_PEARL.get());
-        offerEnameledGlassRecipe(exporter, FFBlocks.MURKY_ENAMELED_GLASS.get(), FFItems.MURKY_PEARL.get());
-        offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
-
-        carpet(exporter, FFBlocks.RED_MOSS_CARPET.get(), FFBlocks.RED_MOSS_BLOCK.get());
-
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE.get(), 1)
-                .requires(Blocks.COBBLESTONE).requires(FFBlocks.RED_MOSS_BLOCK.get()).unlockedBy(getHasName(FFBlocks.RED_MOSS_BLOCK.get()), has(FFBlocks.RED_MOSS_BLOCK.get())).save(exporter);
-
-        stairBuilder(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), Ingredient.of(FFBlocks.RED_MOSSY_COBBLESTONE.get()))
-                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_COBBLESTONE.get()), has(FFBlocks.RED_MOSSY_COBBLESTONE.get())).save(exporter);
-
-        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), Ingredient.of(FFBlocks.RED_MOSSY_COBBLESTONE.get()))
-                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_COBBLESTONE.get()), has(FFBlocks.RED_MOSSY_COBBLESTONE.get())).save(exporter);
-
-        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
-
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get(), 2);
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get(), FFBlocks.RED_MOSSY_COBBLESTONE.get());
-
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICKS.get(), 1)
-                .requires(Blocks.STONE_BRICKS).requires(FFBlocks.RED_MOSS_BLOCK.get()).unlockedBy(getHasName(FFBlocks.RED_MOSS_BLOCK.get()), has(FFBlocks.RED_MOSS_BLOCK.get())).save(exporter);
-
-        stairBuilder(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.RED_MOSSY_STONE_BRICKS.get()))
-                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_STONE_BRICKS.get()), has(FFBlocks.RED_MOSSY_STONE_BRICKS.get())).save(exporter);
-
-        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.RED_MOSSY_STONE_BRICKS.get()))
-                .unlockedBy(getHasName(FFBlocks.RED_MOSSY_STONE_BRICKS.get()), has(FFBlocks.RED_MOSSY_STONE_BRICKS.get())).save(exporter);
-
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get(), FFBlocks.RED_MOSSY_STONE_BRICKS.get());
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get(), FFBlocks.RED_MOSSY_STONE_BRICKS.get(), 2);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
         simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
-        simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFBlocks.RED_KELP.get().asItem(), Items.DRIED_KELP, 0.35F); //todo fix
     }
 
     public static ShapedRecipeBuilder createTrimDupe(ItemLike output, ItemLike ingredient) {

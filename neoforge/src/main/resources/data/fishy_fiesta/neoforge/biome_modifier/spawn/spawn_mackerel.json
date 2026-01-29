@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:mackerel_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:mackerel",
+    "minCount": 3,
+    "maxCount": 5,
+    "weight": 16
+  }
+}

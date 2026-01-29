@@ -56,7 +56,6 @@ public class FFModelProvider extends FabricModelProvider {
         warmThermalslate.slab(FFBlocks.WARM_THERMOSLATE_SLAB.get());
         warmThermalslate.wall(FFBlocks.WARM_THERMOSLATE_WALL.get());
 
-        generator.createCrossBlockWithDefaultItem(FFBlocks.DEAD_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
         generator.family(FFBlocks.DUNE_SAND.get());
         generator.family(FFBlocks.CRACKED_BLUEPETRA_BRICKS.get());
 
@@ -73,27 +72,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.family(FFBlocks.SILVER_PEARL_BLOCK.get());
         generator.family(FFBlocks.MURKY_PEARL_BLOCK.get());
         generator.family(FFBlocks.ROSE_PEARL_BLOCK.get());
-
-        createTallSeagrass(generator);
-        generator.createTrivialBlock(FFBlocks.RED_SEAGRASS.get(), TexturedModel.SEAGRASS);
-        generator.createSimpleFlatItemModel(FFBlocks.RED_SEAGRASS.get().asItem());
-
-        generator.createGrowingPlant(FFBlocks.RED_KELP.get(), FFBlocks.RED_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
-        generator.createSimpleFlatItemModel(FFBlocks.RED_KELP.get().asItem());
-        generator.skipAutoItemBlock(FFBlocks.RED_KELP_PLANT.get());
-
-        generator.family(FFBlocks.RED_MOSS_BLOCK.get());
-        //generator.createFullAndCarpetBlocks(FFBlocks.RED_MOSS_BLOCK.get(), FFBlocks.RED_MOSS_CARPET.get());
-
-        BlockModelGenerators.BlockFamilyProvider redMossyCobblestone = generator.family(FFBlocks.RED_MOSSY_COBBLESTONE.get());
-        redMossyCobblestone.stairs(FFBlocks.RED_MOSSY_COBBLESTONE_STAIRS.get());
-        redMossyCobblestone.slab(FFBlocks.RED_MOSSY_COBBLESTONE_SLAB.get());
-        redMossyCobblestone.wall(FFBlocks.RED_MOSSY_COBBLESTONE_WALL.get());
-
-        BlockModelGenerators.BlockFamilyProvider redMossyStoneBricks = generator.family(FFBlocks.RED_MOSSY_STONE_BRICKS.get());
-        redMossyStoneBricks.stairs(FFBlocks.RED_MOSSY_STONE_BRICK_STAIRS.get());
-        redMossyStoneBricks.slab(FFBlocks.RED_MOSSY_STONE_BRICK_SLAB.get());
-        redMossyStoneBricks.fullBlock(FFBlocks.INFESTED_RED_MOSSY_STONE_BRICKS.get(), ModelTemplates.CUBE_ALL);
     }
 
     @Override
@@ -121,14 +99,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.SILVER_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.MURKY_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.ROSE_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFBlocks.BLUEPETRA_STATUE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MEANDER_BANNER_PATTERN.get(), ModelTemplates.FLAT_ITEM);
-    }
-
-    private void createTallSeagrass(BlockModelGenerators generator) {
-        ResourceLocation resourceLocation = generator.createSuffixedVariant(FFBlocks.TALL_RED_SEAGRASS.get(), "_top", ModelTemplates.SEAGRASS, TextureMapping::defaultTexture);
-        ResourceLocation resourceLocation2 = generator.createSuffixedVariant(FFBlocks.TALL_RED_SEAGRASS.get(), "_bottom", ModelTemplates.SEAGRASS, TextureMapping::defaultTexture);
-        generator.createDoubleBlock(FFBlocks.TALL_RED_SEAGRASS.get(), resourceLocation, resourceLocation2);
     }
 }

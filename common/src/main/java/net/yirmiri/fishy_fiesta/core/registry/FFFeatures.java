@@ -13,14 +13,7 @@ public class FFFeatures {
     public static final Supplier<Feature<?>> HYDROTHERMAL_VENT = register("hydrothermal_vent", HydrothermalVentFeature::new);
     public static final Supplier<Feature<?>> DUNE_SLOPE = register("dune_slope", DuneSlopeFeature::new);
 
-    //NATURE
-    public static final Supplier<Feature<?>> RED_SEAGRASS = register("red_seagrass", RedSeagrassFeature::new);
-    public static final Supplier<Feature<?>> RED_KELP = register("red_kelp", RedKelpFeature::new);
-    public static final Supplier<Feature<?>> RED_KELP_TALL = register("red_kelp_tall", RedKelpTallFeature::new);
-    public static final Supplier<Feature<?>> RED_MOSS_CARPET = register("red_moss_carpet", RedMossCarpetFeature::new);
-
     //BOULDER
-    public static final Supplier<Feature<?>> SANDSTONE_BOULDER = register("sandstone_boulder", SandstoneBoulderFeature::new);
     public static final Supplier<Feature<?>> BLUEPETRA_BOULDER = register("bluepetra_boulder", BluepetraBoulderFeature::new);
     public static final Supplier<Feature<?>> LARGE_BLUEPETRA_BOULDER = register("large_bluepetra_boulder", BluepetraBoulderFeature::new);
 
