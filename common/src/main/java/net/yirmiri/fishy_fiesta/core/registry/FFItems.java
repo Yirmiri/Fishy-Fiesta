@@ -11,6 +11,8 @@ import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.function.Supplier;
 
 public class FFItems {
@@ -20,6 +22,7 @@ public class FFItems {
 
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
 
     //COLLECTABLES
     public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));

@@ -13,6 +13,9 @@ public class FFSounds {
     //BIOME MUSIC
     public static final Holder<SoundEvent> SCARLET_SHALLOWS = register("music.biome.scarlet_shallows");
 
+    //MISC
+    public static final Holder<SoundEvent> CRATE_OPEN = register("block.crate.open");
+
     //PUFFER BLOCK
     public static final Holder<SoundEvent> PUFFER_BLOCK_BURP = register("block.puffer_block.burp");
     public static final Holder<SoundEvent> PUFFER_BLOCK_PLACE = register("block.puffer_block.place");

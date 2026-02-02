@@ -4,6 +4,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 import java.util.concurrent.CompletableFuture;
@@ -70,6 +71,18 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.ROSE_PEARL_BLOCK.get());
 
         dropSelf(FFBlocks.PUFFER_BLOCK.get());
+
+        dropSelf(FFBlocks.CRATE.get());
+        dropSelf(FFBlocks.MOSSY_CRATE.get());
+        dropSelf(FFBlocks.CHAINED_CRATE.get());
+
+        dropWhenSilkTouch(FFBlocks.COD_ROE.get());
+        dropWhenSilkTouch(FFBlocks.SALMON_ROE.get());
+        dropWhenSilkTouch(FFBlocks.TROPICAL_FISH_ROE.get());
+        dropWhenSilkTouch(FFBlocks.PUFFERFISH_ROE.get());
+        dropWhenSilkTouch(FFBlocks.MACKEREL_ROE.get());
+        dropWhenSilkTouch(FFBlocks.GOLDFISH_ROE.get());
+        dropWhenSilkTouch(FFBlocks.SACABAMBASPIS_ROE.get());
     }
 
     private void addDyedRiverRocks() {

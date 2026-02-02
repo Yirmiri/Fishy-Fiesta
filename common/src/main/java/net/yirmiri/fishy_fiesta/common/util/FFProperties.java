@@ -22,6 +22,8 @@ public class FFProperties {
         public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
+        public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
+        public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
@@ -44,6 +46,9 @@ public class FFProperties {
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
 
+        //MISC FOOD
+        public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
+
         //FISH
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
         public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
@@ -52,6 +57,9 @@ public class FFProperties {
     }
 
     public static class FoodP {
+        //MISC
+        public static final FoodProperties COOKED_ROE = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).fast().build();
+
         //FISH
         public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
         public static final FoodProperties COOKED_MACKEREL = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();

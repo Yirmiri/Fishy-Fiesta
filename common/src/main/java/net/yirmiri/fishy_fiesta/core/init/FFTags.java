@@ -13,6 +13,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 public class FFTags {
     public static class BlockT {
         //MISC
+        public static final TagKey<Block> ROE = create("roe");
 
         private static TagKey<Block> create(String id) {
             return TagKey.create(Registries.BLOCK, RunicLib.customid(FishyFiesta.MOD_ID, id));

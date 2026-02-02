@@ -1,0 +1,35 @@
+package net.yirmiri.fishy_fiesta.event;
+
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.LootTableLoadEvent;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+
+@EventBusSubscriber(modid = FishyFiesta.MOD_ID, bus = EventBusSubscriber.Bus.GAME)
+public class FFBusEvents {
+
+    @SubscribeEvent
+    public static void modifyLootTables(LootTableLoadEvent event) {
+        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
+            event.getTable().addPool(LootPool.lootPool()
+                    .setRolls(ConstantValue.exactly(1))
+                    .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()))
+                    .when(LootItemRandomChanceCondition.randomChance(0.17F)) //17%
+                    .build());
+        }
+
+        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
+            event.getTable().addPool(LootPool.lootPool()
+                    .setRolls(ConstantValue.exactly(1))
+                    .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()))
+                    .when(LootItemRandomChanceCondition.randomChance(0.07F)) //7%
+                    .build());
+        }
+    }
+}

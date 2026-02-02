@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.item.DyeColor;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 import java.util.concurrent.CompletableFuture;
@@ -22,6 +23,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendMineableWithShovel();
         appendSand();
         appendMineableWithHoe();
+        appendMineableWithAxe();
+        appendRoe();
     }
 
     private void appendMineableWithPickaxe() {
@@ -83,6 +86,18 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         }
     }
 
+    private void appendRoe() {
+        getOrCreateTagBuilder(FFTags.BlockT.ROE)
+                .add(FFBlocks.COD_ROE.get())
+                .add(FFBlocks.SALMON_ROE.get())
+                .add(FFBlocks.TROPICAL_FISH_ROE.get())
+                .add(FFBlocks.PUFFERFISH_ROE.get())
+                .add(FFBlocks.MACKEREL_ROE.get())
+                .add(FFBlocks.GOLDFISH_ROE.get())
+                .add(FFBlocks.SACABAMBASPIS_ROE.get())
+        ;
+    }
+
     private void appendMineableWithShovel() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(FFBlocks.DUNE_SAND.get())
@@ -93,6 +108,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendMineableWithHoe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
                 .add(FFBlocks.PUFFER_BLOCK.get())
+        ;
+    }
+
+    private void appendMineableWithAxe() {
+        getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_AXE)
+                .add(FFBlocks.CRATE.get())
+                .add(FFBlocks.MOSSY_CRATE.get())
+                .add(FFBlocks.CHAINED_CRATE.get())
         ;
     }
 

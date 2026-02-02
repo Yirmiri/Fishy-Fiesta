@@ -28,6 +28,12 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
     @Override
     public void buildRecipes(RecipeOutput exporter) {
+        crafting(exporter);
+        smelting(exporter);
+        miscRecipes(exporter);
+    }
+
+    public void crafting(RecipeOutput exporter) {
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.RIVER_ROCKS.get(), 4)
                 .define('#', Items.GRAVEL).define('@', ItemTags.STONE_CRAFTING_MATERIALS)
                 .pattern("#@")
@@ -102,9 +108,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_SLAB.get(), FFBlocks.BLUEPETRA_BRICKS.get(), 2);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.BLUEPETRA_BRICK_WALL.get(), FFBlocks.BLUEPETRA_BRICKS.get());
 
-        cookRecipes(exporter, "smoking", RecipeSerializer.SMOKING_RECIPE, SmokingRecipe::new, 100);
-        cookRecipes(exporter, "campfire_cooking", RecipeSerializer.CAMPFIRE_COOKING_RECIPE, CampfireCookingRecipe::new, 600);
-
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.COLD_THERMOSLATE.get(), 4)
                 .define('#', FFBlocks.WARM_THERMOSLATE.get()).define('@', Items.COBBLED_DEEPSLATE)
                 .pattern("#@")
@@ -133,7 +136,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.COLD_THERMOSLATE_VENT.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.WARM_THERMOSLATE.get(), 4)
-                    .define('#', FFBlocks.COLD_THERMOSLATE.get()).define('@', Items.BLACKSTONE)
+                .define('#', FFBlocks.COLD_THERMOSLATE.get()).define('@', Items.BLACKSTONE)
                 .pattern("#@")
                 .pattern("@#")
                 .unlockedBy(getHasName(FFBlocks.COLD_THERMOSLATE.get()), has(FFBlocks.COLD_THERMOSLATE.get()))
@@ -177,9 +180,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("###")
                 .unlockedBy(getHasName(FFBlocks.DUNE_SAND.get()), has(FFBlocks.DUNE_SAND.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.DUNE_SAND_LAYER.get())));
-
-        SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()), RecipeCategory.BUILDING_BLOCKS, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(),
-                        0.1F, 200).unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
 
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICKS.get(), FFBlocks.COLD_THERMOSLATE.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get(), FFBlocks.COLD_THERMOSLATE.get());
@@ -226,19 +226,42 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFItems.SILVER_PEARL.get())
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
 
-        fishyTrims().forEach(trimTemplate -> trimSmithing(exporter, trimTemplate.template(), trimTemplate.id()));
-
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SILVER_PEARL_BLOCK.get(), FFItems.SILVER_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_PEARL_BLOCK.get(), FFItems.MURKY_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ROSE_PEARL_BLOCK.get(), FFItems.ROSE_PEARL.get());
     }
 
-    public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput output, String cookingMethod, RecipeSerializer<T> serializer, AbstractCookingRecipe.Factory<T> factory, int cookingTime) {
-        simpleCookingRecipe(output, cookingMethod, serializer, factory, cookingTime, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
+    public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.TROPICAL_FISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.PUFFERFISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.MACKEREL_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.GOLDFISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SACABAMBASPIS_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+    }
+
+    public void smelting(RecipeOutput exporter) {
+        cookRecipes(exporter, "smelting", RecipeSerializer.SMELTING_RECIPE, SmeltingRecipe::new, 200);
+        cookRecipes(exporter, "smoking", RecipeSerializer.SMOKING_RECIPE, SmokingRecipe::new, 100);
+        cookRecipes(exporter, "campfire_cooking", RecipeSerializer.CAMPFIRE_COOKING_RECIPE, CampfireCookingRecipe::new, 600);
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()), RecipeCategory.BUILDING_BLOCKS, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(),
+                0.1F, 200).unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+    }
+
+    public void miscRecipes(RecipeOutput exporter) {
+        fishyTrims().forEach(trimTemplate -> trimSmithing(exporter, trimTemplate.template(), trimTemplate.id()));
+    }
+
+    public static <T extends AbstractCookingRecipe> void roeCookingRecipe(RecipeOutput recipeOutput, String cookingMethod, RecipeSerializer<T> cookingSerializer, AbstractCookingRecipe.Factory<T> recipeFactory, int cookingTime, ItemLike material, ItemLike result, float experience) {
+        SimpleCookingRecipeBuilder var10000 = SimpleCookingRecipeBuilder.generic(Ingredient.of(material), RecipeCategory.FOOD, result, experience, (cookingTime / 2), cookingSerializer, recipeFactory).unlockedBy(getHasName(material), has(material));
+        var10000.group("cooked_roe").save(recipeOutput, getItemName(result) + "_from_" + cookingMethod + "_from_" + getItemName(material));
     }
 
     public static ShapedRecipeBuilder createTrimDupe(ItemLike output, ItemLike ingredient) {
-        return ShapedRecipeBuilder.shaped(RecipeCategory.MISC, output, 1)
+        return ShapedRecipeBuilder.shaped(RecipeCategory.MISC, output, 2)
                 .define('#', ingredient).define('!', output).define('@', Items.DIAMOND)
                 .pattern("@!@")
                 .pattern("@#@")

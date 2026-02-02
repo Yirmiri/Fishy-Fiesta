@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_roe_from_campfire_cooking_from_tropical_fish_roe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tropical_fish_roe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tropical_fish_roe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tropical_fish_roe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_roe_from_campfire_cooking_from_tropical_fish_roe"
+    ]
+  }
+}

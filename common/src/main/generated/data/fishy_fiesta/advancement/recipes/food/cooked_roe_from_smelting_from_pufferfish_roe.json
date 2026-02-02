@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pufferfish_roe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:pufferfish_roe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_roe_from_smelting_from_pufferfish_roe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pufferfish_roe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_roe_from_smelting_from_pufferfish_roe"
+    ]
+  }
+}

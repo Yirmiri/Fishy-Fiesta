@@ -1,4 +1,11 @@
 {
+  "block.crate.open": {
+    "subtitle": "subtitles.block.crate.open",
+    "sounds": [
+      "fishy_fiesta:block/crate/misc/open1"
+    ]
+  },
+
   "block.puffer_block.burp": {
     "subtitle": "subtitles.block.puffer_block.burp",
     "sounds": [

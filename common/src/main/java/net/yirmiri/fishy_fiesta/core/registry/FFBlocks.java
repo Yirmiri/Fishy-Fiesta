@@ -3,13 +3,16 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.common.publicized.PublicStairBlock;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.util.ColorRGBA;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.material.MapColor;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
 import java.util.HashMap;
+import java.util.Map;
 import java.util.function.Supplier;
 
 public class FFBlocks {
@@ -20,6 +23,9 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> PUFFER_BLOCK = register("puffer_block", () -> new PufferBlock(FFProperties.BlockP.PUFFER), true);
+    public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(FFProperties.BlockP.CRATE), true);
+    public static final Supplier<Block> MOSSY_CRATE = register("mossy_crate", () -> new OpenableCrateBlock(FFProperties.BlockP.CRATE), true);
+    public static final Supplier<Block> CHAINED_CRATE = register("chained_crate", () -> new OpenableCrateBlock(FFProperties.BlockP.CRATE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
@@ -68,6 +74,15 @@ public class FFBlocks {
     public static final Supplier<Block> BLUEPETRA_BRICK_SLAB = register("bluepetra_brick_slab", () -> new SlabBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
     public static final Supplier<Block> BLUEPETRA_BRICK_WALL = register("bluepetra_brick_wall", () -> new WallBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
     public static final Supplier<Block> CRACKED_BLUEPETRA_BRICKS = register("cracked_bluepetra_bricks", () -> new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
+
+    //ROE
+    public static final Supplier<Block> COD_ROE = register("cod_roe", () -> new RoeBlock(() -> EntityType.COD, 2, 5, 6000, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> SALMON_ROE = register("salmon_roe", () -> new RoeBlock(() -> EntityType.SALMON, 2, 4, 6000, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> TROPICAL_FISH_ROE = register("tropical_fish_roe", () -> new RoeBlock(() -> EntityType.TROPICAL_FISH, 2, 4, 7200, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> PUFFERFISH_ROE = register("pufferfish_roe", () -> new RoeBlock(() -> EntityType.PUFFERFISH, 2, 3, 12000, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> MACKEREL_ROE = register("mackerel_roe", () -> new RoeBlock(FFEntities.MACKEREL::get, 2, 5, 6000, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> GOLDFISH_ROE = register("goldfish_roe", () -> new RoeBlock(FFEntities.GOLDFISH::get, 1, 2, 7200, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> SACABAMBASPIS_ROE = register("sacabambaspis_roe", () -> new RoeBlock(FFEntities.SACABAMBASPIS::get, 2, 3, 12000, FFProperties.BlockP.ROE), true);
 
     //RIVER ROCKS
     public static final Supplier<Block> RIVER_ROCKS = register("river_rocks", () -> new Block(FFProperties.BlockP.RIVER_ROCKS), true);

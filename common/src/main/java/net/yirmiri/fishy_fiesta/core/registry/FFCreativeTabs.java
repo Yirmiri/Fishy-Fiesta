@@ -34,6 +34,15 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());
 
+                        //ROE
+                        entry.accept(FFBlocks.COD_ROE.get());
+                        entry.accept(FFBlocks.SALMON_ROE.get());
+                        entry.accept(FFBlocks.TROPICAL_FISH_ROE.get());
+                        entry.accept(FFBlocks.PUFFERFISH_ROE.get());
+                        entry.accept(FFBlocks.MACKEREL_ROE.get());
+                        entry.accept(FFBlocks.GOLDFISH_ROE.get());
+                        entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
+
                         //PEARL
                         entry.accept(FFItems.SILVER_PEARL.get());
                         entry.accept(FFItems.MURKY_PEARL.get());
@@ -51,10 +60,15 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
-                        //MISC
+                        //MISC (todo re-organize later)
+                        entry.accept(FFBlocks.CRATE.get());
+                        entry.accept(FFBlocks.MOSSY_CRATE.get());
+                        entry.accept(FFBlocks.CHAINED_CRATE.get());
+
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFBlocks.PUFFER_BLOCK.get());
                         entry.accept(FFItems.CROWN.get());
+                        entry.accept(FFItems.COOKED_ROE.get());
 
                         entry.accept(FFBlocks.DUNE_SAND.get());
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
@@ -83,23 +97,25 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.COLD_THERMOSLATE_STAIRS.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_SLAB.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_WALL.get());
-                        entry.accept(FFBlocks.COLD_THERMOSLATE_VENT.get());
 
                         entry.accept(FFBlocks.COLD_THERMOSLATE_BRICKS.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_STAIRS.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_SLAB.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get());
 
+                        entry.accept(FFBlocks.COLD_THERMOSLATE_VENT.get());
+
                         entry.accept(FFBlocks.WARM_THERMOSLATE.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_STAIRS.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_SLAB.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_WALL.get());
-                        entry.accept(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
                         entry.accept(FFBlocks.WARM_THERMOSLATE_BRICKS.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_STAIRS.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_SLAB.get());
                         entry.accept(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get());
+
+                        entry.accept(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());

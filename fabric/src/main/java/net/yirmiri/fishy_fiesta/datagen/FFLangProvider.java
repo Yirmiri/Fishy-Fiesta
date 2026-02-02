@@ -100,6 +100,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
         build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
         build.add(FFBlocks.PUFFER_BLOCK.get(), "Puffer Block");
+        build.add(FFBlocks.CRATE.get(), "Crate");
+        build.add(FFBlocks.MOSSY_CRATE.get(), "Mossy Crate");
+        build.add(FFBlocks.CHAINED_CRATE.get(), "Chained Crate");
+        build.add(FFBlocks.COD_ROE.get(), "Cod Roe");
+        build.add(FFBlocks.SALMON_ROE.get(), "Salmon Roe");
+        build.add(FFBlocks.TROPICAL_FISH_ROE.get(), "Tropical Fish Roe");
+        build.add(FFBlocks.PUFFERFISH_ROE.get(), "Pufferfish Roe");
+        build.add(FFBlocks.MACKEREL_ROE.get(), "Mackerel Roe");
+        build.add(FFBlocks.GOLDFISH_ROE.get(), "Goldfish Roe");
+        build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
+        build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
 
         //ITEMS
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
@@ -205,6 +216,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
         addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
         addYT(build, FFBlocks.PUFFER_BLOCK.get(), "They are yellow because they are hungry for carrots");
+        addYT(build, FFBlocks.CRATE.get(), "An empty box that can be used for decoration");
+        addYT(build, FFBlocks.MOSSY_CRATE.get(), "An uncommon crate that contains special treasures inside");
+        addYT(build, FFBlocks.CHAINED_CRATE.get(), "A rare crate that contains special treasures inside");
+        addYT(build, FFBlocks.COD_ROE.get(), "Small soft eggs that will grow into cod");
+        addYT(build, FFBlocks.SALMON_ROE.get(), "Small soft eggs that will grow into salmon");
+        addYT(build, FFBlocks.TROPICAL_FISH_ROE.get(), "Small soft eggs that will grow into tropical fish");
+        addYT(build, FFBlocks.PUFFERFISH_ROE.get(), "Small soft eggs that will grow into pufferfish");
+        addYT(build, FFBlocks.MACKEREL_ROE.get(), "Small soft eggs that will grow into mackerel");
+        addYT(build, FFBlocks.GOLDFISH_ROE.get(), "Small soft eggs that will grow into goldfish");
+        addYT(build, FFBlocks.SACABAMBASPIS_ROE.get(), "Small soft eggs that will grow into sacabambaspis");
+        addYT(build, FFItems.COOKED_ROE.get(), "Small soft eggs that will not grow into anything, can be eaten");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

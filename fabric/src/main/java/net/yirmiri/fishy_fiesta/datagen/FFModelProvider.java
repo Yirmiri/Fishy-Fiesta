@@ -5,14 +5,13 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.data.models.BlockModelGenerators;
 import net.minecraft.data.models.ItemModelGenerators;
-import net.minecraft.data.models.model.ModelTemplate;
-import net.minecraft.data.models.model.ModelTemplates;
-import net.minecraft.data.models.model.TextureMapping;
-import net.minecraft.data.models.model.TexturedModel;
+import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -72,6 +71,14 @@ public class FFModelProvider extends FabricModelProvider {
         generator.family(FFBlocks.SILVER_PEARL_BLOCK.get());
         generator.family(FFBlocks.MURKY_PEARL_BLOCK.get());
         generator.family(FFBlocks.ROSE_PEARL_BLOCK.get());
+
+        createRoe(generator, FFBlocks.COD_ROE.get());
+        createRoe(generator, FFBlocks.SALMON_ROE.get());
+        createRoe(generator, FFBlocks.PUFFERFISH_ROE.get());
+        createRoe(generator, FFBlocks.TROPICAL_FISH_ROE.get());
+        createRoe(generator, FFBlocks.MACKEREL_ROE.get());
+        createRoe(generator, FFBlocks.SACABAMBASPIS_ROE.get());
+        createRoe(generator, FFBlocks.GOLDFISH_ROE.get());
     }
 
     @Override
@@ -101,5 +108,24 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.ROSE_PEARL_LANTERN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MEANDER_BANNER_PATTERN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.COD_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.SALMON_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.PUFFERFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.TROPICAL_FISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.MACKEREL_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.GOLDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.SACABAMBASPIS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_ROE.get(), ModelTemplates.FLAT_ITEM);
+    }
+
+    private void createRoe(BlockModelGenerators generator, Block block) {
+        generator.skipAutoItemBlock(block);
+
+        ResourceLocation modelLocation = ModelLocationUtils.getModelLocation(block);
+
+        new ModelTemplate(Optional.of(RunicLib.customid(FishyFiesta.MOD_ID, "block/template_roe")), Optional.empty(),
+                TextureSlot.ALL).create(modelLocation, new TextureMapping().put(TextureSlot.ALL, modelLocation), generator.modelOutput);
+
+        generator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(block, modelLocation));
     }
 }
