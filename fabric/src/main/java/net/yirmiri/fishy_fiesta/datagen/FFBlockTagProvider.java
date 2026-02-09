@@ -25,10 +25,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendMineableWithHoe();
         appendMineableWithAxe();
         appendRoe();
+        appendNeedsIronTool();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.ILMENITE_BLOCK.get())
+                .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
+
                 .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
 
@@ -95,6 +99,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.MACKEREL_ROE.get())
                 .add(FFBlocks.GOLDFISH_ROE.get())
                 .add(FFBlocks.SACABAMBASPIS_ROE.get())
+        ;
+    }
+
+    private void appendNeedsIronTool() {
+        getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
+                .add(FFBlocks.ILMENITE_BLOCK.get())
+                .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
         ;
     }
 

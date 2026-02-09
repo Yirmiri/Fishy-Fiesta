@@ -27,3 +27,5 @@ public class FishyFiesta {
 //todo add loot to crates
 //todo add coral blocks
 //todo some sort of common fish breed item, maybe algae or worms, should have double use
+//todo fish breeding mechanics
+//todo titanium + valve + possible big bucket + air pipes

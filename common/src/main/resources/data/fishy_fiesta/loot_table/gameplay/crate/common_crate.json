@@ -6,12 +6,12 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:mackerel"
+          "name": "fishy_fiesta:silver_pearl"
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 1.0,
+        "max": 4.0,
         "min": 1.0
       }
     }

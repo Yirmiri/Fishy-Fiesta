@@ -27,6 +27,10 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_CRATE = register("mossy_crate", () -> new OpenableCrateBlock(FFProperties.BlockP.CRATE), true);
     public static final Supplier<Block> CHAINED_CRATE = register("chained_crate", () -> new OpenableCrateBlock(FFProperties.BlockP.CRATE), true);
 
+    //ILMENITE
+    public static final Supplier<Block> ILMENITE_BLOCK = register("ilmenite_block", () -> new Block(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> RAW_ILMENITE_BLOCK = register("raw_ilmenite_block", () -> new Block(FFProperties.BlockP.RAW_ILMENITE), true);
+
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
     public static final Supplier<Block> MURKY_PEARL_LANTERN = register("murky_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);

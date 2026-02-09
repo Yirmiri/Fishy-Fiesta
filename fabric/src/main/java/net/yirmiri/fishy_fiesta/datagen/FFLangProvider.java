@@ -110,9 +110,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.MACKEREL_ROE.get(), "Mackerel Roe");
         build.add(FFBlocks.GOLDFISH_ROE.get(), "Goldfish Roe");
         build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
-        build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
+        build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
+        build.add(FFBlocks.RAW_ILMENITE_BLOCK.get(), "Block of Raw Ilmenite");
 
         //ITEMS
+        build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
+        build.add(FFItems.ILMENITE_INGOT.get(), "Ilmenite Ingot");
+        build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.CROWN.get(), "Crown");
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");

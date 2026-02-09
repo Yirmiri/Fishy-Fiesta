@@ -43,7 +43,13 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.GOLDFISH_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
-                        //PEARL
+                        //INGREDIENTS
+                        entry.accept(FFBlocks.ILMENITE_BLOCK.get());
+                        entry.accept(FFItems.ILMENITE_INGOT.get());
+
+                        entry.accept(FFBlocks.RAW_ILMENITE_BLOCK.get());
+                        entry.accept(FFItems.RAW_ILMENITE.get());
+
                         entry.accept(FFItems.SILVER_PEARL.get());
                         entry.accept(FFItems.MURKY_PEARL.get());
                         entry.accept(FFItems.ROSE_PEARL.get());

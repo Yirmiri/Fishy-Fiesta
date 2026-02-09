@@ -31,7 +31,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         crafting(exporter);
         smelting(exporter);
         miscRecipes(exporter);
-    }
+    } //todo titanium recipes
 
     public void crafting(RecipeOutput exporter) {
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.RIVER_ROCKS.get(), 4)

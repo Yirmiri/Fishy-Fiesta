@@ -79,10 +79,15 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.MACKEREL_ROE.get());
         createRoe(generator, FFBlocks.SACABAMBASPIS_ROE.get());
         createRoe(generator, FFBlocks.GOLDFISH_ROE.get());
+
+        generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
+        generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.RAW_ILMENITE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
