@@ -87,6 +87,16 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.HAMMER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.FLOWER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.LEAF_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEAD_PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEAD_SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEAD_HAMMER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEAD_FLOWER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEAD_LEAF_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_WATER_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_LAVA_BUCKET.get(), ModelTemplates.FLAT_ITEM);

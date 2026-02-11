@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "fishy_fiesta:block/dead_hammer_coral"
+  }
+}

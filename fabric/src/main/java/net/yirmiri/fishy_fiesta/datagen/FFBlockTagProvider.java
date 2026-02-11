@@ -28,10 +28,26 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendRoe();
         appendNeedsIronTool();
         appendIlmeniteOreReplaceable();
+        appendCoralBlocks();
+        appendCorals();
+        appendCoralPlants();
+        appendWallCorals();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.FLOWER_CORAL_BLOCK.get())
+                .add(FFBlocks.SUN_CORAL_BLOCK.get())
+                .add(FFBlocks.LEAF_CORAL_BLOCK.get())
+                .add(FFBlocks.PILLAR_CORAL_BLOCK.get())
+                .add(FFBlocks.HAMMER_CORAL_BLOCK.get())
+
+                .add(FFBlocks.DEAD_FLOWER_CORAL_BLOCK.get())
+                .add(FFBlocks.DEAD_SUN_CORAL_BLOCK.get())
+                .add(FFBlocks.DEAD_LEAF_CORAL_BLOCK.get())
+                .add(FFBlocks.DEAD_PILLAR_CORAL_BLOCK.get())
+                .add(FFBlocks.DEAD_HAMMER_CORAL_BLOCK.get())
+
                 .add(FFBlocks.MURKY_TETRITE_WALL.get())
                 .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
                 .add(FFBlocks.ALGID_TETRITE_WALL.get())
@@ -137,6 +153,22 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         ;
     }
 
+    private void appendWalls() {
+        getOrCreateTagBuilder(BlockTags.WALLS)
+                .add(FFBlocks.BLUEPETRA_WALL.get())
+                .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get())
+                .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
+                .add(FFBlocks.COLD_THERMOSLATE_WALL.get())
+                .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
+                .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
+                .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
+                .add(FFBlocks.MURKY_TETRITE_WALL.get())
+                .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
+                .add(FFBlocks.ALGID_TETRITE_WALL.get())
+                .add(FFBlocks.TEPID_TETRITE_WALL.get())
+        ;
+    }
+
     private void appendNeedsIronTool() {
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(FFBlocks.ILMENITE_BLOCK.get())
@@ -167,19 +199,43 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         ;
     }
 
-    private void appendWalls() {
-        getOrCreateTagBuilder(BlockTags.WALLS)
-                .add(FFBlocks.BLUEPETRA_WALL.get())
-                .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get())
-                .add(FFBlocks.BLUEPETRA_BRICK_WALL.get())
-                .add(FFBlocks.COLD_THERMOSLATE_WALL.get())
-                .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
-                .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
-                .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
-                .add(FFBlocks.MURKY_TETRITE_WALL.get())
-                .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
-                .add(FFBlocks.ALGID_TETRITE_WALL.get())
-                .add(FFBlocks.TEPID_TETRITE_WALL.get())
+    private void appendCoralBlocks() {
+        getOrCreateTagBuilder(BlockTags.CORAL_BLOCKS)
+                .add(FFBlocks.FLOWER_CORAL_BLOCK.get())
+                .add(FFBlocks.SUN_CORAL_BLOCK.get())
+                .add(FFBlocks.LEAF_CORAL_BLOCK.get())
+                .add(FFBlocks.PILLAR_CORAL_BLOCK.get())
+                .add(FFBlocks.HAMMER_CORAL_BLOCK.get())
+        ;
+    }
+
+    private void appendCorals() {
+        getOrCreateTagBuilder(BlockTags.CORALS)
+                .add(FFBlocks.FLOWER_CORAL_FAN.get())
+                .add(FFBlocks.SUN_CORAL_FAN.get())
+                .add(FFBlocks.LEAF_CORAL_FAN.get())
+                .add(FFBlocks.PILLAR_CORAL_FAN.get())
+                .add(FFBlocks.HAMMER_CORAL_FAN.get())
+        ;
+    }
+
+    private void appendCoralPlants() {
+        getOrCreateTagBuilder(BlockTags.CORAL_PLANTS)
+                .add(FFBlocks.FLOWER_CORAL.get())
+                .add(FFBlocks.SUN_CORAL.get())
+                .add(FFBlocks.LEAF_CORAL.get())
+                .add(FFBlocks.PILLAR_CORAL.get())
+                .add(FFBlocks.HAMMER_CORAL.get())
+        ;
+    }
+
+    private void appendWallCorals() {
+        getOrCreateTagBuilder(BlockTags.WALL_CORALS)
+                .add(FFBlocks.FLOWER_CORAL_WALL_FAN.get())
+                .add(FFBlocks.SUN_CORAL_WALL_FAN.get())
+                .add(FFBlocks.LEAF_CORAL_WALL_FAN.get())
+                .add(FFBlocks.PILLAR_CORAL_WALL_FAN.get())
+                .add(FFBlocks.HAMMER_CORAL_WALL_FAN.get())
         ;
     }
 

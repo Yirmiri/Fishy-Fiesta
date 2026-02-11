@@ -124,6 +124,36 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SMOOTH_MURKY_TETRITE.get(), "Smooth Murky Tetrite");
         build.add(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get(), "Smooth Murky Tetrite Stairs");
         build.add(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get(), "Smooth Murky Tetrite Slab");
+        build.add(FFBlocks.FLOWER_CORAL_BLOCK.get(), "Flower Coral Block");
+        build.add(FFBlocks.FLOWER_CORAL.get(), "Flower Coral Block");
+        build.add(FFItems.FLOWER_CORAL_FAN.get(), "Flower Coral Fan");
+        build.add(FFBlocks.DEAD_FLOWER_CORAL_BLOCK.get(), "Dead Flower Coral Block");
+        build.add(FFBlocks.DEAD_FLOWER_CORAL.get(), "Dead Flower Coral Block");
+        build.add(FFItems.DEAD_FLOWER_CORAL_FAN.get(), "Dead Flower Coral Fan");
+        build.add(FFBlocks.PILLAR_CORAL_BLOCK.get(), "Pillar Coral Block");
+        build.add(FFBlocks.PILLAR_CORAL.get(), "Pillar Coral Block");
+        build.add(FFItems.PILLAR_CORAL_FAN.get(), "Pillar Coral Fan");
+        build.add(FFBlocks.DEAD_PILLAR_CORAL_BLOCK.get(), "Dead Pillar Coral Block");
+        build.add(FFBlocks.DEAD_PILLAR_CORAL.get(), "Dead Pillar Coral Block");
+        build.add(FFItems.DEAD_PILLAR_CORAL_FAN.get(), "Dead Pillar Coral Fan");
+        build.add(FFBlocks.HAMMER_CORAL_BLOCK.get(), "Hammer Coral Block");
+        build.add(FFBlocks.HAMMER_CORAL.get(), "Hammer Coral Block");
+        build.add(FFItems.HAMMER_CORAL_FAN.get(), "Hammer Coral Fan");
+        build.add(FFBlocks.DEAD_HAMMER_CORAL_BLOCK.get(), "Dead Hammer Coral Block");
+        build.add(FFBlocks.DEAD_HAMMER_CORAL.get(), "Dead Hammer Coral Block");
+        build.add(FFItems.DEAD_HAMMER_CORAL_FAN.get(), "Dead Hammer Coral Fan");
+        build.add(FFBlocks.LEAF_CORAL_BLOCK.get(), "Leaf Coral Block");
+        build.add(FFBlocks.LEAF_CORAL.get(), "Leaf Coral Block");
+        build.add(FFItems.LEAF_CORAL_FAN.get(), "Leaf Coral Fan");
+        build.add(FFBlocks.DEAD_LEAF_CORAL_BLOCK.get(), "Dead Leaf Coral Block");
+        build.add(FFBlocks.DEAD_LEAF_CORAL.get(), "Dead Leaf Coral Block");
+        build.add(FFItems.DEAD_LEAF_CORAL_FAN.get(), "Dead Leaf Coral Fan");
+        build.add(FFBlocks.SUN_CORAL_BLOCK.get(), "Sun Coral Block");
+        build.add(FFBlocks.SUN_CORAL.get(), "Sun Coral Block");
+        build.add(FFItems.SUN_CORAL_FAN.get(), "Sun Coral Fan");
+        build.add(FFBlocks.DEAD_SUN_CORAL_BLOCK.get(), "Dead Sun Coral Block");
+        build.add(FFBlocks.DEAD_SUN_CORAL.get(), "Dead Sun Coral Block");
+        build.add(FFItems.DEAD_SUN_CORAL_FAN.get(), "Dead Sun Coral Fan");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -249,6 +279,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.ILMENITE_LAVA_BUCKET.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_MILK_BUCKET.get(), "NA"); //todo
+        //todo literally all coral
+        //todo make hammer coral plastic hammer reference
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

@@ -26,5 +26,35 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.MACKEREL_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.GOLDFISH_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SACABAMBASPIS_ROE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.FLOWER_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SUN_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.LEAF_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.HAMMER_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PILLAR_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.FLOWER_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SUN_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.LEAF_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.HAMMER_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PILLAR_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.FLOWER_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SUN_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.LEAF_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.HAMMER_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PILLAR_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_FLOWER_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_SUN_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_LEAF_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_HAMMER_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_PILLAR_CORAL.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_SUN_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_LEAF_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_PILLAR_CORAL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_SUN_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_PILLAR_CORAL_WALL_FAN.get(), RenderType.cutout());
     }
 }

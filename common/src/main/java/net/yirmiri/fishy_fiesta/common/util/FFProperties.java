@@ -24,6 +24,14 @@ public class FFProperties {
         public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
         public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
         public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
+        public static final BlockBehaviour.Properties CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
+        public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
+        public static final BlockBehaviour.Properties CORAL = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL);
+        public static final BlockBehaviour.Properties DEAD_CORAL = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL);
+        public static final BlockBehaviour.Properties CORAL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_FAN);
+        public static final BlockBehaviour.Properties DEAD_CORAL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_FAN);
+        public static final BlockBehaviour.Properties CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_WALL_FAN);
+        public static final BlockBehaviour.Properties DEAD_CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_WALL_FAN);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);

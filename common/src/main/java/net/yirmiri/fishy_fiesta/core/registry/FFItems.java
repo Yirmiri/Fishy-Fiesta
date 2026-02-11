@@ -1,6 +1,7 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.RLServices;
+import net.minecraft.core.Direction;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
@@ -22,6 +23,18 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //CORAL
+    public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> PILLAR_CORAL_FAN = register("pillar_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.PILLAR_CORAL_FAN.get(), FFBlocks.PILLAR_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> LEAF_CORAL_FAN = register("leaf_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.LEAF_CORAL_FAN.get(), FFBlocks.LEAF_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> FLOWER_CORAL_FAN = register("flower_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.FLOWER_CORAL_FAN.get(), FFBlocks.FLOWER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> HAMMER_CORAL_FAN = register("hammer_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.HAMMER_CORAL_FAN.get(), FFBlocks.HAMMER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> DEAD_SUN_CORAL_FAN = register("dead_sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_SUN_CORAL_FAN.get(), FFBlocks.DEAD_SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> DEAD_PILLAR_CORAL_FAN = register("dead_pillar_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_PILLAR_CORAL_FAN.get(), FFBlocks.DEAD_PILLAR_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> DEAD_LEAF_CORAL_FAN = register("dead_leaf_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_LEAF_CORAL_FAN.get(), FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+    public static final Supplier<Item> DEAD_HAMMER_CORAL_FAN = register("dead_hammer_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
 
     //INGREDIENTS
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));

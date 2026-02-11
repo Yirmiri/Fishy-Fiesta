@@ -164,6 +164,47 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get());
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get());
 
+                        //CORAL
+                        entry.accept(FFBlocks.FLOWER_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.FLOWER_CORAL.get());
+                        entry.accept(FFItems.FLOWER_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.SUN_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.SUN_CORAL.get());
+                        entry.accept(FFItems.SUN_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.LEAF_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.LEAF_CORAL.get());
+                        entry.accept(FFItems.LEAF_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.HAMMER_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.HAMMER_CORAL.get());
+                        entry.accept(FFItems.HAMMER_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.PILLAR_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.PILLAR_CORAL.get());
+                        entry.accept(FFItems.PILLAR_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.DEAD_FLOWER_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.DEAD_FLOWER_CORAL.get());
+                        entry.accept(FFItems.DEAD_FLOWER_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.DEAD_SUN_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.DEAD_SUN_CORAL.get());
+                        entry.accept(FFItems.DEAD_SUN_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.DEAD_LEAF_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.DEAD_LEAF_CORAL.get());
+                        entry.accept(FFItems.DEAD_LEAF_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.DEAD_HAMMER_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.DEAD_HAMMER_CORAL.get());
+                        entry.accept(FFItems.DEAD_HAMMER_CORAL_FAN.get());
+
+                        entry.accept(FFBlocks.DEAD_PILLAR_CORAL_BLOCK.get());
+                        entry.accept(FFBlocks.DEAD_PILLAR_CORAL.get());
+                        entry.accept(FFItems.DEAD_PILLAR_CORAL_FAN.get());
+
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.WHITE.getId()).get());

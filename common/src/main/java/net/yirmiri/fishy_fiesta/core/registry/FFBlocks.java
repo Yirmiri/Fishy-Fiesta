@@ -128,6 +128,61 @@ public class FFBlocks {
     public static final Supplier<Block> GOLDFISH_ROE = register("goldfish_roe", () -> new RoeBlock(FFEntities.GOLDFISH::get, 1, 2, 7200, FFProperties.BlockP.ROE), true);
     public static final Supplier<Block> SACABAMBASPIS_ROE = register("sacabambaspis_roe", () -> new RoeBlock(FFEntities.SACABAMBASPIS::get, 2, 3, 12000, FFProperties.BlockP.ROE), true);
 
+    //SUN CORAL
+    public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
+    public static final Supplier<Block> DEAD_SUN_CORAL_FAN = register("dead_sun_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
+    public static final Supplier<Block> DEAD_SUN_CORAL_WALL_FAN = register("dead_sun_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
+    public static final Supplier<Block> DEAD_SUN_CORAL = register("dead_sun_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
+
+    public static final Supplier<Block> SUN_CORAL_BLOCK = register("sun_coral_block", () -> new CoralBlock(FFBlocks.DEAD_SUN_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
+    public static final Supplier<Block> SUN_CORAL_FAN = register("sun_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_SUN_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> SUN_CORAL_WALL_FAN = register("sun_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_SUN_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
+    public static final Supplier<Block> SUN_CORAL = register("sun_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_SUN_CORAL.get(), FFProperties.BlockP.CORAL), true);
+
+    //PILLAR CORAL
+    public static final Supplier<Block> DEAD_PILLAR_CORAL_BLOCK = register("dead_pillar_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
+    public static final Supplier<Block> DEAD_PILLAR_CORAL_FAN = register("dead_pillar_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
+    public static final Supplier<Block> DEAD_PILLAR_CORAL_WALL_FAN = register("dead_pillar_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
+    public static final Supplier<Block> DEAD_PILLAR_CORAL = register("dead_pillar_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
+
+    public static final Supplier<Block> PILLAR_CORAL_BLOCK = register("pillar_coral_block", () -> new CoralBlock(FFBlocks.DEAD_PILLAR_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
+    public static final Supplier<Block> PILLAR_CORAL_FAN = register("pillar_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_PILLAR_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> PILLAR_CORAL_WALL_FAN = register("pillar_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_PILLAR_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
+    public static final Supplier<Block> PILLAR_CORAL = register("pillar_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_PILLAR_CORAL.get(), FFProperties.BlockP.CORAL), true);
+
+    //LEAF CORAL
+    public static final Supplier<Block> DEAD_LEAF_CORAL_BLOCK = register("dead_leaf_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
+    public static final Supplier<Block> DEAD_LEAF_CORAL_FAN = register("dead_leaf_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
+    public static final Supplier<Block> DEAD_LEAF_CORAL_WALL_FAN = register("dead_leaf_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
+    public static final Supplier<Block> DEAD_LEAF_CORAL = register("dead_leaf_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
+
+    public static final Supplier<Block> LEAF_CORAL_BLOCK = register("leaf_coral_block", () -> new CoralBlock(FFBlocks.DEAD_LEAF_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
+    public static final Supplier<Block> LEAF_CORAL_FAN = register("leaf_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_LEAF_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> LEAF_CORAL_WALL_FAN = register("leaf_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
+    public static final Supplier<Block> LEAF_CORAL = register("leaf_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_LEAF_CORAL.get(), FFProperties.BlockP.CORAL), true);
+
+    //HAMMER CORAL
+    public static final Supplier<Block> DEAD_HAMMER_CORAL_BLOCK = register("dead_hammer_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
+    public static final Supplier<Block> DEAD_HAMMER_CORAL_FAN = register("dead_hammer_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> DEAD_HAMMER_CORAL_WALL_FAN = register("dead_hammer_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
+    public static final Supplier<Block> DEAD_HAMMER_CORAL = register("dead_hammer_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
+
+    public static final Supplier<Block> HAMMER_CORAL_BLOCK = register("hammer_coral_block", () -> new CoralBlock(FFBlocks.DEAD_HAMMER_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
+    public static final Supplier<Block> HAMMER_CORAL_FAN = register("hammer_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> HAMMER_CORAL_WALL_FAN = register("hammer_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
+    public static final Supplier<Block> HAMMER_CORAL = register("hammer_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_HAMMER_CORAL.get(), FFProperties.BlockP.CORAL), true);
+
+    //FLOWER CORAL
+    public static final Supplier<Block> DEAD_FLOWER_CORAL_BLOCK = register("dead_flower_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
+    public static final Supplier<Block> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
+    public static final Supplier<Block> DEAD_FLOWER_CORAL_WALL_FAN = register("dead_flower_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
+    public static final Supplier<Block> DEAD_FLOWER_CORAL = register("dead_flower_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
+    
+    public static final Supplier<Block> FLOWER_CORAL_BLOCK = register("flower_coral_block", () -> new CoralBlock(FFBlocks.DEAD_FLOWER_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
+    public static final Supplier<Block> FLOWER_CORAL_FAN = register("flower_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
+    public static final Supplier<Block> FLOWER_CORAL_WALL_FAN = register("flower_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
+    public static final Supplier<Block> FLOWER_CORAL = register("flower_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_FLOWER_CORAL.get(), FFProperties.BlockP.CORAL), true);
+    
     //RIVER ROCKS
     public static final Supplier<Block> RIVER_ROCKS = register("river_rocks", () -> new Block(FFProperties.BlockP.RIVER_ROCKS), true);
     public static final HashMap<DyeColor, Supplier<Block>> DYED_RIVER_ROCKS = new HashMap<>();
