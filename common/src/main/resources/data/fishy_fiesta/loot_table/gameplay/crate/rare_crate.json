@@ -28,6 +28,47 @@
           "functions": [
             {
               "add": false,
+              "damage": {
+                "type": "minecraft:uniform",
+                "max": 0.07,
+                "min": 0
+              },
+              "function": "minecraft:set_damage"
+            },
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": 17,
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "minecraft:trident",
+          "weight": 7,
+          "quality": 4
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "damage": {
+                "type": "minecraft:uniform",
+                "max": 0.27,
+                "min": 0
+              },
+              "function": "minecraft:set_damage"
+            },
+          ],
+          "name": "minecraft:trident",
+          "weight": 20,
+          "quality": 2
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
               "count": {
                 "type": "minecraft:uniform",
                 "max": 37,
