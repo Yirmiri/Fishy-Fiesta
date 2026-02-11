@@ -12,6 +12,7 @@ public class FFFeatures {
     //MISC
     public static final Supplier<Feature<?>> HYDROTHERMAL_VENT = register("hydrothermal_vent", HydrothermalVentFeature::new);
     public static final Supplier<Feature<?>> DUNE_SLOPE = register("dune_slope", DuneSlopeFeature::new);
+    public static final Supplier<Feature<?>> SINGLE_CLAM = register("single_clam", SingleClamFeature::new);
 
     //BOULDER
     public static final Supplier<Feature<?>> BLUEPETRA_BOULDER = register("bluepetra_boulder", BluepetraBoulderFeature::new);

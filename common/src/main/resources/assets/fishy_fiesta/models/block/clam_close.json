@@ -59,11 +59,11 @@
 			"from": [0.5, 0.5, 0.5],
 			"to": [15.5, 4.5, 15.5],
 			"faces": {
-				"north": {"uv": [12, 8, 16, 9.25], "texture": "#0"},
+				"north": {"uv": [3.75, 8, 7.75, 9.25], "texture": "#0"},
 				"east": {"uv": [4, 8, 8, 9.25], "texture": "#0"},
 				"south": {"uv": [0, 12, 4, 13.25], "texture": "#0"},
 				"west": {"uv": [8, 8, 4, 9.25], "texture": "#0"},
-				"up": {"uv": [0, 12, 4, 16], "texture": "#0"},
+				"up": {"uv": [0, 12, 4, 16], "rotation": 180, "texture": "#0"},
 				"down": {"uv": [4, 12, 8, 16], "texture": "#0"}
 			}
 		}
@@ -104,13 +104,20 @@
 	},
 	"groups": [
 		{
-			"name": "mouth",
-			"origin": [-8, 3, 16],
+			"name": "clam",
+			"origin": [8, 8, 8],
 			"color": 0,
-			"children": [0, 1]
-		},
-		2,
-		3,
-		4
+			"children": [
+				{
+					"name": "mouth",
+					"origin": [-8, 3, 16],
+					"color": 0,
+					"children": [0, 1]
+				},
+				2,
+				3,
+				4
+			]
+		}
 	]
 }

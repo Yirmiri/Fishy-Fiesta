@@ -20,6 +20,7 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> COLD_THERMAL_VENT = createKey("cold_thermal_vent");
         public static final ResourceKey<PlacedFeature> DISK_RIVER_ROCKS = createKey("disk_river_rocks");
         public static final ResourceKey<PlacedFeature> DUNE_SLOPE = createKey("dune_slope");
+        public static final ResourceKey<PlacedFeature> SINGLE_CLAM = createKey("single_clam");
 
         //ORE
         public static final ResourceKey<PlacedFeature> ORE_ILMENITE_BURIED = createKey("ore_ilmenite_buried");

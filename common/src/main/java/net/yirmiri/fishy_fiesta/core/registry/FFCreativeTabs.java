@@ -70,7 +70,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
-                        //MISC (todo re-organize later)
+                        //MISC
                         entry.accept(FFBlocks.CRATE.get());
                         entry.accept(FFBlocks.MOSSY_CRATE.get());
                         entry.accept(FFBlocks.CHAINED_CRATE.get());

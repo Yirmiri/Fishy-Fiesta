@@ -59,26 +59,26 @@
 			"from": [0.5, 0.5, 0.5],
 			"to": [15.5, 4.5, 15.5],
 			"faces": {
-				"north": {"uv": [12, 8, 16, 9.25], "texture": "#0"},
+				"north": {"uv": [3.75, 8, 7.75, 9.25], "texture": "#0"},
 				"east": {"uv": [4, 8, 8, 9.25], "texture": "#0"},
 				"south": {"uv": [0, 12, 4, 13.25], "texture": "#0"},
 				"west": {"uv": [8, 8, 4, 9.25], "texture": "#0"},
-				"up": {"uv": [0, 12, 4, 16], "texture": "#0"},
+				"up": {"uv": [0, 12, 4, 16], "rotation": 180, "texture": "#0"},
 				"down": {"uv": [4, 12, 8, 16], "texture": "#0"}
 			}
 		},
 		{
 			"name": "pearl",
-			"from": [5, 3, 4],
-			"to": [11, 9, 10],
-			"rotation": {"angle": 0, "axis": "y", "origin": [11, 3, 3]},
+			"from": [5, 3, 5],
+			"to": [11, 9, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 3, 4]},
 			"faces": {
 				"north": {"uv": [11, 11.5, 12.5, 13], "texture": "#0"},
 				"east": {"uv": [11, 11.5, 12.5, 13], "texture": "#0"},
 				"south": {"uv": [11, 11.5, 12.5, 13], "texture": "#0"},
 				"west": {"uv": [11, 11.5, 12.5, 13], "texture": "#0"},
 				"up": {"uv": [12.5, 10, 11, 11.5], "texture": "#0"},
-				"down": {"uv": [12.5, 10, 14, 11.5], "texture": "#0"}
+				"down": {"uv": [9.5, 10, 11, 11.5], "texture": "#0"}
 			}
 		}
 	],
@@ -118,14 +118,21 @@
 	},
 	"groups": [
 		{
-			"name": "mouth",
-			"origin": [-8, 3, 16],
+			"name": "clam",
+			"origin": [8, 8, 8],
 			"color": 0,
-			"children": [0, 1]
+			"children": [
+				{
+					"name": "mouth",
+					"origin": [-8, 3, 16],
+					"color": 0,
+					"children": [0, 1]
+				},
+				2,
+				3,
+				4
+			]
 		},
-		2,
-		3,
-		4,
 		5
 	]
 }

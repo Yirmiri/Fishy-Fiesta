@@ -57,7 +57,7 @@
                 "min": 0
               },
               "function": "minecraft:set_damage"
-            },
+            }
           ],
           "name": "minecraft:trident",
           "weight": 20,
@@ -79,6 +79,24 @@
           ],
           "name": "minecraft:experience_bottle",
           "weight": 30,
+          "quality": 3
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:clam",
+          "weight": 7,
           "quality": 3
         },
 

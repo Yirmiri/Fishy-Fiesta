@@ -74,5 +74,8 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.ORE_MURKY_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_DEEP_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.SINGLE_CLAM);
     }
 }

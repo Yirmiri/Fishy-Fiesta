@@ -240,6 +240,35 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BUCKET.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.TEPID_TETRITE.get(), 4)
+                .define('#', Blocks.SAND).define('@', FFBlocks.CLEMENT_TETRITE.get())
+                .pattern("#@")
+                .pattern("@#")
+                .unlockedBy(getHasName(FFBlocks.CLEMENT_TETRITE.get()), has(FFBlocks.CLEMENT_TETRITE.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.TEPID_TETRITE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.ALGID_TETRITE.get(), 4)
+                .define('#', Blocks.GRAVEL).define('@', FFBlocks.CLEMENT_TETRITE.get())
+                .pattern("#@")
+                .pattern("@#")
+                .unlockedBy(getHasName(FFBlocks.CLEMENT_TETRITE.get()), has(FFBlocks.CLEMENT_TETRITE.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ALGID_TETRITE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.CLEMENT_TETRITE.get(), 4)
+                .define('#', FFBlocks.ALGID_TETRITE.get()).define('@', FFBlocks.TEPID_TETRITE.get())
+                .pattern("#@")
+                .pattern("@#")
+                .unlockedBy(getHasName(FFBlocks.ALGID_TETRITE.get()), has(FFBlocks.ALGID_TETRITE.get()))
+                .unlockedBy(getHasName(FFBlocks.TEPID_TETRITE.get()), has(FFBlocks.TEPID_TETRITE.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.CLEMENT_TETRITE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.MURKY_TETRITE.get(), 4)
+                .define('#', Blocks.COBBLESTONE).define('@', FFBlocks.CLEMENT_TETRITE.get())
+                .pattern("#@")
+                .pattern("@#")
+                .unlockedBy(getHasName(FFBlocks.CLEMENT_TETRITE.get()), has(FFBlocks.CLEMENT_TETRITE.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.MURKY_TETRITE.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -304,7 +333,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
     public void offerPearlLanternRecipe(RecipeOutput exporter, ItemLike output, Item input) {
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
-                .define('P', input).define('#', Items.IRON_INGOT)
+                .define('P', input).define('#', FFItems.ILMENITE_INGOT.get())
                 .pattern(" P ")
                 .pattern("P#P")
                 .pattern(" # ")

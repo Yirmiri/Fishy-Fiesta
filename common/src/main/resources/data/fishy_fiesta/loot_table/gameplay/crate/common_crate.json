@@ -53,7 +53,7 @@
                 "min": 0
               },
               "function": "minecraft:set_damage"
-            },
+            }
           ],
           "name": "minecraft:trident",
           "weight": 5,

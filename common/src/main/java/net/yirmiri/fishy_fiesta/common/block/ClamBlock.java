@@ -35,12 +35,16 @@ import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
     public static final BooleanProperty OPEN = BooleanProperty.create("open");
     public static final EnumProperty<PearlState> PEARL_STATE = EnumProperty.create("pearl_state", PearlState.class);
-    private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
+    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     protected static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 8, 16);
 
     public ClamBlock(Properties properties) {
         super(properties);
-        registerDefaultState(this.defaultBlockState().setValue(OPEN, false).setValue(PEARL_STATE, PearlState.NONE).setValue(WATERLOGGED, false));
+        registerDefaultState(this.defaultBlockState()
+                .setValue(OPEN, false)
+                .setValue(PEARL_STATE, PearlState.NONE)
+                .setValue(WATERLOGGED, false)
+        );
     }
 
     public static final MapCodec<ClamBlock> CODEC = simpleCodec(ClamBlock::new);
@@ -64,42 +68,66 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
     public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
         PearlState pearlState = state.getValue(PEARL_STATE);
 
-        if (state.getValue(OPEN) && !(pearlState == PearlState.NONE)) {
-            BlockState pearlFalse = state.setValue(PEARL_STATE, PearlState.NONE);
-            level.setBlock(pos, pearlFalse, 2);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(pearlFalse));
+        if (state.getValue(OPEN) && pearlState != PearlState.NONE) {
+            BlockState newState = state.setValue(PEARL_STATE, PearlState.NONE).setValue(OPEN, false);
 
-            BlockState openFalse = state.setValue(OPEN, false);
-            level.setBlock(pos, openFalse, 2);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(openFalse));
+            level.setBlock(pos, newState, 2);
+            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
+
             popResource(level, pos, new ItemStack(pearlState.getStack().get().getItem()));
 
             player.playSound(SoundEvents.ITEM_PICKUP);
+
             if (!player.isCrouching() && !player.onGround() && !player.isCreative()) {
                 player.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.CLAM_BITE), 4.0F);
                 player.playSound(SoundEvents.THORNS_HIT);
             }
+
             return InteractionResult.SUCCESS;
-        } else return super.useWithoutItem(state, level, pos, player, hitResult);
+        }
+
+        return super.useWithoutItem(state, level, pos, player, hitResult);
     }
 
     @Override
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource source) {
         int moonPhase = level.getMoonPhase();
 
-        if ((moonPhase == 4 || level.isDay()) && state.getValue(WATERLOGGED) && state.getValue(OPEN)) {
-            BlockState blockstate = state.setValue(OPEN, false);
-            level.setBlock(pos, blockstate, 2);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(blockstate));
-            level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
-        } else if (level.isNight() && state.getValue(WATERLOGGED)) {
-            float moonChance = 1.25F - (moonPhase / 4.0F);
+        if (state.getValue(WATERLOGGED) && state.getValue(OPEN) && state.getValue(PEARL_STATE) == PearlState.NONE && source.nextFloat() < 0.47F) {
+            float roll = source.nextFloat();
+            PearlState newPearl;
 
-            if (moonPhase != 4 && source.nextFloat() < moonChance) {
-                BlockState blockstate = state.setValue(OPEN, !state.getValue(OPEN));
-                level.setBlock(pos, blockstate, 2);
-                level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(blockstate));
+            if (roll < 0.75F) {
+                newPearl = PearlState.SILVER;
+            } else if (roll < 0.95F) {
+                newPearl = PearlState.MURKY;
+            } else {
+                newPearl = PearlState.ROSE;
+            }
+
+            BlockState newState = state.setValue(PEARL_STATE, newPearl);
+            level.setBlock(pos, newState, 2);
+            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
+            level.playSound(null, pos, SoundEvents.END_PORTAL_FRAME_FILL, SoundSource.BLOCKS, 0.7F, 1.5F);
+
+            state = newState;
+        }
+
+        if (state.getValue(PEARL_STATE) == PearlState.NONE) {
+            if ((moonPhase == 4 || level.isDay()) && state.getValue(WATERLOGGED) && state.getValue(OPEN)) {
+                BlockState newState = state.setValue(OPEN, false);
+                level.setBlock(pos, newState, 2);
+                level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
                 level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
+            } else if (level.isNight() && state.getValue(WATERLOGGED)) {
+                float moonChance = 1.25F - (moonPhase / 4.0F);
+
+                if (moonPhase != 4 && source.nextFloat() < moonChance) {
+                    BlockState newState = state.setValue(OPEN, !state.getValue(OPEN));
+                    level.setBlock(pos, newState, 2);
+                    level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
+                    level.playSound(null, pos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 0.7F, -0.5F);
+                }
             }
         }
     }
@@ -125,7 +153,7 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         return super.getStateForPlacement(ctx)
-                .setValue(WATERLOGGED, Boolean.valueOf(ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER))
+                .setValue(WATERLOGGED, ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER)
                 .setValue(FACING, ctx.getHorizontalDirection().getOpposite());
     }
 
