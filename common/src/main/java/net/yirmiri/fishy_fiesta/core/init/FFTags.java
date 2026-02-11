@@ -14,6 +14,7 @@ public class FFTags {
     public static class BlockT {
         //MISC
         public static final TagKey<Block> ROE = create("roe");
+        public static final TagKey<Block> ILMENITE_ORE_REPLACEABLE = create("ilmenite_ore_replaceable");
 
         private static TagKey<Block> create(String id) {
             return TagKey.create(Registries.BLOCK, RunicLib.customid(FishyFiesta.MOD_ID, id));
@@ -23,6 +24,7 @@ public class FFTags {
     public static class ItemT {
         //MISC
         public static final TagKey<Item> FISHING_HOOKS = create("fishing_hooks");
+        public static final TagKey<Item> FILLED_ILMENITE_BUCKETS = create("filled_ilmenite_buckets");
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));

@@ -32,27 +32,11 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //MISC
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
+        build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
-        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
-        build.add("block.fishy_fiesta.banner.meander.white", "White Meander");
-        build.add("block.fishy_fiesta.banner.meander.light_gray", "Light Gray Meander");
-        build.add("block.fishy_fiesta.banner.meander.gray", "Gray Meander");
-        build.add("block.fishy_fiesta.banner.meander.black", "Black Meander");
-        build.add("block.fishy_fiesta.banner.meander.brown", "Brown Meander");
-        build.add("block.fishy_fiesta.banner.meander.red", "Red Meander");
-        build.add("block.fishy_fiesta.banner.meander.orange", "Orange Meander");
-        build.add("block.fishy_fiesta.banner.meander.yellow", "Yellow Meander");
-        build.add("block.fishy_fiesta.banner.meander.lime", "Lime Meander");
-        build.add("block.fishy_fiesta.banner.meander.green", "Green Meander");
-        build.add("block.fishy_fiesta.banner.meander.cyan", "Cyan Meander");
-        build.add("block.fishy_fiesta.banner.meander.light_blue", "Light Blue Meander");
-        build.add("block.fishy_fiesta.banner.meander.blue", "Blue Meander");
-        build.add("block.fishy_fiesta.banner.meander.purple", "Purple Meander");
-        build.add("block.fishy_fiesta.banner.meander.magenta", "Magenta Meander");
-        build.add("block.fishy_fiesta.banner.meander.pink", "Pink Meander");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -111,6 +95,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
         build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
         build.add(FFBlocks.RAW_ILMENITE_BLOCK.get(), "Block of Raw Ilmenite");
+        build.add(FFBlocks.ILMENITE_ORE.get(), "Ilmenite Ore");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -132,10 +117,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.GOLDFISH_BUCKET.get(), "Goldfish Bucket");
         build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
         build.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
+        build.add(FFItems.ILMENITE_BUCKET.get(), "Ilmenite Bucket");
+        build.add(FFItems.ILMENITE_WATER_BUCKET.get(), "Ilmenite Water Bucket");
+        build.add(FFItems.ILMENITE_LAVA_BUCKET.get(), "Ilmenite Lava Bucket");
+        build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
+        build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
         build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
+        build.add("entity.fishy_fiesta.goldfish", "Goldfish");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
@@ -220,6 +211,45 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.GOLDFISH_ROE.get(), "Small soft eggs that will grow into goldfish");
         addYT(build, FFBlocks.SACABAMBASPIS_ROE.get(), "Small soft eggs that will grow into sacabambaspis");
         addYT(build, FFItems.COOKED_ROE.get(), "Small soft eggs that will not grow into anything, can be eaten");
+        addYT(build, FFBlocks.ILMENITE_ORE.get(), "A"); //todo
+        addYT(build, FFBlocks.ILMENITE_BLOCK.get(), "A");
+        addYT(build, FFBlocks.RAW_ILMENITE_BLOCK.get(), "A");
+        addYT(build, FFItems.ILMENITE_INGOT.get(), "A");
+        addYT(build, FFItems.ILMENITE_BUCKET.get(), "A");
+        addYT(build, FFItems.ILMENITE_WATER_BUCKET.get(), "A");
+        addYT(build, FFItems.ILMENITE_LAVA_BUCKET.get(), "A");
+        addYT(build, FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "A");
+        addYT(build, FFItems.ILMENITE_MILK_BUCKET.get(), "A");
+
+        //BANNER
+        build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
+        build.add("block.fishy_fiesta.banner.meander.white", "White Meander");
+        build.add("block.fishy_fiesta.banner.meander.light_gray", "Light Gray Meander");
+        build.add("block.fishy_fiesta.banner.meander.gray", "Gray Meander");
+        build.add("block.fishy_fiesta.banner.meander.black", "Black Meander");
+        build.add("block.fishy_fiesta.banner.meander.brown", "Brown Meander");
+        build.add("block.fishy_fiesta.banner.meander.red", "Red Meander");
+        build.add("block.fishy_fiesta.banner.meander.orange", "Orange Meander");
+        build.add("block.fishy_fiesta.banner.meander.yellow", "Yellow Meander");
+        build.add("block.fishy_fiesta.banner.meander.lime", "Lime Meander");
+        build.add("block.fishy_fiesta.banner.meander.green", "Green Meander");
+        build.add("block.fishy_fiesta.banner.meander.cyan", "Cyan Meander");
+        build.add("block.fishy_fiesta.banner.meander.light_blue", "Light Blue Meander");
+        build.add("block.fishy_fiesta.banner.meander.blue", "Blue Meander");
+        build.add("block.fishy_fiesta.banner.meander.purple", "Purple Meander");
+        build.add("block.fishy_fiesta.banner.meander.magenta", "Magenta Meander");
+        build.add("block.fishy_fiesta.banner.meander.pink", "Pink Meander");
+        //DELICATE
+        build.add("block.fishy_fiesta.banner.meander.coral", "Coral Meander");
+        build.add("block.fishy_fiesta.banner.meander.umber", "Umber Meander");
+        build.add("block.fishy_fiesta.banner.meander.canary", "Canary Meander");
+        build.add("block.fishy_fiesta.banner.meander.wasabi", "Wasabi Meander");
+        build.add("block.fishy_fiesta.banner.meander.sky", "Sky Meander");
+        build.add("block.fishy_fiesta.banner.meander.sacramento", "Sacramento Meander");
+        build.add("block.fishy_fiesta.banner.meander.blurple", "Blurple Meander");
+        build.add("block.fishy_fiesta.banner.meander.lavender", "Lavender Meander");
+        build.add("block.fishy_fiesta.banner.meander.sangria", "Sangria Meander");
+        build.add("block.fishy_fiesta.banner.meander.rose", "Rose Meander");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

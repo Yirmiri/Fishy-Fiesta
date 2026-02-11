@@ -3,16 +3,15 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.common.publicized.PublicStairBlock;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.util.ColorRGBA;
+import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.*;
-import net.minecraft.world.level.material.MapColor;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 
 import java.util.HashMap;
-import java.util.Map;
 import java.util.function.Supplier;
 
 public class FFBlocks {
@@ -30,6 +29,7 @@ public class FFBlocks {
     //ILMENITE
     public static final Supplier<Block> ILMENITE_BLOCK = register("ilmenite_block", () -> new Block(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> RAW_ILMENITE_BLOCK = register("raw_ilmenite_block", () -> new Block(FFProperties.BlockP.RAW_ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_ORE = register("ilmenite_ore", () -> new DropExperienceBlock(ConstantInt.of(0), FFProperties.BlockP.ILMENITE_ORE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
@@ -106,6 +106,6 @@ public class FFBlocks {
         return RLServices.REGISTRY.registerBlock(FishyFiesta.MOD_ID, id, supplier, hasItem);
     }
 
-    public static void loadBlocks() {
+    public static void load() {
     }
 }

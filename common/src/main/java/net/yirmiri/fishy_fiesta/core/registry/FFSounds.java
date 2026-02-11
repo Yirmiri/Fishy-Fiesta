@@ -7,8 +7,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
-import java.util.function.Supplier;
-
 public class FFSounds {
     //BIOME MUSIC
     public static final Holder<SoundEvent> SCARLET_SHALLOWS = register("music.biome.scarlet_shallows");
@@ -35,6 +33,6 @@ public class FFSounds {
         return RLServices.REGISTRY.registerForHolder(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
     }
 
-    public static void loadSounds() {
+    public static void load() {
     }
 }

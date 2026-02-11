@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_ocean",
+  "features": "fishy_fiesta:ore_ilmenite_small",
+  "step": "underground_ores"
+}

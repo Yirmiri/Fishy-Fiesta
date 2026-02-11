@@ -9,22 +9,14 @@ public class FishyFiesta {
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     public static void init() {
-        FFBlocks.loadBlocks();
-        FFItems.loadItems();
-        FFCreativeTabs.loadItemGroups();
-        FFSounds.loadSounds();
-        FFFeatures.loadFeatures();
-        FFEntities.loadEntities();
-        FFBlockEntities.loadBlockEntities();
-        FFMusics.loadMusics();
+        FFBlocks.load();
+        FFItems.load();
+        FFCreativeTabs.load();
+        FFSounds.load();
+        FFFeatures.load();
+        FFEntities.load();
+        FFBlockEntities.load();
+        FFMusics.load();
+        FFComponents.load();
     }
 }
-//todo make fabric spawns line up with neoforge
-//todo add fabric fishing loot tables
-//todo improve neo loot modifiers
-//todo biome fishing
-//todo add loot to crates
-//todo add coral blocks
-//todo some sort of common fish breed item, maybe algae or worms, should have double use
-//todo fish breeding mechanics
-//todo titanium + valve + possible big bucket + air pipes

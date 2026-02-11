@@ -6,7 +6,9 @@
   "compatibilityLevel": "JAVA_18",
   "mixins": [
     "LivingEntityMixin",
-    "OceanMonumentStructureMixin"
+    "OceanMonumentStructureMixin",
+    ,
+    "client.ItemStackMixin"
   ],
   "client": [
     "client.GameRendererMixin",

@@ -12,6 +12,6 @@ public class FFBlockEntities {
             FishyFiesta.MOD_ID, "pearl_lantern", () -> RLServices.REGISTRY.createBlockEntity(PearlLanternBlockEntity::new,
                     FFBlocks.SILVER_PEARL_LANTERN.get(), FFBlocks.MURKY_PEARL_LANTERN.get(), FFBlocks.ROSE_PEARL_LANTERN.get()));
 
-    public static void loadBlockEntities() {
+    public static void load() {
     }
 }

@@ -3,9 +3,21 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
+import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -86,11 +98,19 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
         dropSelf(FFBlocks.RAW_ILMENITE_BLOCK.get());
         dropSelf(FFBlocks.ILMENITE_BLOCK.get());
+        add(FFBlocks.ILMENITE_ORE.get(), this::createIlmeniteOreDrops);
     }
 
     private void addDyedRiverRocks() {
         for (DyeColor colors : DyeColor.values()) {
             dropSelf(FFBlocks.getDyedRiverRocks(colors.getId()).get());
         }
+    }
+
+    public LootTable.Builder createIlmeniteOreDrops(Block block) {
+        HolderLookup.RegistryLookup<Enchantment> registryLookup = registries.lookupOrThrow(Registries.ENCHANTMENT);
+        return createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem.lootTableItem(FFItems.RAW_ILMENITE.get())
+                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
+                .apply(ApplyBonusCount.addOreBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))));
     }
 }

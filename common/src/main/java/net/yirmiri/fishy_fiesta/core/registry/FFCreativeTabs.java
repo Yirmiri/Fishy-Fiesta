@@ -39,13 +39,21 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.GOLDFISH_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
-                        //INGREDIENTS
+                        //ILMENITE
                         entry.accept(FFBlocks.ILMENITE_BLOCK.get());
                         entry.accept(FFItems.ILMENITE_INGOT.get());
 
+                        entry.accept(FFBlocks.ILMENITE_ORE.get());
                         entry.accept(FFBlocks.RAW_ILMENITE_BLOCK.get());
                         entry.accept(FFItems.RAW_ILMENITE.get());
 
+                        entry.accept(FFItems.ILMENITE_BUCKET.get());
+                        ItemStack ilmeniteWaterBucket = new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()); ilmeniteWaterBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteWaterBucket);
+                        ItemStack ilmeniteLavaBucket = new ItemStack(FFItems.ILMENITE_LAVA_BUCKET.get()); ilmeniteLavaBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteLavaBucket);
+                        ItemStack ilmenitePowderSnowBucket = new ItemStack(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get()); ilmenitePowderSnowBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmenitePowderSnowBucket);
+                        ItemStack ilmeniteMilkBucket = new ItemStack(FFItems.ILMENITE_MILK_BUCKET.get()); ilmeniteMilkBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteMilkBucket);
+
+                        //PEARL
                         entry.accept(FFItems.SILVER_PEARL.get());
                         entry.accept(FFItems.MURKY_PEARL.get());
                         entry.accept(FFItems.ROSE_PEARL.get());
@@ -139,6 +147,6 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
                     }).build());
 
-    public static void loadItemGroups() {
+    public static void load() {
     }
 }

@@ -25,6 +25,6 @@ public class FFEntities {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);
     }
 
-    public static void loadEntities() {
+    public static void load() {
     }
 }

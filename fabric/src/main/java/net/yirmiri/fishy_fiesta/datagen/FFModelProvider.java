@@ -82,10 +82,16 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
+        generator.createTrivialCube(FFBlocks.ILMENITE_ORE.get());
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.ILMENITE_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_WATER_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_LAVA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_MILK_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RAW_ILMENITE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);

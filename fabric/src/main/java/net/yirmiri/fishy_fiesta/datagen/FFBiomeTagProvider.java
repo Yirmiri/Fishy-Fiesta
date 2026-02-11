@@ -97,6 +97,7 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
 
     private void appendColdThermalVentGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN)
+                .add(TagEntry.element(Biomes.DEEP_COLD_OCEAN.location())) //todo remove when dunes is added
         ;
     }
 

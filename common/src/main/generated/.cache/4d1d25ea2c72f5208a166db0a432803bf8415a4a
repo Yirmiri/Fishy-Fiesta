@@ -1,6 +1,7 @@
-// 1.21.1	2026-02-11T05:01:56.5863468	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-02-11T08:18:18.102845	Fishy Fiesta/Tags for minecraft:item
 12b017a5de96d678e466efd8c2d9c45f744aec5a data\minecraft\tags\item\walls.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\item\fishing_hooks.json
 4a7a8cb17c5e2fe05ff1f44b0206308932407da9 data\minecraft\tags\item\fishes.json
+b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilmenite_buckets.json
 198a2eaeeef84aafa23026f3563c64145780f307 data\minecraft\tags\item\trim_templates.json
 d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json

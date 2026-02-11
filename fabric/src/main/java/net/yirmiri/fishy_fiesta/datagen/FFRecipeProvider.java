@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.datagen;
 
+import com.google.common.collect.ImmutableList;
 import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
@@ -31,7 +32,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         crafting(exporter);
         smelting(exporter);
         miscRecipes(exporter);
-    } //todo ilmenite recipes
+    }
 
     public void crafting(RecipeOutput exporter) {
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.RIVER_ROCKS.get(), 4)
@@ -229,6 +230,16 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SILVER_PEARL_BLOCK.get(), FFItems.SILVER_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_PEARL_BLOCK.get(), FFItems.MURKY_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ROSE_PEARL_BLOCK.get(), FFItems.ROSE_PEARL.get());
+
+        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BLOCK.get());
+        nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.RAW_ILMENITE.get(), RecipeCategory.BUILDING_BLOCKS, FFBlocks.RAW_ILMENITE_BLOCK.get());
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFItems.ILMENITE_BUCKET.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get())
+                .pattern("# #")
+                .pattern(" # ")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BUCKET.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -249,6 +260,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()), RecipeCategory.BUILDING_BLOCKS, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(),
                 0.1F, 200).unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+
+        final ImmutableList<ItemLike> ILMENITE_SMELTABLES = ImmutableList.of(FFBlocks.ILMENITE_ORE.get(), FFItems.RAW_ILMENITE.get());
+        oreSmelting(exporter, ILMENITE_SMELTABLES, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 0.4F, 200, "ilmenite");
+        oreBlasting(exporter, ILMENITE_SMELTABLES, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 0.4F, 100, "ilmenite");
     }
 
     public void miscRecipes(RecipeOutput exporter) {

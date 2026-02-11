@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
@@ -26,6 +27,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendMineableWithAxe();
         appendRoe();
         appendNeedsIronTool();
+        appendIlmeniteOreReplaceable();
     }
 
     private void appendMineableWithPickaxe() {
@@ -106,6 +108,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
+                .add(FFBlocks.ILMENITE_ORE.get())
         ;
     }
 
@@ -113,6 +116,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(FFBlocks.DUNE_SAND.get())
                 .add(FFBlocks.DUNE_SAND_LAYER.get())
+                .add(FFBlocks.ILMENITE_ORE.get())
         ;
     }
 
@@ -139,6 +143,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
                 .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
                 .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
+        ;
+    }
+
+    private void appendIlmeniteOreReplaceable() {
+        getOrCreateTagBuilder(FFTags.BlockT.ILMENITE_ORE_REPLACEABLE)
+                .add(Blocks.SAND)
+                .add(Blocks.SANDSTONE)
         ;
     }
 

@@ -3,10 +3,10 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.*;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.item.CrownItem;
-import net.yirmiri.fishy_fiesta.common.item.UseTimeItem;
+import net.yirmiri.fishy_fiesta.common.item.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
@@ -17,6 +17,11 @@ public class FFItems {
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
+    public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> ILMENITE_WATER_BUCKET = register("ilmenite_water_bucket", () -> new IlmeniteBucketItem(0x345fda, Fluids.WATER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //INGREDIENTS
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
@@ -49,6 +54,6 @@ public class FFItems {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }
 
-    public static void loadItems() {
+    public static void load() {
     }
 }

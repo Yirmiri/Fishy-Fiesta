@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.4,
+  "group": "ilmenite",
+  "ingredient": {
+    "item": "fishy_fiesta:ilmenite_ore"
+  },
+  "result": {
+    "id": "fishy_fiesta:ilmenite_ingot"
+  }
+}

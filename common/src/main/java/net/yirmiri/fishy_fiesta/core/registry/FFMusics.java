@@ -11,6 +11,6 @@ public class FFMusics {
         return new Music(event, 12000, 24000, false);
     }
 
-    public static void loadMusics() {
+    public static void load() {
     }
 }

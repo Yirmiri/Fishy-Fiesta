@@ -3,9 +3,7 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.DyeColor;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -24,13 +22,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimMaterials();
         appendTrimTemplates();
         appendWalls();
-    }
-
-    private void appendFishingHooks() {
-        getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
-//                .add(FFItems.IRON_HOOK.get())
-//                .add(FFItems.GOLDEN_HOOK.get())
-        ;
+        appendFilledIlmeniteBuckets();
     }
 
     private void appendFishes() {
@@ -64,6 +56,22 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_PEARL.get())
                 .add(FFItems.MURKY_PEARL.get())
                 .add(FFItems.ROSE_PEARL.get())
+        ;
+    }
+
+    private void appendFilledIlmeniteBuckets() {
+        getOrCreateTagBuilder(FFTags.ItemT.FILLED_ILMENITE_BUCKETS)
+                .add(FFItems.ILMENITE_WATER_BUCKET.get())
+                .add(FFItems.ILMENITE_LAVA_BUCKET.get())
+                .add(FFItems.ILMENITE_MILK_BUCKET.get())
+                .add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get())
+        ;
+    }
+
+    private void appendFishingHooks() {
+        getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
+//                .add(FFItems.IRON_HOOK.get())
+//                .add(FFItems.GOLDEN_HOOK.get())
         ;
     }
 }

@@ -21,6 +21,6 @@ public class FFFeatures {
         return RLServices.REGISTRY.register(BuiltInRegistries.FEATURE, FishyFiesta.MOD_ID, id, supplier);
     }
 
-    public static void loadFeatures() {
+    public static void load() {
     }
 }

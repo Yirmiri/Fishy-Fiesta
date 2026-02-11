@@ -21,6 +21,10 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> DISK_RIVER_ROCKS = createKey("disk_river_rocks");
         public static final ResourceKey<PlacedFeature> DUNE_SLOPE = createKey("dune_slope");
 
+        //ORE
+        public static final ResourceKey<PlacedFeature> ORE_ILMENITE_BURIED = createKey("ore_ilmenite_buried");
+        public static final ResourceKey<PlacedFeature> ORE_ILMENITE_SMALL = createKey("ore_ilmenite_small");
+
         //BOULDERS
         public static final ResourceKey<PlacedFeature> BLUEPETRA_BOULDER = createKey("bluepetra_boulder");
         public static final ResourceKey<PlacedFeature> LARGE_BLUEPETRA_BOULDER = createKey("large_bluepetra_boulder");
