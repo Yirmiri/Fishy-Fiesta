@@ -28,8 +28,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     private void appendFishingHooks() {
         getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
-                .add(FFItems.IRON_HOOK.get())
-                .add(FFItems.GOLDEN_HOOK.get())
+//                .add(FFItems.IRON_HOOK.get())
+//                .add(FFItems.GOLDEN_HOOK.get())
         ;
     }
 

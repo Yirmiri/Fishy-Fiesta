@@ -10,7 +10,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
-import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.apache.commons.lang3.StringUtils;
 
@@ -119,8 +118,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.CROWN.get(), "Crown");
-        build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
-        build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
         build.add(FFItems.MACKEREL.get(), "Mackerel");
         build.add(FFItems.COOKED_MACKEREL.get(), "Cooked Mackerel");
         build.add(FFItems.MACKEREL_BUCKET.get(), "Mackerel Bucket");
@@ -140,12 +137,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
         build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
 
-        //EFFECTS
-        build.add(FFEffects.ALLUREMENT.value(), "Allurement");
-
-        //EFFECT DESCRIPTIONS
-        build.add("effect.fishy_fiesta.allurement.description", "The user's gaze is directed towards clams with pearls.");
-
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
                 "%2$s watched %1$s get their hand bitten off by Clam");
@@ -163,8 +154,6 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         addYT(build, FFBlocks.RIVER_ROCKS.get(), "Not safe for consumption");
         addYT(build, FFItems.CROWN.get(), "Fit for a queen!");
-        addYT(build, FFItems.IRON_HOOK.get(), "An iron attachment to improve a fishing rod"); //todo maybe add proper description?
-        addYT(build, FFItems.GOLDEN_HOOK.get(), "A golden attachment to improve a fishing rod"); //todo maybe add proper description?
         addYT(build, FFBlocks.BLUEPETRA.get(), "A tough pale rock found within boulders underwater");
         addYT(build, FFBlocks.BLUEPETRA_STAIRS.get(), "Tough stairs constructed from bluepetra");
         addYT(build, FFBlocks.BLUEPETRA_SLAB.get(), "Tough slabs constructed from bluepetra");

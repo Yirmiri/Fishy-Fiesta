@@ -4,7 +4,6 @@ import net.azurune.runiclib.RunicLib;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.renderer.item.ItemProperties;
@@ -16,7 +15,6 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
-import net.yirmiri.fishy_fiesta.common.util.misc.AllurementHypnosis;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -35,8 +33,6 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
-
-        ClientTickEvents.END_CLIENT_TICK.register(AllurementHypnosis::onTick);
     }
 
     public static void registerEvilFish() {

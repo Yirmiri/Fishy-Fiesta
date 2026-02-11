@@ -11,8 +11,6 @@ import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
-import java.util.HashMap;
-import java.util.Map;
 import java.util.function.Supplier;
 
 public class FFItems {
@@ -30,10 +28,6 @@ public class FFItems {
     //COLLECTABLES
     public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));
     public static final Supplier<Item> MEANDER_BANNER_PATTERN = register("meander_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNCOMMON_UNSTACKABLE));
-
-    //FISHING HOOKS
-    public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new Item(FFProperties.ItemP.GENERIC_UNSTACKABLE));
-    public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new Item(FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //MACKEREL
     public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));

@@ -89,8 +89,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.RAW_ILMENITE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MACKEREL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_MACKEREL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MACKEREL_BUCKET.get(), ModelTemplates.FLAT_ITEM);

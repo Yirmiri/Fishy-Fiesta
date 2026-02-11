@@ -15,7 +15,6 @@ public class FishyFiesta {
         FFSounds.loadSounds();
         FFFeatures.loadFeatures();
         FFEntities.loadEntities();
-        FFEffects.loadEffects();
         FFBlockEntities.loadBlockEntities();
         FFMusics.loadMusics();
     }

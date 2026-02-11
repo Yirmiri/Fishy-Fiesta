@@ -14,12 +14,8 @@ public class FFCreativeTabs {
     public static final Supplier<CreativeModeTab> FISHY_FIESTA = RLServices.REGISTRY.registerCreativeModeTab(
             FishyFiesta.MOD_ID, "fishy_fiesta", () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                     .title(Component.translatable("itemgroup.fishy_fiesta"))
-                    .icon(() -> new ItemStack(FFItems.IRON_HOOK.get()))
+                    .icon(() -> new ItemStack(FFBlocks.CRATE.get()))
                     .displayItems((displayParameters, entry) -> {
-                        //FISHING HOOKS
-                        entry.accept(FFItems.IRON_HOOK.get());
-                        entry.accept(FFItems.GOLDEN_HOOK.get());
-
                         //FISH
                         entry.accept(FFItems.MACKEREL.get());
                         entry.accept(FFItems.COOKED_MACKEREL.get());

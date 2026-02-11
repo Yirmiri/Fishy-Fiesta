@@ -26,9 +26,5 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.MACKEREL_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.GOLDFISH_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SACABAMBASPIS_ROE.get(), RenderType.cutout());
-
-        //CUTOUT MIPPED
-
-        //TRANSLUCENT
     }
 }

@@ -1,14 +1,12 @@
 package net.yirmiri.fishy_fiesta;
 
 import net.azurune.runiclib.RunicLib;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
@@ -17,7 +15,6 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
-import net.yirmiri.fishy_fiesta.common.util.misc.AllurementHypnosis;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -54,9 +51,4 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
         event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
     }
-
-//    @SubscribeEvent
-//    public static void onClientTick(ClientTickEvent event) {
-//        AllurementHypnosis.onTick(Minecraft.getInstance());
-//    }
 }
