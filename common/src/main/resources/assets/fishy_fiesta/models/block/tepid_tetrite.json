@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "fishy_fiesta:block/tepid_tetrite_top",
+    "side": "fishy_fiesta:block/tepid_tetrite"
+  }
+}

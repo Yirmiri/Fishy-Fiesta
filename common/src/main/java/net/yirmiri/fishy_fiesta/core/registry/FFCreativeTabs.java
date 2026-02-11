@@ -127,6 +127,43 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.WARM_THERMOSLATE_VENT.get());
 
+                        //TETRITE
+                        entry.accept(FFBlocks.CLEMENT_TETRITE.get());
+                        entry.accept(FFBlocks.CLEMENT_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.CLEMENT_TETRITE_SLAB.get());
+                        entry.accept(FFBlocks.CLEMENT_TETRITE_WALL.get());
+
+                        entry.accept(FFBlocks.SMOOTH_CLEMENT_TETRITE.get());
+                        entry.accept(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB.get());
+
+                        entry.accept(FFBlocks.TEPID_TETRITE.get());
+                        entry.accept(FFBlocks.TEPID_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.TEPID_TETRITE_SLAB.get());
+                        entry.accept(FFBlocks.TEPID_TETRITE_WALL.get());
+
+                        entry.accept(FFBlocks.SMOOTH_TEPID_TETRITE.get());
+                        entry.accept(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get());
+
+                        entry.accept(FFBlocks.ALGID_TETRITE.get());
+                        entry.accept(FFBlocks.ALGID_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.ALGID_TETRITE_SLAB.get());
+                        entry.accept(FFBlocks.ALGID_TETRITE_WALL.get());
+
+                        entry.accept(FFBlocks.SMOOTH_ALGID_TETRITE.get());
+                        entry.accept(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get());
+
+                        entry.accept(FFBlocks.MURKY_TETRITE.get());
+                        entry.accept(FFBlocks.MURKY_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.MURKY_TETRITE_SLAB.get());
+                        entry.accept(FFBlocks.MURKY_TETRITE_WALL.get());
+
+                        entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE.get());
+                        entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get());
+                        entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get());
+
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.WHITE.getId()).get());

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "fishy_fiesta:block/algid_tetrite_slab"
+    },
+    "type=double": {
+      "model": "fishy_fiesta:block/algid_tetrite_slab_double"
+    },
+    "type=top": {
+      "model": "fishy_fiesta:block/algid_tetrite_slab_top"
+    }
+  }
+}

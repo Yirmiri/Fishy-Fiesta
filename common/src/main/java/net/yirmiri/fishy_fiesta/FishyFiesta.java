@@ -20,3 +20,6 @@ public class FishyFiesta {
         FFComponents.load();
     }
 }
+//replace angler sherd in common crate
+//replace angler sherd in rare crate
+//replace current trim and banner in rare crate

@@ -96,6 +96,34 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
         build.add(FFBlocks.RAW_ILMENITE_BLOCK.get(), "Block of Raw Ilmenite");
         build.add(FFBlocks.ILMENITE_ORE.get(), "Ilmenite Ore");
+        build.add(FFBlocks.TEPID_TETRITE.get(), "Tepid Tetrite");
+        build.add(FFBlocks.TEPID_TETRITE_STAIRS.get(), "Tepid Tetrite Stairs");
+        build.add(FFBlocks.TEPID_TETRITE_SLAB.get(), "Tepid Tetrite Slab");
+        build.add(FFBlocks.TEPID_TETRITE_WALL.get(), "Tepid Tetrite Wall");
+        build.add(FFBlocks.SMOOTH_TEPID_TETRITE.get(), "Smooth Tepid Tetrite");
+        build.add(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS.get(), "Smooth Tepid Tetrite Stairs");
+        build.add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get(), "Smooth Tepid Tetrite Slab");
+        build.add(FFBlocks.CLEMENT_TETRITE.get(), "Clement Tetrite");
+        build.add(FFBlocks.CLEMENT_TETRITE_STAIRS.get(), "Clement Tetrite Stairs");
+        build.add(FFBlocks.CLEMENT_TETRITE_SLAB.get(), "Clement Tetrite Slab");
+        build.add(FFBlocks.CLEMENT_TETRITE_WALL.get(), "Clement Tetrite Wall");
+        build.add(FFBlocks.SMOOTH_CLEMENT_TETRITE.get(), "Smooth Clement Tetrite");
+        build.add(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS.get(), "Smooth Clement Tetrite Stairs");
+        build.add(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB.get(), "Smooth Clement Tetrite Slab");
+        build.add(FFBlocks.ALGID_TETRITE.get(), "Algid Tetrite");
+        build.add(FFBlocks.ALGID_TETRITE_STAIRS.get(), "Algid Tetrite Stairs");
+        build.add(FFBlocks.ALGID_TETRITE_SLAB.get(), "Algid Tetrite Slab");
+        build.add(FFBlocks.ALGID_TETRITE_WALL.get(), "Algid Tetrite Wall");
+        build.add(FFBlocks.SMOOTH_ALGID_TETRITE.get(), "Smooth Algid Tetrite");
+        build.add(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS.get(), "Smooth Algid Tetrite Stairs");
+        build.add(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get(), "Smooth Algid Tetrite Slab");
+        build.add(FFBlocks.MURKY_TETRITE.get(), "Murky Tetrite");
+        build.add(FFBlocks.MURKY_TETRITE_STAIRS.get(), "Murky Tetrite Stairs");
+        build.add(FFBlocks.MURKY_TETRITE_SLAB.get(), "Murky Tetrite Slab");
+        build.add(FFBlocks.MURKY_TETRITE_WALL.get(), "Murky Tetrite Wall");
+        build.add(FFBlocks.SMOOTH_MURKY_TETRITE.get(), "Smooth Murky Tetrite");
+        build.add(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get(), "Smooth Murky Tetrite Stairs");
+        build.add(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get(), "Smooth Murky Tetrite Slab");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -211,15 +239,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.GOLDFISH_ROE.get(), "Small soft eggs that will grow into goldfish");
         addYT(build, FFBlocks.SACABAMBASPIS_ROE.get(), "Small soft eggs that will grow into sacabambaspis");
         addYT(build, FFItems.COOKED_ROE.get(), "Small soft eggs that will not grow into anything, can be eaten");
-        addYT(build, FFBlocks.ILMENITE_ORE.get(), "A"); //todo
-        addYT(build, FFBlocks.ILMENITE_BLOCK.get(), "A");
-        addYT(build, FFBlocks.RAW_ILMENITE_BLOCK.get(), "A");
-        addYT(build, FFItems.ILMENITE_INGOT.get(), "A");
-        addYT(build, FFItems.ILMENITE_BUCKET.get(), "A");
-        addYT(build, FFItems.ILMENITE_WATER_BUCKET.get(), "A");
-        addYT(build, FFItems.ILMENITE_LAVA_BUCKET.get(), "A");
-        addYT(build, FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "A");
-        addYT(build, FFItems.ILMENITE_MILK_BUCKET.get(), "A");
+        //todo literally all tetrite
+        addYT(build, FFBlocks.ILMENITE_ORE.get(), "NA"); //todo
+        addYT(build, FFBlocks.ILMENITE_BLOCK.get(), "NA"); //todo
+        addYT(build, FFBlocks.RAW_ILMENITE_BLOCK.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_INGOT.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_BUCKET.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_WATER_BUCKET.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_LAVA_BUCKET.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_MILK_BUCKET.get(), "NA"); //todo
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

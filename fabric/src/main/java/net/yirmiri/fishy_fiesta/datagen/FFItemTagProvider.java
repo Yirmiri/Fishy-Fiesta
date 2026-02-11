@@ -42,6 +42,10 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFBlocks.POLISHED_BLUEPETRA_WALL.get().asItem())
                 .add(FFBlocks.BLUEPETRA_WALL.get().asItem())
                 .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get().asItem())
+                .add(FFBlocks.MURKY_TETRITE_WALL.get().asItem())
+                .add(FFBlocks.CLEMENT_TETRITE_WALL.get().asItem())
+                .add(FFBlocks.ALGID_TETRITE_WALL.get().asItem())
+                .add(FFBlocks.TEPID_TETRITE_WALL.get().asItem())
         ;
     }
 

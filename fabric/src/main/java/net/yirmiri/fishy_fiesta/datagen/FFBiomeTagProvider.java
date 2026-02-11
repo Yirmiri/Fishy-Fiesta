@@ -34,6 +34,9 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendDisablesOceanMonuments();
         appendHasOceanRuinWarm();
         appendProducesCoralsFromBonemeal();
+        appendAlgidTetriteGeneratesIn();
+        appendClementTetriteGeneratesIn();
+        appendTepidTetriteGeneratesIn();
     }
 
     private void appendGoldfishSpawnsIn() {
@@ -116,6 +119,30 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
 
     private void appendExtraBluepetraBoulderGeneratesIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.EXTRA_BLUEPETRA_BOULDER_GENERATES_IN)
+        ;
+    }
+
+    private void appendAlgidTetriteGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN)
+                .add(TagEntry.element(Biomes.COLD_OCEAN.location()))
+                .add(TagEntry.element(Biomes.DEEP_COLD_OCEAN.location()))
+                .add(TagEntry.element(Biomes.FROZEN_OCEAN.location()))
+                .add(TagEntry.element(Biomes.DEEP_FROZEN_OCEAN.location()))
+        ;
+    }
+
+    private void appendClementTetriteGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN)
+                .add(TagEntry.element(Biomes.OCEAN.location()))
+                .add(TagEntry.element(Biomes.DEEP_OCEAN.location()))
+        ;
+    }
+
+    private void appendTepidTetriteGeneratesIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN)
+                .add(TagEntry.element(Biomes.WARM_OCEAN.location()))
+                .add(TagEntry.element(Biomes.DEEP_LUKEWARM_OCEAN.location()))
+                .add(TagEntry.element(Biomes.LUKEWARM_OCEAN.location()))
         ;
     }
 }

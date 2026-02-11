@@ -24,6 +24,10 @@ public class FFFeatureKeys {
         //ORE
         public static final ResourceKey<PlacedFeature> ORE_ILMENITE_BURIED = createKey("ore_ilmenite_buried");
         public static final ResourceKey<PlacedFeature> ORE_ILMENITE_SMALL = createKey("ore_ilmenite_small");
+        public static final ResourceKey<PlacedFeature> ORE_TEPID_TETRITE = createKey("ore_tepid_tetrite");
+        public static final ResourceKey<PlacedFeature> ORE_CLEMENT_TETRITE = createKey("ore_clement_tetrite");
+        public static final ResourceKey<PlacedFeature> ORE_ALGID_TETRITE = createKey("ore_algid_tetrite");
+        public static final ResourceKey<PlacedFeature> ORE_MURKY_TETRITE = createKey("ore_murky_tetrite");
 
         //BOULDERS
         public static final ResourceKey<PlacedFeature> BLUEPETRA_BOULDER = createKey("bluepetra_boulder");

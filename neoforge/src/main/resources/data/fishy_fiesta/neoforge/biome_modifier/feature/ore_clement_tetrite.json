@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:ore_clement_tetrite_generates_in",
+  "features": "fishy_fiesta:ore_clement_tetrite",
+  "step": "underground_ores"
+}

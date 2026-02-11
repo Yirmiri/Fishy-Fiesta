@@ -56,5 +56,23 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_RIVER), GenerationStep.Decoration.TOP_LAYER_MODIFICATION,
                 FFFeatureKeys.PlacedFeatures.DISK_RIVER_ROCKS);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_ILMENITE_BURIED);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_ILMENITE_SMALL);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.TEPID_TETRITE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_TEPID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.CLEMENT_TETRITE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_CLEMENT_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.ALGID_TETRITE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_ALGID_TETRITE);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_MURKY_TETRITE);
     }
 }

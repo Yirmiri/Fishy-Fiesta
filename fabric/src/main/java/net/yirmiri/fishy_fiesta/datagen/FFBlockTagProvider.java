@@ -32,6 +32,39 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.MURKY_TETRITE_WALL.get())
+                .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
+                .add(FFBlocks.ALGID_TETRITE_WALL.get())
+                .add(FFBlocks.TEPID_TETRITE_WALL.get())
+
+                .add(FFBlocks.MURKY_TETRITE.get())
+                .add(FFBlocks.MURKY_TETRITE_STAIRS.get())
+                .add(FFBlocks.MURKY_TETRITE_SLAB.get())
+                .add(FFBlocks.SMOOTH_MURKY_TETRITE.get())
+                .add(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get())
+                .add(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get())
+
+                .add(FFBlocks.ALGID_TETRITE.get())
+                .add(FFBlocks.ALGID_TETRITE_STAIRS.get())
+                .add(FFBlocks.ALGID_TETRITE_SLAB.get())
+                .add(FFBlocks.SMOOTH_ALGID_TETRITE.get())
+                .add(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS.get())
+                .add(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get())
+
+                .add(FFBlocks.CLEMENT_TETRITE.get())
+                .add(FFBlocks.CLEMENT_TETRITE_STAIRS.get())
+                .add(FFBlocks.CLEMENT_TETRITE_SLAB.get())
+                .add(FFBlocks.SMOOTH_CLEMENT_TETRITE.get())
+                .add(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS.get())
+                .add(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB.get())
+                
+                .add(FFBlocks.TEPID_TETRITE.get())
+                .add(FFBlocks.TEPID_TETRITE_STAIRS.get())
+                .add(FFBlocks.TEPID_TETRITE_SLAB.get())
+                .add(FFBlocks.SMOOTH_TEPID_TETRITE.get())
+                .add(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS.get())
+                .add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get())
+                
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
 
@@ -143,6 +176,10 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.WARM_THERMOSLATE_WALL.get())
                 .add(FFBlocks.COLD_THERMOSLATE_BRICK_WALL.get())
                 .add(FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get())
+                .add(FFBlocks.MURKY_TETRITE_WALL.get())
+                .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
+                .add(FFBlocks.ALGID_TETRITE_WALL.get())
+                .add(FFBlocks.TEPID_TETRITE_WALL.get())
         ;
     }
 

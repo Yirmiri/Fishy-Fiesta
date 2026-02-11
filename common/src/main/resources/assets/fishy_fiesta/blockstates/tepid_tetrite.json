@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "fishy_fiesta:block/tepid_tetrite",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "fishy_fiesta:block/tepid_tetrite"
+    },
+    "axis=z": {
+      "model": "fishy_fiesta:block/tepid_tetrite",
+      "x": 90
+    }
+  }
+}

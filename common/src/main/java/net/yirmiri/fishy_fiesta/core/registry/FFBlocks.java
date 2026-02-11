@@ -79,6 +79,46 @@ public class FFBlocks {
     public static final Supplier<Block> BLUEPETRA_BRICK_WALL = register("bluepetra_brick_wall", () -> new WallBlock(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
     public static final Supplier<Block> CRACKED_BLUEPETRA_BRICKS = register("cracked_bluepetra_bricks", () -> new Block(FFProperties.BlockP.BLUEPETRA_BRICKS), true);
 
+    //ALGID TETRITE
+    public static final Supplier<Block> ALGID_TETRITE = register("algid_tetrite", () -> new RotatedPillarBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> ALGID_TETRITE_STAIRS = register("algid_tetrite_stairs", () -> new PublicStairBlock(ALGID_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> ALGID_TETRITE_SLAB = register("algid_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> ALGID_TETRITE_WALL = register("algid_tetrite_wall", () -> new WallBlock(FFProperties.BlockP.TETRITE), true);
+
+    public static final Supplier<Block> SMOOTH_ALGID_TETRITE = register("smooth_algid_tetrite", () -> new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_ALGID_TETRITE_STAIRS = register("smooth_algid_tetrite_stairs", () -> new PublicStairBlock(SMOOTH_ALGID_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_ALGID_TETRITE_SLAB = register("smooth_algid_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+
+    //CLEMENT TETRITE
+    public static final Supplier<Block> CLEMENT_TETRITE = register("clement_tetrite", () -> new RotatedPillarBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> CLEMENT_TETRITE_STAIRS = register("clement_tetrite_stairs", () -> new PublicStairBlock(CLEMENT_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> CLEMENT_TETRITE_SLAB = register("clement_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> CLEMENT_TETRITE_WALL = register("clement_tetrite_wall", () -> new WallBlock(FFProperties.BlockP.TETRITE), true);
+
+    public static final Supplier<Block> SMOOTH_CLEMENT_TETRITE = register("smooth_clement_tetrite", () -> new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_CLEMENT_TETRITE_STAIRS = register("smooth_clement_tetrite_stairs", () -> new PublicStairBlock(SMOOTH_CLEMENT_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_CLEMENT_TETRITE_SLAB = register("smooth_clement_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+
+    //TEPID TETRITE
+    public static final Supplier<Block> TEPID_TETRITE = register("tepid_tetrite", () -> new RotatedPillarBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> TEPID_TETRITE_STAIRS = register("tepid_tetrite_stairs", () -> new PublicStairBlock(TEPID_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> TEPID_TETRITE_SLAB = register("tepid_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> TEPID_TETRITE_WALL = register("tepid_tetrite_wall", () -> new WallBlock(FFProperties.BlockP.TETRITE), true);
+
+    public static final Supplier<Block> SMOOTH_TEPID_TETRITE = register("smooth_tepid_tetrite", () -> new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_TEPID_TETRITE_STAIRS = register("smooth_tepid_tetrite_stairs", () -> new PublicStairBlock(SMOOTH_TEPID_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_TEPID_TETRITE_SLAB = register("smooth_tepid_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+
+    //MURKY TETRITE
+    public static final Supplier<Block> MURKY_TETRITE = register("murky_tetrite", () -> new RotatedPillarBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> MURKY_TETRITE_STAIRS = register("murky_tetrite_stairs", () -> new PublicStairBlock(MURKY_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> MURKY_TETRITE_SLAB = register("murky_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> MURKY_TETRITE_WALL = register("murky_tetrite_wall", () -> new WallBlock(FFProperties.BlockP.TETRITE), true);
+
+    public static final Supplier<Block> SMOOTH_MURKY_TETRITE = register("smooth_murky_tetrite", () -> new Block(FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_MURKY_TETRITE_STAIRS = register("smooth_murky_tetrite_stairs", () -> new PublicStairBlock(SMOOTH_MURKY_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
+    public static final Supplier<Block> SMOOTH_MURKY_TETRITE_SLAB = register("smooth_murky_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
+
     //ROE
     public static final Supplier<Block> COD_ROE = register("cod_roe", () -> new RoeBlock(() -> EntityType.COD, 2, 5, 6000, FFProperties.BlockP.ROE), true);
     public static final Supplier<Block> SALMON_ROE = register("salmon_roe", () -> new RoeBlock(() -> EntityType.SALMON, 2, 4, 6000, FFProperties.BlockP.ROE), true);

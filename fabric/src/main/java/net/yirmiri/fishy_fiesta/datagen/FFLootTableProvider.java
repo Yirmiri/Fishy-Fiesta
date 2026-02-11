@@ -99,6 +99,38 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.RAW_ILMENITE_BLOCK.get());
         dropSelf(FFBlocks.ILMENITE_BLOCK.get());
         add(FFBlocks.ILMENITE_ORE.get(), this::createIlmeniteOreDrops);
+
+        dropSelf(FFBlocks.TEPID_TETRITE.get());
+        dropSelf(FFBlocks.TEPID_TETRITE_STAIRS.get());
+        add(FFBlocks.TEPID_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.TEPID_TETRITE_SLAB.get()));
+        dropSelf(FFBlocks.TEPID_TETRITE_WALL.get());
+        dropSelf(FFBlocks.SMOOTH_TEPID_TETRITE.get());
+        dropSelf(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS.get());
+        add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get()));
+
+        dropSelf(FFBlocks.MURKY_TETRITE.get());
+        dropSelf(FFBlocks.MURKY_TETRITE_STAIRS.get());
+        add(FFBlocks.MURKY_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.MURKY_TETRITE_SLAB.get()));
+        dropSelf(FFBlocks.MURKY_TETRITE_WALL.get());
+        dropSelf(FFBlocks.SMOOTH_MURKY_TETRITE.get());
+        dropSelf(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get());
+        add(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get()));
+
+        dropSelf(FFBlocks.CLEMENT_TETRITE.get());
+        dropSelf(FFBlocks.CLEMENT_TETRITE_STAIRS.get());
+        add(FFBlocks.CLEMENT_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.CLEMENT_TETRITE_SLAB.get()));
+        dropSelf(FFBlocks.CLEMENT_TETRITE_WALL.get());
+        dropSelf(FFBlocks.SMOOTH_CLEMENT_TETRITE.get());
+        dropSelf(FFBlocks.SMOOTH_CLEMENT_TETRITE_STAIRS.get());
+        add(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.SMOOTH_CLEMENT_TETRITE_SLAB.get()));
+
+        dropSelf(FFBlocks.ALGID_TETRITE.get());
+        dropSelf(FFBlocks.ALGID_TETRITE_STAIRS.get());
+        add(FFBlocks.ALGID_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.ALGID_TETRITE_SLAB.get()));
+        dropSelf(FFBlocks.ALGID_TETRITE_WALL.get());
+        dropSelf(FFBlocks.SMOOTH_ALGID_TETRITE.get());
+        dropSelf(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS.get());
+        add(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get()));
     }
 
     private void addDyedRiverRocks() {

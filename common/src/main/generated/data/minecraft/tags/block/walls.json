@@ -6,6 +6,10 @@
     "fishy_fiesta:cold_thermoslate_wall",
     "fishy_fiesta:warm_thermoslate_wall",
     "fishy_fiesta:cold_thermoslate_brick_wall",
-    "fishy_fiesta:warm_thermoslate_brick_wall"
+    "fishy_fiesta:warm_thermoslate_brick_wall",
+    "fishy_fiesta:murky_tetrite_wall",
+    "fishy_fiesta:clement_tetrite_wall",
+    "fishy_fiesta:algid_tetrite_wall",
+    "fishy_fiesta:tepid_tetrite_wall"
   ]
 }

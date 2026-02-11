@@ -49,6 +49,9 @@ public class FFTags {
         public static final TagKey<Biome> LARGE_BLUEPETRA_BOULDER_GENERATES_IN = create("large_bluepetra_boulder_generates_in");
         public static final TagKey<Biome> EXTRA_BLUEPETRA_BOULDER_GENERATES_IN = create("extra_bluepetra_boulder_generates_in");
         public static final TagKey<Biome> COLD_THERMAL_VENT_GENERATES_IN = create("cold_thermal_vent_generates_in");
+        public static final TagKey<Biome> ALGID_TETRITE_GENERATES_IN = create("algid_tetrite_generates_in");
+        public static final TagKey<Biome> TEPID_TETRITE_GENERATES_IN = create("tepid_tetrite_generates_in");
+        public static final TagKey<Biome> CLEMENT_TETRITE_GENERATES_IN = create("clement_tetrite_generates_in");
 
         //FISH SPAWNS
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");

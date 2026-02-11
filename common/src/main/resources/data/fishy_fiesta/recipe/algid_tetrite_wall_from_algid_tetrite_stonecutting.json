@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:algid_tetrite"
+  },
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:algid_tetrite_wall"
+  }
+}
