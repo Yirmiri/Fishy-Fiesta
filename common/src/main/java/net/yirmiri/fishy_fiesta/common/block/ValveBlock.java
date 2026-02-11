@@ -128,7 +128,7 @@ public class ValveBlock extends Block {
             if (power > 0) {
                 power--;
                 level.playSound(null, pos, SoundEvents.NETHERITE_BLOCK_STEP, SoundSource.BLOCKS,
-                        0.7F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F);
+                        0.7F + random.nextFloat(), random.nextFloat() * 0.1F + 0.2F);
             }
         }
 

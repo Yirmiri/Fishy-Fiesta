@@ -277,6 +277,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.VALVE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.ILMENITE_GRATE.get(), 4)
+                .define('#', FFBlocks.ILMENITE_BLOCK.get())
+                .pattern(" # ")
+                .pattern("# #")
+                .pattern(" # ")
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_BLOCK.get()), has(FFBlocks.ILMENITE_BLOCK.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_GRATE.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

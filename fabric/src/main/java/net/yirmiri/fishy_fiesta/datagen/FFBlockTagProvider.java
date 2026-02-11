@@ -136,6 +136,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.MOSSY_CHISELED_SANDSTONE.get())
 
                 .add(FFBlocks.VALVE.get())
+                .add(FFBlocks.ILMENITE_GRATE.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -177,6 +178,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
                 .add(FFBlocks.ILMENITE_ORE.get())
                 .add(FFBlocks.VALVE.get())
+                .add(FFBlocks.ILMENITE_GRATE.get())
         ;
     }
 

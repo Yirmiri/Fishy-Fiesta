@@ -83,6 +83,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.ILMENITE_ORE.get());
+        generator.createTrivialCube(FFBlocks.ILMENITE_GRATE.get());
     }
 
     @Override

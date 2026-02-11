@@ -25,7 +25,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
         public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
         public static final BlockBehaviour.Properties CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
-        public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
+        public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_BLOCK);
         public static final BlockBehaviour.Properties CORAL = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL);
         public static final BlockBehaviour.Properties DEAD_CORAL = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL);
         public static final BlockBehaviour.Properties CORAL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_FAN);
@@ -38,6 +38,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties RAW_ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_ORE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).sound(SoundType.SUSPICIOUS_SAND).requiresCorrectToolForDrops();
         public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

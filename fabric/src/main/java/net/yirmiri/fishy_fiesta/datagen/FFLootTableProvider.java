@@ -28,6 +28,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
+        dropSelf(FFBlocks.ILMENITE_GRATE.get());
         dropSelf(FFBlocks.VALVE.get());
 
         dropSelf(FFBlocks.RIVER_ROCKS.get());
