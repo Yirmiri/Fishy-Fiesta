@@ -10,6 +10,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.item.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
 import java.util.function.Supplier;
@@ -23,6 +24,9 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //TOOLS
+    public static final Supplier<Item> PRISMATIC_PICKAXE = register("prismatic_pickaxe", () -> new PrismaticPickaxe(FFTiers.PRISMATIC, FFProperties.ItemP.PRISMATIC_PICKAXE));
 
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));

@@ -73,14 +73,18 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
+                        //TOOLS
+                        entry.accept(FFItems.PRISMATIC_PICKAXE.get());
+
                         //MISC
                         entry.accept(FFBlocks.CRATE.get());
                         entry.accept(FFBlocks.MOSSY_CRATE.get());
                         entry.accept(FFBlocks.CHAINED_CRATE.get());
 
-                        entry.accept(FFBlocks.CLAM.get());
-                        entry.accept(FFBlocks.PUFFER_BLOCK.get());
                         entry.accept(FFItems.CROWN.get());
+                        entry.accept(FFBlocks.PUFFER_BLOCK.get());
+
+                        entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());
 
                         entry.accept(FFBlocks.DUNE_SAND.get());

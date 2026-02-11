@@ -23,6 +23,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimTemplates();
         appendWalls();
         appendFilledIlmeniteBuckets();
+        appendPickaxes();
     }
 
     private void appendFishes() {
@@ -69,6 +70,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.ILMENITE_LAVA_BUCKET.get())
                 .add(FFItems.ILMENITE_MILK_BUCKET.get())
                 .add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get())
+        ;
+    }
+
+    private void appendPickaxes() {
+        getOrCreateTagBuilder(ItemTags.PICKAXES)
+                .add(FFItems.PRISMATIC_PICKAXE.get())
         ;
     }
 

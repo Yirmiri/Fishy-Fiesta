@@ -1,6 +1,5 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -10,7 +9,9 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
+import net.yirmiri.fishy_fiesta.common.item.PrismaticPickaxe;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
+import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 
 public class FFProperties {
     public static class BlockP {
@@ -60,6 +61,9 @@ public class FFProperties {
         public static final Item.Properties RARE_UNSTACKABLE = new Item.Properties().rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
+
+        //TOOLS
+        public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F)).rarity(Rarity.UNCOMMON);
 
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);

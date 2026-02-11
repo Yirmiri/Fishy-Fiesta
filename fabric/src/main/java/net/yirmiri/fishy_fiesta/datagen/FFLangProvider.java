@@ -182,6 +182,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_LAVA_BUCKET.get(), "Ilmenite Lava Bucket");
         build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
+        build.add(FFItems.PRISMATIC_PICKAXE.get(), "Prismatic Pickaxe");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -285,6 +286,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo make hammer coral plastic hammer reference
         addYT(build, FFBlocks.VALVE.get(), "NA"); //todo
         addYT(build, FFBlocks.ILMENITE_GRATE.get(), "NA"); //todo
+        addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
