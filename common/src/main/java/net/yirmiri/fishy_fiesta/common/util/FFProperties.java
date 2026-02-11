@@ -73,7 +73,7 @@ public class FFProperties {
         public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
-        public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99); //todo config
+        public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
     }
 
     public static class FoodP {
