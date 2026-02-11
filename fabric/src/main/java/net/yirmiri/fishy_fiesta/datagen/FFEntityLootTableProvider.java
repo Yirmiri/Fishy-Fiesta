@@ -46,6 +46,16 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .when(LootItemRandomChanceCondition.randomChance(0.05F)))
         );
 
+        //TETRA
+        builder.accept(FFEntities.TETRA.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.TETRA.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+        );
+
         //SACABAMBASPIS
         builder.accept(FFEntities.SACABAMBASPIS.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool()

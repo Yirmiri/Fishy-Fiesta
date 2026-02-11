@@ -31,6 +31,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MACKEREL.get())
                 .add(FFItems.SACABAMBASPIS.get())
                 .add(FFItems.GOLDFISH.get())
+                .add(FFItems.TETRA.get())
         ;
     }
 

@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-11T16:24:09.2343713	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-02-11T17:03:01.2301082	Fishy Fiesta/Tags for minecraft:worldgen/biome
 d0700d316a229c4f2b2bea5f22b15945fce6ec87 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 e37ebcc6790139d0267b5ca434789daa965be54d data\fishy_fiesta\tags\worldgen\biome\algid_tetrite_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ruined_portal_nether.json
@@ -7,6 +7,7 @@ e37ebcc6790139d0267b5ca434789daa965be54d data\fishy_fiesta\tags\worldgen\biome\a
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ocean_ruin_warm.json
 7a30c40aaee9ad6fc734292e4cf7f0a8a99c248e data\fishy_fiesta\tags\worldgen\biome\cold_thermal_vent_generates_in.json
 74a855e481dd684fc14e843ffbf7634328669190 data\fishy_fiesta\tags\worldgen\biome\bluepetra_boulder_generates_in.json
+83e416e640cc7c96ea78137298344fb36403a716 data\fishy_fiesta\tags\worldgen\biome\tetra_spawns_in.json
 6cdfdcfccfb03c1d2ba445ef9f1b72f874237f6c data\fishy_fiesta\tags\worldgen\biome\clement_tetrite_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\is_deep_ocean.json
 d33a23eee88c57cb9b48923b3b8dab7d76698705 data\fishy_fiesta\tags\worldgen\biome\goldfish_spawns_in.json

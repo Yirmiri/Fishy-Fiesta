@@ -26,6 +26,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.GOLDFISH_BUCKET.get());
                         entry.accept(FFItems.GOLDFISH_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.TETRA.get());
+                        entry.accept(FFItems.TETRA_BUCKET.get());
+                        entry.accept(FFItems.TETRA_SPAWN_EGG.get());
+
                         entry.accept(FFItems.SACABAMBASPIS.get());
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());
@@ -37,6 +41,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.PUFFERFISH_ROE.get());
                         entry.accept(FFBlocks.MACKEREL_ROE.get());
                         entry.accept(FFBlocks.GOLDFISH_ROE.get());
+                        entry.accept(FFBlocks.TETRA_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
                         //ILMENITE

@@ -8,4 +8,5 @@ public class FFModelLayers {
     public static final ModelLayerLocation MACKEREL = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "mackerel"), "main");
     public static final ModelLayerLocation SACABAMBASPIS = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "sacabambaspis"), "main");
     public static final ModelLayerLocation GOLDFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "goldfish"), "main");
+    public static final ModelLayerLocation TETRA = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "tetra"), "main");
 }

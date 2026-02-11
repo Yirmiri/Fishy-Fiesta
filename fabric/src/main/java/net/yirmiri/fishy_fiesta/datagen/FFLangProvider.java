@@ -156,6 +156,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.DEAD_SUN_CORAL_FAN.get(), "Dead Sun Coral Fan");
         build.add(FFBlocks.VALVE.get(), "Valve");
         build.add(FFBlocks.ILMENITE_GRATE.get(), "Ilmenite Grate");
+        build.add(FFBlocks.TETRA_ROE.get(), "Tetra Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -183,11 +184,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
         build.add(FFItems.PRISMATIC_PICKAXE.get(), "Prismatic Pickaxe");
+        build.add(FFItems.TETRA.get(), "Tetra");
+        build.add(FFItems.TETRA_BUCKET.get(), "Tetra Bucket");
+        build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
         build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
         build.add("entity.fishy_fiesta.goldfish", "Goldfish");
+        build.add("entity.fishy_fiesta.tetra", "Tetra");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
@@ -271,6 +276,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.MACKEREL_ROE.get(), "Small soft eggs that will grow into mackerel");
         addYT(build, FFBlocks.GOLDFISH_ROE.get(), "Small soft eggs that will grow into goldfish");
         addYT(build, FFBlocks.SACABAMBASPIS_ROE.get(), "Small soft eggs that will grow into sacabambaspis");
+        addYT(build, FFBlocks.TETRA_ROE.get(), "Small soft eggs that will grow into tetra");
         addYT(build, FFItems.COOKED_ROE.get(), "Small soft eggs that will not grow into anything, can be eaten");
         //todo literally all tetrite
         addYT(build, FFBlocks.ILMENITE_ORE.get(), "NA"); //todo
@@ -287,6 +293,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.VALVE.get(), "NA"); //todo
         addYT(build, FFBlocks.ILMENITE_GRATE.get(), "NA"); //todo
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
+        addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
+        addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

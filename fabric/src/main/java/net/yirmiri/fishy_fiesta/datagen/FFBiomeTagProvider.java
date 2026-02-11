@@ -37,6 +37,7 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
         appendAlgidTetriteGeneratesIn();
         appendClementTetriteGeneratesIn();
         appendTepidTetriteGeneratesIn();
+        appendTetraSpawnsIn();
     }
 
     private void appendGoldfishSpawnsIn() {
@@ -50,6 +51,16 @@ public class FFBiomeTagProvider extends TagsProvider<Biome> {
     private void appendMackerelSpawnsIn() {
         getOrCreateRawBuilder(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .add(TagEntry.element(Biomes.RIVER.location()))
+        ;
+    }
+
+    private void appendTetraSpawnsIn() {
+        getOrCreateRawBuilder(FFTags.BiomeT.TETRA_SPAWNS_IN)
+                .add(TagEntry.element(Biomes.SWAMP.location()))
+                .add(TagEntry.element(Biomes.MANGROVE_SWAMP.location()))
+                .add(TagEntry.element(Biomes.JUNGLE.location()))
+                .add(TagEntry.element(Biomes.BAMBOO_JUNGLE.location()))
+                .add(TagEntry.element(Biomes.SPARSE_JUNGLE.location()))
         ;
     }
 

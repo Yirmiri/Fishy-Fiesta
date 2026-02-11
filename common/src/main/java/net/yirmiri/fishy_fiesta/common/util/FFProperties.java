@@ -73,6 +73,7 @@ public class FFProperties {
         public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
+        public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99); //todo config
     }
 
     public static class FoodP {
@@ -84,5 +85,6 @@ public class FFProperties {
         public static final FoodProperties COOKED_MACKEREL = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties SACABAMBASPIS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build();
         public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
+        public static final FoodProperties TETRA = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).fast().build();
     }
 }

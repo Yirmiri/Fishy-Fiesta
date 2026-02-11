@@ -14,6 +14,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -43,6 +45,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.MACKEREL.get(), MackerelRenderer::new);
         event.registerEntityRenderer(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
         event.registerEntityRenderer(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
+        event.registerEntityRenderer(FFEntities.TETRA.get(), TetraRenderer::new);
     }
 
     @SubscribeEvent
@@ -50,5 +53,6 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.MACKEREL, MackerelModel::createModel);
         event.registerLayerDefinition(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
         event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
+        event.registerLayerDefinition(FFModelLayers.TETRA, TetraModel::createModel);
     }
 }

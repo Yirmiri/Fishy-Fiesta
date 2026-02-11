@@ -67,6 +67,11 @@ public class FFItems {
     public static final Supplier<Item> GOLDFISH = register("goldfish", () -> new UseTimeItem(48, FFProperties.ItemP.GOLDFISH));
     public static final Supplier<Item> GOLDFISH_BUCKET = register("goldfish_bucket", () -> new MobBucketItem(FFEntities.GOLDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //TETRA
+    public static final Supplier<Item> TETRA_SPAWN_EGG = register("tetra_spawn_egg", () -> new SpawnEggItem(FFEntities.TETRA.get(), 0x7a1e30, 0x21c2eb, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> TETRA = register("tetra", () -> new Item(FFProperties.ItemP.TETRA));
+    public static final Supplier<Item> TETRA_BUCKET = register("tetra_bucket", () -> new MobBucketItem(FFEntities.TETRA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }

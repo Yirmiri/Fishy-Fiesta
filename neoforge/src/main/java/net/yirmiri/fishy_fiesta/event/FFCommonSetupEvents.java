@@ -9,6 +9,7 @@ import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 
@@ -24,6 +25,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes().build());
         event.put(FFEntities.SACABAMBASPIS.get(), SacabambaspisEntity.createAttributes().build());
         event.put(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes().build());
+        event.put(FFEntities.TETRA.get(), TetraEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -33,5 +35,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 GoldfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.TETRA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                TetraEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

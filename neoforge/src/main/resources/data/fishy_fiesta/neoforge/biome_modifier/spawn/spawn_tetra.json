@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:tetra_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:tetra",
+    "minCount": 6,
+    "maxCount": 12,
+    "weight": 4
+  }
+}

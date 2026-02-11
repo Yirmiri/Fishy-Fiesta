@@ -79,6 +79,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.MACKEREL_ROE.get());
         createRoe(generator, FFBlocks.SACABAMBASPIS_ROE.get());
         createRoe(generator, FFBlocks.GOLDFISH_ROE.get());
+        createRoe(generator, FFBlocks.TETRA_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -88,6 +89,10 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.TETRA.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.TETRA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.PRISMATIC_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
