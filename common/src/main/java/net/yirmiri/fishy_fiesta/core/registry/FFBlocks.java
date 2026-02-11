@@ -30,6 +30,7 @@ public class FFBlocks {
     public static final Supplier<Block> ILMENITE_BLOCK = register("ilmenite_block", () -> new Block(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> RAW_ILMENITE_BLOCK = register("raw_ilmenite_block", () -> new Block(FFProperties.BlockP.RAW_ILMENITE), true);
     public static final Supplier<Block> ILMENITE_ORE = register("ilmenite_ore", () -> new DropExperienceBlock(ConstantInt.of(0), FFProperties.BlockP.ILMENITE_ORE), true);
+    public static final Supplier<Block> VALVE = register("valve", () -> new ValveBlock(FFProperties.BlockP.VALVE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);

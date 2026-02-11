@@ -37,6 +37,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties RAW_ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_ORE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).sound(SoundType.SUSPICIOUS_SAND).requiresCorrectToolForDrops();
+        public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(SoundType.NETHERITE_BLOCK);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

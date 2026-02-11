@@ -47,6 +47,8 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.RAW_ILMENITE_BLOCK.get());
                         entry.accept(FFItems.RAW_ILMENITE.get());
 
+                        entry.accept(FFBlocks.VALVE.get());
+
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
                         ItemStack ilmeniteWaterBucket = new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()); ilmeniteWaterBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteWaterBucket);
                         ItemStack ilmeniteLavaBucket = new ItemStack(FFItems.ILMENITE_LAVA_BUCKET.get()); ilmeniteLavaBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteLavaBucket);

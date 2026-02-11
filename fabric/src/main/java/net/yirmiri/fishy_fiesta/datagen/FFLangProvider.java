@@ -154,6 +154,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DEAD_SUN_CORAL_BLOCK.get(), "Dead Sun Coral Block");
         build.add(FFBlocks.DEAD_SUN_CORAL.get(), "Dead Sun Coral Block");
         build.add(FFItems.DEAD_SUN_CORAL_FAN.get(), "Dead Sun Coral Fan");
+        build.add(FFBlocks.VALVE.get(), "Valve");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -281,6 +282,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.ILMENITE_MILK_BUCKET.get(), "NA"); //todo
         //todo literally all coral
         //todo make hammer coral plastic hammer reference
+        addYT(build, FFBlocks.VALVE.get(), "NA"); //todo
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

@@ -1,57 +1,58 @@
 {
   "variants": {
-    "face=ceiling,facing=east": {
+    "facing=up,powered=false": {
       "model": "fishy_fiesta:block/valve",
-      "x": 180,
-      "y": 270
+      "y": 90,
+      "x": -90
     },
-    "face=ceiling,facing=north": {
+    "facing=down,powered=false": {
       "model": "fishy_fiesta:block/valve",
-      "x": 180,
-      "y": 180
-    },
-    "face=ceiling,facing=south": {
-      "model": "fishy_fiesta:block/valve",
-      "x": 180
-    },
-    "face=ceiling,facing=west": {
-      "model": "fishy_fiesta:block/valve",
-      "x": 180,
-      "y": 90
-    },
-    "face=floor,facing=east": {
-      "model": "fishy_fiesta:block/valve",
-      "y": 90
-    },
-    "face=floor,facing=north": {
-      "model": "fishy_fiesta:block/valve"
-    },
-    "face=floor,facing=south": {
-      "model": "fishy_fiesta:block/valve",
-      "y": 180
-    },
-    "face=floor,facing=west": {
-      "model": "fishy_fiesta:block/valve",
-      "y": 270
-    },
-    "face=wall,facing=east": {
-      "model": "fishy_fiesta:block/valve",
-      "x": 90,
-      "y": 90
-    },
-    "face=wall,facing=north": {
-      "model": "fishy_fiesta:block/valve",
+      "y": 90,
       "x": 90
     },
-    "face=wall,facing=south": {
+    "facing=north,powered=false": {
       "model": "fishy_fiesta:block/valve",
-      "x": 90,
+      "y": 0
+    },
+    "facing=east,powered=false": {
+      "model": "fishy_fiesta:block/valve",
+      "y": 90
+    },
+    "facing=west,powered=false": {
+      "model": "fishy_fiesta:block/valve",
+      "y": 270
+    },
+    "facing=south,powered=false": {
+      "model": "fishy_fiesta:block/valve",
       "y": 180
     },
-    "face=wall,facing=west": {
-      "model": "fishy_fiesta:block/valve",
-      "x": 90,
+
+
+    "facing=up,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
+      "y": 90,
+      "x": -90
+    },
+    "facing=down,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
+      "y": 90,
+      "x": 90
+    },
+    "facing=north,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
+      "y": 0
+    },
+    "facing=east,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
+      "y": 90
+    },
+    "facing=west,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
       "y": 270
+    },
+    "facing=south,powered=true": {
+      "model": "fishy_fiesta:block/valve_on",
+      "y": 180
     }
   }
 }
