@@ -1,0 +1,125 @@
+{
+  "parent": "fishy_fiesta:hatch_roe",
+  "criteria": {
+    "obtain_cod": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cod"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_goldfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:goldfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_mackerel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:mackerel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_pufferfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:pufferfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_sacabambaspis": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sacabambaspis"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_salmon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:salmon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_tetra": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tetra"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_tropical_fish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tropical_fish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.obtain_all_fish.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:goldfish"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.obtain_all_fish"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_cod"
+    ],
+    [
+      "obtain_salmon"
+    ],
+    [
+      "obtain_tropical_fish"
+    ],
+    [
+      "obtain_pufferfish"
+    ],
+    [
+      "obtain_mackerel"
+    ],
+    [
+      "obtain_goldfish"
+    ],
+    [
+      "obtain_tetra"
+    ],
+    [
+      "obtain_sacabambaspis"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

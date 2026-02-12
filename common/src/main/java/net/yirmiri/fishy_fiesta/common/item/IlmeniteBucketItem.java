@@ -1,6 +1,7 @@
 package net.yirmiri.fishy_fiesta.common.item;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.stats.Stats;
@@ -25,6 +26,9 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.HitResult;
+import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
+import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.apache.commons.lang3.math.Fraction;
@@ -160,6 +164,11 @@ public class IlmeniteBucketItem extends Item {
                         }
 
                         stack.set(FFComponents.USES_LEFT.get(), usesLeft + 1);
+
+                        if (usesLeft + 1 >= MAX_USES && player instanceof ServerPlayer serverPlayer) {
+                            ((FillIlmeniteBucketAdvancement) FFAdvancements.FILL_ILMENITE_BUCKET.get()).trigger(serverPlayer);
+                        }
+
                         player.awardStat(Stats.ITEM_USED.get(this));
                         player.playSound(resultFluid == Fluids.LAVA ? SoundEvents.BUCKET_FILL_LAVA : SoundEvents.BUCKET_FILL, 1.0F, 1.0F);
                         level.gameEvent(player, GameEvent.FLUID_PICKUP, pos);

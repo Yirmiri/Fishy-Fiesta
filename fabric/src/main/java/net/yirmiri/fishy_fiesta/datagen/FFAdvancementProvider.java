@@ -1,0 +1,146 @@
+package net.yirmiri.fishy_fiesta.datagen;
+
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
+import net.minecraft.advancements.*;
+import net.minecraft.advancements.critereon.InventoryChangeTrigger;
+import net.minecraft.advancements.critereon.ItemPredicate;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.RoeHatchAdvancement;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+
+import java.util.List;
+import java.util.Optional;
+import java.util.concurrent.CompletableFuture;
+import java.util.function.Consumer;
+
+public class FFAdvancementProvider extends FabricAdvancementProvider {
+    public FFAdvancementProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registryLookup) {
+        super(output, registryLookup);
+    }
+
+    @Override
+    public void generateAdvancement(HolderLookup.Provider registryLookup, Consumer<AdvancementHolder> consumer) {
+        AdvancementHolder root = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(Items.FISHING_ROD),
+                        Component.translatable("advancement.fishy_fiesta.root"),
+                        Component.translatable("advancement.fishy_fiesta.root.desc"),
+                        Optional.of(ResourceLocation.parse("fishy_fiesta:textures/block/cold_thermoslate.png")), AdvancementType.TASK,
+                        false, false, false))
+                .addCriterion("root", InventoryChangeTrigger.TriggerInstance.hasItems(ItemPredicate.Builder.item().of(Items.FISHING_ROD)))
+                .requirements(AdvancementRequirements.anyOf(List.of("root")))
+                .save(consumer, FishyFiesta.MOD_ID + ":root");
+
+        AdvancementHolder obtain_ilmenite = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ILMENITE_INGOT.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_ilmenite"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_ilmenite.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("obtain_ilmenite", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ILMENITE_INGOT.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_ilmenite");
+
+        AdvancementHolder obtain_any_pearl = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.SILVER_PEARL.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_any_pearl"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_any_pearl.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("obtain_silver_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_PEARL.get()))
+                .addCriterion("obtain_murky_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MURKY_PEARL.get()))
+                .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
+                .requirements(AdvancementRequirements.Strategy.OR)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_any_pearl");
+
+        AdvancementHolder obtain_all_pearls = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ROSE_PEARL.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, false))
+                .parent(obtain_any_pearl)
+                .addCriterion("obtain_silver_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_PEARL.get()))
+                .addCriterion("obtain_murky_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MURKY_PEARL.get()))
+                .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_pearls");
+
+        AdvancementHolder open_crate = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.CRATE.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.open_crate"),
+                        Component.translatable("advancement.fishy_fiesta.open_crate.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("open_crate", OpenCrateAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":open_crate");
+
+        AdvancementHolder obtain_prismatic_pickaxe = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.PRISMATIC_PICKAXE.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_prismatic_pickaxe"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_prismatic_pickaxe.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("obtain_prismatic_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.PRISMATIC_PICKAXE.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_prismatic_pickaxe");
+
+        AdvancementHolder hatch_roe = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.SALMON_ROE.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.hatch_roe"),
+                        Component.translatable("advancement.fishy_fiesta.hatch_roe.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("hatch_roe", RoeHatchAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe");
+
+        AdvancementHolder fill_ilmenite_bucket = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()),
+                        Component.translatable("advancement.fishy_fiesta.fill_ilmenite_bucket"),
+                        Component.translatable("advancement.fishy_fiesta.fill_ilmenite_bucket.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(obtain_ilmenite)
+                .addCriterion("fill_ilmenite_bucket", FillIlmeniteBucketAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":fill_ilmenite_bucket");
+
+        AdvancementHolder hatch_roe_sac = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.SACABAMBASPIS_ROE.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.hatch_roe_sac"),
+                        Component.translatable("advancement.fishy_fiesta.hatch_roe_sac.desc"),
+                        Optional.empty(), AdvancementType.GOAL,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("obtain_prismatic_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe_sac");
+
+        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement() //todo update when new fish is added
+                .display(new DisplayInfo(new ItemStack(FFItems.GOLDFISH.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_fish"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_fish.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, false))
+                .parent(hatch_roe)
+                .addCriterion("obtain_cod", InventoryChangeTrigger.TriggerInstance.hasItems(Items.COD))
+                .addCriterion("obtain_salmon", InventoryChangeTrigger.TriggerInstance.hasItems(Items.SALMON))
+                .addCriterion("obtain_tropical_fish", InventoryChangeTrigger.TriggerInstance.hasItems(Items.TROPICAL_FISH))
+                .addCriterion("obtain_pufferfish", InventoryChangeTrigger.TriggerInstance.hasItems(Items.PUFFERFISH))
+                .addCriterion("obtain_mackerel", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MACKEREL.get()))
+                .addCriterion("obtain_goldfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.GOLDFISH.get()))
+                .addCriterion("obtain_tetra", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.TETRA.get()))
+                .addCriterion("obtain_sacabambaspis", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SACABAMBASPIS.get()))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
+    }
+}

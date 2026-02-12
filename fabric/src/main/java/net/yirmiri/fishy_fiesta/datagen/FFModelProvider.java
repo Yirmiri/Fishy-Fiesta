@@ -142,6 +142,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.GOLDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.SACABAMBASPIS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_ROE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.TETRA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

@@ -201,6 +201,37 @@ public class FFLangProvider extends FabricLanguageProvider {
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
 
+        //ADVANCEMENTS
+        build.add("advancement.fishy_fiesta.root", "Fishy Fiesta");
+        build.add("advancement.fishy_fiesta.root.desc", "Teach someone to fish and you feed them for a lifetime");
+
+        build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
+        build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
+
+        build.add("advancement.fishy_fiesta.obtain_any_pearl", "A Glimmer in the Dark");
+        build.add("advancement.fishy_fiesta.obtain_any_pearl.desc", "Obtain any pearl which can be harnessed for their power");
+
+        build.add("advancement.fishy_fiesta.obtain_all_pearls", "Lunamancy");
+        build.add("advancement.fishy_fiesta.obtain_all_pearls.desc", "Attain each of the pearls, a precious gemstone with a deep connection to the moon");
+
+        build.add("advancement.fishy_fiesta.open_crate", "Handle with Care");
+        build.add("advancement.fishy_fiesta.open_crate.desc", "Tear open a crate with an axe, a rare treasure fished from the ocean");
+
+        build.add("advancement.fishy_fiesta.obtain_prismatic_pickaxe", "Refracting Radiance");
+        build.add("advancement.fishy_fiesta.obtain_prismatic_pickaxe.desc", "Recover the prismatic pickaxe, a tool with a blade so sharp it slices through water");
+
+        build.add("advancement.fishy_fiesta.fill_ilmenite_bucket", "It's More Efficient That Way");
+        build.add("advancement.fishy_fiesta.fill_ilmenite_bucket.desc", "Fill an ilmenite bucket all the way to the point it peeks just over the brim");
+
+        build.add("advancement.fishy_fiesta.hatch_roe", "How Roe-mantic");
+        build.add("advancement.fishy_fiesta.hatch_roe.desc", "Hatch fish from roe");
+
+        build.add("advancement.fishy_fiesta.hatch_roe_sac", "Seven Years Different");
+        build.add("advancement.fishy_fiesta.hatch_roe_sac.desc", "Obtain sacabambaspis roe which contains a long lost ancient fish");
+
+        build.add("advancement.fishy_fiesta.obtain_all_fish", "Fast and Fishious"); //todo double check this if its up to date
+        build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
+
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
             String dyeString = StringUtils.capitalize(StringUtils.replace(StringUtils.replace(StringUtils.replace(colors.getName(),

@@ -1,0 +1,55 @@
+{
+  "parent": "fishy_fiesta:root",
+  "criteria": {
+    "obtain_murky_pearl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:murky_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_rose_pearl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:rose_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_silver_pearl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:silver_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.obtain_any_pearl.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:silver_pearl"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.obtain_any_pearl"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_silver_pearl",
+      "obtain_murky_pearl",
+      "obtain_rose_pearl"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

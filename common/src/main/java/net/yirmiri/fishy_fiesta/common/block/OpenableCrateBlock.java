@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.common.block;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -19,7 +20,9 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
+import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 import java.util.List;
@@ -55,6 +58,9 @@ public class OpenableCrateBlock extends Block {
             }
 
             CrateBlock.openCrate(level, pos);
+            if (player instanceof ServerPlayer serverPlayer) {
+                ((OpenCrateAdvancement) FFAdvancements.OPEN_CRATE.get()).trigger(serverPlayer);
+            }
 
             if (!player.isCreative()) {
                 stack.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);

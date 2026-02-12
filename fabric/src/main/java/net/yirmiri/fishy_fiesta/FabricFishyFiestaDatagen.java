@@ -20,6 +20,7 @@ public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
         pack.addProvider(FFEntityLootTableProvider::new);
         pack.addProvider(FFEntityTypeTagProvider::new);
         pack.addProvider(FFDynamicRegistryProvider::new);
+        pack.addProvider(FFAdvancementProvider::new);
     }
 
     @Override
