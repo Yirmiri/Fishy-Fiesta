@@ -76,8 +76,21 @@ public class FFProperties {
         public static final Item.Properties ILMENITE_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ILMENITE));
 
+        public static final Item.Properties RUSTY_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.RUSTY));
+
+        public static final Item.Properties AMETHYST_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.AMETHYST));
+
+        public static final Item.Properties PRISMATIC_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PRISMATIC));
+
+        public static final Item.Properties OBSIDIAN_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.OBSIDIAN));
+
         //TOOLS
-        public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F)).rarity(Rarity.UNCOMMON);
+        public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().rarity(Rarity.UNCOMMON)
+                .attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F));
 
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);

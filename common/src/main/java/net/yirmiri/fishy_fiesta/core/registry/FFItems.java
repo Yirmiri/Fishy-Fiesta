@@ -33,6 +33,10 @@ public class FFItems {
     public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new HookItem(FFProperties.ItemP.IRON_HOOK));
     public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new HookItem(FFProperties.ItemP.GOLDEN_HOOK));
     public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
+    public static final Supplier<Item> RUSTY_HOOK = register("rusty_hook", () -> new HookItem(FFProperties.ItemP.RUSTY_HOOK));
+    public static final Supplier<Item> AMETHYST_HOOK = register("amethyst_hook", () -> new HookItem(FFProperties.ItemP.AMETHYST_HOOK));
+    public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
+    public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
 
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));

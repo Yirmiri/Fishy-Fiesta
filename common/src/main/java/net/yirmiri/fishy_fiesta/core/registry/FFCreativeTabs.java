@@ -20,6 +20,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.IRON_HOOK.get());
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
+                        entry.accept(FFItems.AMETHYST_HOOK.get());
+                        entry.accept(FFItems.OBSIDIAN_HOOK.get());
+                        entry.accept(FFItems.RUSTY_HOOK.get());
+                        entry.accept(FFItems.PRISMATIC_HOOK.get());
 
                         //TREASURE
                         entry.accept(FFBlocks.CRATE.get());

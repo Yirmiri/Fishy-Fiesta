@@ -11,10 +11,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.advancement.ApplyHookAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.RoeHatchAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.*;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -132,7 +129,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish.desc"),
                         Optional.empty(), AdvancementType.CHALLENGE,
                         true, true, false))
-                .parent(hatch_roe)
+                .parent(hatch_roe_sac)
                 .addCriterion("obtain_cod", InventoryChangeTrigger.TriggerInstance.hasItems(Items.COD))
                 .addCriterion("obtain_salmon", InventoryChangeTrigger.TriggerInstance.hasItems(Items.SALMON))
                 .addCriterion("obtain_tropical_fish", InventoryChangeTrigger.TriggerInstance.hasItems(Items.TROPICAL_FISH))
@@ -153,5 +150,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(root)
                 .addCriterion("apply_hook", ApplyHookAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":apply_hook");
+
+        AdvancementHolder double_fish = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.PRISMATIC_HOOK.get()),
+                        Component.translatable("advancement.fishy_fiesta.double_fish"),
+                        Component.translatable("advancement.fishy_fiesta.double_fish.desc"),
+                        Optional.empty(), AdvancementType.GOAL,
+                        true, true, false))
+                .parent(apply_hook)
+                .addCriterion("double_fish", DoubleFishAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":double_fish");
     }
 }

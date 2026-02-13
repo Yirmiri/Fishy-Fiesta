@@ -32,15 +32,27 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //MISC
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
-        build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
-        build.add("component.fishy_fiesta.hook_type.material", "Hook Material:");
-        build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
-        build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
-        build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+        build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
+        build.add("component.fishy_fiesta.hook_type.material", "Hook Material:");
+        build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
+        build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.iron", "Increases chance to catch something");
+        build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.golden", "Increases chance to catch treasure");
+        build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Greatly increases catch rate but decreases treasure chance");
+        build.add("component.fishy_fiesta.hook_type.rusty", "Rusty Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.rusty", "n/a");
+        build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
+        build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a");
+        build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience amount from catching something");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -194,6 +206,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
         build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
         build.add(FFItems.ILMENITE_HOOK.get(), "Ilmenite Hook");
+        build.add(FFItems.OBSIDIAN_HOOK.get(), "Obsidian Hook");
+        build.add(FFItems.PRISMATIC_HOOK.get(), "Prismatic Hook");
+        build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
+        build.add(FFItems.RUSTY_HOOK.get(), "Rusty Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -241,6 +257,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
         build.add("advancement.fishy_fiesta.apply_hook.desc", "Apply any hook to a fishing rod");
+
+        build.add("advancement.fishy_fiesta.double_fish", "Two Fish in a Tank");
+        build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a prismatic hook");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -336,7 +355,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
-        //todo all hooks
+        //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

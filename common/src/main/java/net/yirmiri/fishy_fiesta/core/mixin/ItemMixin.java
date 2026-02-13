@@ -34,6 +34,12 @@ public abstract class ItemMixin {
             tooltip.add(Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_type." + component.getMaterial().getTooltip()))
                     .withStyle(component.getMaterial().getTooltipColor()));
         }
+
+        if (component != null && stack.is(FFTags.ItemT.FISHING_HOOKS)) {
+            tooltip.add(Component.translatable("component.fishy_fiesta.hook_type.effect").withStyle(ChatFormatting.GRAY));
+            tooltip.add(Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_type.effect." + component.getMaterial().getTooltip()))
+                    .withStyle(component.getMaterial().getTooltipColor()));
+        }
     }
 
     @Inject(method = "overrideOtherStackedOnMe", at = @At("HEAD"), cancellable = true)

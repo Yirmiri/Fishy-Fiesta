@@ -4,10 +4,7 @@ import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.advancements.CriterionTrigger;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.advancement.ApplyHookAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.RoeHatchAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.*;
 
 import java.util.function.Supplier;
 
@@ -23,6 +20,9 @@ public class FFAdvancements {
 
     public static final Supplier<CriterionTrigger<?>> APPLY_HOOK = RLServices.REGISTRY.register(
             BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "apply_hook", ApplyHookAdvancement::new);
+
+    public static final Supplier<CriterionTrigger<?>> DOUBLE_FISH = RLServices.REGISTRY.register(
+            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "double_fish", DoubleFishAdvancement::new);
 
     public static void load() {
     }

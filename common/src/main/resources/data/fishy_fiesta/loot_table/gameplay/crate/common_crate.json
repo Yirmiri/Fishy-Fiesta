@@ -23,6 +23,23 @@
           "quality": 0
         },
 
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:prismatic_hook",
+          "weight": 8,
+          "quality": 3
+        },
 
         {
           "type": "minecraft:item",
@@ -147,7 +164,7 @@
             }
           ],
           "name": "minecraft:angler_pottery_sherd",
-          "weight": 20,
+          "weight": 24,
           "quality": 1
         },
 
@@ -183,7 +200,7 @@
             }
           ],
           "name": "fishy_fiesta:meander_banner_pattern",
-          "weight": 30,
+          "weight": 27,
           "quality": 3
         },
 
