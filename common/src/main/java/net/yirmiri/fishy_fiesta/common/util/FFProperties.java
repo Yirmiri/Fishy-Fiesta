@@ -85,7 +85,7 @@ public class FFProperties {
         public static final Item.Properties PRISMATIC_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PRISMATIC));
 
-        public static final Item.Properties OBSIDIAN_HOOK = new Item.Properties().stacksTo(1)
+        public static final Item.Properties OBSIDIAN_HOOK = new Item.Properties().stacksTo(1).fireResistant()
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.OBSIDIAN));
 
         //TOOLS
