@@ -6,6 +6,7 @@ import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.util.ExtraCodecs;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
+import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 
 import java.util.function.Supplier;
 import java.util.function.UnaryOperator;
@@ -16,6 +17,9 @@ public class FFComponents {
 
     public static final Supplier<DataComponentType<HookTypeComponent>> HOOK_TYPE = registerComponent("hook_type", (builder)
             -> builder.persistent(HookTypeComponent.CODEC).networkSynchronized(HookTypeComponent.STREAM_CODEC));
+
+    public static final Supplier<DataComponentType<MoldTypeComponent>> MOLD_TYPE = registerComponent("mold_type", (builder)
+            -> builder.persistent(MoldTypeComponent.CODEC).networkSynchronized(MoldTypeComponent.STREAM_CODEC));
 
     private static <T> Supplier<DataComponentType<T>> registerComponent(String id, UnaryOperator<DataComponentType.Builder<T>> builder) {
         return RLServices.REGISTRY.registerComponentType(FishyFiesta.MOD_ID, id, builder);

@@ -37,7 +37,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
-        build.add("component.fishy_fiesta.hook_type.material", "Hook Material:");
+        build.add("component.fishy_fiesta.rod.upgrade", "Upgrades:");
         build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
         build.add("component.fishy_fiesta.hook_type.effect.iron", "Increases chance to catch something");
@@ -53,6 +53,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience amount from catching something");
+        build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
+        build.add("component.fishy_fiesta.mold_type.material.sharp", "Sharp Molding Template");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -210,6 +212,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.PRISMATIC_HOOK.get(), "Prismatic Hook");
         build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
         build.add(FFItems.RUSTY_HOOK.get(), "Rusty Hook");
+        build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -256,10 +259,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
 
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
-        build.add("advancement.fishy_fiesta.apply_hook.desc", "Apply any hook to a fishing rod");
+        build.add("advancement.fishy_fiesta.apply_hook.desc", "Upgrade a fishing rod by applying any hook to it");
 
         build.add("advancement.fishy_fiesta.double_fish", "Two Fish in a Tank");
         build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a prismatic hook");
+
+        build.add("advancement.fishy_fiesta.apply_mold", "I Will Mold You into My Own");
+        build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -356,6 +362,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
         //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
+        //todo all molding templates
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

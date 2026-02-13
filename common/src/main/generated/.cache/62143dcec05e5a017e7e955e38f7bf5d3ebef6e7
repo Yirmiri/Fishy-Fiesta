@@ -1,9 +1,10 @@
-// 1.21.1	2026-02-13T08:57:51.611184	Fishy Fiesta/Advancements
+// 1.21.1	2026-02-13T13:16:07.7419793	Fishy Fiesta/Advancements
 bf407e63bf59d15bd3d91d25ad1dfa56227bdf9a data\fishy_fiesta\advancement\obtain_all_fish.json
 490ea9ce02de42ff8345c70e497151d139850bd5 data\fishy_fiesta\advancement\obtain_ilmenite.json
 ad5e9b9a59dd19890ca1accdb67105a6c830a986 data\fishy_fiesta\advancement\double_fish.json
 bc914de609594dd7cf67a6a4ee9b4fbb00e88cc7 data\fishy_fiesta\advancement\root.json
 33b846910807383b6f017c75b0cdcd41a466df9b data\fishy_fiesta\advancement\fill_ilmenite_bucket.json
+061514fbb02ff7ef6ba75bce88a5c7a1c2106124 data\fishy_fiesta\advancement\apply_mold.json
 72dd08d9b5faed0096cafc171b60882c46d430dc data\fishy_fiesta\advancement\obtain_any_pearl.json
 24eefbb5be7fade0b5ee5386b9ed4ade56611c1a data\fishy_fiesta\advancement\hatch_roe.json
 ec4177d5c38e7d92e099070455501dc98bfb676a data\fishy_fiesta\advancement\hatch_roe_sac.json

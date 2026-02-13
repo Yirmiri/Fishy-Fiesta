@@ -38,6 +38,9 @@ public class FFItems {
     public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
 
+    //MOLDS
+    public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));
+
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> PILLAR_CORAL_FAN = register("pillar_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.PILLAR_CORAL_FAN.get(), FFBlocks.PILLAR_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));

@@ -160,5 +160,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(apply_hook)
                 .addCriterion("double_fish", DoubleFishAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":double_fish");
+
+        AdvancementHolder apply_mold = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.SHARP_MOLDING_TEMPLATE.get()),
+                        Component.translatable("advancement.fishy_fiesta.apply_mold"),
+                        Component.translatable("advancement.fishy_fiesta.apply_mold.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("apply_mold", ApplyMoldAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":apply_mold");
     }
 }

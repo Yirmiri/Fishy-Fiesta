@@ -24,6 +24,8 @@ public class FFTags {
     public static class ItemT {
         //MISC
         public static final TagKey<Item> FISHING_HOOKS = create("fishing_hooks");
+        public static final TagKey<Item> MOLDING_TEMPLATES = create("molding_templates");
+        public static final TagKey<Item> MOLDABLE = create("moldable");
         public static final TagKey<Item> FILLED_ILMENITE_BUCKETS = create("filled_ilmenite_buckets");
 
         private static TagKey<Item> create(String id) {

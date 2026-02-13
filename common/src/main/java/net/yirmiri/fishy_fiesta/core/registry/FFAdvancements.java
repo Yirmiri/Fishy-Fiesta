@@ -24,6 +24,9 @@ public class FFAdvancements {
     public static final Supplier<CriterionTrigger<?>> DOUBLE_FISH = RLServices.REGISTRY.register(
             BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "double_fish", DoubleFishAdvancement::new);
 
+    public static final Supplier<CriterionTrigger<?>> APPLY_MOLD = RLServices.REGISTRY.register(
+            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "apply_mold", ApplyMoldAdvancement::new);
+
     public static void load() {
     }
 }

@@ -10,6 +10,7 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
+import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.PrismaticPickaxe;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
@@ -64,6 +65,20 @@ public class FFProperties {
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
 
+        //MISC FOOD
+        public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
+
+        //FISH
+        public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
+        public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
+        public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
+        public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
+        public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
+
+        //MOLDS
+        public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
+                .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.SHARP));
+
         //HOOKS
         public static final Item.Properties IRON_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.IRON));
@@ -89,16 +104,6 @@ public class FFProperties {
         //TOOLS
         public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().rarity(Rarity.UNCOMMON)
                 .attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F));
-
-        //MISC FOOD
-        public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
-
-        //FISH
-        public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
-        public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
-        public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
-        public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
-        public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
     }
 
     public static class FoodP {
