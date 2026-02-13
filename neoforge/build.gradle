@@ -53,7 +53,7 @@ neoForge {
 dependencies {
     //RUNICLIB
     implementation("curse.maven:runiclib-880879:${neoforge_runiclib}")
-    implementation "curse.maven:biolith-852512:${neoforge_biolith}"
+    //implementation "curse.maven:biolith-852512:${neoforge_biolith}"
 }
 
 sourceSets.main.resources { srcDir project(":common").file('src/main/generated/').getAbsolutePath() }
