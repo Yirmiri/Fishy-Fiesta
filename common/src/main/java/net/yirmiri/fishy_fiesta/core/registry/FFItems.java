@@ -7,6 +7,7 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
@@ -27,6 +28,11 @@ public class FFItems {
 
     //TOOLS
     public static final Supplier<Item> PRISMATIC_PICKAXE = register("prismatic_pickaxe", () -> new PrismaticPickaxe(FFTiers.PRISMATIC, FFProperties.ItemP.PRISMATIC_PICKAXE));
+
+    //HOOKS
+    public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new HookItem(FFProperties.ItemP.IRON_HOOK));
+    public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new HookItem(FFProperties.ItemP.GOLDEN_HOOK));
+    public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
 
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));

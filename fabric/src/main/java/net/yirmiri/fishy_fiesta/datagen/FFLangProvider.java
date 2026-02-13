@@ -33,6 +33,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         //MISC
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
+        build.add("component.fishy_fiesta.hook_type.material", "Hook Material:");
+        build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
+        build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
+        build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
@@ -187,6 +191,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.TETRA.get(), "Tetra");
         build.add(FFItems.TETRA_BUCKET.get(), "Tetra Bucket");
         build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
+        build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
+        build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
+        build.add(FFItems.ILMENITE_HOOK.get(), "Ilmenite Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -229,8 +236,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.hatch_roe_sac", "Seven Years Different");
         build.add("advancement.fishy_fiesta.hatch_roe_sac.desc", "Obtain sacabambaspis roe which contains a long lost ancient fish");
 
-        build.add("advancement.fishy_fiesta.obtain_all_fish", "Fast and Fishious"); //todo double check this if its up to date
+        build.add("advancement.fishy_fiesta.obtain_all_fish", "Fast and Fishious");
         build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
+
+        build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
+        build.add("advancement.fishy_fiesta.apply_hook.desc", "Apply any hook to a fishing rod");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -326,6 +336,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
+        //todo all hooks
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

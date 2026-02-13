@@ -14,8 +14,26 @@ public class FFCreativeTabs {
     public static final Supplier<CreativeModeTab> FISHY_FIESTA = RLServices.REGISTRY.registerCreativeModeTab(
             FishyFiesta.MOD_ID, "fishy_fiesta", () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                     .title(Component.translatable("itemgroup.fishy_fiesta"))
-                    .icon(() -> new ItemStack(FFBlocks.CRATE.get()))
+                    .icon(() -> new ItemStack(FFItems.IRON_HOOK.get()))
                     .displayItems((displayParameters, entry) -> {
+                        //HOOKS
+                        entry.accept(FFItems.IRON_HOOK.get());
+                        entry.accept(FFItems.GOLDEN_HOOK.get());
+                        entry.accept(FFItems.ILMENITE_HOOK.get());
+
+                        //TREASURE
+                        entry.accept(FFBlocks.CRATE.get());
+                        entry.accept(FFBlocks.MOSSY_CRATE.get());
+                        entry.accept(FFBlocks.CHAINED_CRATE.get());
+
+                        entry.accept(FFItems.PRISMATIC_PICKAXE.get());
+                        entry.accept(FFItems.CROWN.get());
+
+                        entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+                        entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
+
+                        entry.accept(FFBlocks.PUFFER_BLOCK.get());
+
                         //FISH
                         entry.accept(FFItems.MACKEREL.get());
                         entry.accept(FFItems.COOKED_MACKEREL.get());
@@ -74,21 +92,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
 
-                        //COLLECTABLES
-                        entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
-                        entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
-
-                        //TOOLS
-                        entry.accept(FFItems.PRISMATIC_PICKAXE.get());
-
                         //MISC
-                        entry.accept(FFBlocks.CRATE.get());
-                        entry.accept(FFBlocks.MOSSY_CRATE.get());
-                        entry.accept(FFBlocks.CHAINED_CRATE.get());
-
-                        entry.accept(FFItems.CROWN.get());
-                        entry.accept(FFBlocks.PUFFER_BLOCK.get());
-
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());
 

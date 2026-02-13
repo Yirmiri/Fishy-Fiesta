@@ -11,6 +11,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.advancement.ApplyHookAdvancement;
 import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
 import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
 import net.yirmiri.fishy_fiesta.common.advancement.RoeHatchAdvancement;
@@ -122,7 +123,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Optional.empty(), AdvancementType.GOAL,
                         true, true, false))
                 .parent(open_crate)
-                .addCriterion("obtain_prismatic_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
+                .addCriterion("hatch_roe_sac", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe_sac");
 
         AdvancementHolder obtain_all_fish = Advancement.Builder.advancement() //todo update when new fish is added
@@ -142,5 +143,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_sacabambaspis", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SACABAMBASPIS.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
+
+        AdvancementHolder apply_hook = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.IRON_HOOK.get()),
+                        Component.translatable("advancement.fishy_fiesta.apply_hook"),
+                        Component.translatable("advancement.fishy_fiesta.apply_hook.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("apply_hook", ApplyHookAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":apply_hook");
     }
 }

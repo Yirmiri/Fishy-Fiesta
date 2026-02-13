@@ -5,9 +5,9 @@
   "refmap": "${mod_id}.refmap.json",
   "compatibilityLevel": "JAVA_18",
   "mixins": [
+    "ItemMixin",
     "LivingEntityMixin",
     "OceanMonumentStructureMixin",
-    ,
     "client.ItemStackMixin"
   ],
   "client": [

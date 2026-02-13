@@ -11,9 +11,9 @@ import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 
 import java.util.Optional;
 
-public class RoeHatchSacAdvancement extends SimpleCriterionTrigger<RoeHatchSacAdvancement.TriggerInstance> {
+public class ApplyHookAdvancement extends SimpleCriterionTrigger<ApplyHookAdvancement.TriggerInstance> {
     public Codec<TriggerInstance> codec() {
-        return RoeHatchSacAdvancement.TriggerInstance.CODEC;
+        return ApplyHookAdvancement.TriggerInstance.CODEC;
     }
 
     public void trigger(ServerPlayer player) {
@@ -21,13 +21,13 @@ public class RoeHatchSacAdvancement extends SimpleCriterionTrigger<RoeHatchSacAd
     }
 
     public record TriggerInstance(Optional<ContextAwarePredicate> player) implements SimpleInstance {
-        public static final Codec<RoeHatchSacAdvancement.TriggerInstance> CODEC = RecordCodecBuilder.create((instance) ->
+        public static final Codec<ApplyHookAdvancement.TriggerInstance> CODEC = RecordCodecBuilder.create((instance) ->
                 instance.group(EntityPredicate.ADVANCEMENT_CODEC.optionalFieldOf("player")
-                        .forGetter(RoeHatchSacAdvancement.TriggerInstance::player)).apply(instance, RoeHatchSacAdvancement.TriggerInstance::new));
+                        .forGetter(ApplyHookAdvancement.TriggerInstance::player)).apply(instance, ApplyHookAdvancement.TriggerInstance::new));
 
         public static Criterion<TriggerInstance> trigger() {
-            return ((RoeHatchSacAdvancement) FFAdvancements.ROE_HATCH_SAC.get())
-                    .createCriterion(new RoeHatchSacAdvancement.TriggerInstance(Optional.empty()));
+            return ((ApplyHookAdvancement) FFAdvancements.APPLY_HOOK.get())
+                    .createCriterion(new ApplyHookAdvancement.TriggerInstance(Optional.empty()));
         }
     }
 }

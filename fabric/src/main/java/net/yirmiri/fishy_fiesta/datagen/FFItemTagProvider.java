@@ -35,6 +35,14 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         ;
     }
 
+    private void appendFishingHooks() {
+        getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
+                .add(FFItems.IRON_HOOK.get())
+                .add(FFItems.GOLDEN_HOOK.get())
+                .add(FFItems.ILMENITE_HOOK.get())
+        ;
+    }
+
     private void appendWalls() {
         getOrCreateTagBuilder(ItemTags.WALLS)
                 .add(FFBlocks.BLUEPETRA_BRICK_WALL.get().asItem())
@@ -77,13 +85,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendPickaxes() {
         getOrCreateTagBuilder(ItemTags.PICKAXES)
                 .add(FFItems.PRISMATIC_PICKAXE.get())
-        ;
-    }
-
-    private void appendFishingHooks() {
-        getOrCreateTagBuilder(FFTags.ItemT.FISHING_HOOKS)
-//                .add(FFItems.IRON_HOOK.get())
-//                .add(FFItems.GOLDEN_HOOK.get())
         ;
     }
 }

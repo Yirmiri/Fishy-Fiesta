@@ -2,6 +2,7 @@ package net.yirmiri.fishy_fiesta.common.util;
 
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -9,7 +10,10 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
+import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.PrismaticPickaxe;
+import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 
@@ -61,6 +65,16 @@ public class FFProperties {
         public static final Item.Properties RARE_UNSTACKABLE = new Item.Properties().rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
+
+        //HOOKS
+        public static final Item.Properties IRON_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.IRON));
+
+        public static final Item.Properties GOLDEN_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.GOLDEN));
+
+        public static final Item.Properties ILMENITE_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ILMENITE));
 
         //TOOLS
         public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F)).rarity(Rarity.UNCOMMON);

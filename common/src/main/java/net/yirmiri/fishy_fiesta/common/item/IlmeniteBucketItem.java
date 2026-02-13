@@ -27,7 +27,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.HitResult;
 import net.yirmiri.fishy_fiesta.common.advancement.FillIlmeniteBucketAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;

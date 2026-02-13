@@ -1,7 +1,7 @@
 {
   "parent": "fishy_fiesta:open_crate",
   "criteria": {
-    "obtain_prismatic_pickaxe": {
+    "hatch_roe_sac": {
       "conditions": {
         "items": [
           {
@@ -27,7 +27,7 @@
   },
   "requirements": [
     [
-      "obtain_prismatic_pickaxe"
+      "hatch_roe_sac"
     ]
   ],
   "sends_telemetry_event": true

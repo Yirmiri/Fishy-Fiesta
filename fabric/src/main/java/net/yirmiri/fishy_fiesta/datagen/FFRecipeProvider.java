@@ -48,11 +48,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                     .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedRiverRocks(colors.getId()).get()) + "_from_dye"));
         }
 
-//        createGenericHook(FFItems.IRON_HOOK.get(), Items.IRON_INGOT)
-//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.IRON_HOOK.get())));
-//
-//        createGenericHook(FFItems.GOLDEN_HOOK.get(), Items.GOLD_INGOT)
-//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.GOLDEN_HOOK.get())));
+        createGenericHook(FFItems.IRON_HOOK.get(), Items.IRON_INGOT)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.IRON_HOOK.get())));
+
+        createGenericHook(FFItems.GOLDEN_HOOK.get(), Items.GOLD_INGOT)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.GOLDEN_HOOK.get())));
+
+        createGenericHook(FFItems.ILMENITE_HOOK.get(), FFItems.ILMENITE_INGOT.get())
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HOOK.get())));
 
         stairBuilder(FFBlocks.BLUEPETRA_STAIRS.get(), Ingredient.of(FFBlocks.BLUEPETRA.get()))
                 .unlockedBy(getHasName(FFBlocks.BLUEPETRA.get()), has(FFBlocks.BLUEPETRA.get())).save(exporter);
