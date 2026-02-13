@@ -291,6 +291,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         createGenericHook(FFItems.AMETHYST_HOOK.get(), Items.AMETHYST_SHARD)
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(Items.AMETHYST_SHARD)));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.OBSIDIAN_HOOK.get(), 1)
+                .define('#', Items.OBSIDIAN).define('@', Items.NETHERITE_SCRAP)
+                .pattern("  #")
+                .pattern("@ #")
+                .pattern("@# ")
+                .unlockedBy(getHasName(Items.NETHERITE_SCRAP), has(Items.NETHERITE_SCRAP))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.OBSIDIAN_HOOK.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

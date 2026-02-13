@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "@": {
+      "item": "minecraft:netherite_scrap"
+    }
+  },
+  "pattern": [
+    "  #",
+    "@ #",
+    "@# "
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:obsidian_hook"
+  }
+}

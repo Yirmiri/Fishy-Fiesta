@@ -46,11 +46,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Greatly increases catch rate but decreases treasure chance");
         build.add("component.fishy_fiesta.hook_type.rusty", "Rusty Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.rusty", "n/a");
+        build.add("component.fishy_fiesta.hook_type.effect.rusty", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience amount from catching something");
 
