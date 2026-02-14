@@ -290,7 +290,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HOOK.get())));
 
         createGenericHook(FFItems.AMETHYST_HOOK.get(), Items.AMETHYST_SHARD)
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(Items.AMETHYST_SHARD)));
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.AMETHYST_HOOK.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.OBSIDIAN_HOOK.get(), 1)
                 .define('#', Items.OBSIDIAN).define('@', Items.NETHERITE_SCRAP)
@@ -299,6 +299,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("@# ")
                 .unlockedBy(getHasName(Items.NETHERITE_SCRAP), has(Items.NETHERITE_SCRAP))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.OBSIDIAN_HOOK.get())));
+
+        createGenericHook(FFItems.COPPER_HOOK.get(), Items.COPPER_INGOT)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.COPPER_HOOK.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -323,6 +326,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         final ImmutableList<ItemLike> ILMENITE_SMELTABLES = ImmutableList.of(FFBlocks.ILMENITE_ORE.get(), FFItems.RAW_ILMENITE.get());
         oreSmelting(exporter, ILMENITE_SMELTABLES, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 0.4F, 200, "ilmenite");
         oreBlasting(exporter, ILMENITE_SMELTABLES, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 0.4F, 100, "ilmenite");
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFItems.IRON_HOOK.get()), RecipeCategory.MISC, Items.IRON_NUGGET,
+                0.1F, 200).unlockedBy(getHasName(FFItems.IRON_HOOK.get()), has(FFItems.IRON_HOOK.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, "iron_nugget_from_iron_hook"));
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFItems.GOLDEN_HOOK.get()), RecipeCategory.MISC, Items.GOLD_NUGGET,
+                        0.1F, 200).unlockedBy(getHasName(FFItems.GOLDEN_HOOK.get()), has(FFItems.GOLDEN_HOOK.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, "gold_nugget_from_golden_hook"));
     }
 
     public void miscRecipes(RecipeOutput exporter) {

@@ -1,7 +1,11 @@
 package net.yirmiri.fishy_fiesta.core.mixin;
 
+import net.azurune.runiclib.core.register.RLMobEffects;
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.FishingHook;
@@ -10,14 +14,15 @@ import net.minecraft.world.level.storage.loot.BuiltInLootTables;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
-import net.yirmiri.fishy_fiesta.common.advancement.ApplyHookAdvancement;
 import net.yirmiri.fishy_fiesta.common.advancement.DoubleFishAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.*;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import org.spongepowered.asm.mixin.injection.invoke.arg.Args;
 
@@ -26,8 +31,9 @@ import java.util.List;
 @Mixin(FishingHook.class)
 public abstract class FishingHookMixin {
     @Shadow public abstract Player getPlayerOwner();
-    @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
-    private void fishyFiesta$experience(Args args) {
+
+    @Inject(at = @At("TAIL"), method = "catchingFish")
+    private void fishyFiesta$catchingFish(BlockPos pos, CallbackInfo ci) {
         Player player = this.getPlayerOwner();
 
         if (player == null) return;
@@ -37,9 +43,25 @@ public abstract class FishingHookMixin {
         if (component == null) return;
 
         if (component.getMaterial() == HookTypeComponent.HookMaterial.AMETHYST) {
+            player.addEffect(new MobEffectInstance(FFEffects.WARDING, 60, 0, true, false));
+            player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 30, 0, true, false));
+        }
+    }
+
+    @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
+    private void fishyFiesta$retrieve(Args args) {
+        Player player = this.getPlayerOwner();
+
+        if (player == null) return;
+        if (!player.getMainHandItem().has(FFComponents.HOOK_TYPE.get())) return;
+
+        HookTypeComponent component = player.getMainHandItem().get(FFComponents.HOOK_TYPE.get());
+        if (component == null) return;
+
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.GOLDEN) {
             int bound = args.get(0);
             if (bound == 6) {
-                args.set(0, 12);
+                args.set(0, 16);
             }
         }
     }
@@ -54,7 +76,7 @@ public abstract class FishingHookMixin {
         HookTypeComponent component = player.getMainHandItem().get(FFComponents.HOOK_TYPE.get());
         if (component == null) return;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.ILMENITE) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
             int min = args.get(1);
             int max = args.get(2);
 
@@ -79,7 +101,7 @@ public abstract class FishingHookMixin {
             return lure + 1;
         }
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.ILMENITE) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
             return lure + 2;
         }
         return lure;
@@ -96,18 +118,18 @@ public abstract class FishingHookMixin {
         if (!player.getMainHandItem().has(FFComponents.HOOK_TYPE.get())) return luck;
         if (component == null) return luck;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.GOLDEN) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.ILMENITE) {
             return luck + 1;
         }
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.ILMENITE) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
             return luck - 2;
         }
         return luck;
     }
 
     @Inject(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/Level;addFreshEntity(Lnet/minecraft/world/entity/Entity;)Z", ordinal = 0))
-    private void fishyFiesta$rollDoubleLoot(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
+    private void fishyFiesta$retrieve(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
         FishingHook fishingHook = (FishingHook) (Object) this;
         Player player = this.getPlayerOwner();
 

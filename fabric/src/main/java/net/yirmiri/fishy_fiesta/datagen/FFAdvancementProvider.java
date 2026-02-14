@@ -12,7 +12,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.advancement.*;
+import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.List;
@@ -28,7 +30,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
     @Override
     public void generateAdvancement(HolderLookup.Provider registryLookup, Consumer<AdvancementHolder> consumer) {
         AdvancementHolder root = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(Items.FISHING_ROD),
+                .display(new DisplayInfo(new ItemStack(Items.FISHING_ROD), //todo mold
                         Component.translatable("advancement.fishy_fiesta.root"),
                         Component.translatable("advancement.fishy_fiesta.root.desc"),
                         Optional.of(ResourceLocation.parse("fishy_fiesta:textures/block/cold_thermoslate.png")), AdvancementType.TASK,

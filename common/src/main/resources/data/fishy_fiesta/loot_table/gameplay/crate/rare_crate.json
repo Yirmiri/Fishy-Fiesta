@@ -60,8 +60,8 @@
             }
           ],
           "name": "minecraft:trident",
-          "weight": 20,
-          "quality": 2
+          "weight": 19,
+          "quality": 3
         },
 
         {
@@ -79,7 +79,7 @@
           ],
           "name": "fishy_fiesta:prismatic_pickaxe",
           "weight": 17,
-          "quality": 5
+          "quality": 4
         },
 
         {

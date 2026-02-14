@@ -10,6 +10,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.apache.commons.lang3.StringUtils;
 
@@ -42,9 +43,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
         build.add("component.fishy_fiesta.hook_type.effect.iron", "Increases chance to catch something");
         build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.golden", "Increases chance to catch treasure");
+        build.add("component.fishy_fiesta.hook_type.effect.golden", "Increases experience quantity from catches");
+        build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.copper", "Greatly increases catch rate but decreases treasure chance");
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Greatly increases catch rate but decreases treasure chance");
+        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Increases chance to catch treasure");
         build.add("component.fishy_fiesta.hook_type.rusty", "Rusty Hook");
         build.add("component.fishy_fiesta.hook_type.effect.rusty", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
@@ -52,7 +55,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
         build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience amount from catching something");
+        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
         build.add("component.fishy_fiesta.mold_type.material.sharp", "Sharp Molding Template");
 
@@ -213,12 +216,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
         build.add(FFItems.RUSTY_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
+        build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
         build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
         build.add("entity.fishy_fiesta.goldfish", "Goldfish");
         build.add("entity.fishy_fiesta.tetra", "Tetra");
+
+        //EFFECTS
+        build.add(FFEffects.WARDING.value(), "Warding");
+        build.add("effect.fishy_fiesta.warding.description", "Disables enemies from spawning in a radius around the player.");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",

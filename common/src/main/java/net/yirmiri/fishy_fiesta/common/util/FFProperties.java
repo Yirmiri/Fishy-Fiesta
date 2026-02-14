@@ -86,6 +86,9 @@ public class FFProperties {
         public static final Item.Properties GOLDEN_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.GOLDEN));
 
+        public static final Item.Properties COPPER_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.COPPER));
+
         public static final Item.Properties ILMENITE_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ILMENITE));
 

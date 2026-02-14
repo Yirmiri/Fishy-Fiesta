@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "fishy_fiesta:iron_hook"
+  },
+  "result": {
+    "id": "minecraft:iron_nugget"
+  }
+}

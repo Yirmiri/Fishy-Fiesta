@@ -32,11 +32,12 @@ public class FFItems {
     //HOOKS
     public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new HookItem(FFProperties.ItemP.IRON_HOOK));
     public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new HookItem(FFProperties.ItemP.GOLDEN_HOOK));
+    public static final Supplier<Item> COPPER_HOOK = register("copper_hook", () -> new HookItem(FFProperties.ItemP.COPPER_HOOK));
     public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
-    public static final Supplier<Item> RUSTY_HOOK = register("rusty_hook", () -> new HookItem(FFProperties.ItemP.RUSTY_HOOK));
     public static final Supplier<Item> AMETHYST_HOOK = register("amethyst_hook", () -> new HookItem(FFProperties.ItemP.AMETHYST_HOOK));
-    public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
+    public static final Supplier<Item> RUSTY_HOOK = register("rusty_hook", () -> new HookItem(FFProperties.ItemP.RUSTY_HOOK));
+    public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));

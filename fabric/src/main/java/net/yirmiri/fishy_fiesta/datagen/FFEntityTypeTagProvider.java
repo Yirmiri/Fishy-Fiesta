@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.EntityTypeTags;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.entity.EntityType;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -43,4 +44,12 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .addTag(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
         ;
     }
+
+//    private void appendBypassesCalming() {
+//        getOrCreateTagBuilder(FFTags.EntityTypeT.BYPASSES_CALMING)
+//                .add(EntityType.ENDER_DRAGON)
+//                .add(EntityType.WITHER)
+//                .add(EntityType.WARDEN)
+//        ;
+//    }
 }

@@ -20,7 +20,7 @@ public class FFBusEvents {
             event.getTable().addPool(LootPool.lootPool()
                     .setRolls(ConstantValue.exactly(1))
                     .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.10F)) //10%
+                    .when(LootItemRandomChanceCondition.randomChance(0.11F)) //11%
                     .build());
         }
 
@@ -28,7 +28,7 @@ public class FFBusEvents {
             event.getTable().addPool(LootPool.lootPool()
                     .setRolls(ConstantValue.exactly(1))
                     .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.04F)) //4%
+                    .when(LootItemRandomChanceCondition.randomChance(0.05F)) //5%
                     .build());
         }
     }

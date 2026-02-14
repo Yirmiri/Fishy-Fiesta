@@ -55,7 +55,7 @@
             }
           ],
           "name": "fishy_fiesta:ilmenite_ingot",
-          "weight": 25,
+          "weight": 27,
           "quality": 0
         },
 
@@ -91,24 +91,6 @@
             }
           ],
           "name": "minecraft:prismarine_shard",
-          "weight": 30,
-          "quality": 0
-        },
-
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 3,
-                "min": 2
-              },
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "minecraft:nautilus_shell",
           "weight": 30,
           "quality": 0
         },
@@ -221,7 +203,7 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 1,
+        "min": 2,
         "max": 2
       }
     }

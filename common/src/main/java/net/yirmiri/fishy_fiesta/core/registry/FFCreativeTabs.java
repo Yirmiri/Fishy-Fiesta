@@ -18,6 +18,7 @@ public class FFCreativeTabs {
                     .displayItems((displayParameters, entry) -> {
                         //HOOKS
                         entry.accept(FFItems.IRON_HOOK.get());
+                        entry.accept(FFItems.COPPER_HOOK.get());
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
                         entry.accept(FFItems.AMETHYST_HOOK.get());
