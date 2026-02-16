@@ -306,6 +306,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.TETRA.get(), FFItems.COOKED_TETRA.get(), 0.35F);
+
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.TROPICAL_FISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);

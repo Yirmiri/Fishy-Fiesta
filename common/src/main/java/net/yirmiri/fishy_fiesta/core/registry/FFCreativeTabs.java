@@ -24,13 +24,22 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.AMETHYST_HOOK.get());
                         entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.PRISMATIC_HOOK.get());
-                        entry.accept(FFItems.RUSTY_HOOK.get());
+                        entry.accept(FFItems.CORRODED_HOOK.get());
 
-                        //TREASURE
+                        //CRATES
                         entry.accept(FFBlocks.CRATE.get());
                         entry.accept(FFBlocks.MOSSY_CRATE.get());
                         entry.accept(FFBlocks.CHAINED_CRATE.get());
 
+                        entry.accept(FFBlocks.METAL_CRATE.get());
+                        entry.accept(FFBlocks.MOSSY_METAL_CRATE.get());
+                        entry.accept(FFBlocks.CHAINED_METAL_CRATE.get());
+
+                        entry.accept(FFBlocks.RUSTY_CRATE.get());
+                        entry.accept(FFBlocks.MOSSY_RUSTY_CRATE.get());
+                        entry.accept(FFBlocks.CHAINED_RUSTY_CRATE.get());
+
+                        //TREASURE
                         entry.accept(FFItems.PRISMATIC_PICKAXE.get());
                         entry.accept(FFItems.CROWN.get());
 
@@ -51,6 +60,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.GOLDFISH_SPAWN_EGG.get());
 
                         entry.accept(FFItems.TETRA.get());
+                        entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
 

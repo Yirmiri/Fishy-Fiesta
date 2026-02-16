@@ -46,7 +46,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.ILMENITE_HOOK.get())
                 .add(FFItems.AMETHYST_HOOK.get())
                 .add(FFItems.PRISMATIC_HOOK.get())
-                .add(FFItems.RUSTY_HOOK.get())
+                .add(FFItems.CORRODED_HOOK.get())
                 .add(FFItems.OBSIDIAN_HOOK.get())
                 .add(FFItems.COPPER_HOOK.get())
         ;

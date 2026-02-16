@@ -36,6 +36,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.METAL_CRATE.get())
+                .add(FFBlocks.MOSSY_METAL_CRATE.get())
+                .add(FFBlocks.CHAINED_METAL_CRATE.get())
+
+                .add(FFBlocks.RUSTY_CRATE.get())
+                .add(FFBlocks.MOSSY_RUSTY_CRATE.get())
+                .add(FFBlocks.CHAINED_RUSTY_CRATE.get())
+
                 .add(FFBlocks.FLOWER_CORAL_BLOCK.get())
                 .add(FFBlocks.SUN_CORAL_BLOCK.get())
                 .add(FFBlocks.LEAF_CORAL_BLOCK.get())

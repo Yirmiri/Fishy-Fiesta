@@ -7,7 +7,6 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
@@ -36,7 +35,7 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
     public static final Supplier<Item> AMETHYST_HOOK = register("amethyst_hook", () -> new HookItem(FFProperties.ItemP.AMETHYST_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
-    public static final Supplier<Item> RUSTY_HOOK = register("rusty_hook", () -> new HookItem(FFProperties.ItemP.RUSTY_HOOK));
+    public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
     public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
 
     //MOLDS
@@ -84,6 +83,7 @@ public class FFItems {
     //TETRA
     public static final Supplier<Item> TETRA_SPAWN_EGG = register("tetra_spawn_egg", () -> new SpawnEggItem(FFEntities.TETRA.get(), 0x7a1e30, 0x21c2eb, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> TETRA = register("tetra", () -> new Item(FFProperties.ItemP.TETRA));
+    public static final Supplier<Item> COOKED_TETRA = register("cooked_tetra", () -> new Item(FFProperties.ItemP.COOKED_TETRA));
     public static final Supplier<Item> TETRA_BUCKET = register("tetra_bucket", () -> new MobBucketItem(FFEntities.TETRA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {

@@ -1,15 +1,19 @@
 {
+	"format_version": "1.21.11",
 	"credit": "Made with Blockbench by Hecco",
 	"parent": "minecraft:block/block",
+	"textures": {
+		"texture": "fishy_fiesta:block/crate"
+	},
 	"elements": [
 		{
 			"from": [0, 0, 0],
 			"to": [16, 16, 16],
 			"faces": {
 				"north": {"uv": [4, 4, 8, 8], "texture": "#texture", "cullface": "north"},
-				"east": {"uv": [8, 4, 4, 8], "texture": "#texture", "cullface": "east"},
+				"east": {"uv": [4, 4, 8, 8], "texture": "#texture", "cullface": "east"},
 				"south": {"uv": [4, 4, 8, 8], "texture": "#texture", "cullface": "south"},
-				"west": {"uv": [8, 4, 4, 8], "texture": "#texture", "cullface": "west"},
+				"west": {"uv": [4, 4, 8, 8], "texture": "#texture", "cullface": "west"},
 				"up": {"uv": [4, 0, 8, 4], "texture": "#texture", "cullface": "up"},
 				"down": {"uv": [4, 0, 8, 4], "texture": "#texture", "cullface": "down"}
 			}

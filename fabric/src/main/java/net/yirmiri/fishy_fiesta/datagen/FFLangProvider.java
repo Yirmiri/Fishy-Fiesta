@@ -48,8 +48,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.effect.copper", "Greatly increases catch rate but decreases treasure chance");
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Increases chance to catch treasure");
-        build.add("component.fishy_fiesta.hook_type.rusty", "Rusty Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.rusty", "n/a [unfinished]");
+        build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.corroded", "n/a [unfinished]");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
@@ -178,6 +178,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.VALVE.get(), "Valve");
         build.add(FFBlocks.ILMENITE_GRATE.get(), "Ilmenite Grate");
         build.add(FFBlocks.TETRA_ROE.get(), "Tetra Roe");
+        build.add(FFBlocks.METAL_CRATE.get(), "Metal Crate");
+        build.add(FFBlocks.MOSSY_METAL_CRATE.get(), "Mossy Metal Crate");
+        build.add(FFBlocks.CHAINED_METAL_CRATE.get(), "Chained Metal Crate");
+        build.add(FFBlocks.RUSTY_CRATE.get(), "Rusty Crate");
+        build.add(FFBlocks.MOSSY_RUSTY_CRATE.get(), "Mossy Rusty Crate");
+        build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -214,9 +220,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.OBSIDIAN_HOOK.get(), "Obsidian Hook");
         build.add(FFItems.PRISMATIC_HOOK.get(), "Prismatic Hook");
         build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
-        build.add(FFItems.RUSTY_HOOK.get(), "Rusty Hook");
+        build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
+        build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -369,8 +376,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
+        //todo cooked tetra
         //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
         //todo all molding templates
+        //todo metal and rusty crates
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

@@ -26,7 +26,6 @@ public class FFProperties {
         public static final BlockBehaviour.Properties DUNE_SAND_LAYER = BlockBehaviour.Properties.ofFullCopy(Blocks.SNOW).mapColor(MapColor.SAND).sound(SoundType.SAND);
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
-        public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
         public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
         public static final BlockBehaviour.Properties CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
         public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_BLOCK);
@@ -36,6 +35,9 @@ public class FFProperties {
         public static final BlockBehaviour.Properties DEAD_CORAL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_FAN);
         public static final BlockBehaviour.Properties CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_WALL_FAN);
         public static final BlockBehaviour.Properties DEAD_CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_WALL_FAN);
+        public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
+        public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties RUSTY_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(6.0F, 6.0F).sound(SoundType.NETHERITE_BLOCK);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
@@ -74,6 +76,7 @@ public class FFProperties {
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
         public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
+        public static final Item.Properties COOKED_TETRA = new Item.Properties().food(FoodP.COOKED_TETRA).stacksTo(99);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -92,8 +95,8 @@ public class FFProperties {
         public static final Item.Properties ILMENITE_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ILMENITE));
 
-        public static final Item.Properties RUSTY_HOOK = new Item.Properties().stacksTo(1)
-                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.RUSTY));
+        public static final Item.Properties CORRODED_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.CORRODED));
 
         public static final Item.Properties AMETHYST_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.AMETHYST));
@@ -119,5 +122,6 @@ public class FFProperties {
         public static final FoodProperties SACABAMBASPIS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build();
         public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
         public static final FoodProperties TETRA = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).fast().build();
+        public static final FoodProperties COOKED_TETRA = new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).fast().build();
     }
 }

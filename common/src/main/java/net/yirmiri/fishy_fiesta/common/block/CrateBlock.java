@@ -5,6 +5,7 @@ import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -12,6 +13,7 @@ import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.AxeItem;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -33,9 +35,12 @@ import java.util.stream.Stream;
 public class CrateBlock extends Block {
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
 
-    public CrateBlock(Properties properties) {
+    private final TagKey<Item> itemTag;
+
+    public CrateBlock(TagKey<Item> itemTag, Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any().setValue(OPEN, false));
+        this.itemTag = itemTag;
     }
 
     @Override
@@ -60,26 +65,27 @@ public class CrateBlock extends Block {
 
     @Override
     public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult result) {
-        if (player.getItemInHand(hand).getItem() instanceof AxeItem && !state.getValue(OPEN)) {
-            CrateBlock.openCrate(level, pos);
+        if (player.getItemInHand(hand).is(itemTag) && !state.getValue(OPEN)) {
+            openCrate(level, pos);
 
             if (!player.isCreative()) {
                 stack.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);
             }
+            return ItemInteractionResult.sidedSuccess(level.isClientSide);
         }
 
         return super.useItemOn(stack, state, level, pos, player, hand, result);
     }
 
-    public static void openCrate(Level level, BlockPos pos) {
+    public void openCrate(Level level, BlockPos pos) {
         RandomSource random = level.getRandom();
 
-        level.setBlock(pos, FFBlocks.CRATE.get().defaultBlockState().setValue(OPEN, true), 3);
+        level.setBlock(pos, this.defaultBlockState().setValue(OPEN, true), 3);
         level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), FFSounds.CRATE_OPEN, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
 
         for (int i = 0; i < 50 + random.nextInt(0, 16); i++) {
             level.addParticle(
-                    new BlockParticleOption(ParticleTypes.BLOCK, FFBlocks.CRATE.get().defaultBlockState()),
+                    new BlockParticleOption(ParticleTypes.BLOCK, this.defaultBlockState().getBlock().defaultBlockState()),
                     (pos.getX() - 0.1) + (random.nextFloat() * 1.2),
                     pos.getY() + (random.nextFloat() * 0.2) + 1,
                     (pos.getZ() - 0.1) + (random.nextFloat() * 1.2),

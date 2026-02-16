@@ -1,5 +1,11 @@
 {
   "values": [
+    "fishy_fiesta:metal_crate",
+    "fishy_fiesta:mossy_metal_crate",
+    "fishy_fiesta:chained_metal_crate",
+    "fishy_fiesta:rusty_crate",
+    "fishy_fiesta:mossy_rusty_crate",
+    "fishy_fiesta:chained_rusty_crate",
     "fishy_fiesta:flower_coral_block",
     "fishy_fiesta:sun_coral_block",
     "fishy_fiesta:leaf_coral_block",

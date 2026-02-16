@@ -52,7 +52,7 @@ public class TetraEntity extends AbstractCoolerFish {
     }
 
     public ItemStack getBucketItemStack() {
-        return new ItemStack(FFItems.SACABAMBASPIS_BUCKET.get());
+        return new ItemStack(FFItems.TETRA_BUCKET.get());
     }
 
     protected SoundEvent getAmbientSound() {

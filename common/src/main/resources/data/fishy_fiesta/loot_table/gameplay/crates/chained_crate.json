@@ -12,51 +12,15 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 1,
-                "min": 1
+                "max": 4,
+                "min": 2
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:puffer_block",
-          "weight": 7,
-          "quality": 0
-        },
-
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 1,
-                "min": 1
-              },
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "fishy_fiesta:prismatic_hook",
-          "weight": 8,
-          "quality": 3
-        },
-
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 27,
-                "min": 17
-              },
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "fishy_fiesta:ilmenite_ingot",
-          "weight": 27,
-          "quality": 0
+          "name": "fishy_fiesta:sacabambaspis_roe",
+          "weight": 10,
+          "quality": 2
         },
 
         {
@@ -66,14 +30,55 @@
               "add": false,
               "damage": {
                 "type": "minecraft:uniform",
-                "max": 0.12,
+                "max": 0.07,
+                "min": 0
+              },
+              "function": "minecraft:set_damage"
+            },
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": 17,
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "minecraft:trident",
+          "weight": 6,
+          "quality": 4
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "damage": {
+                "type": "minecraft:uniform",
+                "max": 0.27,
                 "min": 0
               },
               "function": "minecraft:set_damage"
             }
           ],
           "name": "minecraft:trident",
-          "weight": 5,
+          "weight": 17,
+          "quality": 3
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "damage": {
+                "type": "minecraft:uniform",
+                "max": 0.77,
+                "min": 0
+              },
+              "function": "minecraft:set_damage"
+            }
+          ],
+          "name": "fishy_fiesta:prismatic_pickaxe",
+          "weight": 17,
           "quality": 4
         },
 
@@ -84,15 +89,33 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 62,
-                "min": 47
+                "max": 37,
+                "min": 17
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:prismarine_shard",
+          "name": "minecraft:experience_bottle",
           "weight": 30,
-          "quality": 0
+          "quality": 3
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:clam",
+          "weight": 7,
+          "quality": 3
         },
 
         {
@@ -108,8 +131,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:silver_pearl",
-          "weight": 45,
+          "name": "fishy_fiesta:murky_pearl",
+          "weight": 32,
           "quality": 1
         },
 
@@ -120,17 +143,16 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 3,
+                "max": 4,
                 "min": 2
               },
               "function": "minecraft:set_count"
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 40,
+          "weight": 32,
           "quality": 3
         },
-
 
         {
           "type": "minecraft:item",
@@ -146,7 +168,7 @@
             }
           ],
           "name": "minecraft:angler_pottery_sherd",
-          "weight": 24,
+          "weight": 20,
           "quality": 1
         },
 
@@ -164,8 +186,8 @@
             }
           ],
           "name": "fishy_fiesta:wave_armor_trim_smithing_template",
-          "weight": 25,
-          "quality": 4
+          "weight": 20,
+          "quality": 3
         },
 
         {
@@ -182,7 +204,25 @@
             }
           ],
           "name": "fishy_fiesta:meander_banner_pattern",
-          "weight": 27,
+          "weight": 30,
+          "quality": 2
+        },
+
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:sharp_molding_template",
+          "weight": 20,
           "quality": 3
         },
 
@@ -191,22 +231,22 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
-              "levels": 30,
+              "levels": 45,
               "options": "#minecraft:on_random_loot"
             }
           ],
           "name": "minecraft:book",
-          "weight": 50,
-          "quality": 2
+          "weight": 40,
+          "quality": 5
         }
 
       ],
       "rolls": {
         "type": "minecraft:uniform",
         "min": 2,
-        "max": 2
+        "max": 3
       }
     }
   ],
-  "random_sequence": "fishy_fiesta:gameplay/crate/common_crate"
+  "random_sequence": "fishy_fiesta:gameplay/crates/chained_crate"
 }

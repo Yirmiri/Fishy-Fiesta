@@ -22,6 +22,8 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ROSE_PEARL_LANTERN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.PUFFER_BLOCK.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.CHAINED_CRATE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.CHAINED_RUSTY_CRATE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.CHAINED_METAL_CRATE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.COD_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SALMON_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.TROPICAL_FISH_ROE.get(), RenderType.cutout());
