@@ -13,6 +13,7 @@ public class FishyFiestaClient {
 
     public static void init() {
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.BARNACLES.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.TETRA_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_GRATE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.VALVE.get(), RenderType.cutout());

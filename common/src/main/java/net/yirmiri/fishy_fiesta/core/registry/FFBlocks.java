@@ -24,6 +24,7 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_SANDSTONE = register("mossy_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> PUFFER_BLOCK = register("puffer_block", () -> new PufferBlock(FFProperties.BlockP.PUFFER), true);
+    public static final Supplier<Block> BARNACLES = register("barnacles", () -> new BarnaclesBlock(FFProperties.BlockP.BARNACLES), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);

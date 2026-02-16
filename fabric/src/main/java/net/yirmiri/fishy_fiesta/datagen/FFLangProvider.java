@@ -187,6 +187,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.RUSTY_CRATE.get(), "Rusty Crate");
         build.add(FFBlocks.MOSSY_RUSTY_CRATE.get(), "Mossy Rusty Crate");
         build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
+        build.add(FFBlocks.BARNACLES.get(), "Barnacles");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -226,7 +227,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
-        build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
 
         //ENTITIES
@@ -383,7 +383,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
-        //todo cooked tetra
         //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
         //todo all molding templates
         addYT(build, FFBlocks.METAL_CRATE.get(), "An empty container that can be used for decoration");
@@ -392,6 +391,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.RUSTY_CRATE.get(), "An empty container that can be used for decoration");
         addYT(build, FFBlocks.MOSSY_RUSTY_CRATE.get(), "An uncommon crate that contains special treasures inside");
         addYT(build, FFBlocks.CHAINED_RUSTY_CRATE.get(), "A rare crate that contains special treasures inside");
+        //todo barnacles
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

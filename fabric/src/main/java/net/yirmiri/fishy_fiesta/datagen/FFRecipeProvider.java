@@ -313,11 +313,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET)
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get())));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 4)
+                .requires(Blocks.TUFF)
+                .unlockedBy(getHasName(Blocks.TUFF), has(Blocks.TUFF))
+                .save(exporter);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
-        simpleCookingRecipe(exporter, m, s, f, time, FFItems.TETRA.get(), FFItems.COOKED_TETRA.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);

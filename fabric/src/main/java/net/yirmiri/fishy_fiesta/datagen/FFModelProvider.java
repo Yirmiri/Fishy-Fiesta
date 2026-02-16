@@ -9,6 +9,7 @@ import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -83,12 +84,13 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.ILMENITE_ORE.get());
         generator.createTrivialCube(FFBlocks.ILMENITE_GRATE.get());
+
+        generator.createMultiface(FFBlocks.BARNACLES.get());
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
         generator.generateFlatItem(FFItems.TETRA.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.COOKED_TETRA.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));

@@ -62,7 +62,6 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.GOLDFISH_SPAWN_EGG.get());
 
                         entry.accept(FFItems.TETRA.get());
-                        entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
 
@@ -114,6 +113,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());
 
+                        entry.accept(FFBlocks.BARNACLES.get());
                         entry.accept(FFBlocks.DUNE_SAND.get());
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
                         entry.accept(FFBlocks.MOSSY_SANDSTONE.get());

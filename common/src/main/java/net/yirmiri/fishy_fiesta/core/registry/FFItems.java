@@ -84,7 +84,6 @@ public class FFItems {
     //TETRA
     public static final Supplier<Item> TETRA_SPAWN_EGG = register("tetra_spawn_egg", () -> new SpawnEggItem(FFEntities.TETRA.get(), 0x7a1e30, 0x21c2eb, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> TETRA = register("tetra", () -> new Item(FFProperties.ItemP.TETRA));
-    public static final Supplier<Item> COOKED_TETRA = register("cooked_tetra", () -> new Item(FFProperties.ItemP.COOKED_TETRA));
     public static final Supplier<Item> TETRA_BUCKET = register("tetra_bucket", () -> new MobBucketItem(FFEntities.TETRA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {

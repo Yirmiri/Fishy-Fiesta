@@ -2,19 +2,21 @@ package net.yirmiri.fishy_fiesta.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
+import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.MultifaceBlock;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -28,6 +30,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
+        add(FFBlocks.BARNACLES.get(), this::createNormalMultifaceBlockDrops);
+
         dropSelf(FFBlocks.ILMENITE_GRATE.get());
         dropSelf(FFBlocks.VALVE.get());
 
@@ -148,5 +152,14 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         return createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem.lootTableItem(FFItems.RAW_ILMENITE.get())
                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
                 .apply(ApplyBonusCount.addOreBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))));
+    }
+
+    public LootTable.Builder createNormalMultifaceBlockDrops(Block block) {
+        return LootTable.lootTable().withPool(LootPool.lootPool().add(applyExplosionDecay(block, ((LootItem.lootTableItem(block))
+                .apply(Direction.values(), (direction) -> SetItemCountFunction.setCount(ConstantValue.exactly(1.0F), true)
+                        .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(net.minecraft.advancements.critereon.StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(MultifaceBlock.getFaceProperty(direction), true)))))
+                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(-1.0F), true)))));
     }
 }
