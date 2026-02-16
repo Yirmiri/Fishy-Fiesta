@@ -17,20 +17,20 @@ public class FFBusEvents {
     @SubscribeEvent
     public static void modifyLootTables(LootTableLoadEvent event) {
         //move or smthing so we can use luck & pearl hook for treasure
-        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
-            event.getTable().addPool(LootPool.lootPool()
-                    .setRolls(ConstantValue.exactly(1))
-                    .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.8F)) //8%
-                    .build());
-        }
-
-        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
-            event.getTable().addPool(LootPool.lootPool()
-                    .setRolls(ConstantValue.exactly(1))
-                    .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.04F)) //4%
-                    .build());
-        }
+//        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
+//            event.getTable().addPool(LootPool.lootPool()
+//                    .setRolls(ConstantValue.exactly(1))
+//                    .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()))
+//                    .when(LootItemRandomChanceCondition.randomChance(0.8F)) //8%
+//                    .build());
+//        }
+//
+//        if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
+//            event.getTable().addPool(LootPool.lootPool()
+//                    .setRolls(ConstantValue.exactly(1))
+//                    .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()))
+//                    .when(LootItemRandomChanceCondition.randomChance(0.04F)) //4%
+//                    .build());
+//        }
     }
 }

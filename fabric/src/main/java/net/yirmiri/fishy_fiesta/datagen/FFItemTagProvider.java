@@ -28,6 +28,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendPickaxes();
         appendMoldingTemplates();
         appendMoldable();
+        appendHookable();
     }
 
     private void appendFishes() {
@@ -56,6 +57,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendMoldingTemplates() {
         getOrCreateTagBuilder(FFTags.ItemT.MOLDING_TEMPLATES)
                 .add(FFItems.SHARP_MOLDING_TEMPLATE.get())
+        ;
+    }
+
+    private void appendHookable() {
+        getOrCreateTagBuilder(FFTags.ItemT.HOOKABLE)
+                .add(Items.FISHING_ROD)
+                .addOptional(RunicLib.customid("frontiers", "cobalt_fishing_rod"))
         ;
     }
 

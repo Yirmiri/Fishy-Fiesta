@@ -1,0 +1,122 @@
+package net.yirmiri.fishy_fiesta.datagen;
+
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.SimpleFabricLootTableProvider;
+import net.minecraft.advancements.critereon.EntityPredicate;
+import net.minecraft.advancements.critereon.FishingHookPredicate;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.entries.NestedLootTable;
+import net.minecraft.world.level.storage.loot.functions.EnchantWithLevelsFunction;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.functions.SetItemDamageFunction;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
+import net.minecraft.world.level.storage.loot.predicates.LootItemEntityPropertyCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+
+import java.util.concurrent.CompletableFuture;
+import java.util.function.BiConsumer;
+
+public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
+    private final CompletableFuture<HolderLookup.Provider> registryLookup;
+
+    public FFFishingLootProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registryLookup) {
+        super(output, registryLookup, LootContextParamSets.FISHING);
+        this.registryLookup = registryLookup;
+    }
+
+    @Override
+    public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+        HolderLookup.Provider rl = registryLookup.join();
+
+        //=====================CRATE TYPES=====================
+        builder.accept(FFLootTables.OVERWORLD_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(90).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(10).setQuality(1))
+        ));
+
+        builder.accept(FFLootTables.UNDERGROUND_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_METAL_CRATE.get()).setWeight(82).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_METAL_CRATE.get()).setWeight(18).setQuality(1))
+        ));
+
+        builder.accept(FFLootTables.SKY_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(45).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(37).setQuality(1))
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_METAL_CRATE.get()).setWeight(15).setQuality(1))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_METAL_CRATE.get()).setWeight(3).setQuality(2))
+        ));
+
+        builder.accept(FFLootTables.NETHER_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_RUSTY_CRATE.get()).setWeight(78).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(22).setQuality(1))
+        ));
+
+        //=====================GENERIC=====================
+        builder.accept(FFLootTables.GENERIC_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(Items.STICK, 18, -2))
+                .add(item(Items.BOWL, 20, -1))
+                .add(item(Items.BONE, 20, -1))
+                .add(item(Items.ROTTEN_FLESH, 14, -1))
+                .add(item(Items.LILY_PAD, 25, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(4F, 12F)))
+                .add(item(Items.SADDLE, 12, 1))
+                .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
+                .add(item(Items.TRIPWIRE_HOOK, 16, 0))
+                .add(item(Items.STRING, 16, 0))
+                .add(item(Items.LEATHER, 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+                .add(item(Items.FISHING_ROD, 12, 1).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.77F, 0.92F))))
+                .add(item(Items.INK_SAC, 1, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(10F, 10F))))
+                .add(item(Items.GLASS_BOTTLE, 14, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+        ));
+
+        builder.accept(FFLootTables.GENERIC_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(FFItems.SILVER_PEARL.get(), 12, 2))
+                .add(item(Items.NAUTILUS_SHELL, 20, 0))
+                .add(item(Items.NAME_TAG, 20, 0))
+                .add(item(Items.ENCHANTED_BOOK, 12, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.15F, 0.22F)))
+                .add(item(Items.FISHING_ROD, 14, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.17F, 0.20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F)))
+                .add(item(Items.BOW, 14, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.17F, 0.20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F)))
+        ));
+
+        //=====================FOREST=====================
+        biomeLoot(FFLootTables.FISHING_FOREST, FFLootTables.FOREST_FISH, FFLootTables.GENERIC_JUNK,
+                FFLootTables.GENERIC_TREASURE, FFLootTables.OVERWORLD_CRATES, builder);
+
+        builder.accept(FFLootTables.FOREST_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(FFItems.MACKEREL.get(), 55, 0))
+                //.add(item(FFItems.CARP.get(), 45, 0))
+                //.add(item(FFItems.BASS.get(), 45, 0))
+        ));
+    }
+
+    private static LootItem.Builder item(ItemLike item, int weight, int quality) {
+        return LootItem.lootTableItem(item).setWeight(weight).setQuality(quality);
+    }
+
+    private void biomeLoot(ResourceKey<LootTable> biomeLoot, ResourceKey<LootTable> fishLoot, ResourceKey<LootTable> junkLoot,
+                           ResourceKey<LootTable> treasureLoot, ResourceKey<LootTable> crateLoot, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+
+        builder.accept(biomeLoot, LootTable.lootTable().withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                .add(NestedLootTable.lootTableReference(fishLoot).setWeight(83).setQuality(0))
+                .add(NestedLootTable.lootTableReference(junkLoot).setWeight(9).setQuality(-1))
+
+                .add(NestedLootTable.lootTableReference(treasureLoot).setWeight(6).setQuality(1)
+                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                                .subPredicate(FishingHookPredicate.inOpenWater(true)))))
+
+                .add(NestedLootTable.lootTableReference(crateLoot).setWeight(2).setQuality(2)
+                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                                .subPredicate(FishingHookPredicate.inOpenWater(true)))))
+        ));
+    }
+}

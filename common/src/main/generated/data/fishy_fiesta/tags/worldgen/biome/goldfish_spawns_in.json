@@ -1,7 +1,9 @@
 {
   "values": [
     "minecraft:river",
-    "minecraft:swamp",
-    "minecraft:mangrove_swamp"
+    {
+      "id": "#minecraft:has_structure/ruined_portal_swamp",
+      "required": false
+    }
   ]
 }

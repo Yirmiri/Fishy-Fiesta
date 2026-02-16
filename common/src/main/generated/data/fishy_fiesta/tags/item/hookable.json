@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:fishing_rod",
+    {
+      "id": "frontiers:cobalt_fishing_rod",
+      "required": false
+    }
+  ]
+}

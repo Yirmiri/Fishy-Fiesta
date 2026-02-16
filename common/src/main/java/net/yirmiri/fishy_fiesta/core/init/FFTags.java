@@ -25,6 +25,7 @@ public class FFTags {
         //MISC
         public static final TagKey<Item> FISHING_HOOKS = create("fishing_hooks");
         public static final TagKey<Item> MOLDING_TEMPLATES = create("molding_templates");
+        public static final TagKey<Item> HOOKABLE = create("hookable");
         public static final TagKey<Item> MOLDABLE = create("moldable");
         public static final TagKey<Item> FILLED_ILMENITE_BUCKETS = create("filled_ilmenite_buckets");
 
@@ -45,6 +46,10 @@ public class FFTags {
     public static class BiomeT {
         //MISC
         public static final TagKey<Biome> DISABLES_OCEAN_MONUMENTS = create("disables_ocean_monuments");
+
+        //BIOME FISHING
+        public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = create("has_modded_fishing_tables");
+        public static final TagKey<Biome> FISHING_IN_FOREST = create("fishing_in_forest");
 
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");

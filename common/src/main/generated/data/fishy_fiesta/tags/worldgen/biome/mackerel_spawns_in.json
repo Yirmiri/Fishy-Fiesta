@@ -1,5 +1,12 @@
 {
   "values": [
-    "minecraft:river"
+    {
+      "id": "#minecraft:is_forest",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_river",
+      "required": false
+    }
   ]
 }

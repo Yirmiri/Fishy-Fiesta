@@ -1,9 +1,12 @@
 {
   "values": [
-    "minecraft:swamp",
-    "minecraft:mangrove_swamp",
-    "minecraft:jungle",
-    "minecraft:bamboo_jungle",
-    "minecraft:sparse_jungle"
+    {
+      "id": "#minecraft:has_structure/ruined_portal_swamp",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_jungle",
+      "required": false
+    }
   ]
 }

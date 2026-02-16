@@ -49,7 +49,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Increases chance to catch treasure");
         build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.corroded", "n/a [unfinished]");
+        build.add("component.fishy_fiesta.hook_type.effect.corroded", "All catches are vanilla loot (useful for other mod's loot)");
+        build.add("component.fishy_fiesta.hook_type.effect.corroded.alt", "Allows catching Fishy Fiesta's loot");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");

@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.core.mixin;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.SlotAccess;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ClickAction;
@@ -85,11 +86,14 @@ public abstract class ItemMixin {
                 if (!fishingRod.has(FFComponents.HOOK_TYPE.get())) return;
 
                 fishingRod.remove(FFComponents.HOOK_TYPE.get());
+                if (player.fishing != null) {
+                    player.fishing.remove(Entity.RemovalReason.DISCARDED);
+                }
                 access.set(hookTypeComponent.getMaterial().getHookType().get());
                 player.playSound(hookTypeComponent.getMaterial().getSoundEvent(), 0.8F, -1.0F);
 
                 cir.setReturnValue(true);
             }
-        }//
+        }
     }
 }

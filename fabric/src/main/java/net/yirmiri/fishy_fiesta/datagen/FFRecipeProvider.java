@@ -310,6 +310,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("#@ ")
                 .unlockedBy(getHasName(FFItems.ROSE_PEARL.get()), has(FFItems.ROSE_PEARL.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.PEARL_HOOK.get())));
+
+        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
