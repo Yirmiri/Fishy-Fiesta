@@ -41,6 +41,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendTetraSpawnsIn();
         appendHasModdedFishingLoot();
         appendFishingInForest();
+        appendBassSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -57,6 +58,13 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     }
 
     //=====================SPAWNS=====================
+    private void appendBassSpawnsIn() {
+        tag(FFTags.BiomeT.BASS_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.IS_FOREST.location())
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+        ;
+    }
+
     private void appendGoldfishSpawnsIn() {
         tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
                 .add(Biomes.RIVER)

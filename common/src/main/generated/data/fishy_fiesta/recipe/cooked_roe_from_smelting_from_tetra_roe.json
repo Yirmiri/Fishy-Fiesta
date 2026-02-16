@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "cooked_roe",
+  "ingredient": {
+    "item": "fishy_fiesta:tetra_roe"
+  },
+  "result": {
+    "id": "fishy_fiesta:cooked_roe"
+  }
+}

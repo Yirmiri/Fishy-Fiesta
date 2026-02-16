@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bass_roe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:bass_roe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_roe_from_campfire_cooking_from_bass_roe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bass_roe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_roe_from_campfire_cooking_from_bass_roe"
+    ]
+  }
+}

@@ -25,7 +25,7 @@ public class TetraModel<T extends TetraEntity> extends EntityModel<T> {
         this.tail = root.getChild("tail");
     }
 
-    public static LayerDefinition createModel() {
+    public static LayerDefinition getTexturedMeshDefinition() {
         MeshDefinition meshdefinition = new MeshDefinition();
         PartDefinition partdefinition = meshdefinition.getRoot();
 
@@ -48,12 +48,9 @@ public class TetraModel<T extends TetraEntity> extends EntityModel<T> {
 
     @Override
     public void setupAnim(T entity, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch) {
-        float f = 1.0F;
-        if (!entity.isInWater()) {
-            f = 1.5F;
-        }
+        float speedFactor = entity.isInWater() ? 1.0F : 1.5F;
 
-        this.tail.yRot = -f * 0.45F * Mth.sin(0.4F * ageInTicks - 0.4f);
+        this.tail.yRot = -speedFactor * 0.45F * Mth.sin(0.4F * ageInTicks - 0.4f);
     }
 
     @Override

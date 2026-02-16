@@ -25,22 +25,18 @@ public class TetraRenderer extends MobRenderer<TetraEntity, TetraModel<TetraEnti
     protected void setupRotations(TetraEntity entity, PoseStack poseStack, float ageInTicks, float rotationYaw, float partialTicks, float scale) {
         super.setupRotations(entity, poseStack, ageInTicks, rotationYaw, partialTicks, scale);
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
+        poseStack.translate(0, 0.38f, 0);
 
-        poseStack.mulPose(Axis.YP.rotationDegrees(j));
-        if (!entity.isInWater()) {
-            poseStack.translate(0.1F, 0.1F, -0.1F);
-            poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
+        if (entity.isInWater()) {
+            float pitch = entity.getPitch(partialTicks);
+            poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
         }
 
-        float angle = 4.3F * Mth.sin(0.6F * ageInTicks);
-        poseStack.mulPose(Axis.YP.rotationDegrees(angle));
-
-        float pitch = entity.getPitch(partialTicks);
-        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
-
         if (!entity.isInWater()) {
-            poseStack.translate(0.1F, 0.1F, -0.1F);
+            poseStack.translate(0.1F, -0.1f, -0.1F);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
+        } else {
+            poseStack.mulPose(Axis.YP.rotationDegrees(j));
         }
     }
 }

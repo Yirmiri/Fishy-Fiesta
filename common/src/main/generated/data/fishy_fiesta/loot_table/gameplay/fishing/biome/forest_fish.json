@@ -8,6 +8,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:mackerel",
           "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bass",
+          "weight": 45
         }
       ],
       "rolls": 1.0

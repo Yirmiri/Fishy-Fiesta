@@ -79,6 +79,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.SACABAMBASPIS_ROE.get());
         createRoe(generator, FFBlocks.GOLDFISH_ROE.get());
         createRoe(generator, FFBlocks.TETRA_ROE.get());
+        createRoe(generator, FFBlocks.BASS_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -94,6 +95,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.TETRA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.TETRA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.PRISMATIC_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
@@ -143,7 +145,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.GOLDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.SACABAMBASPIS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_ROE.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFBlocks.TETRA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_HOOK.get(), ModelTemplates.FLAT_ITEM);
@@ -154,6 +155,12 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COPPER_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.PEARL_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BASS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_BASS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BASS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BASS_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.BASS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

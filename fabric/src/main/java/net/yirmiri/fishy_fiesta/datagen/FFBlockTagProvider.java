@@ -164,6 +164,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.GOLDFISH_ROE.get())
                 .add(FFBlocks.SACABAMBASPIS_ROE.get())
                 .add(FFBlocks.TETRA_ROE.get())
+                .add(FFBlocks.BASS_ROE.get())
         ;
     }
 

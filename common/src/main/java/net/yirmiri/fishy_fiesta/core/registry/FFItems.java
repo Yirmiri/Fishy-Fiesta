@@ -86,6 +86,12 @@ public class FFItems {
     public static final Supplier<Item> TETRA = register("tetra", () -> new Item(FFProperties.ItemP.TETRA));
     public static final Supplier<Item> TETRA_BUCKET = register("tetra_bucket", () -> new MobBucketItem(FFEntities.TETRA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //BASS
+    public static final Supplier<Item> BASS_SPAWN_EGG = register("bass_spawn_egg", () -> new SpawnEggItem(FFEntities.BASS.get(), 0xaaac41, 0xaa9c7b, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> BASS = register("bass", () -> new Item(FFProperties.ItemP.BASS));
+    public static final Supplier<Item> COOKED_BASS = register("cooked_bass", () -> new Item(FFProperties.ItemP.COOKED_BASS));
+    public static final Supplier<Item> BASS_BUCKET = register("bass_bucket", () -> new MobBucketItem(FFEntities.BASS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }

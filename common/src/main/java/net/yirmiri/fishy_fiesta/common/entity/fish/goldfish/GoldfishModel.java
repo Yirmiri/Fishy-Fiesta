@@ -31,7 +31,7 @@ public class GoldfishModel<T extends GoldfishEntity> extends EntityModel<T> {
         this.leftSmallFin = root.getChild("left_small_fin");
     }
 
-    public static LayerDefinition createModel() {
+    public static LayerDefinition getTexturedMeshDefinition() {
         MeshDefinition modelData = new MeshDefinition();
         PartDefinition modelPartData = modelData.getRoot();
 

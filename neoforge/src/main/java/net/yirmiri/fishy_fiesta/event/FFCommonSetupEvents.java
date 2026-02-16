@@ -1,15 +1,18 @@
 package net.yirmiri.fishy_fiesta.event;
 
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 
@@ -26,6 +29,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.SACABAMBASPIS.get(), SacabambaspisEntity.createAttributes().build());
         event.put(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes().build());
         event.put(FFEntities.TETRA.get(), TetraEntity.createAttributes().build());
+        event.put(FFEntities.BASS.get(), BassEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -38,5 +42,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.TETRA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 TetraEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.BASS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                BassEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

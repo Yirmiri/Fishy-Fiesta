@@ -8,6 +8,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -46,13 +48,15 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
         event.registerEntityRenderer(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
         event.registerEntityRenderer(FFEntities.TETRA.get(), TetraRenderer::new);
+        event.registerEntityRenderer(FFEntities.BASS.get(), BassRenderer::new);
     }
 
     @SubscribeEvent
     public static void onRegisterLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
-        event.registerLayerDefinition(FFModelLayers.MACKEREL, MackerelModel::createModel);
-        event.registerLayerDefinition(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createModel);
-        event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::createModel);
-        event.registerLayerDefinition(FFModelLayers.TETRA, TetraModel::createModel);
+        event.registerLayerDefinition(FFModelLayers.MACKEREL, MackerelModel::getTexturedMeshDefinition);
+        event.registerLayerDefinition(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::getTexturedMeshDefinition);
+        event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::getTexturedMeshDefinition);
+        event.registerLayerDefinition(FFModelLayers.TETRA, TetraModel::getTexturedMeshDefinition);
+        event.registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
     }
 }

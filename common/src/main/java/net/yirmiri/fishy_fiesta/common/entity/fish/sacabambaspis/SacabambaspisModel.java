@@ -23,7 +23,7 @@ public class SacabambaspisModel<T extends SacabambaspisEntity> extends EntityMod
         this.tailFin = root.getChild("tail").getChild("tail_fin");
     }
 
-    public static LayerDefinition createModel() {
+    public static LayerDefinition getTexturedMeshDefinition() {
         MeshDefinition modelData = new MeshDefinition();
         PartDefinition modelPartData = modelData.getRoot();
         modelPartData.addOrReplaceChild("body", CubeListBuilder.create().texOffs(0, 0).addBox(-3.5F, -2.5F, -6.0F, 7.0F, 5.0F, 12.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 21.5F, -2.0F));

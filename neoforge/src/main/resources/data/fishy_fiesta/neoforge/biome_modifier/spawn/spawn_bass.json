@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:bass_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:bass",
+    "minCount": 2,
+    "maxCount": 3,
+    "weight": 12
+  }
+}

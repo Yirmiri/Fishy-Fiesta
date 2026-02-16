@@ -143,6 +143,7 @@ public class FFBlocks {
     public static final Supplier<Block> GOLDFISH_ROE = register("goldfish_roe", () -> new RoeBlock(FFEntities.GOLDFISH::get, 1, 2, 7200, FFProperties.BlockP.ROE), true);
     public static final Supplier<Block> SACABAMBASPIS_ROE = register("sacabambaspis_roe", () -> new RoeBlock(FFEntities.SACABAMBASPIS::get, 2, 3, 12000, FFProperties.BlockP.ROE), true);
     public static final Supplier<Block> TETRA_ROE = register("tetra_roe", () -> new RoeBlock(FFEntities.TETRA::get, 4, 6, 7200, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> BASS_ROE = register("bass_roe", () -> new RoeBlock(FFEntities.BASS::get, 2, 3, 7200, FFProperties.BlockP.ROE), true);
 
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);

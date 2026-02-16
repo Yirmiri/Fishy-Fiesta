@@ -3,7 +3,13 @@ package net.yirmiri.fishy_fiesta;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.util.RandomSource;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
+import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 
 import java.util.Calendar;
 
@@ -12,6 +18,10 @@ public class FishyFiestaClient {
             || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
 
     public static void init() {
+        //ENTITY
+//        RLServices.loadClient().registerEntityRenderer(FFEntities.BASS.get(), BassRenderer::new);
+//        RLServices.loadClient().registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
+
         //CUTOUT
         RLServices.loadClient().registerBlockRenderType(FFBlocks.BARNACLES.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.TETRA_ROE.get(), RenderType.cutout());

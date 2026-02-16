@@ -104,7 +104,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFLootTables.FOREST_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
                 .add(item(FFItems.MACKEREL.get(), 55, 0))
                 //.add(item(FFItems.CARP.get(), 45, 0))
-                //.add(item(FFItems.BASS.get(), 45, 0))
+                .add(item(FFItems.BASS.get(), 45, 0))
         ));
     }
 

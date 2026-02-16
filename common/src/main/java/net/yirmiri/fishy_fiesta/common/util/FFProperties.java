@@ -79,6 +79,8 @@ public class FFProperties {
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
         public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
         public static final Item.Properties COOKED_TETRA = new Item.Properties().food(FoodP.COOKED_TETRA).stacksTo(99);
+        public static final Item.Properties BASS = new Item.Properties().food(FoodP.BASS);
+        public static final Item.Properties COOKED_BASS = new Item.Properties().food(FoodP.COOKED_BASS);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -128,5 +130,7 @@ public class FFProperties {
         public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
         public static final FoodProperties TETRA = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).fast().build();
         public static final FoodProperties COOKED_TETRA = new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).fast().build();
+        public static final FoodProperties BASS = new FoodProperties.Builder().nutrition(4).saturationModifier(0.3F).build();
+        public static final FoodProperties COOKED_BASS = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
     }
 }

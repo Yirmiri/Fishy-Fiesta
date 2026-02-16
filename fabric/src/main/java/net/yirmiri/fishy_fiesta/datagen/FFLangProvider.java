@@ -188,6 +188,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.MOSSY_RUSTY_CRATE.get(), "Mossy Rusty Crate");
         build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
         build.add(FFBlocks.BARNACLES.get(), "Barnacles");
+        build.add(FFBlocks.BASS_ROE.get(), "Bass Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -228,12 +229,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
+        build.add(FFItems.BASS.get(), "Bass");
+        build.add(FFItems.COOKED_BASS.get(), "Cooked Bass");
+        build.add(FFItems.BASS_BUCKET.get(), "Bass Bucket");
+        build.add(FFItems.BASS_SPAWN_EGG.get(), "Bass Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
         build.add("entity.fishy_fiesta.sacabambaspis", "Sacabambaspis");
         build.add("entity.fishy_fiesta.goldfish", "Goldfish");
         build.add("entity.fishy_fiesta.tetra", "Tetra");
+        build.add("entity.fishy_fiesta.bass", "Bass");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -364,7 +370,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.MACKEREL_ROE.get(), "Small soft eggs that will grow into mackerel");
         addYT(build, FFBlocks.GOLDFISH_ROE.get(), "Small soft eggs that will grow into goldfish");
         addYT(build, FFBlocks.SACABAMBASPIS_ROE.get(), "Small soft eggs that will grow into sacabambaspis");
-        addYT(build, FFBlocks.TETRA_ROE.get(), "Small soft eggs that will grow into tetra");
         addYT(build, FFItems.COOKED_ROE.get(), "Small soft eggs that will not grow into anything, can be eaten");
         //todo literally all tetrite
         addYT(build, FFBlocks.ILMENITE_ORE.get(), "NA"); //todo
@@ -383,6 +388,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
+        addYT(build, FFBlocks.TETRA_ROE.get(), "Small soft eggs that will grow into tetra");
         //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
         //todo all molding templates
         addYT(build, FFBlocks.METAL_CRATE.get(), "An empty container that can be used for decoration");
@@ -392,6 +398,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.MOSSY_RUSTY_CRATE.get(), "An uncommon crate that contains special treasures inside");
         addYT(build, FFBlocks.CHAINED_RUSTY_CRATE.get(), "A rare crate that contains special treasures inside");
         //todo barnacles
+        //todo bass stuff
+        addYT(build, FFBlocks.BASS_ROE.get(), "Small soft eggs that will grow into bass");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
