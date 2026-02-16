@@ -49,32 +49,6 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_ilmenite", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ILMENITE_INGOT.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_ilmenite");
 
-        AdvancementHolder obtain_any_pearl = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.SILVER_PEARL.get()),
-                        Component.translatable("advancement.fishy_fiesta.obtain_any_pearl"),
-                        Component.translatable("advancement.fishy_fiesta.obtain_any_pearl.desc"),
-                        Optional.empty(), AdvancementType.TASK,
-                        true, true, false))
-                .parent(root)
-                .addCriterion("obtain_silver_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_PEARL.get()))
-                .addCriterion("obtain_murky_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MURKY_PEARL.get()))
-                .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
-                .requirements(AdvancementRequirements.Strategy.OR)
-                .save(consumer, FishyFiesta.MOD_ID + ":obtain_any_pearl");
-
-        AdvancementHolder obtain_all_pearls = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.ROSE_PEARL.get()),
-                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls"),
-                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls.desc"),
-                        Optional.empty(), AdvancementType.CHALLENGE,
-                        true, true, false))
-                .parent(obtain_any_pearl)
-                .addCriterion("obtain_silver_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_PEARL.get()))
-                .addCriterion("obtain_murky_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MURKY_PEARL.get()))
-                .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
-                .requirements(AdvancementRequirements.Strategy.AND)
-                .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_pearls");
-
         AdvancementHolder open_crate = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.CRATE.get().asItem()),
                         Component.translatable("advancement.fishy_fiesta.open_crate"),
@@ -172,5 +146,38 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(open_crate)
                 .addCriterion("apply_mold", ApplyMoldAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":apply_mold");
+
+        AdvancementHolder open_rusty_crate = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.RUSTY_CRATE.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.open_rusty_crate"),
+                        Component.translatable("advancement.fishy_fiesta.open_rusty_crate.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("open_rusty_crate", OpenRustyCrateAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":open_rusty_crate");
+
+        AdvancementHolder interact_clam = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.CLAM.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.interact_clam"),
+                        Component.translatable("advancement.fishy_fiesta.interact_clam.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("interact_clam", InteractClamAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":interact_clam");
+
+        AdvancementHolder obtain_all_pearls = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ROSE_PEARL.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_pearls.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, false))
+                .parent(interact_clam)
+                .addCriterion("obtain_silver_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_PEARL.get()))
+                .addCriterion("obtain_murky_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MURKY_PEARL.get()))
+                .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_pearls");
     }
 }

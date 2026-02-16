@@ -9,23 +9,18 @@ import net.yirmiri.fishy_fiesta.common.advancement.*;
 import java.util.function.Supplier;
 
 public class FFAdvancements {
-    public static final Supplier<CriterionTrigger<?>> ROE_HATCH = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "roe_hatch", RoeHatchAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> ROE_HATCH = register("roe_hatch", RoeHatchAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> FILL_ILMENITE_BUCKET = register("fill_ilmenite_bucket", FillIlmeniteBucketAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> OPEN_CRATE = register("open_crate", OpenCrateAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> APPLY_HOOK = register("apply_hook", ApplyHookAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> DOUBLE_FISH = register("double_fish", DoubleFishAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> APPLY_MOLD = register("apply_mold", ApplyMoldAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> OPEN_RUSTY_CRATE = register("open_rusty_crate", OpenRustyCrateAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> INTERACT_CLAM = register("interact_clam", InteractClamAdvancement::new);
 
-    public static final Supplier<CriterionTrigger<?>> FILL_ILMENITE_BUCKET = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "fill_ilmenite_bucket", FillIlmeniteBucketAdvancement::new);
-
-    public static final Supplier<CriterionTrigger<?>> OPEN_CRATE = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "open_crate", OpenCrateAdvancement::new);
-
-    public static final Supplier<CriterionTrigger<?>> APPLY_HOOK = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "apply_hook", ApplyHookAdvancement::new);
-
-    public static final Supplier<CriterionTrigger<?>> DOUBLE_FISH = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "double_fish", DoubleFishAdvancement::new);
-
-    public static final Supplier<CriterionTrigger<?>> APPLY_MOLD = RLServices.REGISTRY.register(
-            BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, "apply_mold", ApplyMoldAdvancement::new);
+    public static Supplier<CriterionTrigger<?>> register(String id, Supplier<CriterionTrigger<?>> supplier) {
+        return RLServices.REGISTRY.register(BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, id, supplier);
+    }
 
     public static void load() {
     }

@@ -302,6 +302,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         createGenericHook(FFItems.COPPER_HOOK.get(), Items.COPPER_INGOT)
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.COPPER_HOOK.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.PEARL_HOOK.get(), 1)
+                .define('#', FFItems.SILVER_PEARL.get()).define('@', FFItems.MURKY_PEARL.get()).define('!', FFItems.ROSE_PEARL.get())
+                .pattern("  !")
+                .pattern("! #")
+                .pattern("#@ ")
+                .unlockedBy(getHasName(FFItems.ROSE_PEARL.get()), has(FFItems.ROSE_PEARL.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.PEARL_HOOK.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

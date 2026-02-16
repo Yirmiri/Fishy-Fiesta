@@ -151,6 +151,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.AMETHYST_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COPPER_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.PEARL_HOOK.get(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

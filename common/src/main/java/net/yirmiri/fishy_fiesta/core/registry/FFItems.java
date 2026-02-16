@@ -37,6 +37,7 @@ public class FFItems {
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
     public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
     public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
+    public static final Supplier<Item> PEARL_HOOK = register("pearl_hook", () -> new HookItem(FFProperties.ItemP.PEARL_HOOK));
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));

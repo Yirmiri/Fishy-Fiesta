@@ -107,6 +107,9 @@ public class FFProperties {
         public static final Item.Properties OBSIDIAN_HOOK = new Item.Properties().stacksTo(1).fireResistant()
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.OBSIDIAN));
 
+        public static final Item.Properties PEARL_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PEARL));
+
         //TOOLS
         public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().rarity(Rarity.UNCOMMON)
                 .attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F));

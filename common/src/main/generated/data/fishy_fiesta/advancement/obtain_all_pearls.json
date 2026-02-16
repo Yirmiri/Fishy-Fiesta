@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:obtain_any_pearl",
+  "parent": "fishy_fiesta:interact_clam",
   "criteria": {
     "obtain_murky_pearl": {
       "conditions": {

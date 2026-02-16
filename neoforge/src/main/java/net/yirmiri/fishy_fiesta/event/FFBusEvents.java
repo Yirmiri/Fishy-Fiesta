@@ -16,11 +16,12 @@ public class FFBusEvents {
 
     @SubscribeEvent
     public static void modifyLootTables(LootTableLoadEvent event) {
+        //move or smthing so we can use luck & pearl hook for treasure
         if (event.getName().equals(ResourceLocation.withDefaultNamespace("gameplay/fishing/treasure"))) {
             event.getTable().addPool(LootPool.lootPool()
                     .setRolls(ConstantValue.exactly(1))
                     .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.11F)) //11%
+                    .when(LootItemRandomChanceCondition.randomChance(0.8F)) //8%
                     .build());
         }
 
@@ -28,7 +29,7 @@ public class FFBusEvents {
             event.getTable().addPool(LootPool.lootPool()
                     .setRolls(ConstantValue.exactly(1))
                     .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()))
-                    .when(LootItemRandomChanceCondition.randomChance(0.05F)) //5%
+                    .when(LootItemRandomChanceCondition.randomChance(0.04F)) //4%
                     .build());
         }
     }

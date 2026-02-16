@@ -28,6 +28,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -68,6 +69,10 @@ public class OpenableCrateBlock extends Block {
             openCrate(level, pos);
             if (player instanceof ServerPlayer serverPlayer) {
                 ((OpenCrateAdvancement) FFAdvancements.OPEN_CRATE.get()).trigger(serverPlayer);
+            }
+
+            if (player instanceof ServerPlayer serverPlayer && (baseState.getBlock().defaultBlockState().is(FFBlocks.MOSSY_RUSTY_CRATE.get()) || baseState.getBlock().defaultBlockState().is(FFBlocks.CHAINED_RUSTY_CRATE.get()))) {
+                ((OpenRustyCrateAdvancement) FFAdvancements.OPEN_RUSTY_CRATE.get()).trigger(serverPlayer);
             }
 
             if (!player.isCreative()) {

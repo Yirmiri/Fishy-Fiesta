@@ -35,8 +35,8 @@ public class FFBlocks {
     public static final Supplier<Block> CHAINED_METAL_CRATE = register("chained_metal_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, METAL_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_METAL_CRATE, FFProperties.BlockP.METAL_CRATE), true);
 
     public static final Supplier<Block> RUSTY_CRATE = register("rusty_crate", () -> new CrateBlock(ItemTags.PICKAXES, FFProperties.BlockP.RUSTY_CRATE), true);
-    public static final Supplier<Block> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
-    public static final Supplier<Block> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
+    public static final Supplier<Block> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new RustyOpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
+    public static final Supplier<Block> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new RustyOpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
 
     //ILMENITE
     public static final Supplier<Block> ILMENITE_BLOCK = register("ilmenite_block", () -> new Block(FFProperties.BlockP.ILMENITE), true);

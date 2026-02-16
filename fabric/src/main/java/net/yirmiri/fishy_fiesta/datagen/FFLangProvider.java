@@ -58,6 +58,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
+        build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.pearl", "[STILL WIP] Increases chance to catch crates while night");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -224,6 +226,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
+        build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -249,10 +252,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
 
-        build.add("advancement.fishy_fiesta.obtain_any_pearl", "A Glimmer in the Dark");
-        build.add("advancement.fishy_fiesta.obtain_any_pearl.desc", "Obtain any pearl which can be harnessed for their power");
-
-        build.add("advancement.fishy_fiesta.obtain_all_pearls", "Lunamancy");
+        build.add("advancement.fishy_fiesta.obtain_all_pearls", "A Glimmer in the Dark");
         build.add("advancement.fishy_fiesta.obtain_all_pearls.desc", "Attain each of the pearls, a precious gemstone with a deep connection to the moon");
 
         build.add("advancement.fishy_fiesta.open_crate", "Handle with Care");
@@ -281,6 +281,12 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.apply_mold", "I Will Mold You into My Own");
         build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
+
+        build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Angler's Treasure");
+        build.add("advancement.fishy_fiesta.open_rusty_crate.desc", "Tear open a rusty crate with a pickaxe, a rare treasure fished from the Nether's lava sea");
+
+        build.add("advancement.fishy_fiesta.interact_clam", "Don't Be Shellfish");
+        build.add("advancement.fishy_fiesta.interact_clam.desc", "Sneak up to a clam and take it's pearl which it forms while in water at night");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -379,7 +385,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo cooked tetra
         //todo all hooks (maybe cuz they have a tooltip, maybe specifics)
         //todo all molding templates
-        //todo metal and rusty crates
+        addYT(build, FFBlocks.METAL_CRATE.get(), "An empty container that can be used for decoration");
+        addYT(build, FFBlocks.MOSSY_METAL_CRATE.get(), "An uncommon crate that contains special treasures inside");
+        addYT(build, FFBlocks.CHAINED_METAL_CRATE.get(), "A rare crate that contains special treasures inside");
+        addYT(build, FFBlocks.RUSTY_CRATE.get(), "An empty container that can be used for decoration");
+        addYT(build, FFBlocks.MOSSY_RUSTY_CRATE.get(), "An uncommon crate that contains special treasures inside");
+        addYT(build, FFBlocks.CHAINED_RUSTY_CRATE.get(), "A rare crate that contains special treasures inside");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

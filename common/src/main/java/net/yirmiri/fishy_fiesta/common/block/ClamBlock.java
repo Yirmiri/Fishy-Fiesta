@@ -5,6 +5,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -29,8 +30,11 @@ import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.yirmiri.fishy_fiesta.common.advancement.InteractClamAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
 import net.yirmiri.fishy_fiesta.common.block.enums.PearlState;
 import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
+import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 
 public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
     public static final BooleanProperty OPEN = BooleanProperty.create("open");
@@ -71,16 +75,23 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
         if (state.getValue(OPEN) && pearlState != PearlState.NONE) {
             BlockState newState = state.setValue(PEARL_STATE, PearlState.NONE).setValue(OPEN, false);
 
-            level.setBlock(pos, newState, 2);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
-
-            popResource(level, pos, new ItemStack(pearlState.getStack().get().getItem()));
-
-            player.playSound(SoundEvents.ITEM_PICKUP);
-
             if (!player.isCrouching() && !player.onGround() && !player.isCreative()) {
-                player.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.CLAM_BITE), 4.0F);
+                player.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.CLAM_BITE), 6.0F);
                 player.playSound(SoundEvents.THORNS_HIT);
+
+                level.setBlock(pos, newState, 2);
+                level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
+            } else {
+                level.setBlock(pos, newState, 2);
+                level.gameEvent(GameEvent.BLOCK_CHANGE, pos, GameEvent.Context.of(newState));
+
+                popResource(level, pos, new ItemStack(pearlState.getStack().get().getItem()));
+
+                if (player instanceof ServerPlayer serverPlayer) {
+                    ((InteractClamAdvancement) FFAdvancements.INTERACT_CLAM.get()).trigger(serverPlayer);
+                }
+
+                player.playSound(SoundEvents.ITEM_PICKUP);
             }
 
             return InteractionResult.SUCCESS;
