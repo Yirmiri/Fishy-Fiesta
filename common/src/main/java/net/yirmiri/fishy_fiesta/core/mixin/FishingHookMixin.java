@@ -43,7 +43,7 @@ public abstract class FishingHookMixin {
         if (component == null) return;
 
         if (component.getMaterial() == HookTypeComponent.HookMaterial.AMETHYST) {
-            player.addEffect(new MobEffectInstance(FFEffects.WARDING, 60, 0, true, false));
+            player.addEffect(new MobEffectInstance(FFEffects.WARDING, 70, 0, true, false));
             player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 30, 0, true, false));
         }
     }
@@ -81,7 +81,7 @@ public abstract class FishingHookMixin {
             int max = args.get(2);
 
             if (min == 100 && max == 500) {
-                args.set(1, 50);
+                args.set(1, 60);
             }
         }
     }
@@ -99,10 +99,6 @@ public abstract class FishingHookMixin {
 
         if (component.getMaterial() == HookTypeComponent.HookMaterial.IRON) {
             return lure + 1;
-        }
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
-            return lure + 2;
         }
         return lure;
     }

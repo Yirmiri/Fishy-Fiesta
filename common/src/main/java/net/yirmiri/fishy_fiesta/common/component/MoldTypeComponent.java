@@ -17,7 +17,7 @@ public record MoldTypeComponent(MoldMaterial material) {
 
     public static final Codec<MoldTypeComponent> CODEC =
             RecordCodecBuilder.create(instance -> instance.group(
-                    MoldMaterial.CODEC.fieldOf("material").forGetter(MoldTypeComponent::material)).apply(instance, MoldTypeComponent::new));
+                    MoldMaterial.CODEC.fieldOf("stage").forGetter(MoldTypeComponent::material)).apply(instance, MoldTypeComponent::new));
 
     public static final StreamCodec<RegistryFriendlyByteBuf, MoldTypeComponent> STREAM_CODEC =
             StreamCodec.composite(MoldMaterial.STREAM_CODEC, MoldTypeComponent::material, MoldTypeComponent::new);

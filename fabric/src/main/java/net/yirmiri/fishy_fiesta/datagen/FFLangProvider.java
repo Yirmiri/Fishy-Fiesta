@@ -57,7 +57,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
-        build.add("component.fishy_fiesta.mold_type.material.sharp", "Sharp Molding Template");
+        build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");

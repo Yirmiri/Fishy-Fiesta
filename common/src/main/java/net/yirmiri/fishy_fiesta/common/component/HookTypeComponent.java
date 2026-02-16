@@ -18,7 +18,7 @@ public record HookTypeComponent(HookMaterial material) {
 
     public static final Codec<HookTypeComponent> CODEC =
             RecordCodecBuilder.create(instance -> instance.group(
-                    HookMaterial.CODEC.fieldOf("material").forGetter(HookTypeComponent::material)).apply(instance, HookTypeComponent::new));
+                    HookMaterial.CODEC.fieldOf("stage").forGetter(HookTypeComponent::material)).apply(instance, HookTypeComponent::new));
 
     public static final StreamCodec<RegistryFriendlyByteBuf, HookTypeComponent> STREAM_CODEC =
             StreamCodec.composite(HookMaterial.STREAM_CODEC, HookTypeComponent::material, HookTypeComponent::new);

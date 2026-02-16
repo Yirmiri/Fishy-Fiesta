@@ -56,7 +56,7 @@ public abstract class ItemMixin {
         }
 
         if (stack.is(FFTags.ItemT.MOLDING_TEMPLATES) && moldTypeComponent != null) {
-            tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.material." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));
+            tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.stage." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));
             tooltip.add(Component.literal(""));
             tooltip.add(Component.literal("Temporarily applies on left click (will be changed before v1)").withStyle(ChatFormatting.BLUE));
         }
