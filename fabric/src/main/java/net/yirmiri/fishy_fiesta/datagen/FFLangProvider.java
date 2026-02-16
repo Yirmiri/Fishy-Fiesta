@@ -238,6 +238,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_RED_SNAPPER.get(), "Cooked Red Snapper");
         build.add(FFItems.RED_SNAPPER_BUCKET.get(), "Bucket of Red Snapper");
         build.add(FFItems.RED_SNAPPER_SPAWN_EGG.get(), "Red Snapper Spawn Egg");
+        build.add(FFItems.CARBONFIN.get(), "Carbonfin");
+        build.add(FFItems.CARBONFIN_BUCKET.get(), "Bucket of Carbonfin");
+        build.add(FFItems.CARBONFIN_SPAWN_EGG.get(), "Carbonfin Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -407,6 +410,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.BASS_ROE.get(), "Small soft eggs that will grow into bass");
         //todo red snapper stuff
         addYT(build, FFBlocks.RED_SNAPPER_ROE.get(), "Small soft eggs that will grow into red snappers");
+        //todo carbonfin stuff
+        addYT(build, FFBlocks.CARBONFIN_ROE.get(), "Small soft eggs that will grow into carbonfin");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

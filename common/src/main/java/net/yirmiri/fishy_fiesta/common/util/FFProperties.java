@@ -28,6 +28,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
         public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
+        public static final BlockBehaviour.Properties HARD_ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN).sound(FFSoundTypes.SOFT_ROCK);
         public static final BlockBehaviour.Properties CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
         public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_BLOCK);
         public static final BlockBehaviour.Properties CORAL = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL);
@@ -83,6 +84,7 @@ public class FFProperties {
         public static final Item.Properties COOKED_BASS = new Item.Properties().food(FoodP.COOKED_BASS);
         public static final Item.Properties RED_SNAPPER = new Item.Properties().food(FoodP.RED_SNAPPER);
         public static final Item.Properties COOKED_RED_SNAPPER = new Item.Properties().food(FoodP.COOKED_RED_SNAPPER);
+        public static final Item.Properties CARBONFIN = new Item.Properties().food(FoodP.CARBONFIN);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -136,5 +138,6 @@ public class FFProperties {
         public static final FoodProperties COOKED_BASS = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties RED_SNAPPER = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
         public static final FoodProperties COOKED_RED_SNAPPER = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
+        public static final FoodProperties CARBONFIN = new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build();
     }
 }

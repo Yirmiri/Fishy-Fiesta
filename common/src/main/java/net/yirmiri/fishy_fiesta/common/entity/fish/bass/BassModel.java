@@ -33,7 +33,7 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> {
         this.mouth = root.getChild("mouth");
     }
     
-    public static LayerDefinition getTexturedMeshDefinition() {
+    public static LayerDefinition createBodyLayer() {
         MeshDefinition MeshDefinition = new MeshDefinition();
         PartDefinition PartDefinition = MeshDefinition.getRoot();
 

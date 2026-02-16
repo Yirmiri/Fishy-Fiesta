@@ -11,6 +11,7 @@ import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
@@ -35,6 +36,7 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.TETRA.get(), GoldfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.BASS.get(), BassEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.RED_SNAPPER.get(), RedSnapperEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CARBONFIN.get(), CarbonfinEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -57,6 +59,9 @@ public class FabricFishyFiesta implements ModInitializer {
                 FFEntities.RED_SNAPPER.get(), 3, 2, 4);
         SpawnPlacements.register(FFEntities.RED_SNAPPER.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, RedSnapperEntity::canSpawn);
 
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.CARBONFIN.get(), 3, 2, 4);
+        SpawnPlacements.register(FFEntities.CARBONFIN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, CarbonfinEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

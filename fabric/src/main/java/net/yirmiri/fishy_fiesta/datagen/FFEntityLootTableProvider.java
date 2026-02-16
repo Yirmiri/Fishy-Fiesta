@@ -22,6 +22,7 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -32,6 +33,20 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
 
     @Override
     public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+        //CARBONFIN
+        builder.accept(FFEntities.CARBONFIN.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.CARBONFIN.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+                .withPool(LootPool.lootPool()
+                        .setRolls(UniformGenerator.between(1.0F, 2.0F))
+                        .add(LootItem.lootTableItem(Items.COAL))
+                        .when(LootItemRandomChanceCondition.randomChance(0.33F)))
+        );
+
         //RED_SNAPPER
         builder.accept(FFEntities.RED_SNAPPER.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool()

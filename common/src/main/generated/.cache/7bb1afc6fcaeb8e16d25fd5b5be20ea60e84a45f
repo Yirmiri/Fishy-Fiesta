@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-16T11:27:42.2049001	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-02-16T12:18:57.0943597	Fishy Fiesta/Block Loot Tables
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
 ed8fa9873ffb06c02ad44629b54926153fe9930c data\fishy_fiesta\loot_table\blocks\bluepetra.json
 9dc54f3a753505f512bd325d4b95071336e4610b data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_slab.json
@@ -12,6 +12,7 @@ f148a8d97eedf94412aed540e4303cf2cb6b3c01 data\fishy_fiesta\loot_table\blocks\gre
 59727b1dccec969ef7a29cb361e40732ddc99ded data\fishy_fiesta\loot_table\blocks\bluepetra_bricks.json
 46f9e70d72a53f989f0c946e738844c347d3f69c data\fishy_fiesta\loot_table\blocks\clam.json
 a55b96ad89dc0f7a34f2b6a913a575d7464a8dab data\fishy_fiesta\loot_table\blocks\smooth_tepid_tetrite_slab.json
+a8b18c61210b12c5c498a2a98047d684e5d34d73 data\fishy_fiesta\loot_table\blocks\carbonfin_roe.json
 fd0b44684460c540cb0699b391a2cf5f4f0dbe74 data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_wall.json
 d5f0b179c591faf48b81b9486bbb9c3d05215270 data\fishy_fiesta\loot_table\blocks\cracked_bluepetra_bricks.json
 0e272c6531f5f17406e0b86ef3fb12b97f294dba data\fishy_fiesta\loot_table\blocks\red_river_rocks.json

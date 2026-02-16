@@ -10,6 +10,8 @@ import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -32,22 +34,25 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
         registerEvilFish();
 
         EntityRendererRegistry.register(FFEntities.MACKEREL.get(), MackerelRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.SACABAMBASPIS.get(), SacabambaspisRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SACABAMBASPIS, SacabambaspisModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.GOLDFISH, GoldfishModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.TETRA.get(), TetraRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TETRA, TetraModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.BASS.get(), BassRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.RED_SNAPPER.get(), RedSnapperRenderer::new);
-        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperModel::getTexturedMeshDefinition);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.CARBONFIN.get(), CarbonfinRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARBONFIN, CarbonfinModel::createBodyLayer);
     }
 
     public static void registerEvilFish() {

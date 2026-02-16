@@ -25,10 +25,10 @@ public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> 
         this.tail_fin = this.tail.getChild("tail_fin");
     }
 
-    public static LayerDefinition getTexturedMeshDefinition() {
+    public static LayerDefinition createBodyLayer() {
         MeshDefinition meshDefinition = new MeshDefinition();
         PartDefinition partDefinition = meshDefinition.getRoot();
-        PartDefinition root = partDefinition.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offset(0.0F, 26.5F, 0.0F));
+        PartDefinition root = partDefinition.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offset(0.0F, 25.0F, 0.0F));
         
         PartDefinition body = root.addOrReplaceChild("body", CubeListBuilder.create().texOffs(0, 0).addBox(-1.5F, -4.0F, -5.0F, 3.0F, 7.0F, 10.0F, new CubeDeformation(0.0F))
                 .texOffs(0, 21).addBox(0.0F, -6.0F, -3.0F, 0.0F, 2.0F, 7.0F, new CubeDeformation(0.0F))

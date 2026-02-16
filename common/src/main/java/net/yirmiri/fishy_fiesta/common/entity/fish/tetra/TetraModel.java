@@ -25,7 +25,7 @@ public class TetraModel<T extends TetraEntity> extends EntityModel<T> {
         this.tail = root.getChild("tail");
     }
 
-    public static LayerDefinition getTexturedMeshDefinition() {
+    public static LayerDefinition createBodyLayer() {
         MeshDefinition meshdefinition = new MeshDefinition();
         PartDefinition partdefinition = meshdefinition.getRoot();
 

@@ -11,6 +11,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_carbonfin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:carbonfin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_cod": {
       "conditions": {
         "items": [
@@ -145,6 +155,9 @@
     ],
     [
       "obtain_sacabambaspis"
+    ],
+    [
+      "obtain_carbonfin"
     ]
   ],
   "sends_telemetry_event": true

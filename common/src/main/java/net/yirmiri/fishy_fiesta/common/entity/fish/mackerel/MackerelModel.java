@@ -17,7 +17,7 @@ public class MackerelModel<T extends MackerelEntity> extends EntityModel<T> {
         this.tailFin = root.getChild("tail_fin");
     }
 
-    public static LayerDefinition getTexturedMeshDefinition() {
+    public static LayerDefinition createBodyLayer() {
         MeshDefinition mesh = new MeshDefinition();
         PartDefinition root = mesh.getRoot();
 
