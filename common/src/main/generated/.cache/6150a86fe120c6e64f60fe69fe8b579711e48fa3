@@ -1,9 +1,9 @@
-// 1.21.1	2026-02-16T07:52:03.5006372	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21.1	2026-02-16T09:38:14.1496753	Fishy Fiesta/minecraft:fishing Loot Table
 e99b0a1d1f254a22d4450596721d32e523517627 data\fishy_fiesta\loot_table\gameplay\fishing\sky_crates.json
 916261290d2f9c5546a4ee745522728ff000d41f data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest_fish.json
 6eb9a01d0b9614f54e99ee634d52292779c0c4ad data\fishy_fiesta\loot_table\gameplay\fishing\underground_crates.json
 391031d58c08944576f075c9a2e9db3cb24f11fd data\fishy_fiesta\loot_table\gameplay\fishing\generic_treasure.json
 4fe96eefdc680a21f3b29eece0ffef4d3ca6136a data\fishy_fiesta\loot_table\gameplay\fishing\generic_junk.json
-92f16365089c2327ffa3e2e88f534214e0b5542f data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest.json
+811bc440efee81a05b0dc5ed20cbe0e314e55690 data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest.json
 82329766e01ef4dd30ea3a930c52f9ac99f60809 data\fishy_fiesta\loot_table\gameplay\fishing\nether_crates.json
 ed704c6bdd9ae4761a2ea14a5e837790b909c498 data\fishy_fiesta\loot_table\gameplay\fishing\overworld_crates.json

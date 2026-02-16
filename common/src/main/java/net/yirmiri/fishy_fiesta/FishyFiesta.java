@@ -20,6 +20,7 @@ public class FishyFiesta {
         FFComponents.load();
         FFAdvancements.load();
         FFEffects.load();
+        FFLootConditions.load();
     }
 }
 //replace angler sherd in common crate

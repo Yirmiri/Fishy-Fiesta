@@ -3,9 +3,12 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.SimpleFabricLootTableProvider;
 import net.minecraft.advancements.critereon.EntityPredicate;
+import net.minecraft.advancements.critereon.EntityTypePredicate;
 import net.minecraft.advancements.critereon.FishingHookPredicate;
+import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -18,10 +21,16 @@ import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemDamageFunction;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.predicates.LootItemEntityPropertyCondition;
+import net.minecraft.world.level.storage.loot.predicates.MatchTool;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
+import net.yirmiri.fishy_fiesta.common.loot_condition.HookMaterialLootCondition;
+import net.yirmiri.fishy_fiesta.common.loot_condition.IsNightLootCondition;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.concurrent.CompletableFuture;
@@ -107,14 +116,21 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                            ResourceKey<LootTable> treasureLoot, ResourceKey<LootTable> crateLoot, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
 
         builder.accept(biomeLoot, LootTable.lootTable().withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                .add(NestedLootTable.lootTableReference(fishLoot).setWeight(83).setQuality(0))
-                .add(NestedLootTable.lootTableReference(junkLoot).setWeight(9).setQuality(-1))
+                .add(NestedLootTable.lootTableReference(fishLoot).setWeight(82).setQuality(0))
+                .add(NestedLootTable.lootTableReference(junkLoot).setWeight(10).setQuality(-1))
 
                 .add(NestedLootTable.lootTableReference(treasureLoot).setWeight(6).setQuality(1)
                         .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
                                 .subPredicate(FishingHookPredicate.inOpenWater(true)))))
 
                 .add(NestedLootTable.lootTableReference(crateLoot).setWeight(2).setQuality(2)
+                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                                .subPredicate(FishingHookPredicate.inOpenWater(true)))))
+
+                //bonus crate chance with pearl hook at night
+                .add(NestedLootTable.lootTableReference(crateLoot).setWeight(3).setQuality(1)
+                    .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.PEARL))
+                        .when(IsNightLootCondition.isNight(true))
                         .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
                                 .subPredicate(FishingHookPredicate.inOpenWater(true)))))
         ));

@@ -60,7 +60,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.pearl", "[STILL WIP] Increases chance to catch crates while night");
+        build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
