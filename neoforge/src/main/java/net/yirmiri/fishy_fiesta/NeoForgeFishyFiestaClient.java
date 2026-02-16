@@ -14,6 +14,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
@@ -49,6 +51,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.GOLDFISH.get(), GoldfishRenderer::new);
         event.registerEntityRenderer(FFEntities.TETRA.get(), TetraRenderer::new);
         event.registerEntityRenderer(FFEntities.BASS.get(), BassRenderer::new);
+        event.registerEntityRenderer(FFEntities.RED_SNAPPER.get(), RedSnapperRenderer::new);
     }
 
     @SubscribeEvent
@@ -58,5 +61,6 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.GOLDFISH, GoldfishModel::getTexturedMeshDefinition);
         event.registerLayerDefinition(FFModelLayers.TETRA, TetraModel::getTexturedMeshDefinition);
         event.registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
+        event.registerLayerDefinition(FFModelLayers.RED_SNAPPER, RedSnapperModel::getTexturedMeshDefinition);
     }
 }

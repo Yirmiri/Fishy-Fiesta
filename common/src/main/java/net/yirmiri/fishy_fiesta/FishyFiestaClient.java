@@ -23,6 +23,8 @@ public class FishyFiestaClient {
 //        RLServices.loadClient().registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
 
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.RED_SNAPPER_ROE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.BASS_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.BARNACLES.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.TETRA_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_GRATE.get(), RenderType.cutout());

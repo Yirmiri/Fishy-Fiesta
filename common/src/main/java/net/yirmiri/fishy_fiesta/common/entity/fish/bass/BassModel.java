@@ -71,7 +71,7 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> {
         this.right_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.1F * ageInTicks) + 0.7854F;
         this.left_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.1F * ageInTicks) - 0.7854F;
 
-        this.mouth.yRot = -speedFactor * 0.2F * Mth.sin(0.18F * ageInTicks + 0.5F) + 0.2618F;
+        this.mouth.zRot = -speedFactor * 0.2F * Mth.sin(0.18F * ageInTicks + 0.5F) + 0.2618F;
     }
 
     @Override

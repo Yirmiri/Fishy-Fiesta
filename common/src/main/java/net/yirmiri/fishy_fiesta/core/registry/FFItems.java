@@ -92,6 +92,12 @@ public class FFItems {
     public static final Supplier<Item> COOKED_BASS = register("cooked_bass", () -> new Item(FFProperties.ItemP.COOKED_BASS));
     public static final Supplier<Item> BASS_BUCKET = register("bass_bucket", () -> new MobBucketItem(FFEntities.BASS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //RED SNAPPER
+    public static final Supplier<Item> RED_SNAPPER_SPAWN_EGG = register("red_snapper_spawn_egg", () -> new SpawnEggItem(FFEntities.RED_SNAPPER.get(), 0xc34a4a, 0xeaa099, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> RED_SNAPPER = register("red_snapper", () -> new Item(FFProperties.ItemP.RED_SNAPPER));
+    public static final Supplier<Item> COOKED_RED_SNAPPER = register("cooked_red_snapper", () -> new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
+    public static final Supplier<Item> RED_SNAPPER_BUCKET = register("red_snapper_bucket", () -> new MobBucketItem(FFEntities.RED_SNAPPER.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }

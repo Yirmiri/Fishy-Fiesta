@@ -42,6 +42,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendHasModdedFishingLoot();
         appendFishingInForest();
         appendBassSpawnsIn();
+        appendRedSnapperSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -58,6 +59,13 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     }
 
     //=====================SPAWNS=====================
+    private void appendRedSnapperSpawnsIn() {
+        tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
+                .addOptionalTag(BiomeTags.IS_JUNGLE.location())
+        ;
+    }
+
     private void appendBassSpawnsIn() {
         tag(FFTags.BiomeT.BASS_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())

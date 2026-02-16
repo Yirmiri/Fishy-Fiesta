@@ -31,6 +31,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.GOLDFISH.get())
                 .add(FFEntities.TETRA.get())
                 .add(FFEntities.BASS.get())
+                .add(FFEntities.RED_SNAPPER.get())
         ;
     }
 

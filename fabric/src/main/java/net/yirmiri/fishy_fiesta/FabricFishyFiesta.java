@@ -13,6 +13,7 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
@@ -33,25 +34,28 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.TETRA.get(), GoldfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.BASS.get(), BassEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RED_SNAPPER.get(), RedSnapperEntity.createAttributes());
 
         //ENTITY SPAWNS
-        //SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
-
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.MACKEREL.get(), 4, 2, 4);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.MACKEREL.get(), 4, 2, 6);
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
 
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.GOLDFISH.get(), 2, 1, 2);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.GOLDFISH.get(), 2, 1, 2);
         SpawnPlacements.register(FFEntities.GOLDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, GoldfishEntity::canSpawn);
 
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TETRA_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.TETRA.get(), 3, 6, 12);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TETRA_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.TETRA.get(), 3, 6, 12);
         SpawnPlacements.register(FFEntities.TETRA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, TetraEntity::canSpawn);
 
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.BASS_SPAWNS_IN),
-                MobCategory.WATER_AMBIENT, FFEntities.BASS.get(), 3, 2, 3);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.BASS_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.BASS.get(), 3, 2, 3);
         SpawnPlacements.register(FFEntities.BASS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, BassEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.RED_SNAPPER.get(), 3, 2, 4);
+        SpawnPlacements.register(FFEntities.RED_SNAPPER.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, RedSnapperEntity::canSpawn);
 
 
         //BIOME MODIFICATIONS

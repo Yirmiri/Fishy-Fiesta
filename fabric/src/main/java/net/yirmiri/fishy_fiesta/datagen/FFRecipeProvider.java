@@ -323,6 +323,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.MACKEREL.get(), FFItems.COOKED_MACKEREL.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.BASS.get(), FFItems.COOKED_BASS.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.RED_SNAPPER.get(), FFItems.COOKED_RED_SNAPPER.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
@@ -333,6 +334,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SACABAMBASPIS_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.BASS_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.TETRA_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.RED_SNAPPER_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
     }
 
     public void smelting(RecipeOutput exporter) {

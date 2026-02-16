@@ -7,6 +7,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 
@@ -28,6 +29,9 @@ public class FFEntities {
 
     public static final Supplier<EntityType<BassEntity>> BASS = register("bass", () -> EntityType.Builder.of(BassEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.8F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "bass"));
+
+    public static final Supplier<EntityType<RedSnapperEntity>> RED_SNAPPER = register("red_snapper", () -> EntityType.Builder.of(RedSnapperEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "red_snapper"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

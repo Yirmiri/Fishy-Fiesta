@@ -81,6 +81,8 @@ public class FFProperties {
         public static final Item.Properties COOKED_TETRA = new Item.Properties().food(FoodP.COOKED_TETRA).stacksTo(99);
         public static final Item.Properties BASS = new Item.Properties().food(FoodP.BASS);
         public static final Item.Properties COOKED_BASS = new Item.Properties().food(FoodP.COOKED_BASS);
+        public static final Item.Properties RED_SNAPPER = new Item.Properties().food(FoodP.RED_SNAPPER);
+        public static final Item.Properties COOKED_RED_SNAPPER = new Item.Properties().food(FoodP.COOKED_RED_SNAPPER);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -132,5 +134,7 @@ public class FFProperties {
         public static final FoodProperties COOKED_TETRA = new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).fast().build();
         public static final FoodProperties BASS = new FoodProperties.Builder().nutrition(4).saturationModifier(0.3F).build();
         public static final FoodProperties COOKED_BASS = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
+        public static final FoodProperties RED_SNAPPER = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
+        public static final FoodProperties COOKED_RED_SNAPPER = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
     }
 }

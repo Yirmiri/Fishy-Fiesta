@@ -1,6 +1,16 @@
 {
   "parent": "fishy_fiesta:hatch_roe_sac",
   "criteria": {
+    "obtain_bass": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:bass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_cod": {
       "conditions": {
         "items": [
@@ -36,6 +46,16 @@
         "items": [
           {
             "items": "minecraft:pufferfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_red_snapper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:red_snapper"
           }
         ]
       },
@@ -113,6 +133,12 @@
     ],
     [
       "obtain_goldfish"
+    ],
+    [
+      "obtain_bass"
+    ],
+    [
+      "obtain_red_snapper"
     ],
     [
       "obtain_tetra"

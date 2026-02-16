@@ -189,6 +189,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
         build.add(FFBlocks.BARNACLES.get(), "Barnacles");
         build.add(FFBlocks.BASS_ROE.get(), "Bass Roe");
+        build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -196,18 +197,18 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.CROWN.get(), "Crown");
-        build.add(FFItems.MACKEREL.get(), "Mackerel");
+        build.add(FFItems.MACKEREL.get(), "Raw Mackerel");
         build.add(FFItems.COOKED_MACKEREL.get(), "Cooked Mackerel");
-        build.add(FFItems.MACKEREL_BUCKET.get(), "Mackerel Bucket");
+        build.add(FFItems.MACKEREL_BUCKET.get(), "Bucket of Mackerel");
         build.add(FFItems.MACKEREL_SPAWN_EGG.get(), "Mackerel Spawn Egg");
         build.add(FFItems.SILVER_PEARL.get(), "Silver Pearl");
         build.add(FFItems.MURKY_PEARL.get(), "Murky Pearl");
         build.add(FFItems.ROSE_PEARL.get(), "Rose Pearl");
         build.add(FFItems.SACABAMBASPIS.get(), "Sacabambaspis");
-        build.add(FFItems.SACABAMBASPIS_BUCKET.get(), "Sacabambaspis Bucket");
+        build.add(FFItems.SACABAMBASPIS_BUCKET.get(), "Bucket of Sacabambaspis");
         build.add(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "Sacabambaspis Spawn Egg");
         build.add(FFItems.GOLDFISH.get(), "Goldfish");
-        build.add(FFItems.GOLDFISH_BUCKET.get(), "Goldfish Bucket");
+        build.add(FFItems.GOLDFISH_BUCKET.get(), "Bucket of Goldfish");
         build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
         build.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
         build.add(FFItems.ILMENITE_BUCKET.get(), "Ilmenite Bucket");
@@ -217,7 +218,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
         build.add(FFItems.PRISMATIC_PICKAXE.get(), "Prismatic Pickaxe");
         build.add(FFItems.TETRA.get(), "Tetra");
-        build.add(FFItems.TETRA_BUCKET.get(), "Tetra Bucket");
+        build.add(FFItems.TETRA_BUCKET.get(), "Bucket of Tetra");
         build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");
         build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
@@ -229,10 +230,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
-        build.add(FFItems.BASS.get(), "Bass");
+        build.add(FFItems.BASS.get(), "Raw Bass");
         build.add(FFItems.COOKED_BASS.get(), "Cooked Bass");
-        build.add(FFItems.BASS_BUCKET.get(), "Bass Bucket");
+        build.add(FFItems.BASS_BUCKET.get(), "Bucket of Bass");
         build.add(FFItems.BASS_SPAWN_EGG.get(), "Bass Spawn Egg");
+        build.add(FFItems.RED_SNAPPER.get(), "Raw Red Snapper");
+        build.add(FFItems.COOKED_RED_SNAPPER.get(), "Cooked Red Snapper");
+        build.add(FFItems.RED_SNAPPER_BUCKET.get(), "Bucket of Red Snapper");
+        build.add(FFItems.RED_SNAPPER_SPAWN_EGG.get(), "Red Snapper Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -283,7 +288,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
         build.add("advancement.fishy_fiesta.apply_hook.desc", "Upgrade a fishing rod by applying any hook to it");
 
-        build.add("advancement.fishy_fiesta.double_fish", "Two Fish in a Tank");
+        build.add("advancement.fishy_fiesta.double_fish", "One Fish Two Fish");
         build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a prismatic hook");
 
         build.add("advancement.fishy_fiesta.apply_mold", "I Will Mold You into My Own");
@@ -400,6 +405,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo barnacles
         //todo bass stuff
         addYT(build, FFBlocks.BASS_ROE.get(), "Small soft eggs that will grow into bass");
+        //todo red snapper stuff
+        addYT(build, FFBlocks.RED_SNAPPER_ROE.get(), "Small soft eggs that will grow into red snappers");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

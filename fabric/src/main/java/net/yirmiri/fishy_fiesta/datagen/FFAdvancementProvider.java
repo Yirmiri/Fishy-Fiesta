@@ -112,6 +112,8 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_pufferfish", InventoryChangeTrigger.TriggerInstance.hasItems(Items.PUFFERFISH))
                 .addCriterion("obtain_mackerel", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MACKEREL.get()))
                 .addCriterion("obtain_goldfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.GOLDFISH.get()))
+                .addCriterion("obtain_bass", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.BASS.get()))
+                .addCriterion("obtain_red_snapper", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.RED_SNAPPER.get()))
                 .addCriterion("obtain_tetra", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.TETRA.get()))
                 .addCriterion("obtain_sacabambaspis", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SACABAMBASPIS.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)

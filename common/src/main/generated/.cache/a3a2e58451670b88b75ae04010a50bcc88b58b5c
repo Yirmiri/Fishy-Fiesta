@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-16T10:24:03.8743866	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-02-16T11:27:42.1914397	Fishy Fiesta/Tags for minecraft:worldgen/biome
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 e37ebcc6790139d0267b5ca434789daa965be54d data\fishy_fiesta\tags\worldgen\biome\algid_tetrite_generates_in.json
 efd8689a37b3aff9edd5bcab35573b08a6adc4c6 data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
@@ -13,6 +13,7 @@ efd8689a37b3aff9edd5bcab35573b08a6adc4c6 data\fishy_fiesta\tags\worldgen\biome\h
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\is_deep_ocean.json
 541d655f4d7a28d44687f46373fb214a91fd1798 data\fishy_fiesta\tags\worldgen\biome\goldfish_spawns_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\extra_bluepetra_boulder_generates_in.json
+56824539c44c3e5aa7170f1e306e64fb6513d65a data\fishy_fiesta\tags\worldgen\biome\red_snapper_spawns_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\shipwreck.json
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\bass_spawns_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\plays_underwater_music.json

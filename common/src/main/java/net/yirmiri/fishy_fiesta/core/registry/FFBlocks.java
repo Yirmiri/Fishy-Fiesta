@@ -135,15 +135,35 @@ public class FFBlocks {
     public static final Supplier<Block> SMOOTH_MURKY_TETRITE_SLAB = register("smooth_murky_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
 
     //ROE
-    public static final Supplier<Block> COD_ROE = register("cod_roe", () -> new RoeBlock(() -> EntityType.COD, 2, 5, 6000, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> SALMON_ROE = register("salmon_roe", () -> new RoeBlock(() -> EntityType.SALMON, 2, 4, 6000, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> TROPICAL_FISH_ROE = register("tropical_fish_roe", () -> new RoeBlock(() -> EntityType.TROPICAL_FISH, 2, 4, 7200, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> PUFFERFISH_ROE = register("pufferfish_roe", () -> new RoeBlock(() -> EntityType.PUFFERFISH, 2, 3, 12000, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> MACKEREL_ROE = register("mackerel_roe", () -> new RoeBlock(FFEntities.MACKEREL::get, 2, 5, 6000, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> GOLDFISH_ROE = register("goldfish_roe", () -> new RoeBlock(FFEntities.GOLDFISH::get, 1, 2, 7200, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> SACABAMBASPIS_ROE = register("sacabambaspis_roe", () -> new RoeBlock(FFEntities.SACABAMBASPIS::get, 2, 3, 12000, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> TETRA_ROE = register("tetra_roe", () -> new RoeBlock(FFEntities.TETRA::get, 4, 6, 7200, FFProperties.BlockP.ROE), true);
-    public static final Supplier<Block> BASS_ROE = register("bass_roe", () -> new RoeBlock(FFEntities.BASS::get, 2, 3, 7200, FFProperties.BlockP.ROE), true);
+    public static final Supplier<Block> COD_ROE = register("cod_roe", () -> new RoeBlock(() -> EntityType.COD,
+            2, 5, 6000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> SALMON_ROE = register("salmon_roe", () -> new RoeBlock(() -> EntityType.SALMON,
+            2, 4, 6000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> TROPICAL_FISH_ROE = register("tropical_fish_roe", () -> new RoeBlock(() -> EntityType.TROPICAL_FISH,
+            2, 4, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> PUFFERFISH_ROE = register("pufferfish_roe", () -> new RoeBlock(() -> EntityType.PUFFERFISH,
+            2, 3, 12000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> MACKEREL_ROE = register("mackerel_roe", () -> new RoeBlock(FFEntities.MACKEREL::get,
+            2, 5, 6000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> GOLDFISH_ROE = register("goldfish_roe", () -> new RoeBlock(FFEntities.GOLDFISH::get,
+            1, 2, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> SACABAMBASPIS_ROE = register("sacabambaspis_roe", () -> new RoeBlock(FFEntities.SACABAMBASPIS::get,
+            2, 3, 12000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> TETRA_ROE = register("tetra_roe", () -> new RoeBlock(FFEntities.TETRA::get,
+            4, 6, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> BASS_ROE = register("bass_roe", () -> new RoeBlock(FFEntities.BASS::get,
+            2, 3, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> RED_SNAPPER_ROE = register("red_snapper_roe", () -> new RoeBlock(FFEntities.RED_SNAPPER::get,
+            2, 3, 6000, FFProperties.BlockP.ROE), true);
 
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);

@@ -4,7 +4,7 @@
   "spawners": {
     "type": "fishy_fiesta:mackerel",
     "minCount": 3,
-    "maxCount": 5,
-    "weight": 16
+    "maxCount": 6,
+    "weight": 14
   }
 }

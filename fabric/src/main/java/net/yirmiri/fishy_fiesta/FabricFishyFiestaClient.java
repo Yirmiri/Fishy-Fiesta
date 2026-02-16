@@ -14,6 +14,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
@@ -43,6 +45,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.BASS.get(), BassRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
+
+        EntityRendererRegistry.register(FFEntities.RED_SNAPPER.get(), RedSnapperRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_SNAPPER, RedSnapperModel::getTexturedMeshDefinition);
     }
 
     public static void registerEvilFish() {

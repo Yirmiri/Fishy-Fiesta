@@ -1,0 +1,6 @@
+{
+  "parent": "fishy_fiesta:block/template_roe",
+  "textures": {
+    "all": "fishy_fiesta:block/red_snapper_roe"
+  }
+}
