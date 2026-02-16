@@ -33,6 +33,20 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
 
     @Override
     public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+        //AMEFISH
+        builder.accept(FFEntities.AMEFISH.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.AMEFISH.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+                .withPool(LootPool.lootPool()
+                        .setRolls(UniformGenerator.between(1.0F, 2.0F))
+                        .add(LootItem.lootTableItem(Items.AMETHYST_SHARD))
+                        .when(LootItemRandomChanceCondition.randomChance(0.5F)))
+        );
+
         //CARBONFIN
         builder.accept(FFEntities.CARBONFIN.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool()
@@ -44,7 +58,7 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                 .withPool(LootPool.lootPool()
                         .setRolls(UniformGenerator.between(1.0F, 2.0F))
                         .add(LootItem.lootTableItem(Items.COAL))
-                        .when(LootItemRandomChanceCondition.randomChance(0.33F)))
+                        .when(LootItemRandomChanceCondition.randomChance(0.66F)))
         );
 
         //RED_SNAPPER

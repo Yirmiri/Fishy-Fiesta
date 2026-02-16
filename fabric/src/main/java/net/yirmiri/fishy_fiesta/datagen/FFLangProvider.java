@@ -190,6 +190,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.BARNACLES.get(), "Barnacles");
         build.add(FFBlocks.BASS_ROE.get(), "Bass Roe");
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
+        build.add(FFBlocks.AMEFISH_ROE.get(), "Amefish Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -241,6 +242,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CARBONFIN.get(), "Carbonfin");
         build.add(FFItems.CARBONFIN_BUCKET.get(), "Bucket of Carbonfin");
         build.add(FFItems.CARBONFIN_SPAWN_EGG.get(), "Carbonfin Spawn Egg");
+        build.add(FFItems.AMEFISH.get(), "Amefish");
+        build.add(FFItems.AMEFISH_BUCKET.get(), "Bucket of Amefish");
+        build.add(FFItems.AMEFISH_SPAWN_EGG.get(), "Amefish Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -248,6 +252,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.goldfish", "Goldfish");
         build.add("entity.fishy_fiesta.tetra", "Tetra");
         build.add("entity.fishy_fiesta.bass", "Bass");
+        build.add("entity.fishy_fiesta.red_snapper", "Red Snapper");
+        build.add("entity.fishy_fiesta.carbonfin", "Carbonfin");
+        build.add("entity.fishy_fiesta.amefish", "Amefish");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -285,7 +292,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.hatch_roe_sac", "Seven Years Different");
         build.add("advancement.fishy_fiesta.hatch_roe_sac.desc", "Obtain sacabambaspis roe which contains a long lost ancient fish");
 
-        build.add("advancement.fishy_fiesta.obtain_all_fish", "Fast and Fishious");
+        build.add("advancement.fishy_fiesta.obtain_all_fish", "We're Gonna Need a Bigger Rod"); //fast and fishious
         build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
 
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
@@ -412,6 +419,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.RED_SNAPPER_ROE.get(), "Small soft eggs that will grow into red snappers");
         //todo carbonfin stuff
         addYT(build, FFBlocks.CARBONFIN_ROE.get(), "Small soft eggs that will grow into carbonfin");
+        //todo amefish stuff
+        addYT(build, FFBlocks.AMEFISH_ROE.get(), "Small soft eggs that will grow into amefish");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

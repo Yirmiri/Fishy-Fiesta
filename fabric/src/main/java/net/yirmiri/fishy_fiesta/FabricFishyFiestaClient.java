@@ -8,6 +8,8 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
@@ -53,6 +55,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.CARBONFIN.get(), CarbonfinRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARBONFIN, CarbonfinModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.AMEFISH.get(), AmefishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.AMEFISH, AmefishModel::createBodyLayer);
     }
 
     public static void registerEvilFish() {

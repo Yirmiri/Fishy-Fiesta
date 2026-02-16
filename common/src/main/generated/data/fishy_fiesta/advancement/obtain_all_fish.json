@@ -1,6 +1,16 @@
 {
   "parent": "fishy_fiesta:hatch_roe_sac",
   "criteria": {
+    "obtain_amefish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:amefish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_bass": {
       "conditions": {
         "items": [
@@ -158,6 +168,9 @@
     ],
     [
       "obtain_carbonfin"
+    ],
+    [
+      "obtain_amefish"
     ]
   ],
   "sends_telemetry_event": true

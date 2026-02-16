@@ -8,6 +8,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
@@ -55,6 +57,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.BASS.get(), BassRenderer::new);
         event.registerEntityRenderer(FFEntities.RED_SNAPPER.get(), RedSnapperRenderer::new);
         event.registerEntityRenderer(FFEntities.CARBONFIN.get(), CarbonfinRenderer::new);
+        event.registerEntityRenderer(FFEntities.AMEFISH.get(), AmefishRenderer::new);
     }
 
     @SubscribeEvent
@@ -66,5 +69,6 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.BASS, BassModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.RED_SNAPPER, RedSnapperModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.CARBONFIN, CarbonfinModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.AMEFISH, AmefishModel::createBodyLayer);
     }
 }

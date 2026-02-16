@@ -83,6 +83,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CARBONFIN_BUCKET.get());
                         entry.accept(FFItems.CARBONFIN_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.AMEFISH.get());
+                        entry.accept(FFItems.AMEFISH_BUCKET.get());
+                        entry.accept(FFItems.AMEFISH_SPAWN_EGG.get());
+
                         //ROE
                         entry.accept(FFBlocks.COD_ROE.get());
                         entry.accept(FFBlocks.SALMON_ROE.get());
@@ -97,6 +101,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
                         entry.accept(FFBlocks.CARBONFIN_ROE.get());
+                        entry.accept(FFBlocks.AMEFISH_ROE.get());
 
                         //ILMENITE
                         entry.accept(FFBlocks.ILMENITE_BLOCK.get());

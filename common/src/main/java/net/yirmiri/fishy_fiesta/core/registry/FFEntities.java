@@ -4,6 +4,7 @@ import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
@@ -36,6 +37,9 @@ public class FFEntities {
 
     public static final Supplier<EntityType<CarbonfinEntity>> CARBONFIN = register("carbonfin", () -> EntityType.Builder.of(CarbonfinEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.4F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "carbonfin"));
+
+    public static final Supplier<EntityType<AmefishEntity>> AMEFISH = register("amefish", () -> EntityType.Builder.of(AmefishEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.55F, 0.35F).build(FishyFiesta.MOD_ID + ":" + "amefish"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

@@ -82,6 +82,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.BASS_ROE.get());
         createRoe(generator, FFBlocks.RED_SNAPPER_ROE.get());
         createRoe(generator, FFBlocks.CARBONFIN_ROE.get());
+        createRoe(generator, FFBlocks.AMEFISH_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -174,6 +175,11 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.CARBONFIN_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.CARBONFIN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.AMEFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.AMEFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.AMEFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.AMEFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

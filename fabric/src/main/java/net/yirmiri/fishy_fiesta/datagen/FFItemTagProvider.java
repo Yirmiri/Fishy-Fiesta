@@ -39,6 +39,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.TETRA.get())
                 .add(FFItems.BASS.get())
                 .add(FFItems.CARBONFIN.get())
+                .add(FFItems.AMEFISH.get())
         ;
     }
 

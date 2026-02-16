@@ -1,0 +1,67 @@
+package net.yirmiri.fishy_fiesta.common.entity.fish.amefish;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.BiomeTags;
+import net.minecraft.tags.FluidTags;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.MobSpawnType;
+import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.Blocks;
+import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
+import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+
+public class AmefishEntity extends AbstractCoolerFish {
+    public AmefishEntity(EntityType<AmefishEntity> entityType, Level world) {
+        super(60, FFEntities.AMEFISH.get(), world);
+    }
+
+    public static boolean canSpawn(EntityType<AmefishEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
+        Holder<Biome> biome = level.getBiome(pos);
+        boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
+        boolean biomeCondition = biome.is(BiomeTags.IS_OVERWORLD);
+        boolean yCondition = pos.getY() <= FFUtil.CAVERN_START && pos.getY() >= FFUtil.DEEPSLATE_START;
+
+        return basicCondition && biomeCondition && yCondition && !level.canSeeSky(pos);
+    }
+
+    public static AttributeSupplier.Builder createAttributes() {
+        return Mob.createMobAttributes()
+                .add(Attributes.MAX_HEALTH, 8.0F)
+                .add(Attributes.ARMOR_TOUGHNESS, 2.0F)
+                ;
+    }
+
+    @Override
+    public int getMaxSchoolSize() {
+        return 3;
+    }
+
+    public ItemStack getBucketItemStack() {
+        return new ItemStack(FFItems.AMEFISH_BUCKET.get());
+    }
+
+    protected SoundEvent getDeathSound() {
+        return SoundEvents.AMETHYST_BLOCK_BREAK;
+    }
+
+    protected SoundEvent getHurtSound(DamageSource source) {
+        return SoundEvents.AMETHYST_BLOCK_BREAK;
+    }
+
+    protected SoundEvent getFlopSound() {
+        return SoundEvents.AMETHYST_BLOCK_BREAK;
+    }
+}

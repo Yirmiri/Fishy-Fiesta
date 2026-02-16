@@ -103,6 +103,11 @@ public class FFItems {
     public static final Supplier<Item> CARBONFIN = register("carbonfin", () -> new Item(FFProperties.ItemP.CARBONFIN));
     public static final Supplier<Item> CARBONFIN_BUCKET = register("carbonfin_bucket", () -> new MobBucketItem(FFEntities.CARBONFIN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //AMEFISH
+    public static final Supplier<Item> AMEFISH_SPAWN_EGG = register("amefish_spawn_egg", () -> new SpawnEggItem(FFEntities.AMEFISH.get(), 0x8d6acc, 0xe3b2ee, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> AMEFISH = register("amefish", () -> new Item(FFProperties.ItemP.AMEFISH));
+    public static final Supplier<Item> AMEFISH_BUCKET = register("amefish_bucket", () -> new MobBucketItem(FFEntities.AMEFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }

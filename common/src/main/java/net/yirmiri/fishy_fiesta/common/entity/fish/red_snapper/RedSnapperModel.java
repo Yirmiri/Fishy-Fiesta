@@ -63,9 +63,6 @@ public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> 
 
         this.tail.yRot = -speedFactor * 0.2F * Mth.sin(0.4F * ageInTicks);
         this.tail_fin.yRot = -speedFactor * 0.45F * Mth.sin(0.4F * ageInTicks);
-
-        this.right_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.1F * ageInTicks) + 0.7854F;
-        this.left_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.1F * ageInTicks) - 0.7854F;
     }
 
     @Override

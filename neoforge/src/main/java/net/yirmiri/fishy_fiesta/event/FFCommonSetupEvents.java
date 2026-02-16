@@ -7,6 +7,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
@@ -34,6 +35,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.BASS.get(), BassEntity.createAttributes().build());
         event.put(FFEntities.RED_SNAPPER.get(), BassEntity.createAttributes().build());
         event.put(FFEntities.CARBONFIN.get(), BassEntity.createAttributes().build());
+        event.put(FFEntities.AMEFISH.get(), BassEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -55,5 +57,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.CARBONFIN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 CarbonfinEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.AMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                AmefishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }
