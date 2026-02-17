@@ -49,7 +49,10 @@ public class FFTags {
 
         //BIOME FISHING
         public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = create("has_modded_fishing_tables");
+        public static final TagKey<Biome> HAS_LAVA_FISHING_TABLES = create("has_lava_fishing_tables");
         public static final TagKey<Biome> FISHING_IN_FOREST = create("fishing_in_forest");
+        public static final TagKey<Biome> FISHING_IN_SWAMP = create("fishing_in_swamp");
+        public static final TagKey<Biome> FISHING_IN_RIVER = create("fishing_in_river");
 
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");

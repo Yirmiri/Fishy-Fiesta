@@ -27,9 +27,28 @@ public class FFLootTables {
     public static ResourceKey<LootTable> GENERIC_JUNK = register("gameplay/fishing/generic_junk");
     public static ResourceKey<LootTable> GENERIC_TREASURE = register("gameplay/fishing/generic_treasure");
 
+    public static ResourceKey<LootTable> GENERIC_LAVA_FISHING = register("gameplay/fishing/biome/generic_lava");
+    public static ResourceKey<LootTable> GENERIC_LAVA_FISH = register("gameplay/fishing/biome/generic_lava_fish");
+    public static ResourceKey<LootTable> GENERIC_LAVA_JUNK = register("gameplay/fishing/biome/generic_lava_junk");
+    public static ResourceKey<LootTable> GENERIC_LAVA_TREASURE = register("gameplay/fishing/biome/generic_lava_treasure");
+
+    public static ResourceKey<LootTable> GENERIC_NETHER_FISHING = register("gameplay/fishing/biome/generic_nether");
+
     //BIOMES
-    public static ResourceKey<LootTable> FISHING_FOREST = register("gameplay/fishing/biome/forest");
+    public static ResourceKey<LootTable> CAVERN_FISHING = register("gameplay/fishing/biome/cavern");
+    public static ResourceKey<LootTable> CAVERN_FISH = register("gameplay/fishing/biome/cavern_fish");
+    public static ResourceKey<LootTable> CAVERN_JUNK = register("gameplay/fishing/biome/cavern_junk");
+    public static ResourceKey<LootTable> CAVERN_TREASURE = register("gameplay/fishing/biome/cavern_treasure");
+
+    public static ResourceKey<LootTable> FOREST_FISHING = register("gameplay/fishing/biome/forest");
     public static ResourceKey<LootTable> FOREST_FISH = register("gameplay/fishing/biome/forest_fish");
+
+    public static ResourceKey<LootTable> RIVER_FISHING = register("gameplay/fishing/biome/river");
+    public static ResourceKey<LootTable> RIVER_FISH = register("gameplay/fishing/biome/river_fish");
+
+    public static ResourceKey<LootTable> SWAMP_FISHING = register("gameplay/fishing/biome/swamp");
+    public static ResourceKey<LootTable> SWAMP_FISH = register("gameplay/fishing/biome/swamp_fish");
+    public static ResourceKey<LootTable> SWAMP_JUNK = register("gameplay/fishing/biome/swamp_junk");
 
     private static ResourceKey<LootTable> register(String id) {
         return ResourceKey.create(Registries.LOOT_TABLE, RunicLib.customid(FishyFiesta.MOD_ID, id));

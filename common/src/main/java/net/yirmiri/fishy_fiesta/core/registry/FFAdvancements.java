@@ -17,6 +17,7 @@ public class FFAdvancements {
     public static final Supplier<CriterionTrigger<?>> APPLY_MOLD = register("apply_mold", ApplyMoldAdvancement::new);
     public static final Supplier<CriterionTrigger<?>> OPEN_RUSTY_CRATE = register("open_rusty_crate", OpenRustyCrateAdvancement::new);
     public static final Supplier<CriterionTrigger<?>> INTERACT_CLAM = register("interact_clam", InteractClamAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> LAVA_FISHING = register("lava_fishing", LavaFishingAdvancement::new);
 
     public static Supplier<CriterionTrigger<?>> register(String id, Supplier<CriterionTrigger<?>> supplier) {
         return RLServices.REGISTRY.register(BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, id, supplier);

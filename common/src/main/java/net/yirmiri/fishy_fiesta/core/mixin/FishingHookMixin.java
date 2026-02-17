@@ -24,8 +24,10 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.yirmiri.fishy_fiesta.common.advancement.DoubleFishAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.LavaFishingAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
@@ -41,7 +43,7 @@ import org.spongepowered.asm.mixin.injection.invoke.arg.Args;
 import java.util.List;
 
 @Mixin(FishingHook.class)
-public abstract class FishingHookMixin { //todo optimize
+public abstract class FishingHookMixin {
     @Final FishingHook hook = (FishingHook) (Object) this;
     @Shadow public abstract Player getPlayerOwner();
 
@@ -97,7 +99,22 @@ public abstract class FishingHookMixin { //todo optimize
             return original;
         }
 
-        if (FFUtil.canGetModdedFishingLoot(level, pos)) {
+        if (component != null && component.getMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN) {
+            if (level.getBiome(pos).is(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)) {
+                ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
+                if (key != null) {
+                    return server.getServer().reloadableRegistries().getLootTable(key);
+                }
+            } else {
+                if (level.dimension() == Level.NETHER) {
+                    return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_NETHER_FISHING);
+                }
+                else return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_LAVA_FISHING);
+            }
+            return original;
+        }
+
+        if (level.getBiome(pos).is(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)) {
             ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
             if (key != null) {
                 return server.getServer().reloadableRegistries().getLootTable(key);
@@ -220,25 +237,8 @@ public abstract class FishingHookMixin { //todo optimize
         Player player = this.getPlayerOwner();
 
         if (hook.level().isClientSide()) return;
-        if (player == null) return;
 
-        ItemStack mainHand = player.getMainHandItem();
-        ItemStack offHand = player.getOffhandItem();
-
-        ItemStack rodHand = ItemStack.EMPTY;
-
-        if (mainHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = mainHand;
-        } else if (offHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = offHand;
-        }
-
-        if (rodHand.isEmpty()) return;
-
-        HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
-        if (component == null) return;
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.PRISMATIC && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
+        if (getHookMaterial() == HookTypeComponent.HookMaterial.PRISMATIC && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
             ServerLevel serverLevel = (ServerLevel) hook.level();
 
             List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(BuiltInLootTables.FISHING).getRandomItems(
@@ -270,8 +270,7 @@ public abstract class FishingHookMixin { //todo optimize
 
     @Redirect(method = { "tick", "catchingFish", "getOpenWaterTypeForBlock" }, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z"))
     private boolean fishyFiesta$maRodLikesDaLava(FluidState state, net.minecraft.tags.TagKey<?> tag) {
-        if (state.is(FluidTags.WATER)) return true;
-
+        if (!(getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN) && state.is(FluidTags.WATER)) return true;
         return isLavaFishing() && state.is(FluidTags.LAVA);
     }
 

@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
 @Mixin(FishingHookRenderer.class)
-public abstract class FishingHookRendererMixin { //todo consider dying instead of hard locked to hooks
+public abstract class FishingHookRendererMixin { //todo consider dying instead of hard locked to hooks, if not move to component maybe
 
     @Shadow
     private static void stringVertex(float x, float y, float z, VertexConsumer consumer, PoseStack.Pose pose, float section, float nextSection) {

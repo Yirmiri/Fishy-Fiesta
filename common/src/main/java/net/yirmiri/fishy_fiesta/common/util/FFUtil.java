@@ -13,20 +13,34 @@ public class FFUtil {
     public static int CAVERN_START = 48;
     public static int DEEPSLATE_START = -8;
 
-    public static boolean canGetModdedFishingLoot(Level level, BlockPos pos) {
-        return level.getBiome(pos).is(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES);
-    }
-
     public static ResourceKey<LootTable> getModdedFishingLoot(Level level, BlockPos pos) {
         boolean skyLayer = pos.getY() >= SKY_START;
-        boolean surfaceLayer = pos.getY() >= CAVERN_START && pos.getY() <= SKY_START;
-        boolean cavernLayer = pos.getY() <= CAVERN_START && pos.getY() >= DEEPSLATE_START;
+        boolean surfaceLayer = pos.getY() > CAVERN_START && pos.getY() < SKY_START;
+        boolean cavernLayer = pos.getY() > DEEPSLATE_START && pos.getY() <= CAVERN_START;
         boolean deepslateLayer = pos.getY() <= DEEPSLATE_START;
 
-        if (level.dimension() == Level.OVERWORLD) {
-            if (surfaceLayer) {
-                if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_FOREST)) {
-                    return FFLootTables.FISHING_FOREST;
+        if (surfaceLayer) {
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_FOREST)) {
+                return FFLootTables.FOREST_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_SWAMP)) {
+                return FFLootTables.SWAMP_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_RIVER)) {
+                return FFLootTables.RIVER_FISHING;
+            }
+        } else {
+            if (level.dimension() == Level.OVERWORLD) { //make tag maybe?
+                if (skyLayer) {
+                    return FFLootTables.CAVERN_FISHING; //TODO change when i add sky fishing
+                }
+
+                if (cavernLayer) {
+                    return FFLootTables.CAVERN_FISHING;
+                }
+
+                if (deepslateLayer) {
+                    return FFLootTables.CAVERN_FISHING; //TODO change when i add deepslate fishing
                 }
             }
         }

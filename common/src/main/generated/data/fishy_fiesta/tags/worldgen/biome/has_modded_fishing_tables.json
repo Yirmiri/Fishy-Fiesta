@@ -3,6 +3,14 @@
     {
       "id": "#fishy_fiesta:fishing_in_forest",
       "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_swamp",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_river",
+      "required": false
     }
   ]
 }

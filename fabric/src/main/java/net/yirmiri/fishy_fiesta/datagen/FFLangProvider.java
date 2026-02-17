@@ -54,7 +54,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava (unfinished, will be unique from water fishing)");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava [unfinished]");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
@@ -312,7 +312,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.hatch_roe_sac", "Seven Years Different");
         build.add("advancement.fishy_fiesta.hatch_roe_sac.desc", "Obtain sacabambaspis roe which contains a long lost ancient fish");
 
-        build.add("advancement.fishy_fiesta.obtain_all_fish", "We're Gonna Need a Bigger Rod"); //fast and fishious
+        build.add("advancement.fishy_fiesta.obtain_all_fish", "We're Gonna Need a Bigger Rod");
         build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
 
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
@@ -332,6 +332,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.obtain_any_cloud", "Living on Cloud Nine");
         build.add("advancement.fishy_fiesta.obtain_any_cloud.desc", "Reel in any cloud block from sky fishing");
+
+        build.add("advancement.fishy_fiesta.lava_fishing", "Hot Reels");
+        build.add("advancement.fishy_fiesta.lava_fishing.desc", "Attain an obsidian hook to catch fish in molten lava");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {

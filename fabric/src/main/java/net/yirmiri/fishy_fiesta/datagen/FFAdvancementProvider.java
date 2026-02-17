@@ -199,5 +199,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_storm_cloud", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.STORMY_CLOUD_BLOCK.get()))
                 .requirements(AdvancementRequirements.Strategy.OR)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_any_cloud");
+
+        AdvancementHolder lava_fishing = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.OBSIDIAN_HOOK.get().asItem()),
+                        Component.translatable("advancement.fishy_fiesta.lava_fishing"),
+                        Component.translatable("advancement.fishy_fiesta.lava_fishing.desc"),
+                        Optional.empty(), AdvancementType.GOAL,
+                        true, true, false))
+                .parent(apply_hook)
+                .addCriterion("lava_fishing", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.OBSIDIAN_HOOK.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":lava_fishing");
     }
 }

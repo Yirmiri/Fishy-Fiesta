@@ -41,18 +41,43 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendRedSnapperSpawnsIn();
         appendCarpSpawnsIn();
         appendSandfishSpawnsIn();
+        appendFishingInSwamp();
+        appendFishingInRiver();
+        appendHasLavaFishingLoot();
     }
 
     //=====================FISHING=====================
     private void appendHasModdedFishingLoot() {
         tag(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_FOREST.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_SWAMP.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_RIVER.location())
+        ;
+    }
+
+    private void appendHasLavaFishingLoot() {
+        tag(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)
+
         ;
     }
 
     private void appendFishingInForest() {
         tag(FFTags.BiomeT.FISHING_IN_FOREST)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())
+        ;
+    }
+
+    private void appendFishingInSwamp() {
+        tag(FFTags.BiomeT.FISHING_IN_SWAMP)
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
+        ;
+    }
+
+    private void appendFishingInRiver() {
+        tag(FFTags.BiomeT.FISHING_IN_RIVER)
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .add(Biomes.PLAINS)
+                .add(Biomes.SNOWY_PLAINS)
         ;
     }
 
@@ -91,7 +116,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendGoldfishSpawnsIn() {
         tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
                 .add(Biomes.PLAINS)
-                .add(Biomes.RIVER)
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
         ;
     }

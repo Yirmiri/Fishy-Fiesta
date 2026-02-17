@@ -1,0 +1,103 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "quality": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:murky_pearl",
+          "quality": 3,
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:silver_pearl",
+          "quality": 2,
+          "weight": 14
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nautilus_shell",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:name_tag",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "quality": 2,
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "quality": 1,
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "quality": 1,
+          "weight": 15
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:enchant_with_levels",
+          "levels": {
+            "type": "minecraft:uniform",
+            "max": 0.3,
+            "min": 0.25
+          },
+          "options": "#minecraft:on_random_loot"
+        },
+        {
+          "function": "minecraft:enchant_with_levels",
+          "levels": {
+            "type": "minecraft:uniform",
+            "max": 0.22,
+            "min": 0.2
+          },
+          "options": "#minecraft:on_random_loot"
+        },
+        {
+          "add": false,
+          "damage": {
+            "type": "minecraft:uniform",
+            "max": 0.82,
+            "min": 0.54
+          },
+          "function": "minecraft:set_damage"
+        },
+        {
+          "function": "minecraft:enchant_with_levels",
+          "levels": {
+            "type": "minecraft:uniform",
+            "max": 0.22,
+            "min": 0.2
+          },
+          "options": "#minecraft:on_random_loot"
+        },
+        {
+          "add": false,
+          "damage": {
+            "type": "minecraft:uniform",
+            "max": 0.82,
+            "min": 0.54
+          },
+          "function": "minecraft:set_damage"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

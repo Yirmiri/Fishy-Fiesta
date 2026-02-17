@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:mackerel",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:carp",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bass",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:goldfish",
+          "weight": 35
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

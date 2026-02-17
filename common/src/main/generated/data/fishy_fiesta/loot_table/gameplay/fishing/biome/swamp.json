@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fishy_fiesta:gameplay/fishing/biome/swamp_fish",
+          "weight": 82
+        },
+        {
+          "type": "minecraft:loot_table",
+          "quality": -1,
+          "value": "fishy_fiesta:gameplay/fishing/biome/swamp_junk",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "conditions": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type_specific": {
+                  "type": "minecraft:fishing_hook",
+                  "in_open_water": true
+                }
+              }
+            }
+          ],
+          "quality": 1,
+          "value": "fishy_fiesta:gameplay/fishing/generic_treasure",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "conditions": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type_specific": {
+                  "type": "minecraft:fishing_hook",
+                  "in_open_water": true
+                }
+              }
+            }
+          ],
+          "quality": 2,
+          "value": "fishy_fiesta:gameplay/fishing/overworld_crates",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "conditions": [
+            {
+              "condition": "fishy_fiesta:hook_material",
+              "material": "PEARL"
+            },
+            {
+              "condition": "fishy_fiesta:is_night",
+              "isNight": true
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type_specific": {
+                  "type": "minecraft:fishing_hook",
+                  "in_open_water": true
+                }
+              }
+            }
+          ],
+          "quality": 1,
+          "value": "fishy_fiesta:gameplay/fishing/overworld_crates",
+          "weight": 3
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

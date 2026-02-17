@@ -73,6 +73,7 @@ public class FFProperties {
         public static final Item.Properties RARE_UNSTACKABLE = new Item.Properties().rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
+        public static final Item.Properties FIRE_RESISTANT = new Item.Properties().fireResistant();
 
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
@@ -93,7 +94,7 @@ public class FFProperties {
         public static final Item.Properties CARP = new Item.Properties().food(FoodP.CARP);
         public static final Item.Properties COOKED_CARP = new Item.Properties().food(FoodP.COOKED_CARP);
         public static final Item.Properties SANDFISH = new Item.Properties().food(FoodP.SANDFISH);
-        public static final Item.Properties KINDLEFIN = new Item.Properties().food(FoodP.KINDLEFIN);
+        public static final Item.Properties KINDLEFIN = new Item.Properties().food(FoodP.KINDLEFIN).fireResistant();
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()

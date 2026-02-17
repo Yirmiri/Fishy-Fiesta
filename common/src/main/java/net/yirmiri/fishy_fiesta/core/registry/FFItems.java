@@ -16,6 +16,15 @@ import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 import java.util.function.Supplier;
 
 public class FFItems {
+    //BLOCKS
+    public static final Supplier<Item> METAL_CRATE = register("metal_crate", () -> new BlockItem(FFBlocks.METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+    public static final Supplier<Item> MOSSY_METAL_CRATE = register("mossy_metal_crate", () -> new BlockItem(FFBlocks.MOSSY_METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+    public static final Supplier<Item> CHAINED_METAL_CRATE = register("chained_metal_crate", () -> new BlockItem(FFBlocks.CHAINED_METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+
+    public static final Supplier<Item> RUSTY_CRATE = register("rusty_crate", () -> new BlockItem(FFBlocks.RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+    public static final Supplier<Item> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new BlockItem(FFBlocks.MOSSY_RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+    public static final Supplier<Item> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new BlockItem(FFBlocks.CHAINED_RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
