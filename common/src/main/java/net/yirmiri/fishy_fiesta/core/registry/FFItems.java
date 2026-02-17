@@ -29,7 +29,7 @@ public class FFItems {
     public static final Supplier<Item> PRISMATIC_PICKAXE = register("prismatic_pickaxe", () -> new PrismaticPickaxe(FFTiers.PRISMATIC, FFProperties.ItemP.PRISMATIC_PICKAXE));
 
     //HOOKS
-    public static final Supplier<Item> CREATIVE_HOOK = register("creative_hook", () -> new HookItem(FFProperties.ItemP.CREATIVE_HOOK));
+    public static final Supplier<Item> DEBUG_HOOK = register("debug_hook", () -> new HookItem(FFProperties.ItemP.DEBUG_HOOK));
     public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new HookItem(FFProperties.ItemP.IRON_HOOK));
     public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new HookItem(FFProperties.ItemP.GOLDEN_HOOK));
     public static final Supplier<Item> COPPER_HOOK = register("copper_hook", () -> new HookItem(FFProperties.ItemP.COPPER_HOOK));

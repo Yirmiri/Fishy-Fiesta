@@ -11,7 +11,6 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.FishingHook;
@@ -67,7 +66,7 @@ public abstract class FishingHookMixin { //todo optimize
     }
 
     private boolean isLavaFishing() {
-        return getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN || getHookMaterial() == HookTypeComponent.HookMaterial.CREATIVE;
+        return getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN || getHookMaterial() == HookTypeComponent.HookMaterial.DEBUG;
     }
 
     @ModifyVariable(method = "retrieve(Lnet/minecraft/world/item/ItemStack;)I", at = @At(value = "STORE", ordinal = 0))
@@ -168,7 +167,7 @@ public abstract class FishingHookMixin { //todo optimize
         HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
         if (component == null) return;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER || component.getMaterial() == HookTypeComponent.HookMaterial.CREATIVE) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER || component.getMaterial() == HookTypeComponent.HookMaterial.DEBUG) {
             int min = args.get(1);
             int max = args.get(2);
 
@@ -192,7 +191,7 @@ public abstract class FishingHookMixin { //todo optimize
         HookTypeComponent.HookMaterial material = getHookMaterial();
         if (material == null) return luck;
 
-        if (material == HookTypeComponent.HookMaterial.CREATIVE) {
+        if (material == HookTypeComponent.HookMaterial.DEBUG) {
             return luck + 20;
         }
 

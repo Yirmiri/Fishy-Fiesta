@@ -61,8 +61,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
-        build.add("component.fishy_fiesta.hook_type.creative", "Debug Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.creative", "For testing, enables lava fishing & increased lure/luck");
+        build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -261,7 +261,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SANDFISH.get(), "Sandfish");
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
-        build.add(FFItems.CREATIVE_HOOK.get(), "Debug Hook");
+        build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

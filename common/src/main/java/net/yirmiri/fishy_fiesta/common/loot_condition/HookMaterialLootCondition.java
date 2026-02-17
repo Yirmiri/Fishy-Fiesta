@@ -11,18 +11,12 @@ import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFLootConditions;
 
-public class HookMaterialLootCondition implements LootItemCondition {
+public record HookMaterialLootCondition(HookTypeComponent.HookMaterial material) implements LootItemCondition {
     public static final MapCodec<HookMaterialLootCondition> CODEC =
             RecordCodecBuilder.mapCodec(instance -> instance.group(
                     HookTypeComponent.HookMaterial.CODEC.fieldOf("material")
                             .forGetter(condition -> condition.material)
             ).apply(instance, HookMaterialLootCondition::new));
-
-    private final HookTypeComponent.HookMaterial material;
-
-    public HookMaterialLootCondition(HookTypeComponent.HookMaterial material) {
-        this.material = material;
-    }
 
     @Override
     public LootItemConditionType getType() {
@@ -38,7 +32,7 @@ public class HookMaterialLootCondition implements LootItemCondition {
         return component != null && component.material() == this.material;
     }
 
-    public static LootItemCondition.Builder hasMaterial(HookTypeComponent.HookMaterial material) {
+    public static Builder hasMaterial(HookTypeComponent.HookMaterial material) {
         return () -> new HookMaterialLootCondition(material);
     }
 }

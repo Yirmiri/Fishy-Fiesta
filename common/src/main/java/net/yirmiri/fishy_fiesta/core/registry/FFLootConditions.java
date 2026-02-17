@@ -2,7 +2,6 @@ package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.predicates.LootItemConditionType;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.loot_condition.HookMaterialLootCondition;

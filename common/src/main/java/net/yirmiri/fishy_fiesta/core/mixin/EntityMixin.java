@@ -44,10 +44,10 @@ public class EntityMixin {
 
             if (rod.isEmpty()) return false;
 
-            HookTypeComponent comp = rod.get(FFComponents.HOOK_TYPE.get());
-            if (comp == null) return false;
+            HookTypeComponent material = rod.get(FFComponents.HOOK_TYPE.get());
+            if (material == null) return false;
 
-            return comp.getMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN;
+            return material.getMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN || material.getMaterial() == HookTypeComponent.HookMaterial.DEBUG;
         }
         else return false;
     }
