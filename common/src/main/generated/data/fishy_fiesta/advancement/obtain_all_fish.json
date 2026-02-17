@@ -61,6 +61,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_kindlefin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:kindlefin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_mackerel": {
       "conditions": {
         "items": [
@@ -197,6 +207,9 @@
     ],
     [
       "obtain_sandfish"
+    ],
+    [
+      "obtain_kindlefin"
     ]
   ],
   "sends_telemetry_event": true

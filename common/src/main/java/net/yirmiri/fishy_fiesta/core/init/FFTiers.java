@@ -11,7 +11,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Block;
 
 public enum FFTiers implements Tier {
-    PRISMATIC(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 781, 6.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY));
+    PRISMATIC(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 781, 7.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY));
 
     private final TagKey<Block> inverseTag;
     private final int itemDurability;

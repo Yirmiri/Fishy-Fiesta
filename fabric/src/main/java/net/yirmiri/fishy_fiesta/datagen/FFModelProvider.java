@@ -196,6 +196,7 @@ public class FFModelProvider extends FabricModelProvider {
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.SANDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.DEBUG_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.KINDLEFIN.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

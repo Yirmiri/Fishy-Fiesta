@@ -54,7 +54,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava (unfinished, will be unique from water fishing)");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
@@ -262,6 +262,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
         build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
+        build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -449,6 +450,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.SANDFISH_ROE.get(), "Small soft eggs that will grow into sandfish");
         //todo sea glass
         //todo cloud blocks
+        //todo kindlefin
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

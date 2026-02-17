@@ -167,7 +167,16 @@ public abstract class FishingHookMixin { //todo optimize
         HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
         if (component == null) return;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER || component.getMaterial() == HookTypeComponent.HookMaterial.DEBUG) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.DEBUG) {
+            int min = args.get(1);
+            int max = args.get(2);
+
+            if (min == 20 && max == 100) {
+                args.set(1, 20);
+            }
+        }
+
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
             int min = args.get(1);
             int max = args.get(2);
 
