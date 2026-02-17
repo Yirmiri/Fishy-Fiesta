@@ -42,6 +42,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties RUSTY_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(6.0F, 6.0F).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties BARNACLES = BlockBehaviour.Properties.of().mapColor(MapColor.GLOW_LICHEN).replaceable().noCollission().strength(0.5F).sound(SoundType.TUFF).pushReaction(PushReaction.DESTROY);
+        public static final BlockBehaviour.Properties CLOUD = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(0.5F).noOcclusion().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
