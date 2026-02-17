@@ -54,13 +54,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "n/a [unfinished]");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
+        build.add("component.fishy_fiesta.hook_type.creative", "Debug Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.creative", "For testing, enables lava fishing & increased lure/luck");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -259,6 +261,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SANDFISH.get(), "Sandfish");
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
+        build.add(FFItems.CREATIVE_HOOK.get(), "Debug Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

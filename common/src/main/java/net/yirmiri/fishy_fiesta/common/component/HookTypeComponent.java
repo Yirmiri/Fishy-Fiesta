@@ -28,6 +28,7 @@ public record HookTypeComponent(HookMaterial material) {
     }
 
     public enum HookMaterial {
+        CREATIVE(() -> new ItemStack(FFItems.CREATIVE_HOOK.get()), "creative", ChatFormatting.LIGHT_PURPLE, SoundEvents.ALLAY_AMBIENT_WITH_ITEM),
         IRON(() -> new ItemStack(FFItems.IRON_HOOK.get()), "iron", ChatFormatting.WHITE, SoundEvents.COPPER_PLACE),
         GOLDEN(() -> new ItemStack(FFItems.GOLDEN_HOOK.get()), "golden", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE),
         COPPER(() -> new ItemStack(FFItems.COPPER_HOOK.get()), "copper", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE),

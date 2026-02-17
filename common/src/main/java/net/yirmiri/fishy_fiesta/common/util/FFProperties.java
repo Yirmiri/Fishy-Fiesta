@@ -99,6 +99,9 @@ public class FFProperties {
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.SHARP));
 
         //HOOKS
+        public static final Item.Properties CREATIVE_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.CREATIVE));
+
         public static final Item.Properties IRON_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.IRON));
 

@@ -1,16 +1,24 @@
 package net.yirmiri.fishy_fiesta.core.mixin;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleOptions;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.FishingHook;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.storage.loot.BuiltInLootTables;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -37,6 +45,30 @@ import java.util.List;
 public abstract class FishingHookMixin { //todo optimize
     @Final FishingHook hook = (FishingHook) (Object) this;
     @Shadow public abstract Player getPlayerOwner();
+
+    private HookTypeComponent getHookComponent() {
+        Player player = this.getPlayerOwner();
+        if (player == null) return null;
+
+        ItemStack main = player.getMainHandItem();
+        if (main.is(FFTags.ItemT.HOOKABLE)) {
+            return main.get(FFComponents.HOOK_TYPE.get());
+        }
+
+        ItemStack off = player.getOffhandItem();
+        if (off.is(FFTags.ItemT.HOOKABLE)) {
+            return off.get(FFComponents.HOOK_TYPE.get());
+        }
+        return null;
+    }
+
+    private HookTypeComponent.HookMaterial getHookMaterial() {
+        return getHookComponent() != null ? getHookComponent().getMaterial() : null;
+    }
+
+    private boolean isLavaFishing() {
+        return getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN || getHookMaterial() == HookTypeComponent.HookMaterial.CREATIVE;
+    }
 
     @ModifyVariable(method = "retrieve(Lnet/minecraft/world/item/ItemStack;)I", at = @At(value = "STORE", ordinal = 0))
     private LootTable fishyFiesta$biomeLoot(LootTable original) {
@@ -98,38 +130,19 @@ public abstract class FishingHookMixin { //todo optimize
         if (component == null) return;
 
         if (component.getMaterial() == HookTypeComponent.HookMaterial.AMETHYST) {
-            player.addEffect(new MobEffectInstance(FFEffects.WARDING, 70, 0, true, false));
+            player.addEffect(new MobEffectInstance(FFEffects.WARDING, 50, 0, true, false));
             player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 30, 0, true, false));
         }
     }
 
     @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
     private void fishyFiesta$retrieve(Args args) {
-        Player player = this.getPlayerOwner();
+        HookTypeComponent.HookMaterial material = getHookMaterial();
+        if (material != HookTypeComponent.HookMaterial.GOLDEN) return;
 
-        if (player == null) return;
-
-        ItemStack mainHand = player.getMainHandItem();
-        ItemStack offHand = player.getOffhandItem();
-
-        ItemStack rodHand = ItemStack.EMPTY;
-
-        if (mainHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = mainHand;
-        } else if (offHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = offHand;
-        }
-
-        if (rodHand.isEmpty()) return;
-
-        HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
-        if (component == null) return;
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.GOLDEN) {
-            int bound = args.get(0);
-            if (bound == 6) {
-                args.set(0, 16);
-            }
+        int bound = args.get(0);
+        if (bound == 6) {
+            args.set(0, 16);
         }
     }
 
@@ -155,7 +168,7 @@ public abstract class FishingHookMixin { //todo optimize
         HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
         if (component == null) return;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER || component.getMaterial() == HookTypeComponent.HookMaterial.CREATIVE) {
             int min = args.get(1);
             int max = args.get(2);
 
@@ -167,28 +180,8 @@ public abstract class FishingHookMixin { //todo optimize
 
     @ModifyVariable(method = "catchingFish", at = @At("STORE"), ordinal = 0)
     private int fishyFiesta$catchingFish(int lure) {
-        Player player = this.getPlayerOwner();
-
-        if (player == null) return lure;
-
-        ItemStack mainHand = player.getMainHandItem();
-        ItemStack offHand = player.getOffhandItem();
-
-        ItemStack rodHand = ItemStack.EMPTY;
-
-        if (mainHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = mainHand;
-        } else if (offHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = offHand;
-        }
-
-        if (rodHand.isEmpty()) return lure;
-
-        HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
-
-        if (component == null) return lure;
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.IRON) {
+        HookTypeComponent.HookMaterial material = getHookMaterial();
+        if (material == HookTypeComponent.HookMaterial.IRON) {
             return lure + 1;
         }
         return lure;
@@ -196,45 +189,29 @@ public abstract class FishingHookMixin { //todo optimize
 
     @ModifyArg(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/storage/loot/LootParams$Builder;withLuck(F)Lnet/minecraft/world/level/storage/loot/LootParams$Builder;"), index = 0)
     private float fishyFiesta$retrieve(float luck) {
-        Player player = this.getPlayerOwner();
+        HookTypeComponent.HookMaterial material = getHookMaterial();
+        if (material == null) return luck;
 
-        if (player == null) return luck;
-
-        ItemStack mainHand = player.getMainHandItem();
-        ItemStack offHand = player.getOffhandItem();
-
-        ItemStack rodHand = ItemStack.EMPTY;
-
-        if (mainHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = mainHand;
-        } else if (offHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = offHand;
+        if (material == HookTypeComponent.HookMaterial.CREATIVE) {
+            return luck + 20;
         }
 
-        if (rodHand.isEmpty()) return luck;
-
-        HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
-
-        if (!player.getMainHandItem().has(FFComponents.HOOK_TYPE.get())) return luck;
-        if (!player.getMainHandItem().is(FFTags.ItemT.HOOKABLE)) return luck;
-        if (component == null) return luck;
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.ILMENITE) {
+        if (material == HookTypeComponent.HookMaterial.ILMENITE) {
             return luck + 1;
         }
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
+        if (material == HookTypeComponent.HookMaterial.COPPER) {
             return luck - 2;
         }
+
         return luck;
     }
 
     @Inject(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/Level;addFreshEntity(Lnet/minecraft/world/entity/Entity;)Z", ordinal = 0))
     private void fishyFiesta$retrieve(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
-        FishingHook fishingHook = (FishingHook) (Object) this;
         Player player = this.getPlayerOwner();
 
-        if (fishingHook.level().isClientSide()) return;
+        if (hook.level().isClientSide()) return;
         if (player == null) return;
 
         ItemStack mainHand = player.getMainHandItem();
@@ -254,24 +231,24 @@ public abstract class FishingHookMixin { //todo optimize
         if (component == null) return;
 
         if (component.getMaterial() == HookTypeComponent.HookMaterial.PRISMATIC && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
-            ServerLevel serverLevel = (ServerLevel) fishingHook.level();
+            ServerLevel serverLevel = (ServerLevel) hook.level();
 
             List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(BuiltInLootTables.FISHING).getRandomItems(
                     new LootParams.Builder(serverLevel)
-                            .withParameter(LootContextParams.ORIGIN, fishingHook.position())
+                            .withParameter(LootContextParams.ORIGIN, hook.position())
                             .withParameter(LootContextParams.TOOL, player.getMainHandItem())
-                            .withParameter(LootContextParams.THIS_ENTITY, fishingHook)
+                            .withParameter(LootContextParams.THIS_ENTITY, hook)
                             .withLuck(player.getLuck())
                             .create(LootContextParamSets.FISHING)
             );
 
             if (!extraStack.isEmpty()) {
                 extraStack.getFirst().setCount(1);
-                ItemEntity itementity = new ItemEntity(serverLevel, fishingHook.getX(), fishingHook.getY(), fishingHook.getZ(), extraStack.getFirst());
+                ItemEntity itementity = new ItemEntity(serverLevel, hook.getX(), hook.getY(), hook.getZ(), extraStack.getFirst());
 
-                double d0 = player.getX() - fishingHook.getX();
-                double d1 = player.getY() - fishingHook.getY();
-                double d2 = player.getZ() - fishingHook.getZ();
+                double d0 = player.getX() - hook.getX();
+                double d1 = player.getY() - hook.getY();
+                double d2 = player.getZ() - hook.getZ();
 
                 itementity.setDeltaMovement(d0 * 0.1, d1 * 0.1 + Math.sqrt(Math.sqrt(d0 * d0 + d1 * d1 + d2 * d2)) * 0.08, d2 * 0.1);
                 serverLevel.addFreshEntity(itementity);
@@ -282,5 +259,34 @@ public abstract class FishingHookMixin { //todo optimize
             }
         }
     }
-}
 
+    @Redirect(method = { "tick", "catchingFish", "getOpenWaterTypeForBlock" }, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z"))
+    private boolean fishyFiesta$maRodLikesDaLava(FluidState state, net.minecraft.tags.TagKey<?> tag) {
+        if (state.is(FluidTags.WATER)) return true;
+
+        return isLavaFishing() && state.is(FluidTags.LAVA);
+    }
+
+    @Redirect(method = "getOpenWaterTypeForBlock", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/state/BlockState;getFluidState()Lnet/minecraft/world/level/material/FluidState;"))
+    private FluidState fishyFiesta$getOpenWaterTypeForBlock(BlockState state) {
+        return state.getFluidState();
+    }
+
+    @Redirect(method = "catchingFish", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/projectile/FishingHook;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"))
+    private void fishyFiesta$lavaSound(FishingHook instance, SoundEvent sound, float volume, float pitch) {
+        if (isLavaFishing() && hook.isInLava() && sound == SoundEvents.FISHING_BOBBER_SPLASH) {
+            instance.playSound(SoundEvents.LAVA_POP, volume + 0.5F, pitch + 0.2F); //todo sound design
+            return;
+        }
+        instance.playSound(sound, volume, pitch);
+    }
+
+    @Redirect(method = "catchingFish", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerLevel;sendParticles(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I"))
+    private int fishyFiesta$lavaParticles(ServerLevel level, ParticleOptions particle, double x, double y, double z, int count, double dx, double dy, double dz, double speed) {
+        //todo particle textures
+        if (isLavaFishing() && hook.isInLava()) {
+            return level.sendParticles(ParticleTypes.FLAME, x, y, z, count, dx, dy, dz, speed);
+        }
+        return level.sendParticles(particle, x, y, z, count, dx, dy, dz, speed);
+    }
+}
