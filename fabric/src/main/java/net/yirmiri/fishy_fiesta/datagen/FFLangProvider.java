@@ -192,6 +192,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
         build.add(FFBlocks.AMEFISH_ROE.get(), "Amefish Roe");
         build.add(FFBlocks.CARP_ROE.get(), "Carp Roe");
+        build.add(FFBlocks.SILVER_SEA_GLASS.get(), "Silver Sea Glass");
+        build.add(FFBlocks.MURKY_SEA_GLASS.get(), "Murky Sea Glass");
+        build.add(FFBlocks.ROSE_SEA_GLASS.get(), "Rose Sea Glass");
+        build.add(FFBlocks.CLOUD_BLOCK.get(), "Cloud Block");
+        build.add(FFBlocks.RAINY_CLOUD_BLOCK.get(), "Rainy Cloud Block");
+        build.add(FFBlocks.STORMY_CLOUD_BLOCK.get(), "Stormy Cloud Block");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -320,6 +326,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.interact_clam", "Don't Be Shellfish");
         build.add("advancement.fishy_fiesta.interact_clam.desc", "Sneak up to a clam and take it's pearl which it forms while in water at night");
 
+        build.add("advancement.fishy_fiesta.obtain_any_cloud", "Living on Cloud Nine");
+        build.add("advancement.fishy_fiesta.obtain_any_cloud.desc", "Reel in any cloud block from sky fishing");
+
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
             String dyeString = StringUtils.capitalize(StringUtils.replace(StringUtils.replace(StringUtils.replace(colors.getName(),
@@ -435,6 +444,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.CARP_ROE.get(), "Small soft eggs that will grow into carp");
         //todo sandfish stuff
         addYT(build, FFBlocks.SANDFISH_ROE.get(), "Small soft eggs that will grow into sandfish");
+        //todo sea glass
+        //todo cloud blocks
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

@@ -91,6 +91,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.ILMENITE_GRATE.get());
 
         generator.createMultiface(FFBlocks.BARNACLES.get());
+
+        generator.createTrivialCube(FFBlocks.CLOUD_BLOCK.get());
+        generator.createTrivialCube(FFBlocks.RAINY_CLOUD_BLOCK.get());
+        generator.createTrivialCube(FFBlocks.STORMY_CLOUD_BLOCK.get());
     }
 
     @Override

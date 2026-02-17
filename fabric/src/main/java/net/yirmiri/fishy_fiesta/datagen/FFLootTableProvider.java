@@ -88,6 +88,9 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.SILVER_PEARL_BLOCK.get());
         dropSelf(FFBlocks.MURKY_PEARL_BLOCK.get());
         dropSelf(FFBlocks.ROSE_PEARL_BLOCK.get());
+        dropSelf(FFBlocks.SILVER_SEA_GLASS.get());
+        dropSelf(FFBlocks.MURKY_SEA_GLASS.get());
+        dropSelf(FFBlocks.ROSE_SEA_GLASS.get());
 
         dropSelf(FFBlocks.PUFFER_BLOCK.get());
 
@@ -145,6 +148,10 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.SMOOTH_ALGID_TETRITE.get());
         dropSelf(FFBlocks.SMOOTH_ALGID_TETRITE_STAIRS.get());
         add(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get(), createSlabItemTable(FFBlocks.SMOOTH_ALGID_TETRITE_SLAB.get()));
+
+        dropSelf(FFBlocks.CLOUD_BLOCK.get());
+        dropSelf(FFBlocks.RAINY_CLOUD_BLOCK.get());
+        dropSelf(FFBlocks.STORMY_CLOUD_BLOCK.get());
     }
 
     private void addDyedRiverRocks() {

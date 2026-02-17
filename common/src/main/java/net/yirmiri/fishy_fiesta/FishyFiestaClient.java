@@ -78,5 +78,10 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.DEAD_PILLAR_CORAL_WALL_FAN.get(), RenderType.cutout());
+
+        //TRANSLUCENT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SILVER_SEA_GLASS.get(), RenderType.translucent());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.MURKY_SEA_GLASS.get(), RenderType.translucent());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.ROSE_SEA_GLASS.get(), RenderType.translucent());
     }
 }

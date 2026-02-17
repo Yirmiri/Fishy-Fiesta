@@ -25,6 +25,9 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> PUFFER_BLOCK = register("puffer_block", () -> new PufferBlock(FFProperties.BlockP.PUFFER), true);
     public static final Supplier<Block> BARNACLES = register("barnacles", () -> new BarnaclesBlock(FFProperties.BlockP.BARNACLES), true);
+    public static final Supplier<Block> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new WeatherCloudBlock(null, 1.1F, FFProperties.BlockP.RAIN_CLOUD), true);
+    public static final Supplier<Block> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new WeatherCloudBlock(STORMY_CLOUD_BLOCK.get().defaultBlockState(), 0.35F, FFProperties.BlockP.RAIN_CLOUD), true);
+    public static final Supplier<Block> CLOUD_BLOCK = register("cloud_block", () -> new CloudBlock(RAINY_CLOUD_BLOCK.get().defaultBlockState(), FFProperties.BlockP.CLOUD), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);
@@ -53,6 +56,9 @@ public class FFBlocks {
     public static final Supplier<Block> SILVER_PEARL_BLOCK = register("silver_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
     public static final Supplier<Block> MURKY_PEARL_BLOCK = register("murky_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
     public static final Supplier<Block> ROSE_PEARL_BLOCK = register("rose_pearl_block", () -> new Block(FFProperties.BlockP.PEARL_BLOCK), true);
+    public static final Supplier<Block> SILVER_SEA_GLASS = register("silver_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
+    public static final Supplier<Block> MURKY_SEA_GLASS = register("murky_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
+    public static final Supplier<Block> ROSE_SEA_GLASS = register("rose_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

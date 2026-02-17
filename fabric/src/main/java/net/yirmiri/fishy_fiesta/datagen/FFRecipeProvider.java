@@ -218,6 +218,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerPearlLanternRecipe(exporter, FFBlocks.MURKY_PEARL_LANTERN.get(), FFItems.MURKY_PEARL.get());
         offerPearlLanternRecipe(exporter, FFBlocks.ROSE_PEARL_LANTERN.get(), FFItems.ROSE_PEARL.get());
 
+        offerSeaGlassRecipe(exporter, FFBlocks.SILVER_SEA_GLASS.get(), FFItems.SILVER_PEARL.get());
+        offerSeaGlassRecipe(exporter, FFBlocks.MURKY_SEA_GLASS.get(), FFItems.MURKY_PEARL.get());
+        offerSeaGlassRecipe(exporter, FFBlocks.ROSE_SEA_GLASS.get(), FFItems.ROSE_PEARL.get());
+
         createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFItems.SILVER_PEARL.get())
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
 
@@ -397,7 +401,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
     }
 
     public void offerPearlLanternRecipe(RecipeOutput exporter, ItemLike output, Item input) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 8)
                 .define('P', input).define('#', FFItems.ILMENITE_INGOT.get())
                 .pattern(" P ")
                 .pattern("P#P")
@@ -406,8 +410,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter);
     }
 
-    public void offerEnameledGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 8)
+    public void offerSeaGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 24)
                 .define('@', Items.GLASS).define('#', input)
                 .pattern("@@@")
                 .pattern("@#@")

@@ -185,5 +185,18 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_rose_pearl", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ROSE_PEARL.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_pearls");
+
+        AdvancementHolder obtain_any_cloud = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.CLOUD_BLOCK.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_any_cloud"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_any_cloud.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(root)
+                .addCriterion("obtain_cloud", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.CLOUD_BLOCK.get()))
+                .addCriterion("obtain_rain_cloud", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.RAINY_CLOUD_BLOCK.get()))
+                .addCriterion("obtain_storm_cloud", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.STORMY_CLOUD_BLOCK.get()))
+                .requirements(AdvancementRequirements.Strategy.OR)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_any_cloud");
     }
 }

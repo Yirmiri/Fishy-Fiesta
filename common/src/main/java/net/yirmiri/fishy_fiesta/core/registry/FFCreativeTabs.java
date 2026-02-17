@@ -140,6 +140,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MURKY_PEARL_BLOCK.get());
                         entry.accept(FFBlocks.ROSE_PEARL_BLOCK.get());
 
+                        entry.accept(FFBlocks.SILVER_SEA_GLASS.get());
+                        entry.accept(FFBlocks.MURKY_SEA_GLASS.get());
+                        entry.accept(FFBlocks.ROSE_SEA_GLASS.get());
+
                         entry.accept(FFBlocks.SILVER_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
@@ -153,6 +157,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
                         entry.accept(FFBlocks.MOSSY_SANDSTONE.get());
                         entry.accept(FFBlocks.MOSSY_CHISELED_SANDSTONE.get());
+                        entry.accept(FFBlocks.CLOUD_BLOCK.get());
+                        entry.accept(FFBlocks.RAINY_CLOUD_BLOCK.get());
+                        entry.accept(FFBlocks.STORMY_CLOUD_BLOCK.get());
 
                         //BLUEPETRA
                         entry.accept(FFBlocks.BLUEPETRA.get());
