@@ -13,7 +13,7 @@ public class FireFoodItem extends Item {
     @Override
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity livingEntity) {
         if (!livingEntity.fireImmune()) {
-            livingEntity.setRemainingFireTicks(livingEntity.getRemainingFireTicks() + 60);
+            livingEntity.igniteForTicks(70 + livingEntity.getRemainingFireTicks());
         }
         return super.finishUsingItem(stack, level, livingEntity);
     }
