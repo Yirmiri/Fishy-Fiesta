@@ -34,6 +34,8 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.RED_SNAPPER.get())
                 .add(FFEntities.CARBONFIN.get())
                 .add(FFEntities.AMEFISH.get())
+                .add(FFEntities.CARP.get())
+                .add(FFEntities.SANDFISH.get())
         ;
     }
 

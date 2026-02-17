@@ -1,13 +1,9 @@
 package net.yirmiri.fishy_fiesta.datagen;
 
 import net.minecraft.core.HolderLookup;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.BiomeTagsProvider;
-import net.minecraft.data.tags.TagsProvider;
 import net.minecraft.tags.BiomeTags;
-import net.minecraft.tags.TagEntry;
-import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 
@@ -43,6 +39,8 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendFishingInForest();
         appendBassSpawnsIn();
         appendRedSnapperSpawnsIn();
+        appendCarpSpawnsIn();
+        appendSandfishSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -59,10 +57,26 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     }
 
     //=====================SPAWNS=====================
+    private void appendSandfishSpawnsIn() {
+        tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+        ;
+    }
+
+    private void appendCarpSpawnsIn() {
+        tag(FFTags.BiomeT.CARP_SPAWNS_IN)
+                .add(Biomes.PLAINS)
+                .addOptionalTag(BiomeTags.IS_FOREST.location())
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
+        ;
+    }
+
     private void appendRedSnapperSpawnsIn() {
         tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
                 .addOptionalTag(BiomeTags.IS_JUNGLE.location())
+                .addOptionalTag(BiomeTags.HAS_OCEAN_RUIN_WARM.location())
         ;
     }
 
@@ -70,11 +84,13 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.BASS_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())
                 .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .add(Biomes.LUKEWARM_OCEAN)
         ;
     }
 
     private void appendGoldfishSpawnsIn() {
         tag(FFTags.BiomeT.GOLDFISH_SPAWNS_IN)
+                .add(Biomes.PLAINS)
                 .add(Biomes.RIVER)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
         ;

@@ -1,0 +1,17 @@
+{
+  "values": [
+    "minecraft:plains",
+    {
+      "id": "#minecraft:is_forest",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_river",
+      "required": false
+    },
+    {
+      "id": "#minecraft:has_structure/ruined_portal_swamp",
+      "required": false
+    }
+  ]
+}

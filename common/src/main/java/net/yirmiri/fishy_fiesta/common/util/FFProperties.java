@@ -88,6 +88,9 @@ public class FFProperties {
         public static final Item.Properties COOKED_RED_SNAPPER = new Item.Properties().food(FoodP.COOKED_RED_SNAPPER);
         public static final Item.Properties CARBONFIN = new Item.Properties().food(FoodP.CARBONFIN);
         public static final Item.Properties AMEFISH = new Item.Properties().food(FoodP.AMEFISH);
+        public static final Item.Properties CARP = new Item.Properties().food(FoodP.CARP);
+        public static final Item.Properties COOKED_CARP = new Item.Properties().food(FoodP.COOKED_CARP);
+        public static final Item.Properties SANDFISH = new Item.Properties().food(FoodP.SANDFISH);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -143,5 +146,8 @@ public class FFProperties {
         public static final FoodProperties COOKED_RED_SNAPPER = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties CARBONFIN = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
         public static final FoodProperties AMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.3F).build();
+        public static final FoodProperties CARP = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
+        public static final FoodProperties COOKED_CARP = new FoodProperties.Builder().nutrition(7).saturationModifier(0.7F).build();
+        public static final FoodProperties SANDFISH = new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build();
     }
 }

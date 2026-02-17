@@ -33,6 +33,34 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
 
     @Override
     public void generate(BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+        //CARP
+        builder.accept(FFEntities.SANDFISH.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.SANDFISH.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+                .withPool(LootPool.lootPool()
+                        .setRolls(UniformGenerator.between(1.0F, 2.0F))
+                        .add(LootItem.lootTableItem(Items.SAND))
+                        .when(LootItemRandomChanceCondition.randomChance(0.66F)))
+        );
+
+        //CARP
+        builder.accept(FFEntities.CARP.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.CARP.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+                .withPool(LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(Items.BONE_MEAL))
+                        .when(LootItemRandomChanceCondition.randomChance(0.05F)))
+        );
+
         //AMEFISH
         builder.accept(FFEntities.AMEFISH.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool()

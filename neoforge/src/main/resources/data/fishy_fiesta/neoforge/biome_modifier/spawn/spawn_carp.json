@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:carp_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:carp",
+    "minCount": 2,
+    "maxCount": 4,
+    "weight": 12
+  }
+}

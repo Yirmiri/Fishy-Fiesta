@@ -191,6 +191,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.BASS_ROE.get(), "Bass Roe");
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
         build.add(FFBlocks.AMEFISH_ROE.get(), "Amefish Roe");
+        build.add(FFBlocks.CARP_ROE.get(), "Carp Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -245,6 +246,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.AMEFISH.get(), "Amefish");
         build.add(FFItems.AMEFISH_BUCKET.get(), "Bucket of Amefish");
         build.add(FFItems.AMEFISH_SPAWN_EGG.get(), "Amefish Spawn Egg");
+        build.add(FFItems.CARP.get(), "Raw Carp");
+        build.add(FFItems.COOKED_CARP.get(), "Cooked Carp");
+        build.add(FFItems.CARP_BUCKET.get(), "Bucket of Carp");
+        build.add(FFItems.CARP_SPAWN_EGG.get(), "Carp Spawn Egg");
+        build.add(FFItems.SANDFISH.get(), "Sandfish");
+        build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
+        build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -255,6 +263,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.red_snapper", "Red Snapper");
         build.add("entity.fishy_fiesta.carbonfin", "Carbonfin");
         build.add("entity.fishy_fiesta.amefish", "Amefish");
+        build.add("entity.fishy_fiesta.carp", "Carp");
+        build.add("entity.fishy_fiesta.sandfish", "Sandfish");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -421,6 +431,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.CARBONFIN_ROE.get(), "Small soft eggs that will grow into carbonfin");
         //todo amefish stuff
         addYT(build, FFBlocks.AMEFISH_ROE.get(), "Small soft eggs that will grow into amefish");
+        //todo carp stuff
+        addYT(build, FFBlocks.CARP_ROE.get(), "Small soft eggs that will grow into carp");
+        //todo sandfish stuff
+        addYT(build, FFBlocks.SANDFISH_ROE.get(), "Small soft eggs that will grow into sandfish");
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

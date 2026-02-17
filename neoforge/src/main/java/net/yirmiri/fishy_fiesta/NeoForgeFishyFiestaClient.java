@@ -14,6 +14,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -22,6 +24,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
@@ -58,6 +62,8 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.RED_SNAPPER.get(), RedSnapperRenderer::new);
         event.registerEntityRenderer(FFEntities.CARBONFIN.get(), CarbonfinRenderer::new);
         event.registerEntityRenderer(FFEntities.AMEFISH.get(), AmefishRenderer::new);
+        event.registerEntityRenderer(FFEntities.CARP.get(), CarpRenderer::new);
+        event.registerEntityRenderer(FFEntities.SANDFISH.get(), SandfishRenderer::new);
     }
 
     @SubscribeEvent
@@ -70,5 +76,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.RED_SNAPPER, RedSnapperModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.CARBONFIN, CarbonfinModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.AMEFISH, AmefishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.CARP, CarpModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.SANDFISH, SandfishModel::createBodyLayer);
     }
 }

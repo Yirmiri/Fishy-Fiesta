@@ -1,6 +1,6 @@
-// 1.21.1	2026-02-16T13:30:45.2513742	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21.1	2026-02-17T02:25:14.8180293	Fishy Fiesta/minecraft:fishing Loot Table
 e99b0a1d1f254a22d4450596721d32e523517627 data\fishy_fiesta\loot_table\gameplay\fishing\sky_crates.json
-b86af74ade77682f439cfb90fce02da5334eaf60 data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest_fish.json
+e477cf709ca53349bc236beffcba1a41fe563c95 data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest_fish.json
 6eb9a01d0b9614f54e99ee634d52292779c0c4ad data\fishy_fiesta\loot_table\gameplay\fishing\underground_crates.json
 391031d58c08944576f075c9a2e9db3cb24f11fd data\fishy_fiesta\loot_table\gameplay\fishing\generic_treasure.json
 4fe96eefdc680a21f3b29eece0ffef4d3ca6136a data\fishy_fiesta\loot_table\gameplay\fishing\generic_junk.json

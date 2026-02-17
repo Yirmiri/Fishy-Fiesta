@@ -31,6 +31,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_carp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:carp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_cod": {
       "conditions": {
         "items": [
@@ -96,6 +106,16 @@
         "items": [
           {
             "items": "minecraft:salmon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_sandfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sandfish"
           }
         ]
       },
@@ -171,6 +191,12 @@
     ],
     [
       "obtain_amefish"
+    ],
+    [
+      "obtain_carp"
+    ],
+    [
+      "obtain_sandfish"
     ]
   ],
   "sends_telemetry_event": true

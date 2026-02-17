@@ -108,6 +108,17 @@ public class FFItems {
     public static final Supplier<Item> AMEFISH = register("amefish", () -> new Item(FFProperties.ItemP.AMEFISH));
     public static final Supplier<Item> AMEFISH_BUCKET = register("amefish_bucket", () -> new MobBucketItem(FFEntities.AMEFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //CARP
+    public static final Supplier<Item> CARP_SPAWN_EGG = register("carp_spawn_egg", () -> new SpawnEggItem(FFEntities.CARP.get(), 0x979b68, 0xd0cb9f, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> CARP = register("carp", () -> new Item(FFProperties.ItemP.CARP));
+    public static final Supplier<Item> COOKED_CARP = register("cooked_carp", () -> new Item(FFProperties.ItemP.COOKED_CARP));
+    public static final Supplier<Item> CARP_BUCKET = register("carp_bucket", () -> new MobBucketItem(FFEntities.CARP.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    
+    //SANDFISH
+    public static final Supplier<Item> SANDFISH_SPAWN_EGG = register("sandfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SANDFISH.get(), 0xc09c73, 0xe7e4bb, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SANDFISH = register("sandfish", () -> new Item(FFProperties.ItemP.SANDFISH));
+    public static final Supplier<Item> SANDFISH_BUCKET = register("sandfish_bucket", () -> new MobBucketItem(FFEntities.SANDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);
     }

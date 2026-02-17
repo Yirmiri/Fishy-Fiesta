@@ -13,10 +13,12 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
@@ -39,6 +41,8 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.RED_SNAPPER.get(), RedSnapperEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.CARBONFIN.get(), CarbonfinEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.AMEFISH.get(), AmefishEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CARP.get(), CarpEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -68,6 +72,14 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
                 FFEntities.AMEFISH.get(), 2, 1, 3);
         SpawnPlacements.register(FFEntities.AMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, AmefishEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.CARP_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.CARP.get(), 3, 2, 4);
+        SpawnPlacements.register(FFEntities.CARP.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, CarpEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.SANDFISH.get(), 4, 1, 1);
+        SpawnPlacements.register(FFEntities.SANDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SandfishEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

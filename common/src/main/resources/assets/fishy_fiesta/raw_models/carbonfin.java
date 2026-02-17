@@ -8,12 +8,16 @@ public class carbonfin<T extends Entity> extends EntityModel<T> {
 	public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(new ResourceLocation("modid", "carbonfin"), "main");
 	private final ModelPart root;
 	private final ModelPart head;
+	private final ModelPart right_fin;
+	private final ModelPart left_fin;
 	private final ModelPart body;
 	private final ModelPart tail;
 
 	public carbonfin(ModelPart root) {
 		this.root = root.getChild("root");
 		this.head = this.root.getChild("head");
+		this.right_fin = this.head.getChild("right_fin");
+		this.left_fin = this.head.getChild("left_fin");
 		this.body = this.root.getChild("body");
 		this.tail = this.root.getChild("tail");
 	}
@@ -24,9 +28,11 @@ public class carbonfin<T extends Entity> extends EntityModel<T> {
 
 		PartDefinition root = partdefinition.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offset(0.0F, 25.5F, -2.0F));
 
-		PartDefinition head = root.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 10).addBox(-4.0F, -1.5F, -3.0F, 8.0F, 3.0F, 3.0F, new CubeDeformation(0.0F))
-		.texOffs(10, 0).addBox(4.0F, 0.5F, -2.0F, 3.0F, 0.0F, 4.0F, new CubeDeformation(0.0F))
-		.texOffs(16, 0).addBox(-7.0F, 0.5F, -2.0F, 3.0F, 0.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -1.5F, 0.0F));
+		PartDefinition head = root.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 10).addBox(-4.0F, -1.5F, -3.0F, 8.0F, 3.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -1.5F, 0.0F));
+
+		PartDefinition right_fin = head.addOrReplaceChild("right_fin", CubeListBuilder.create().texOffs(16, 0).addBox(-3.0F, 0.0F, -1.0F, 3.0F, 0.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(-4.0F, 0.5F, -1.0F));
+
+		PartDefinition left_fin = head.addOrReplaceChild("left_fin", CubeListBuilder.create().texOffs(10, 0).addBox(0.0F, 0.0F, -1.0F, 3.0F, 0.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(4.0F, 0.5F, -1.0F));
 
 		PartDefinition body = root.addOrReplaceChild("body", CubeListBuilder.create().texOffs(0, 0).addBox(-2.0F, -2.0F, -3.0F, 4.0F, 4.0F, 6.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -2.0F, 3.0F));
 

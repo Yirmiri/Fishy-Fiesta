@@ -14,6 +14,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -22,6 +24,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
@@ -58,6 +62,12 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.AMEFISH.get(), AmefishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.AMEFISH, AmefishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.CARP.get(), CarpRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CARP, CarpModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.SANDFISH.get(), SandfishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SANDFISH, SandfishModel::createBodyLayer);
     }
 
     public static void registerEvilFish() {

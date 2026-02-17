@@ -66,6 +66,9 @@ public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> {
 
         this.tail.yRot = -speedFactor * 0.2F * Mth.sin(0.4F * ageInTicks);
         this.tail_fin.yRot = -speedFactor * 0.45F * Mth.sin(0.4F * ageInTicks);
+
+        this.right_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.2F * ageInTicks - 1.2f) - 0.8727F;
+        this.left_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.2F * ageInTicks - 1.2f) + 0.8727F;
     }
 
     @Override

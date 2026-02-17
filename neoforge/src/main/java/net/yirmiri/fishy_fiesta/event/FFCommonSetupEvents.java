@@ -10,10 +10,12 @@ import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -33,9 +35,11 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.GOLDFISH.get(), GoldfishEntity.createAttributes().build());
         event.put(FFEntities.TETRA.get(), TetraEntity.createAttributes().build());
         event.put(FFEntities.BASS.get(), BassEntity.createAttributes().build());
-        event.put(FFEntities.RED_SNAPPER.get(), BassEntity.createAttributes().build());
-        event.put(FFEntities.CARBONFIN.get(), BassEntity.createAttributes().build());
-        event.put(FFEntities.AMEFISH.get(), BassEntity.createAttributes().build());
+        event.put(FFEntities.RED_SNAPPER.get(), RedSnapperEntity.createAttributes().build());
+        event.put(FFEntities.CARBONFIN.get(), CarbonfinEntity.createAttributes().build());
+        event.put(FFEntities.AMEFISH.get(), AmefishEntity.createAttributes().build());
+        event.put(FFEntities.CARP.get(), CarpEntity.createAttributes().build());
+        event.put(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -60,5 +64,11 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.AMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 AmefishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.CARP.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                CarpEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.SANDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                SandfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

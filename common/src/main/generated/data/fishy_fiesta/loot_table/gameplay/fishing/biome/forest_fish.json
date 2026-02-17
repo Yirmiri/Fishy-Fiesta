@@ -11,6 +11,11 @@
         },
         {
           "type": "minecraft:item",
+          "name": "fishy_fiesta:carp",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
           "name": "fishy_fiesta:bass",
           "weight": 45
         }

@@ -66,6 +66,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.BASS_BUCKET.get());
                         entry.accept(FFItems.BASS_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.CARP.get());
+                        entry.accept(FFItems.COOKED_CARP.get());
+                        entry.accept(FFItems.CARP_BUCKET.get());
+                        entry.accept(FFItems.CARP_SPAWN_EGG.get());
+
                         entry.accept(FFItems.RED_SNAPPER.get());
                         entry.accept(FFItems.COOKED_RED_SNAPPER.get());
                         entry.accept(FFItems.RED_SNAPPER_BUCKET.get());
@@ -74,6 +79,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.SANDFISH.get());
+                        entry.accept(FFItems.SANDFISH_BUCKET.get());
+                        entry.accept(FFItems.SANDFISH_SPAWN_EGG.get());
 
                         entry.accept(FFItems.SACABAMBASPIS.get());
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
@@ -96,8 +105,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MACKEREL_ROE.get());
                         entry.accept(FFBlocks.GOLDFISH_ROE.get());
                         entry.accept(FFBlocks.BASS_ROE.get());
+                        entry.accept(FFBlocks.CARP_ROE.get());
                         entry.accept(FFBlocks.RED_SNAPPER_ROE.get());
                         entry.accept(FFBlocks.TETRA_ROE.get());
+                        entry.accept(FFBlocks.SANDFISH_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
                         entry.accept(FFBlocks.CARBONFIN_ROE.get());

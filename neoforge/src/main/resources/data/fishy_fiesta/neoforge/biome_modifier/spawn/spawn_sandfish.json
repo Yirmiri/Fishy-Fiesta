@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:sandfish_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:sandfish",
+    "minCount": 1,
+    "maxCount": 1,
+    "weight": 14
+  }
+}

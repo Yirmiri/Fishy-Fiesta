@@ -171,6 +171,12 @@ public class FFBlocks {
     public static final Supplier<Block> AMEFISH_ROE = register("amefish_roe", () -> new RoeBlock(FFEntities.AMEFISH::get,
             1, 3, 9600, FFProperties.BlockP.CRYSTAL_ROE), true);
 
+    public static final Supplier<Block> CARP_ROE = register("carp_roe", () -> new RoeBlock(FFEntities.CARP::get,
+            2, 4, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> SANDFISH_ROE = register("sandfish_roe", () -> new RoeBlock(FFEntities.SANDFISH::get,
+            1, 2, 6000, FFProperties.BlockP.ROE), true);
+
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
     public static final Supplier<Block> DEAD_SUN_CORAL_FAN = register("dead_sun_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
