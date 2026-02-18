@@ -197,6 +197,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFBlocks.SANDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.DEBUG_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.KINDLEFIN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.PINEAPPLE_SLICE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

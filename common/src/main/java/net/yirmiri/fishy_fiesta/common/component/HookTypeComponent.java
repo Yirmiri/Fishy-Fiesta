@@ -28,28 +28,30 @@ public record HookTypeComponent(HookMaterial material) {
     }
 
     public enum HookMaterial {
-        DEBUG(() -> new ItemStack(FFItems.DEBUG_HOOK.get()), "debug", ChatFormatting.LIGHT_PURPLE, SoundEvents.ALLAY_AMBIENT_WITH_ITEM),
-        IRON(() -> new ItemStack(FFItems.IRON_HOOK.get()), "iron", ChatFormatting.WHITE, SoundEvents.COPPER_PLACE),
-        GOLDEN(() -> new ItemStack(FFItems.GOLDEN_HOOK.get()), "golden", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE),
-        COPPER(() -> new ItemStack(FFItems.COPPER_HOOK.get()), "copper", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE),
-        ILMENITE(() -> new ItemStack(FFItems.ILMENITE_HOOK.get()), "ilmenite", ChatFormatting.BLUE, SoundEvents.NETHERITE_BLOCK_PLACE),
-        CORRODED(() -> new ItemStack(FFItems.CORRODED_HOOK.get()), "corroded", ChatFormatting.GRAY, SoundEvents.COPPER_TRAPDOOR_OPEN),
-        AMETHYST(() -> new ItemStack(FFItems.AMETHYST_HOOK.get()), "amethyst", ChatFormatting.LIGHT_PURPLE, SoundEvents.AMETHYST_BLOCK_PLACE),
-        PRISMATIC(() -> new ItemStack(FFItems.PRISMATIC_HOOK.get()), "prismatic", ChatFormatting.AQUA, SoundEvents.AMETHYST_BLOCK_PLACE),
-        OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, SoundEvents.STONE_PLACE),
-        PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, SoundEvents.AMETHYST_BLOCK_PLACE),
+        DEBUG(() -> new ItemStack(FFItems.DEBUG_HOOK.get()), "debug", ChatFormatting.LIGHT_PURPLE, SoundEvents.ALLAY_AMBIENT_WITH_ITEM, false), //not true so it can fish in water
+        IRON(() -> new ItemStack(FFItems.IRON_HOOK.get()), "iron", ChatFormatting.WHITE, SoundEvents.COPPER_PLACE, false),
+        GOLDEN(() -> new ItemStack(FFItems.GOLDEN_HOOK.get()), "golden", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE, false),
+        COPPER(() -> new ItemStack(FFItems.COPPER_HOOK.get()), "copper", ChatFormatting.GOLD, SoundEvents.COPPER_PLACE, false),
+        ILMENITE(() -> new ItemStack(FFItems.ILMENITE_HOOK.get()), "ilmenite", ChatFormatting.BLUE, SoundEvents.NETHERITE_BLOCK_PLACE, false),
+        CORRODED(() -> new ItemStack(FFItems.CORRODED_HOOK.get()), "corroded", ChatFormatting.GRAY, SoundEvents.COPPER_TRAPDOOR_OPEN, false),
+        AMETHYST(() -> new ItemStack(FFItems.AMETHYST_HOOK.get()), "amethyst", ChatFormatting.LIGHT_PURPLE, SoundEvents.AMETHYST_BLOCK_PLACE, false),
+        PRISMATIC(() -> new ItemStack(FFItems.PRISMATIC_HOOK.get()), "prismatic", ChatFormatting.AQUA, SoundEvents.AMETHYST_BLOCK_PLACE, false),
+        OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, SoundEvents.STONE_PLACE, true),
+        PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         ;
 
         private final Supplier<ItemStack> hookType;
         private final String tooltip;
         private final ChatFormatting tooltipColor;
         private final SoundEvent soundEvent;
+        private final boolean lavaFish;
 
-        HookMaterial(Supplier<ItemStack> hookType, String tooltip, ChatFormatting tooltipColor, SoundEvent soundEvent) {
+        HookMaterial(Supplier<ItemStack> hookType, String tooltip, ChatFormatting tooltipColor, SoundEvent soundEvent, boolean lavaFish) {
             this.hookType = hookType;
             this.tooltip = tooltip;
             this.tooltipColor = tooltipColor;
             this.soundEvent = soundEvent;
+            this.lavaFish = lavaFish;
         }
 
         public Supplier<ItemStack> getHookType() {
@@ -66,6 +68,10 @@ public record HookTypeComponent(HookMaterial material) {
 
         public SoundEvent getSoundEvent() {
             return this.soundEvent;
+        }
+
+        public boolean canLavaFish() {
+            return this.lavaFish;
         }
 
         public static final Codec<HookMaterial> CODEC = Codec.STRING.xmap(HookMaterial::valueOf, HookMaterial::name);

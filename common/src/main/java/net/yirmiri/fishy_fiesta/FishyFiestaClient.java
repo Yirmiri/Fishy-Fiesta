@@ -3,13 +3,7 @@ package net.yirmiri.fishy_fiesta;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.util.RandomSource;
-import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
-import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
-import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
-import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
-import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
-import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 
 import java.util.Calendar;
 
@@ -23,6 +17,8 @@ public class FishyFiestaClient {
 //        RLServices.loadClient().registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
 
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PINEAPPLE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.PINEAPPLE_CROWN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SANDFISH_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.CARP_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.AMEFISH_ROE.get(), RenderType.cutout());

@@ -1,13 +1,13 @@
 package net.yirmiri.fishy_fiesta.core.mixin;
 
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.level.NaturalSpawner;
 import net.yirmiri.fishy_fiesta.common.effect.WardingEffect;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import net.minecraft.world.level.NaturalSpawner;
-import net.minecraft.server.level.ServerLevel;
 
 @Mixin(NaturalSpawner.class)
 public class NaturalSpawnerMixin {

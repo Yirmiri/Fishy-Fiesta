@@ -24,7 +24,6 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.yirmiri.fishy_fiesta.common.advancement.DoubleFishAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.LavaFishingAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
@@ -68,7 +67,7 @@ public abstract class FishingHookMixin {
     }
 
     private boolean isLavaFishing() {
-        return getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN || getHookMaterial() == HookTypeComponent.HookMaterial.DEBUG;
+        return getHookMaterial() != null && getHookMaterial().canLavaFish();
     }
 
     @ModifyVariable(method = "retrieve(Lnet/minecraft/world/item/ItemStack;)I", at = @At(value = "STORE", ordinal = 0))
@@ -99,7 +98,7 @@ public abstract class FishingHookMixin {
             return original;
         }
 
-        if (component != null && component.getMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN) {
+        if (component != null && component.getMaterial().canLavaFish()) {
             if (level.getBiome(pos).is(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)) {
                 ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
                 if (key != null) {
@@ -271,7 +270,7 @@ public abstract class FishingHookMixin {
     @Redirect(method = { "tick", "catchingFish", "getOpenWaterTypeForBlock" }, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z"))
     private boolean fishyFiesta$maRodLikesDaLava(FluidState state, net.minecraft.tags.TagKey<?> tag) {
         if (!(getHookMaterial() == HookTypeComponent.HookMaterial.OBSIDIAN) && state.is(FluidTags.WATER)) return true;
-        return isLavaFishing() && state.is(FluidTags.LAVA);
+        return (isLavaFishing() || getHookMaterial() == HookTypeComponent.HookMaterial.DEBUG) && state.is(FluidTags.LAVA);
     }
 
     @Redirect(method = "getOpenWaterTypeForBlock", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/state/BlockState;getFluidState()Lnet/minecraft/world/level/material/FluidState;"))
@@ -281,7 +280,7 @@ public abstract class FishingHookMixin {
 
     @Redirect(method = "catchingFish", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/projectile/FishingHook;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"))
     private void fishyFiesta$lavaSound(FishingHook instance, SoundEvent sound, float volume, float pitch) {
-        if (isLavaFishing() && hook.isInLava() && sound == SoundEvents.FISHING_BOBBER_SPLASH) {
+        if ((isLavaFishing() || getHookMaterial() == HookTypeComponent.HookMaterial.DEBUG) && hook.isInLava() && sound == SoundEvents.FISHING_BOBBER_SPLASH) {
             instance.playSound(SoundEvents.LAVA_POP, volume + 0.5F, pitch + 0.2F); //todo sound design
             return;
         }
@@ -291,7 +290,7 @@ public abstract class FishingHookMixin {
     @Redirect(method = "catchingFish", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/level/ServerLevel;sendParticles(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I"))
     private int fishyFiesta$lavaParticles(ServerLevel level, ParticleOptions particle, double x, double y, double z, int count, double dx, double dy, double dz, double speed) {
         //todo particle textures
-        if (isLavaFishing() && hook.isInLava()) {
+        if ((isLavaFishing() || getHookMaterial() == HookTypeComponent.HookMaterial.DEBUG) && hook.isInLava()) {
             return level.sendParticles(ParticleTypes.FLAME, x, y, z, count, dx, dy, dz, speed);
         }
         return level.sendParticles(particle, x, y, z, count, dx, dy, dz, speed);

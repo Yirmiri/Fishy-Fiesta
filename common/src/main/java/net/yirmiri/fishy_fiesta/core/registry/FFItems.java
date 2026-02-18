@@ -27,12 +27,15 @@ public class FFItems {
 
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
-    public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_WATER_BUCKET = register("ilmenite_water_bucket", () -> new IlmeniteBucketItem(0x345fda, Fluids.WATER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //FOODS
+    public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
+    public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new Item(FFProperties.ItemP.PINEAPPLE_SLICE));
 
     //TOOLS
     public static final Supplier<Item> PRISMATIC_PICKAXE = register("prismatic_pickaxe", () -> new PrismaticPickaxe(FFTiers.PRISMATIC, FFProperties.ItemP.PRISMATIC_PICKAXE));

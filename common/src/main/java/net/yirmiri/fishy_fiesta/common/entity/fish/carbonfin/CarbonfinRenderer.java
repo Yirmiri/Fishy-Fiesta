@@ -8,7 +8,6 @@ import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 public class CarbonfinRenderer extends MobRenderer<CarbonfinEntity, CarbonfinModel<CarbonfinEntity>> {

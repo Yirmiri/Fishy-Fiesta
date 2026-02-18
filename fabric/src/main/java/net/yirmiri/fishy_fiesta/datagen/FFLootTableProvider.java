@@ -6,14 +6,19 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.MultifaceBlock;
+import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
+import net.minecraft.world.level.storage.loot.functions.LimitCount;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
@@ -30,6 +35,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
+        HolderLookup.RegistryLookup<Enchantment> registryLookup = registries.lookupOrThrow(Registries.ENCHANTMENT);
+
         add(FFBlocks.BARNACLES.get(), this::createNormalMultifaceBlockDrops);
 
         dropSelf(FFBlocks.ILMENITE_GRATE.get());
@@ -152,6 +159,13 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.CLOUD_BLOCK.get());
         dropSelf(FFBlocks.RAINY_CLOUD_BLOCK.get());
         dropSelf(FFBlocks.STORMY_CLOUD_BLOCK.get());
+
+        add(FFBlocks.PINEAPPLE.get(), (block) -> createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem.lootTableItem(FFItems.PINEAPPLE_SLICE.get())
+                .apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 4.0F)))
+                .apply(ApplyBonusCount.addUniformBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))
+                .apply(LimitCount.limitCount(IntRange.upperBound(6))))));
+
+        dropSelf(FFBlocks.PINEAPPLE_CROWN.get());
     }
 
     private void addDyedRiverRocks() {

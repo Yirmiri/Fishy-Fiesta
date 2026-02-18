@@ -31,7 +31,6 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.yirmiri.fishy_fiesta.common.advancement.InteractClamAdvancement;
-import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
 import net.yirmiri.fishy_fiesta.common.block.enums.PearlState;
 import net.yirmiri.fishy_fiesta.core.init.FFDamageTypes;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;

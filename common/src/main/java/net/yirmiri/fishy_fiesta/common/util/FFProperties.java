@@ -13,9 +13,9 @@ import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.PrismaticPickaxe;
+import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
-import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 
 public class FFProperties {
     public static class BlockP {
@@ -45,6 +45,8 @@ public class FFProperties {
         public static final BlockBehaviour.Properties CLOUD = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(0.5F).noOcclusion().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false);
         public static final BlockBehaviour.Properties RAIN_CLOUD = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(0.5F).noOcclusion().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false).randomTicks();
         public static final BlockBehaviour.Properties SEA_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(1.0F);
+        public static final BlockBehaviour.Properties PINEAPPLE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
+        public static final BlockBehaviour.Properties SHORT_GRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).offsetType(BlockBehaviour.OffsetType.NONE);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
@@ -77,6 +79,7 @@ public class FFProperties {
 
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
+        public static final Item.Properties PINEAPPLE_SLICE = new Item.Properties().food(FoodP.PINEAPPLE_SLICE);
 
         //FISH
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
@@ -140,6 +143,7 @@ public class FFProperties {
     public static class FoodP {
         //MISC
         public static final FoodProperties COOKED_ROE = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).fast().build();
+        public static final FoodProperties PINEAPPLE_SLICE = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5F).fast().build();
 
         //FISH
         public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();

@@ -10,8 +10,6 @@ import net.minecraft.world.item.ItemStack;
 import net.yirmiri.fishy_fiesta.common.item.IlmeniteBucketItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
-import net.yirmiri.fishy_fiesta.core.registry.FFItems;
-import org.spongepowered.asm.mixin.Debug;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;

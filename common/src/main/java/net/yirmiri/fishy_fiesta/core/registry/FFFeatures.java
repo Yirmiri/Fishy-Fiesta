@@ -4,7 +4,10 @@ import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.worldgen.feature.*;
+import net.yirmiri.fishy_fiesta.common.worldgen.feature.BluepetraBoulderFeature;
+import net.yirmiri.fishy_fiesta.common.worldgen.feature.DuneSlopeFeature;
+import net.yirmiri.fishy_fiesta.common.worldgen.feature.HydrothermalVentFeature;
+import net.yirmiri.fishy_fiesta.common.worldgen.feature.SingleClamFeature;
 
 import java.util.function.Supplier;
 

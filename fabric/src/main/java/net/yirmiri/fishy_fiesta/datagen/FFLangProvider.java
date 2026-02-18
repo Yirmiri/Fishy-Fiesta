@@ -200,6 +200,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.CLOUD_BLOCK.get(), "Cloud Block");
         build.add(FFBlocks.RAINY_CLOUD_BLOCK.get(), "Rainy Cloud Block");
         build.add(FFBlocks.STORMY_CLOUD_BLOCK.get(), "Stormy Cloud Block");
+        build.add(FFBlocks.PINEAPPLE.get(), "Pineapple");
+        build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -263,6 +265,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
         build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
         build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
+        build.add(FFItems.PINEAPPLE_SLICE.get(), "Pineapple Slice");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -454,6 +457,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo sea glass
         //todo cloud blocks
         //todo kindlefin
+        //todo pineapple stuff
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

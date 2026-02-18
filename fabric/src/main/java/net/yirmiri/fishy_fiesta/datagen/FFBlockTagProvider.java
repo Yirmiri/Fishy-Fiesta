@@ -20,11 +20,11 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     protected void addTags(HolderLookup.Provider arg) {
         appendMineableWithPickaxe();
         appendWalls();
+        appendMineableWithAxe();
         appendReplaceable();
         appendMineableWithShovel();
         appendSand();
         appendMineableWithHoe();
-        appendMineableWithAxe();
         appendRoe();
         appendNeedsIronTool();
         appendIlmeniteOreReplaceable();
@@ -218,6 +218,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CRATE.get())
                 .add(FFBlocks.MOSSY_CRATE.get())
                 .add(FFBlocks.CHAINED_CRATE.get())
+                .add(FFBlocks.PINEAPPLE.get())
         ;
     }
 

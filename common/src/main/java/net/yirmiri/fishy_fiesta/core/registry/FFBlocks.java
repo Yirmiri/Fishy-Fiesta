@@ -28,6 +28,8 @@ public class FFBlocks {
     public static final Supplier<Block> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new WeatherCloudBlock(null, 1.1F, FFProperties.BlockP.RAIN_CLOUD), true);
     public static final Supplier<Block> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new WeatherCloudBlock(STORMY_CLOUD_BLOCK.get().defaultBlockState(), 0.35F, FFProperties.BlockP.RAIN_CLOUD), true);
     public static final Supplier<Block> CLOUD_BLOCK = register("cloud_block", () -> new CloudBlock(RAINY_CLOUD_BLOCK.get().defaultBlockState(), FFProperties.BlockP.CLOUD), true);
+    public static final Supplier<Block> PINEAPPLE = register("pineapple", () -> new PineappleBlock(FFProperties.BlockP.PINEAPPLE), true);
+    public static final Supplier<Block> PINEAPPLE_CROWN = register("pineapple_crown", () -> new PineappleCrownBlock(FFProperties.BlockP.SHORT_GRASS), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);

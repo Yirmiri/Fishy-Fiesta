@@ -15,7 +15,6 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.phys.BlockHitResult;
 import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
-import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 public class RustyOpenableCrateBlock extends OpenableCrateBlock {
     private final TagKey<Item> itemTag;

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "crown=true": {
+      "model":  "fishy_fiesta:block/pineapple"
+    },
+    "crown=false": {
+      "model":  "fishy_fiesta:block/pineapple_bald"
+    }
+  }
+}
