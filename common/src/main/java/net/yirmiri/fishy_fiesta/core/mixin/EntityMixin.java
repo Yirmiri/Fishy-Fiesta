@@ -47,7 +47,7 @@ public class EntityMixin {
             HookTypeComponent material = rod.get(FFComponents.HOOK_TYPE.get());
             if (material == null) return false;
 
-            return material.getMaterial().canLavaFish();
+            return material.getMaterial().canLavaFish() || material.getMaterial() == HookTypeComponent.HookMaterial.DEBUG;
         }
         else return false;
     }

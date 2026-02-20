@@ -43,7 +43,7 @@ public class PineappleBlock extends Block implements SimpleWaterloggedBlock {
     public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
         if (stack.getItem() instanceof ShearsItem && state.getValue(CROWN)) {
             if (!level.isClientSide) {
-                level.setBlock(pos, state.setValue(CROWN, true), 2);
+                level.setBlock(pos, state.setValue(CROWN, false), 2);
                 level.playSound(null, pos, SoundEvents.SHEEP_SHEAR, SoundSource.BLOCKS, 1.0F, 1.0F);
                 popResource(level, pos, new ItemStack(FFBlocks.PINEAPPLE_CROWN.get()));
 
