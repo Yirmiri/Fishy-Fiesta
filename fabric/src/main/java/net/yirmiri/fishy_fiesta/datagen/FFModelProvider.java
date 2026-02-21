@@ -198,6 +198,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.DEBUG_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.KINDLEFIN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.PINEAPPLE_SLICE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.WAVETIDE_POTTERY_SHERD.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

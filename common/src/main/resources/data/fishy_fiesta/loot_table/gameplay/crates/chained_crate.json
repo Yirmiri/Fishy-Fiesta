@@ -167,7 +167,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:angler_pottery_sherd",
+          "name": "fishy_fiesta:wavetide_pottery_sherd",
           "weight": 20,
           "quality": 1
         },

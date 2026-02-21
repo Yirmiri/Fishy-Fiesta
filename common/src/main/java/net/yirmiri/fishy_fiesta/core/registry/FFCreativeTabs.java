@@ -47,6 +47,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+                        entry.accept(FFItems.WAVETIDE_POTTERY_SHERD.get());
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
 
                         entry.accept(FFBlocks.PINEAPPLE.get());

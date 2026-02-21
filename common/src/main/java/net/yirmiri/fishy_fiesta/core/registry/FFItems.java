@@ -55,6 +55,18 @@ public class FFItems {
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));
 
+    //INGREDIENTS
+    public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
+    public static final Supplier<Item> MURKY_PEARL = register("murky_pearl", () -> new Item(FFProperties.ItemP.RARE));
+    public static final Supplier<Item> ROSE_PEARL = register("rose_pearl", () -> new Item(FFProperties.ItemP.EPIC));
+    public static final Supplier<Item> RAW_ILMENITE = register("raw_ilmenite", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> ILMENITE_INGOT = register("ilmenite_ingot", () -> new Item(FFProperties.ItemP.GENERIC));
+
+    //COLLECTABLES
+    public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));
+    public static final Supplier<Item> MEANDER_BANNER_PATTERN = register("meander_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNCOMMON_UNSTACKABLE));
+    public static final Supplier<Item> WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", () -> new Item(FFProperties.ItemP.GENERIC));
+
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> PILLAR_CORAL_FAN = register("pillar_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.PILLAR_CORAL_FAN.get(), FFBlocks.PILLAR_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
@@ -66,17 +78,6 @@ public class FFItems {
     public static final Supplier<Item> DEAD_LEAF_CORAL_FAN = register("dead_leaf_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_LEAF_CORAL_FAN.get(), FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> DEAD_HAMMER_CORAL_FAN = register("dead_hammer_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
-
-    //INGREDIENTS
-    public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
-    public static final Supplier<Item> MURKY_PEARL = register("murky_pearl", () -> new Item(FFProperties.ItemP.RARE));
-    public static final Supplier<Item> ROSE_PEARL = register("rose_pearl", () -> new Item(FFProperties.ItemP.EPIC));
-    public static final Supplier<Item> RAW_ILMENITE = register("raw_ilmenite", () -> new Item(FFProperties.ItemP.GENERIC));
-    public static final Supplier<Item> ILMENITE_INGOT = register("ilmenite_ingot", () -> new Item(FFProperties.ItemP.GENERIC));
-
-    //COLLECTABLES
-    public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));
-    public static final Supplier<Item> MEANDER_BANNER_PATTERN = register("meander_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNCOMMON_UNSTACKABLE));
 
     //MACKEREL
     public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));

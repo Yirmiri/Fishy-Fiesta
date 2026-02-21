@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
+import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -29,6 +30,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendMoldingTemplates();
         appendMoldable();
         appendHookable();
+        appendDecoratedPotSherds();
     }
 
     private void appendFishes() {
@@ -78,6 +80,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(FFTags.ItemT.MOLDABLE)
                 .add(Items.FISHING_ROD)
                 .addOptional(RunicLib.customid("frontiers", "cobalt_fishing_rod"))
+        ;
+    }
+
+    private void appendDecoratedPotSherds() {
+        getOrCreateTagBuilder(ItemTags.DECORATED_POT_SHERDS)
+                .add(FFItems.WAVETIDE_POTTERY_SHERD.get())
         ;
     }
 

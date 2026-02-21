@@ -266,6 +266,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
         build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
         build.add(FFItems.PINEAPPLE_SLICE.get(), "Pineapple Slice");
+        build.add(FFItems.WAVETIDE_POTTERY_SHERD.get(), "Wavetide Pottery Sherd");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -458,6 +459,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo cloud blocks
         //todo kindlefin
         //todo pineapple stuff
+        //todo sherd
 
         //BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
