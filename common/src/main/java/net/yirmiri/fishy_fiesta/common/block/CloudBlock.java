@@ -7,7 +7,9 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.FishingHook;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
@@ -18,6 +20,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.EntityCollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
@@ -55,7 +58,9 @@ public class CloudBlock extends Block {
 
     @Override
     protected VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return Block.box(0.0F, 0.0F, 0.0F, 16.0F, 10.0F, 16.0F);
+        if (context instanceof EntityCollisionContext entityCtx && !((entityCtx.getEntity() instanceof FishingHook) || (entityCtx.getEntity() instanceof ItemEntity))) {
+            return Block.box(0.0F, 0.0F, 0.0F, 16.0F, 10.0F, 16.0F);
+        } else return super.getCollisionShape(state, level, pos, context);
     }
 
     @Override

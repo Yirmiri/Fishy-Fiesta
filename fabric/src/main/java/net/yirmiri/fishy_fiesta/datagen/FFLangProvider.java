@@ -197,6 +197,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
         build.add(FFBlocks.AMEFISH_ROE.get(), "Amefish Roe");
         build.add(FFBlocks.CARP_ROE.get(), "Carp Roe");
+        build.add(FFBlocks.SANDFISH_ROE.get(), "Sandfish Roe");
+        build.add(FFBlocks.CARBONFIN_ROE.get(), "Carbonfin Roe");
         build.add(FFBlocks.SILVER_SEA_GLASS.get(), "Silver Sea Glass");
         build.add(FFBlocks.MURKY_SEA_GLASS.get(), "Murky Sea Glass");
         build.add(FFBlocks.ROSE_SEA_GLASS.get(), "Rose Sea Glass");
