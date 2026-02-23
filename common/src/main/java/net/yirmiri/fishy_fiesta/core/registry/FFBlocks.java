@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
+import net.azurune.runiclib.common.publicized.PublicIronBarsBlock;
 import net.azurune.runiclib.common.publicized.PublicStairBlock;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.tags.ItemTags;
@@ -12,6 +13,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 
 import java.util.HashMap;
 import java.util.function.Supplier;
@@ -25,24 +27,24 @@ public class FFBlocks {
     public static final Supplier<Block> MOSSY_CHISELED_SANDSTONE = register("mossy_chiseled_sandstone", () -> new Block(FFProperties.BlockP.SANDSTONE), true);
     public static final Supplier<Block> PUFFER_BLOCK = register("puffer_block", () -> new PufferBlock(FFProperties.BlockP.PUFFER), true);
     public static final Supplier<Block> BARNACLES = register("barnacles", () -> new BarnaclesBlock(FFProperties.BlockP.BARNACLES), true);
-    public static final Supplier<Block> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new WeatherCloudBlock(null, 1.1F, FFProperties.BlockP.RAIN_CLOUD), true);
-    public static final Supplier<Block> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new WeatherCloudBlock(STORMY_CLOUD_BLOCK.get().defaultBlockState(), 0.35F, FFProperties.BlockP.RAIN_CLOUD), true);
-    public static final Supplier<Block> CLOUD_BLOCK = register("cloud_block", () -> new CloudBlock(RAINY_CLOUD_BLOCK.get().defaultBlockState(), FFProperties.BlockP.CLOUD), true);
+    public static final Supplier<Block> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new WeatherCloudBlock(null, 1.1F, FFProperties.BlockP.RAIN_CLOUD), false);
+    public static final Supplier<Block> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new WeatherCloudBlock(STORMY_CLOUD_BLOCK.get().defaultBlockState(), 0.35F, FFProperties.BlockP.RAIN_CLOUD), false);
+    public static final Supplier<Block> CLOUD_BLOCK = register("cloud_block", () -> new CloudBlock(RAINY_CLOUD_BLOCK.get().defaultBlockState(), FFProperties.BlockP.CLOUD), false);
     public static final Supplier<Block> PINEAPPLE = register("pineapple", () -> new PineappleBlock(FFProperties.BlockP.PINEAPPLE), true);
     public static final Supplier<Block> PINEAPPLE_CROWN = register("pineapple_crown", () -> new PineappleCrownBlock(FFProperties.BlockP.SHORT_GRASS), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);
     public static final Supplier<Block> MOSSY_CRATE = register("mossy_crate", () -> new OpenableCrateBlock(ItemTags.AXES, CRATE.get().defaultBlockState(), FFLootTables.MOSSY_CRATE, FFProperties.BlockP.CRATE), true);
-    public static final Supplier<Block> CHAINED_CRATE = register("chained_crate", () -> new OpenableCrateBlock(ItemTags.AXES, CRATE.get().defaultBlockState(), FFLootTables.CHAINED_CRATE, FFProperties.BlockP.CRATE), true);
+    public static final Supplier<Block> CHAINED_CRATE = register("chained_crate", () -> new OpenableCrateBlock(FFTags.ItemT.WOODEN_CRATE_KEYS, CRATE.get().defaultBlockState(), FFLootTables.CHAINED_CRATE, FFProperties.BlockP.CRATE), true);
 
-    public static final Supplier<Block> METAL_CRATE = register("metal_crate", () -> new CrateBlock(ItemTags.PICKAXES, FFProperties.BlockP.METAL_CRATE), false);
-    public static final Supplier<Block> MOSSY_METAL_CRATE = register("mossy_metal_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, METAL_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_METAL_CRATE, FFProperties.BlockP.METAL_CRATE), false);
-    public static final Supplier<Block> CHAINED_METAL_CRATE = register("chained_metal_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, METAL_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_METAL_CRATE, FFProperties.BlockP.METAL_CRATE), false);
+    public static final Supplier<Block> METAL_CRATE = register("metal_crate", () -> new CrateBlock(ItemTags.PICKAXES, FFProperties.BlockP.METAL_CRATE), true);
+    public static final Supplier<Block> MOSSY_METAL_CRATE = register("mossy_metal_crate", () -> new OpenableCrateBlock(ItemTags.PICKAXES, METAL_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_METAL_CRATE, FFProperties.BlockP.METAL_CRATE), true);
+    public static final Supplier<Block> CHAINED_METAL_CRATE = register("chained_metal_crate", () -> new OpenableCrateBlock(FFTags.ItemT.METAL_CRATE_KEYS, METAL_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_METAL_CRATE, FFProperties.BlockP.METAL_CRATE), true);
 
-    public static final Supplier<Block> RUSTY_CRATE = register("rusty_crate", () -> new CrateBlock(ItemTags.PICKAXES, FFProperties.BlockP.RUSTY_CRATE), false);
-    public static final Supplier<Block> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new RustyOpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), false);
-    public static final Supplier<Block> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new RustyOpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), false);
+    public static final Supplier<Block> RUSTY_CRATE = register("rusty_crate", () -> new CrateBlock(ItemTags.PICKAXES, FFProperties.BlockP.RUSTY_CRATE), true);
+    public static final Supplier<Block> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new RustyOpenableCrateBlock(ItemTags.PICKAXES, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.MOSSY_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
+    public static final Supplier<Block> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new RustyOpenableCrateBlock(FFTags.ItemT.RUSTY_CRATE_KEYS, RUSTY_CRATE.get().defaultBlockState(), FFLootTables.CHAINED_RUSTY_CRATE, FFProperties.BlockP.RUSTY_CRATE), true);
 
     //ILMENITE
     public static final Supplier<Block> ILMENITE_BLOCK = register("ilmenite_block", () -> new Block(FFProperties.BlockP.ILMENITE), true);
@@ -50,6 +52,7 @@ public class FFBlocks {
     public static final Supplier<Block> ILMENITE_ORE = register("ilmenite_ore", () -> new DropExperienceBlock(ConstantInt.of(0), FFProperties.BlockP.ILMENITE_ORE), true);
     public static final Supplier<Block> VALVE = register("valve", () -> new ValveBlock(FFProperties.BlockP.VALVE), true);
     public static final Supplier<Block> ILMENITE_GRATE = register("ilmenite_grate", () -> new PublicWaterloggedTransparentBlock(FFProperties.BlockP.ILMENITE_GRATE), true);
+    public static final Supplier<Block> ILMENITE_BARS = register("ilmenite_bars", () -> new PublicIronBarsBlock(FFProperties.BlockP.ILMENITE_BARS), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);

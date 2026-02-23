@@ -6,6 +6,7 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
@@ -28,6 +29,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.common.advancement.OpenCrateAdvancement;
 import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
@@ -49,6 +51,7 @@ public class OpenableCrateBlock extends Block {
     @Override
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult result) {
         if (player.getItemInHand(hand).is(itemTag)) {
+
 
             if (!level.isClientSide && level.getServer() != null) {
                 LootParams lootParams = new LootParams.Builder((ServerLevel) level)
@@ -78,6 +81,9 @@ public class OpenableCrateBlock extends Block {
             }
 
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
+        } else {
+            RandomSource random = level.getRandom();
+            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM_FAIL, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
         }
         return super.useItemOn(stack, state, level, pos, player, hand, result);
     }
@@ -86,7 +92,12 @@ public class OpenableCrateBlock extends Block {
         RandomSource random = level.getRandom();
 
         level.setBlock(pos, baseState.getBlock().defaultBlockState().setValue(BlockStateProperties.OPEN, true), 3);
-        level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), FFSounds.CRATE_OPEN, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
+
+        if (itemTag == FFTags.ItemT.WOODEN_CRATE_KEYS || itemTag == FFTags.ItemT.METAL_CRATE_KEYS || itemTag == FFTags.ItemT.RUSTY_CRATE_KEYS) {
+            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
+        } else {
+            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), FFSounds.CRATE_OPEN, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
+        }
 
         for (int i = 0; i < 50 + random.nextInt(0, 16); i++) {
             level.addParticle(

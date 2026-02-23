@@ -128,6 +128,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.CARP.get(), 48, 0))
                 .add(item(FFItems.RED_SNAPPER.get(), 48, 0))
                 .add(item(FFItems.GOLDFISH.get(), 38, 0))
+                .add(item(Items.TROPICAL_FISH, 40, 0))
         ));
 
         builder.accept(FFLootTables.SWAMP_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -156,6 +157,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.CARP.get(), 45, 0))
                 .add(item(FFItems.BASS.get(), 45, 0))
                 .add(item(FFItems.GOLDFISH.get(), 35, 0))
+                .add(item(Items.SALMON, 50, 0))
         ));
 
         //=====================CAVERN=====================
@@ -190,6 +192,28 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.DIAMOND, 1, 3))
                 .add(item(FFItems.MURKY_PEARL.get(), 2, 3))
                 .add(item(FFItems.SILVER_PEARL.get(), 14, 2))
+                .add(item(Items.NAUTILUS_SHELL, 10, 0))
+                .add(item(Items.NAME_TAG, 20, 0))
+                .add(item(Items.ENCHANTED_BOOK, 13, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.25F, 0.30F)))
+                .add(item(Items.FISHING_ROD, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
+                .add(item(Items.BOW, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
+        ));
+
+        //=====================SKY=====================
+        biomeLoot(FFLootTables.SKY_FISHING, FFLootTables.SKY_FISH, FFLootTables.GENERIC_JUNK,
+                FFLootTables.SKY_TREASURE, FFLootTables.SKY_CRATES, builder);
+
+        builder.accept(FFLootTables.SKY_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
+
+        ));
+
+        builder.accept(FFLootTables.SKY_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
+                .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
+                .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
+                .add(item(Items.DIAMOND, 1, 3))
+                .add(item(FFItems.MURKY_PEARL.get(), 1, 3))
+                .add(item(FFItems.SILVER_PEARL.get(), 12, 2))
                 .add(item(Items.NAUTILUS_SHELL, 10, 0))
                 .add(item(Items.NAME_TAG, 20, 0))
                 .add(item(Items.ENCHANTED_BOOK, 13, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.25F, 0.30F)))

@@ -34,9 +34,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //MISC
         build.add("itemgroup.fishy_fiesta", "Fishy Fiesta");
         build.add("trim_pattern.fishy_fiesta.wave", "Wave Armor Trim");
+        build.add("trim_pattern.fishy_fiesta.selene", "Selene Armor Trim");
+        build.add("trim_pattern.fishy_fiesta.reef", "Reef Armor Trim");
         build.add("trim_material.fishy_fiesta.silver_pearl", "Silver Material");
         build.add("trim_material.fishy_fiesta.murky_pearl", "Murky Material");
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
+        build.add("trim_material.fishy_fiesta.ilmenite", "Ilmenite Material");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrades:");
         build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
@@ -112,6 +115,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.CRATE.get(), "Crate");
         build.add(FFBlocks.MOSSY_CRATE.get(), "Mossy Crate");
         build.add(FFBlocks.CHAINED_CRATE.get(), "Chained Crate");
+        build.add(FFBlocks.METAL_CRATE.get(), "Metal Crate");
+        build.add(FFBlocks.MOSSY_METAL_CRATE.get(), "Mossy Metal Crate");
+        build.add(FFBlocks.CHAINED_METAL_CRATE.get(), "Chained Metal Crate");
+        build.add(FFBlocks.RUSTY_CRATE.get(), "Rusty Crate");
+        build.add(FFBlocks.MOSSY_RUSTY_CRATE.get(), "Mossy Rusty Crate");
+        build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
         build.add(FFBlocks.COD_ROE.get(), "Cod Roe");
         build.add(FFBlocks.SALMON_ROE.get(), "Salmon Roe");
         build.add(FFBlocks.TROPICAL_FISH_ROE.get(), "Tropical Fish Roe");
@@ -183,12 +192,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.VALVE.get(), "Valve");
         build.add(FFBlocks.ILMENITE_GRATE.get(), "Ilmenite Grate");
         build.add(FFBlocks.TETRA_ROE.get(), "Tetra Roe");
-        build.add(FFBlocks.METAL_CRATE.get(), "Metal Crate");
-        build.add(FFBlocks.MOSSY_METAL_CRATE.get(), "Mossy Metal Crate");
-        build.add(FFBlocks.CHAINED_METAL_CRATE.get(), "Chained Metal Crate");
-        build.add(FFBlocks.RUSTY_CRATE.get(), "Rusty Crate");
-        build.add(FFBlocks.MOSSY_RUSTY_CRATE.get(), "Mossy Rusty Crate");
-        build.add(FFBlocks.CHAINED_RUSTY_CRATE.get(), "Chained Rusty Crate");
         build.add(FFBlocks.BARNACLES.get(), "Barnacles");
         build.add(FFBlocks.BASS_ROE.get(), "Bass Roe");
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
@@ -202,12 +205,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.STORMY_CLOUD_BLOCK.get(), "Stormy Cloud Block");
         build.add(FFBlocks.PINEAPPLE.get(), "Pineapple");
         build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
+        build.add(FFBlocks.ILMENITE_BARS.get(), "Ilmenite Bars");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
         build.add(FFItems.ILMENITE_INGOT.get(), "Ilmenite Ingot");
         build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
+        build.add(FFItems.LUNARY_BANNER_PATTERN.get(), "Banner Pattern");
+        build.add(FFItems.UNIVERSE_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.CROWN.get(), "Crown");
         build.add(FFItems.MACKEREL.get(), "Raw Mackerel");
         build.add(FFItems.COOKED_MACKEREL.get(), "Cooked Mackerel");
@@ -223,6 +229,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.GOLDFISH_BUCKET.get(), "Bucket of Goldfish");
         build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
         build.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
+        build.add(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
+        build.add(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
         build.add(FFItems.ILMENITE_BUCKET.get(), "Ilmenite Bucket");
         build.add(FFItems.ILMENITE_WATER_BUCKET.get(), "Ilmenite Water Bucket");
         build.add(FFItems.ILMENITE_LAVA_BUCKET.get(), "Ilmenite Lava Bucket");
@@ -267,6 +275,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
         build.add(FFItems.PINEAPPLE_SLICE.get(), "Pineapple Slice");
         build.add(FFItems.WAVETIDE_POTTERY_SHERD.get(), "Wavetide Pottery Sherd");
+        build.add(FFItems.CELESTIAL_POTTERY_SHERD.get(), "Celestial Pottery Sherd");
+        build.add(FFItems.SEA_OTTER_SPAWN_EGG.get(), "Sea Otter Spawn Egg");
+        build.add(FFItems.SEA_URCHIN_SPAWN_EGG.get(), "Sea Urchin Spawn Egg");
+        build.add(FFItems.SEA_URCHIN_BUCKET.get(), "Bucket of Sea Urchin");
+        build.add(FFItems.SILVER_KEY.get(), "Silver Key");
+        build.add(FFItems.MURKY_KEY.get(), "Murky Key");
+        build.add(FFItems.ROSE_KEY.get(), "Rose Key");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -279,6 +294,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.amefish", "Amefish");
         build.add("entity.fishy_fiesta.carp", "Carp");
         build.add("entity.fishy_fiesta.sandfish", "Sandfish");
+        build.add("entity.fishy_fiesta.sea_otter", "Sea Otter");
+        build.add("entity.fishy_fiesta.sea_urchin", "Sea Urchin");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -402,8 +419,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.SILVER_PEARL_BLOCK.get(), "A heap of cold orbs that faintly shimmer in the moonlight");
         addYT(build, FFBlocks.MURKY_PEARL_BLOCK.get(), "A heap of cold orbs that adequately shimmer in the moonlight");
         addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");
-        addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
+        addYT(build, FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A bluepetra tablet that can be used to trim armor");
+        addYT(build, FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A silver pearl tablet that can be used to trim armor");
+        addYT(build, FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "A tetrite tablet that can be used to trim armor");
         addYT(build, FFItems.MEANDER_BANNER_PATTERN.get(), "A wave that can be dyed onto banners");
+        addYT(build, FFItems.UNIVERSE_BANNER_PATTERN.get(), "Sorry stardust!!! I don't have a useful description for this one!");
+        addYT(build, FFItems.LUNARY_BANNER_PATTERN.get(), "A crescent moon that can be dyed onto banners");
         addYT(build, FFBlocks.PUFFER_BLOCK.get(), "They are yellow because they are hungry for carrots");
         addYT(build, FFBlocks.CRATE.get(), "An empty box that can be used for decoration");
         addYT(build, FFBlocks.MOSSY_CRATE.get(), "An uncommon crate that contains special treasures inside");
@@ -460,8 +481,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo kindlefin
         //todo pineapple stuff
         //todo sherd
+        //todo sea otter/urchin
+        addYT(build, FFItems.SILVER_KEY.get(), "A faintly shimmering key that can open chained crates");
+        addYT(build, FFItems.MURKY_KEY.get(), "An adequately shimmering key that can open chained metal crates");
+        addYT(build, FFItems.ROSE_KEY.get(), "An immensely shimmering key that can open chained rusty crates");
 
-        //BANNER
+        //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
         build.add("block.fishy_fiesta.banner.meander.white", "White Meander");
         build.add("block.fishy_fiesta.banner.meander.light_gray", "Light Gray Meander");
@@ -490,6 +515,66 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("block.fishy_fiesta.banner.meander.lavender", "Lavender Meander");
         build.add("block.fishy_fiesta.banner.meander.sangria", "Sangria Meander");
         build.add("block.fishy_fiesta.banner.meander.rose", "Rose Meander");
+
+        //LUNARY BANNER
+        build.add("item.fishy_fiesta.lunary_banner_pattern.desc", "Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.white", "White Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.light_gray", "Light Gray Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.gray", "Gray Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.black", "Black Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.brown", "Brown Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.red", "Red Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.orange", "Orange Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.yellow", "Yellow Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.lime", "Lime Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.green", "Green Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.cyan", "Cyan Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.light_blue", "Light Blue Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.blue", "Blue Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.purple", "Purple Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.magenta", "Magenta Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.pink", "Pink Lunary");
+        //DELICATE
+        build.add("block.fishy_fiesta.banner.lunary.coral", "Coral Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.umber", "Umber Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.canary", "Canary Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.wasabi", "Wasabi Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.sky", "Sky Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.sacramento", "Sacramento Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.blurple", "Blurple Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.lavender", "Lavender Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.sangria", "Sangria Lunary");
+        build.add("block.fishy_fiesta.banner.lunary.rose", "Rose Lunary");
+
+        //UNIVERSE BANNER
+        build.add("item.fishy_fiesta.universe_banner_pattern.desc", "Universe");
+        build.add("block.fishy_fiesta.banner.universe.white", "White Universe");
+        build.add("block.fishy_fiesta.banner.universe.light_gray", "Light Gray Universe");
+        build.add("block.fishy_fiesta.banner.universe.gray", "Gray Universe");
+        build.add("block.fishy_fiesta.banner.universe.black", "Black Universe");
+        build.add("block.fishy_fiesta.banner.universe.brown", "Brown Universe");
+        build.add("block.fishy_fiesta.banner.universe.red", "Red Universe");
+        build.add("block.fishy_fiesta.banner.universe.orange", "Orange Universe");
+        build.add("block.fishy_fiesta.banner.universe.yellow", "Yellow Universe");
+        build.add("block.fishy_fiesta.banner.universe.lime", "Lime Universe");
+        build.add("block.fishy_fiesta.banner.universe.green", "Green Universe");
+        build.add("block.fishy_fiesta.banner.universe.cyan", "Cyan Universe");
+        build.add("block.fishy_fiesta.banner.universe.light_blue", "Light Blue Universe");
+        build.add("block.fishy_fiesta.banner.universe.blue", "Blue Universe");
+        build.add("block.fishy_fiesta.banner.universe.purple", "Purple Universe");
+        build.add("block.fishy_fiesta.banner.universe.magenta", "Magenta Universe");
+        build.add("block.fishy_fiesta.banner.universe.pink", "Pink Universe");
+        //DELICATE
+        build.add("block.fishy_fiesta.banner.universe.coral", "Coral Universe");
+        build.add("block.fishy_fiesta.banner.universe.umber", "Umber Universe");
+        build.add("block.fishy_fiesta.banner.universe.canary", "Canary Universe");
+        build.add("block.fishy_fiesta.banner.universe.wasabi", "Wasabi Universe");
+        build.add("block.fishy_fiesta.banner.universe.sky", "Sky Universe");
+        build.add("block.fishy_fiesta.banner.universe.sacramento", "Sacramento Universe");
+        build.add("block.fishy_fiesta.banner.universe.blurple", "Blurple Universe");
+        build.add("block.fishy_fiesta.banner.universe.lavender", "Lavender Universe");
+        build.add("block.fishy_fiesta.banner.universe.sangria", "Sangria Universe");
+        build.add("block.fishy_fiesta.banner.universe.rose", "Rose Universe");
     }
 
     private void addDamage(TranslationBuilder build, ResourceKey<DamageType> type, String deathMsg, String killMsg) {

@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_silver_pearl": {
+    "has_bluepetra": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:silver_pearl"
+            "items": "fishy_fiesta:bluepetra"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_silver_pearl"
+      "has_bluepetra"
     ]
   ],
   "rewards": {

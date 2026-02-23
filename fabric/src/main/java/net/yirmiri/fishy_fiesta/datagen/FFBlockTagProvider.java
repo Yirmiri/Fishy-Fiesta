@@ -26,7 +26,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendSand();
         appendMineableWithHoe();
         appendRoe();
-        appendNeedsIronTool();
+        appendNeedsStoneTool();
         appendIlmeniteOreReplaceable();
         appendCoralBlocks();
         appendCorals();
@@ -93,6 +93,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
+
+                .add(FFBlocks.ILMENITE_BARS.get())
 
                 .add(FFBlocks.CLAM.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
@@ -189,13 +191,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         ;
     }
 
-    private void appendNeedsIronTool() {
-        getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
+    private void appendNeedsStoneTool() {
+        getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
                 .add(FFBlocks.ILMENITE_ORE.get())
                 .add(FFBlocks.VALVE.get())
                 .add(FFBlocks.ILMENITE_GRATE.get())
+                .add(FFBlocks.ILMENITE_BARS.get())
         ;
     }
 

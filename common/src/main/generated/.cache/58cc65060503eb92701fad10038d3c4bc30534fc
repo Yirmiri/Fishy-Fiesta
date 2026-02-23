@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-21T09:23:17.6533061	Fishy Fiesta/Tags for minecraft:block
+// 1.21.1	2026-02-23T05:06:19.877198	Fishy Fiesta/Tags for minecraft:block
 34926ed718f5e907bc3482925b919093accd4866 data\fishy_fiesta\tags\block\roe.json
 4b54ac76660b079da9992a3d0093e9d707736164 data\fishy_fiesta\tags\block\ilmenite_ore_replaceable.json
 64b9cdedeafdcd38d21e13cdb374647cc4cbaf3e data\minecraft\tags\block\mineable\axe.json
@@ -7,9 +7,9 @@
 932b46f1a190a0988fef6466ddda7b74ba25d36c data\minecraft\tags\block\sand.json
 68d31ef19b169f5f1d646928e988fd47fa8f2bf9 data\minecraft\tags\block\coral_blocks.json
 363e9d06046c1daf6bff9f82911c896aed6d4f2b data\minecraft\tags\block\wall_corals.json
-e79b5a214cc0fbea91024842691ab41ebc36dbc5 data\minecraft\tags\block\needs_iron_tool.json
 4794d3f78b305a23f0d2e86b2008cd132d1fc39d data\minecraft\tags\block\coral_plants.json
 4d6d21c8a6f4e74c4e774f9c31a766dfb19cd0df data\minecraft\tags\block\mineable\shovel.json
-538da0b7d9945705a350ec657281fe77f57b2e44 data\minecraft\tags\block\mineable\pickaxe.json
+949cb945e0f4a8b7202b19ae79fba4f47b79fb43 data\minecraft\tags\block\mineable\pickaxe.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\block\replaceable.json
+588a79b3172276aeb661a1f939054835dfa5a5af data\minecraft\tags\block\needs_stone_tool.json
 6c865e87ee41da3140118d0b61d0dd2a70573162 data\minecraft\tags\block\walls.json

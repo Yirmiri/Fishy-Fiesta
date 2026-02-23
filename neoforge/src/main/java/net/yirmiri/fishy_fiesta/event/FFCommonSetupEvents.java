@@ -1,6 +1,5 @@
 package net.yirmiri.fishy_fiesta.event;
 
-import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -17,7 +16,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
-import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 
@@ -40,6 +40,8 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.AMEFISH.get(), AmefishEntity.createAttributes().build());
         event.put(FFEntities.CARP.get(), CarpEntity.createAttributes().build());
         event.put(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes().build());
+        event.put(FFEntities.SEA_OTTER.get(), SeaOtterEntity.createAttributes().build());
+        event.put(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes().build());
     }
 
     @SubscribeEvent

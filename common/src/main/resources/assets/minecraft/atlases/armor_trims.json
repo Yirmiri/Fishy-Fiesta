@@ -41,13 +41,18 @@
         "trims/models/armor/flow_leggings",
 
         "fishy_fiesta:trims/models/armor/wave",
-        "fishy_fiesta:trims/models/armor/wave_leggings"
+        "fishy_fiesta:trims/models/armor/wave_leggings",
+        "fishy_fiesta:trims/models/armor/selene",
+        "fishy_fiesta:trims/models/armor/selene_leggings",
+        "fishy_fiesta:trims/models/armor/reef",
+        "fishy_fiesta:trims/models/armor/reef_leggings"
       ],
       "palette_key": "trims/color_palettes/trim_palette",
       "permutations": {
         "silver_pearl": "fishy_fiesta:trims/color_palettes/silver_pearl",
         "murky_pearl": "fishy_fiesta:trims/color_palettes/murky_pearl",
         "rose_pearl": "fishy_fiesta:trims/color_palettes/rose_pearl",
+        "ilmenite": "fishy_fiesta:trims/color_palettes/ilmenite",
 
         "quartz": "minecraft:trims/color_palettes/quartz",
         "iron": "minecraft:trims/color_palettes/iron",

@@ -28,6 +28,10 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -64,6 +68,8 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.AMEFISH.get(), AmefishRenderer::new);
         event.registerEntityRenderer(FFEntities.CARP.get(), CarpRenderer::new);
         event.registerEntityRenderer(FFEntities.SANDFISH.get(), SandfishRenderer::new);
+        event.registerEntityRenderer(FFEntities.SEA_OTTER.get(), SeaOtterRenderer::new);
+        event.registerEntityRenderer(FFEntities.SEA_URCHIN.get(), SeaUrchinRenderer::new);
     }
 
     @SubscribeEvent
@@ -78,5 +84,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.AMEFISH, AmefishModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.CARP, CarpModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SANDFISH, SandfishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.SEA_OTTER, SeaOtterModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
     }
 }

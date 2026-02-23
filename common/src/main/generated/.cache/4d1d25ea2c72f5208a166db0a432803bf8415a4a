@@ -1,12 +1,15 @@
-// 1.21.1	2026-02-21T09:23:17.6628414	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-02-23T05:06:19.8895162	Fishy Fiesta/Tags for minecraft:item
 576861fb020050a3dc1013586a7bf0eb2edcacbf data\minecraft\tags\item\walls.json
 627880c0dc8b6bf6d69bb333563a127b958a439d data\fishy_fiesta\tags\item\moldable.json
+5ad16c371f800aab73f7604f80b671b12a7047d7 data\fishy_fiesta\tags\item\wooden_crate_keys.json
+b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilmenite_buckets.json
+4e4e315370c895ee3ca2505ddd601397fbcba245 data\minecraft\tags\item\trim_materials.json
+f4c9d89792c50d395c23141294867301fe794c37 data\fishy_fiesta\tags\item\rusty_crate_keys.json
 d40d25e26fc3dd6d1ad7990a87c11b0b84b929a8 data\fishy_fiesta\tags\item\fishing_hooks.json
 c0075a6d57004fef2239e71fda2e8621bb08252b data\minecraft\tags\item\fishes.json
-b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilmenite_buckets.json
 5ba28fcc1f1edc1bc73f9e4149a56d4b1f76bc3d data\minecraft\tags\item\pickaxes.json
-198a2eaeeef84aafa23026f3563c64145780f307 data\minecraft\tags\item\trim_templates.json
+0f0801749996319aac1ae2bf46591fa48b8efcfa data\minecraft\tags\item\trim_templates.json
 627880c0dc8b6bf6d69bb333563a127b958a439d data\fishy_fiesta\tags\item\hookable.json
-d98b5768afd366703b68967a7360797b993770fb data\minecraft\tags\item\trim_materials.json
 68a00e000a096466d5895b4f4aeafe5be0ed0923 data\fishy_fiesta\tags\item\molding_templates.json
-f0e33296d315a3c3627b80139a68e5bf9be84261 data\minecraft\tags\item\decorated_pot_sherds.json
+de3b44c7ce608875d1258b45a7c5de5f8f3dcb10 data\minecraft\tags\item\decorated_pot_sherds.json
+46efc9a3c1b63db2cea2b127fb5fc2567efa692e data\fishy_fiesta\tags\item\metal_crate_keys.json

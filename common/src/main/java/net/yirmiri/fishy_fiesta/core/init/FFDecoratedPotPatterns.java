@@ -9,6 +9,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFDecoratedPotPatterns {
     public static final ResourceKey<DecoratedPotPattern> WAVETIDE = create("wavetide");
+    public static final ResourceKey<DecoratedPotPattern> CELESTIAL = create("celestial");
 
     private static ResourceKey<DecoratedPotPattern> create(String id) {
         return ResourceKey.create(Registries.DECORATED_POT_PATTERN, RunicLib.customid(FishyFiesta.MOD_ID, id));

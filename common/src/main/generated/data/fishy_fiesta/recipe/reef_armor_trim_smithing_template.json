@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "!": {
+      "item": "fishy_fiesta:reef_armor_trim_smithing_template"
+    },
+    "#": {
+      "item": "fishy_fiesta:clement_tetrite"
+    },
+    "@": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "@!@",
+    "@#@",
+    "@@@"
+  ],
+  "result": {
+    "count": 2,
+    "id": "fishy_fiesta:reef_armor_trim_smithing_template"
+  }
+}

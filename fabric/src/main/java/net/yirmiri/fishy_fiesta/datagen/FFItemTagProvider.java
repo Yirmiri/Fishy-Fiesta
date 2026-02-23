@@ -31,6 +31,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendMoldable();
         appendHookable();
         appendDecoratedPotSherds();
+        appendWoodenCrateKeys();
+        appendMetalCrateKeys();
+        appendRustyCrateKeys();
     }
 
     private void appendFishes() {
@@ -86,6 +89,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendDecoratedPotSherds() {
         getOrCreateTagBuilder(ItemTags.DECORATED_POT_SHERDS)
                 .add(FFItems.WAVETIDE_POTTERY_SHERD.get())
+                .add(FFItems.CELESTIAL_POTTERY_SHERD.get())
         ;
     }
 
@@ -108,6 +112,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendTrimTemplates() {
         getOrCreateTagBuilder(ItemTags.TRIM_TEMPLATES)
                 .add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())
+                .add(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get())
+                .add(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get())
         ;
     }
 
@@ -116,6 +122,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_PEARL.get())
                 .add(FFItems.MURKY_PEARL.get())
                 .add(FFItems.ROSE_PEARL.get())
+                .add(FFItems.ILMENITE_INGOT.get())
         ;
     }
 
@@ -131,6 +138,24 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendPickaxes() {
         getOrCreateTagBuilder(ItemTags.PICKAXES)
                 .add(FFItems.PRISMATIC_PICKAXE.get())
+        ;
+    }
+
+    private void appendWoodenCrateKeys() {
+        getOrCreateTagBuilder(FFTags.ItemT.WOODEN_CRATE_KEYS)
+                .add(FFItems.SILVER_KEY.get())
+        ;
+    }
+
+    private void appendMetalCrateKeys() {
+        getOrCreateTagBuilder(FFTags.ItemT.METAL_CRATE_KEYS)
+                .add(FFItems.MURKY_KEY.get())
+        ;
+    }
+
+    private void appendRustyCrateKeys() {
+        getOrCreateTagBuilder(FFTags.ItemT.RUSTY_CRATE_KEYS)
+                .add(FFItems.ROSE_KEY.get())
         ;
     }
 }

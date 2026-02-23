@@ -23,8 +23,5 @@ public class FishyFiesta {
         FFLootConditions.load();
     }
 }
-//replace angler sherd in common crate
-//replace angler sherd in rare crate
-//replace current trim and banner in rare crate
 //consider making the fishing rod cut the line when switching to another fishing rod to prevent stacking hooks
 //make barnacles generate naturally

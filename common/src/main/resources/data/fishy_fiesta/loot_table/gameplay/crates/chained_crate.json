@@ -167,7 +167,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:wavetide_pottery_sherd",
+          "name": "fishy_fiesta:celestial_pottery_sherd",
           "weight": 20,
           "quality": 1
         },
@@ -185,7 +185,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:wave_armor_trim_smithing_template",
+          "name": "fishy_fiesta:selene_armor_trim_smithing_template",
           "weight": 20,
           "quality": 3
         },
@@ -203,7 +203,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:meander_banner_pattern",
+          "name": "fishy_fiesta:lunary_banner_pattern",
           "weight": 30,
           "quality": 2
         },

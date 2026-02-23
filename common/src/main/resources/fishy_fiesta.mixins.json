@@ -8,6 +8,7 @@
     "DecoratedPotPatternsMixin",
     "EntityMixin",
     "FishingHookMixin",
+    "ItemEntityMixin",
     "ItemMixin",
     "LivingEntityMixin",
     "NaturalSpawnerMixin",

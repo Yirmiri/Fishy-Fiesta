@@ -1,0 +1,8 @@
+{
+  "asset_id": "fishy_fiesta:reef",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.fishy_fiesta.reef"
+  },
+  "template_item": "fishy_fiesta:reef_armor_trim_smithing_template"
+}

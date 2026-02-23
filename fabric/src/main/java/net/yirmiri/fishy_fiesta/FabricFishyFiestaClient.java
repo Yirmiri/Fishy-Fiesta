@@ -28,6 +28,10 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
+import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -38,6 +42,12 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
     public void onInitializeClient() {
         FishyFiestaClient.init();
         registerEvilFish();
+
+        EntityRendererRegistry.register(FFEntities.SEA_URCHIN.get(), SeaUrchinRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.SEA_OTTER.get(), SeaOtterRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SEA_OTTER, SeaOtterModel::createBodyLayer);
 
         EntityRendererRegistry.register(FFEntities.MACKEREL.get(), MackerelRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MACKEREL, MackerelModel::createBodyLayer);

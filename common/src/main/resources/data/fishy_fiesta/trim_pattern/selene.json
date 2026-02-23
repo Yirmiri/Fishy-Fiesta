@@ -1,0 +1,8 @@
+{
+  "asset_id": "fishy_fiesta:selene",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.fishy_fiesta.selene"
+  },
+  "template_item": "fishy_fiesta:selene_armor_trim_smithing_template"
+}

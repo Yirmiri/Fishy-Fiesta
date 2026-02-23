@@ -1,0 +1,9 @@
+{
+  "asset_name": "ilmenite",
+  "description": {
+    "color": "#463e70",
+    "translate": "trim_material.fishy_fiesta.ilmenite"
+  },
+  "ingredient": "fishy_fiesta:ilmenite_ingot",
+  "item_model_index": 0.104
+}

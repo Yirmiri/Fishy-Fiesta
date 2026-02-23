@@ -20,10 +20,14 @@ public abstract class DecoratedPotPatternsMixin {
         if (item == FFItems.WAVETIDE_POTTERY_SHERD.get()) {
             cir.setReturnValue(FFDecoratedPotPatterns.WAVETIDE);
         }
+        if (item == FFItems.CELESTIAL_POTTERY_SHERD.get()) {
+            cir.setReturnValue(FFDecoratedPotPatterns.CELESTIAL);
+        }
     }
 
     @Inject(method = "bootstrap", at = @At("TAIL"))
     private static void fishyFiesta$bootstrap(Registry<DecoratedPotPattern> registry, CallbackInfoReturnable<DecoratedPotPattern> cir) {
         FFDecoratedPotPatterns.register(registry, FFDecoratedPotPatterns.WAVETIDE, "wavetide_pottery_pattern");
+        FFDecoratedPotPatterns.register(registry, FFDecoratedPotPatterns.CELESTIAL, "celestial_pottery_pattern");
     }
 }

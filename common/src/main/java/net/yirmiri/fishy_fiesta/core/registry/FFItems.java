@@ -17,13 +17,9 @@ import java.util.function.Supplier;
 
 public class FFItems {
     //BLOCKS
-    public static final Supplier<Item> METAL_CRATE = register("metal_crate", () -> new BlockItem(FFBlocks.METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
-    public static final Supplier<Item> MOSSY_METAL_CRATE = register("mossy_metal_crate", () -> new BlockItem(FFBlocks.MOSSY_METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
-    public static final Supplier<Item> CHAINED_METAL_CRATE = register("chained_metal_crate", () -> new BlockItem(FFBlocks.CHAINED_METAL_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
-
-    public static final Supplier<Item> RUSTY_CRATE = register("rusty_crate", () -> new BlockItem(FFBlocks.RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
-    public static final Supplier<Item> MOSSY_RUSTY_CRATE = register("mossy_rusty_crate", () -> new BlockItem(FFBlocks.MOSSY_RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
-    public static final Supplier<Item> CHAINED_RUSTY_CRATE = register("chained_rusty_crate", () -> new BlockItem(FFBlocks.CHAINED_RUSTY_CRATE.get(), FFProperties.ItemP.FIRE_RESISTANT));
+    public static final Supplier<Item> CLOUD_BLOCK = register("cloud_block", () -> new AirPlaceBlockItem(FFBlocks.CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.RAINY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.STORMY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
 
     //MISC
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
@@ -32,6 +28,9 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> SILVER_KEY = register("silver_key", () -> new Item(FFProperties.ItemP.UNCOMMON));
+    public static final Supplier<Item> MURKY_KEY = register("murky_key", () -> new Item(FFProperties.ItemP.RARE));
+    public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
 
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
@@ -64,8 +63,15 @@ public class FFItems {
 
     //COLLECTABLES
     public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));
+    public static final Supplier<Item> REEF_ARMOR_TRIM_SMITHING_TEMPLATE = register("reef_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.REEF));
+    public static final Supplier<Item> SELENE_ARMOR_TRIM_SMITHING_TEMPLATE = register("selene_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.SELENE));
+
     public static final Supplier<Item> MEANDER_BANNER_PATTERN = register("meander_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.MEANDER, FFProperties.ItemP.UNCOMMON_UNSTACKABLE));
+    public static final Supplier<Item> UNIVERSE_BANNER_PATTERN = register("universe_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.UNIVERSE, FFProperties.ItemP.UNCOMMON_UNSTACKABLE));
+    public static final Supplier<Item> LUNARY_BANNER_PATTERN = register("lunary_banner_pattern", () -> new BannerPatternItem(FFTags.BannerT.LUNARY, FFProperties.ItemP.RARE_UNSTACKABLE));
+
     public static final Supplier<Item> WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> CELESTIAL_POTTERY_SHERD = register("celestial_pottery_sherd", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
@@ -78,6 +84,11 @@ public class FFItems {
     public static final Supplier<Item> DEAD_LEAF_CORAL_FAN = register("dead_leaf_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_LEAF_CORAL_FAN.get(), FFBlocks.DEAD_LEAF_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> DEAD_HAMMER_CORAL_FAN = register("dead_hammer_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
+
+    //MISC ENTITIES
+    public static final Supplier<Item> SEA_OTTER_SPAWN_EGG = register("sea_otter_spawn_egg", () -> new SpawnEggItem(FFEntities.SEA_OTTER.get(), 0x5c463a, 0xb19a7d, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SEA_URCHIN_SPAWN_EGG = register("sea_urchin_spawn_egg", () -> new SpawnEggItem(FFEntities.SEA_URCHIN.get(), 0x302231, 0x5f4c5d, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SEA_URCHIN_BUCKET = register("sea_urchin_bucket", () -> new MobBucketItem(FFEntities.SEA_URCHIN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //MACKEREL
     public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));

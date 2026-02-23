@@ -222,8 +222,18 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerSeaGlassRecipe(exporter, FFBlocks.MURKY_SEA_GLASS.get(), FFItems.MURKY_PEARL.get());
         offerSeaGlassRecipe(exporter, FFBlocks.ROSE_SEA_GLASS.get(), FFItems.ROSE_PEARL.get());
 
-        createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFItems.SILVER_PEARL.get())
+        offerKeyRecipe(exporter, FFItems.SILVER_KEY.get(), FFItems.SILVER_PEARL.get());
+        offerKeyRecipe(exporter, FFItems.MURKY_KEY.get(), FFItems.MURKY_PEARL.get());
+        offerKeyRecipe(exporter, FFItems.ROSE_KEY.get(), FFItems.ROSE_PEARL.get());
+
+        createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFBlocks.BLUEPETRA.get())
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
+
+        createTrimDupe(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFItems.SILVER_PEARL.get())
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
+
+        createTrimDupe(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFBlocks.CLEMENT_TETRITE.get())
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get())));
 
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SILVER_PEARL_BLOCK.get(), FFItems.SILVER_PEARL.get());
         twoByTwoPacker(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.MURKY_PEARL_BLOCK.get(), FFItems.MURKY_PEARL.get());
@@ -322,6 +332,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .requires(Blocks.TUFF)
                 .unlockedBy(getHasName(Blocks.TUFF), has(Blocks.TUFF))
                 .save(exporter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFBlocks.ILMENITE_BARS.get(), 16)
+                .define('#', FFItems.ILMENITE_INGOT.get())
+                .pattern("###")
+                .pattern("###")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_BARS.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -410,6 +427,16 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter);
     }
 
+    public void offerKeyRecipe(RecipeOutput exporter, ItemLike output, Item input) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, output, 1)
+                .define('#', input)
+                .pattern(" # ")
+                .pattern(" # ")
+                .pattern("## ")
+                .unlockedBy(getHasName(input), has(input))
+                .save(exporter);
+    }
+
     public void offerSeaGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 24)
                 .define('@', Items.GLASS).define('#', input)
@@ -422,7 +449,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
     public static Stream<VanillaRecipeProvider.TrimTemplate> fishyTrims() {
         return Stream.of(
-                        FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get()
+                FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(),
+                FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(),
+                FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get()
         ).map(item -> new VanillaRecipeProvider.TrimTemplate(item, RunicLib.customid(FishyFiesta.MOD_ID, getItemName(item) + "_smithing_trim")));
     }
 }

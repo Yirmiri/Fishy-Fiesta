@@ -22,6 +22,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
         appendAquatic();
         appendFishyFiestaFishes();
         appendAxolotlHuntTargets();
+        appendNotScaryForPufferfish();
     }
 
     private void appendFishyFiestaFishes() {
@@ -42,6 +43,8 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
     private void appendAquatic() {
         getOrCreateTagBuilder(EntityTypeTags.AQUATIC)
                 .addTag(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
+                .add(FFEntities.SEA_OTTER.get())
+                .add(FFEntities.SEA_URCHIN.get())
         ;
     }
 
@@ -51,11 +54,10 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
         ;
     }
 
-//    private void appendBypassesCalming() {
-//        getOrCreateTagBuilder(FFTags.EntityTypeT.BYPASSES_CALMING)
-//                .add(EntityType.ENDER_DRAGON)
-//                .add(EntityType.WITHER)
-//                .add(EntityType.WARDEN)
-//        ;
-//    }
+    private void appendNotScaryForPufferfish() {
+        getOrCreateTagBuilder(EntityTypeTags.NOT_SCARY_FOR_PUFFERFISH)
+                .add(FFEntities.SEA_OTTER.get())
+                .add(FFEntities.SEA_URCHIN.get())
+        ;
+    }
 }

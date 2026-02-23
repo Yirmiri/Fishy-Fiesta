@@ -46,15 +46,29 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());
+
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+                        entry.accept(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+                        entry.accept(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
+
                         entry.accept(FFItems.WAVETIDE_POTTERY_SHERD.get());
+                        entry.accept(FFItems.CELESTIAL_POTTERY_SHERD.get());
+
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
+                        entry.accept(FFItems.UNIVERSE_BANNER_PATTERN.get());
+                        entry.accept(FFItems.LUNARY_BANNER_PATTERN.get());
 
                         entry.accept(FFBlocks.PINEAPPLE.get());
                         entry.accept(FFBlocks.PINEAPPLE_CROWN.get());
                         entry.accept(FFItems.PINEAPPLE_SLICE.get());
 
                         entry.accept(FFBlocks.PUFFER_BLOCK.get());
+
+                        //MISC ENTITIES
+                        //entry.accept(FFItems.SEA_OTTER_SPAWN_EGG.get());
+
+                        //entry.accept(FFItems.SEA_URCHIN_BUCKET.get());
+                        //entry.accept(FFItems.SEA_URCHIN_SPAWN_EGG.get());
 
                         //FISH
                         entry.accept(FFItems.MACKEREL.get());
@@ -132,6 +146,8 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.RAW_ILMENITE.get());
 
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
+                        entry.accept(FFBlocks.ILMENITE_BARS.get());
+
                         entry.accept(FFBlocks.VALVE.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
@@ -156,6 +172,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SILVER_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.MURKY_PEARL_LANTERN.get());
                         entry.accept(FFBlocks.ROSE_PEARL_LANTERN.get());
+
+                        entry.accept(FFItems.SILVER_KEY.get());
+                        entry.accept(FFItems.MURKY_KEY.get());
+                        entry.accept(FFItems.ROSE_KEY.get());
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());

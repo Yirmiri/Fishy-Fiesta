@@ -28,6 +28,9 @@ public class FFTags {
         public static final TagKey<Item> HOOKABLE = create("hookable");
         public static final TagKey<Item> MOLDABLE = create("moldable");
         public static final TagKey<Item> FILLED_ILMENITE_BUCKETS = create("filled_ilmenite_buckets");
+        public static final TagKey<Item> WOODEN_CRATE_KEYS = create("wooden_crate_keys");
+        public static final TagKey<Item> METAL_CRATE_KEYS = create("metal_crate_keys");
+        public static final TagKey<Item> RUSTY_CRATE_KEYS = create("rusty_crate_keys");
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));
@@ -81,6 +84,8 @@ public class FFTags {
     public static class BannerT {
         //WHY ARE THESE TAGS
         public static final TagKey<BannerPattern> MEANDER = create("pattern_item/meander");
+        public static final TagKey<BannerPattern> LUNARY = create("pattern_item/lunary");
+        public static final TagKey<BannerPattern> UNIVERSE = create("pattern_item/universe");
 
         private static TagKey<BannerPattern> create(String id) {
             return TagKey.create(Registries.BANNER_PATTERN, RunicLib.customid(FishyFiesta.MOD_ID, id));

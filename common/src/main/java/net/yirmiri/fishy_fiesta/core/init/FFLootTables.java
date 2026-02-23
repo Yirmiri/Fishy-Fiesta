@@ -35,6 +35,10 @@ public class FFLootTables {
     public static ResourceKey<LootTable> GENERIC_NETHER_FISHING = register("gameplay/fishing/biome/generic_nether");
 
     //BIOMES
+    public static ResourceKey<LootTable> SKY_FISHING = register("gameplay/fishing/biome/sky");
+    public static ResourceKey<LootTable> SKY_FISH = register("gameplay/fishing/biome/sky_fish");
+    public static ResourceKey<LootTable> SKY_TREASURE = register("gameplay/fishing/biome/sky_treasure");
+
     public static ResourceKey<LootTable> CAVERN_FISHING = register("gameplay/fishing/biome/cavern");
     public static ResourceKey<LootTable> CAVERN_FISH = register("gameplay/fishing/biome/cavern_fish");
     public static ResourceKey<LootTable> CAVERN_JUNK = register("gameplay/fishing/biome/cavern_junk");

@@ -23,6 +23,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:goldfish",
           "weight": 38
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish",
+          "weight": 40
         }
       ],
       "rolls": 1.0

@@ -107,9 +107,9 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
             float roll = source.nextFloat();
             PearlState newPearl;
 
-            if (roll < 0.75F) {
+            if (roll < 0.65F) {
                 newPearl = PearlState.SILVER;
-            } else if (roll < 0.95F) {
+            } else if (roll < 0.85F) {
                 newPearl = PearlState.MURKY;
             } else {
                 newPearl = PearlState.ROSE;
