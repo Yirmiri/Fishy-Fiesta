@@ -45,6 +45,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.PRISMATIC_PICKAXE.get());
                         entry.accept(FFItems.CROWN.get());
 
+                        entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());
 
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());

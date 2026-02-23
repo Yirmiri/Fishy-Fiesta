@@ -17,8 +17,10 @@ public abstract class ModelBakeryMixin {
 
     @Inject(method = "<init>", at = {@At(value = "INVOKE", ordinal = 0, target = "net/minecraft/client/resources/model/ModelBakery.loadSpecialItemModelAndDependencies (Lnet/minecraft/client/resources/model/ModelResourceLocation;)V")})
     private void fishyFiesta$addModels(CallbackInfo info) {
-        this.loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "crown_head")));
-        this.loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_sharp")));
-        this.loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_sharp")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "crown_head")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_sharp")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_sharp")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_clockwork")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_clockwork")));
     }
 }

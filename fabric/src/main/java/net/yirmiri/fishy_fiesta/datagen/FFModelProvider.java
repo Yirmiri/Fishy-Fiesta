@@ -175,6 +175,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.CORRODED_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMETHYST_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COPPER_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.PEARL_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BASS.get(), ModelTemplates.FLAT_ITEM);

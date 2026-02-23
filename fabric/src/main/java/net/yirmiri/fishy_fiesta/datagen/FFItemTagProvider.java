@@ -69,6 +69,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendMoldingTemplates() {
         getOrCreateTagBuilder(FFTags.ItemT.MOLDING_TEMPLATES)
                 .add(FFItems.SHARP_MOLDING_TEMPLATE.get())
+                .add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get())
         ;
     }
 

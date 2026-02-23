@@ -42,6 +42,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_material.fishy_fiesta.ilmenite", "Ilmenite Material");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrades:");
+
+        //HOOKS
         build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
         build.add("component.fishy_fiesta.hook_type.effect.iron", "Increases chance to catch something");
@@ -60,12 +62,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava [unfinished]");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
-        build.add("component.fishy_fiesta.mold_type.sharp", "Sharp");
-        build.add("component.fishy_fiesta.mold_type.stage.sharp", "Sharp Molding Template");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
         build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck");
+
+        //MOLDS
+        build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
+        build.add("component.fishy_fiesta.mold_type.stage.sharp", "Shimmer Molding Template");
+        build.add("component.fishy_fiesta.mold_type.clockwork", "Clockwork");
+        build.add("component.fishy_fiesta.mold_type.stage.clockwork", "Clockwork Molding Template");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -250,6 +256,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
         build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
+        build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
         build.add(FFItems.BASS.get(), "Raw Bass");

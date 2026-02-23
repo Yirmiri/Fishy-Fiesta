@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fishy_fiesta:item/clockwork_molding_template"
+  }
+}

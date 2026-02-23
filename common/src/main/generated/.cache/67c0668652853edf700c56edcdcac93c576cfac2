@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-23T05:06:19.8854417	Fishy Fiesta/Model Definitions
+// 1.21.1	2026-02-23T06:39:30.0598535	Fishy Fiesta/Model Definitions
 819cae100afe25f02e8107a81511397387e49096 assets\fishy_fiesta\models\block\bluepetra_brick_wall_post.json
 4d709c7114e0eeaf078f1e4ad945dbcec856a4e6 assets\fishy_fiesta\blockstates\bluepetra_brick_stairs.json
 578ed8c38c5167878ff9523b54a74b3b33b72bfc assets\fishy_fiesta\blockstates\cold_thermoslate_brick_wall.json
@@ -20,8 +20,8 @@ a15e05d95d776847a03f4a96346f0209be860d24 assets\fishy_fiesta\models\item\bluepet
 1c7ce165499e27318c35ab216bc0e603de43bb47 assets\fishy_fiesta\models\block\pink_river_rocks.json
 3579c14cf1747d38cd969e96f3c54f8b45e1fc4d assets\fishy_fiesta\models\item\pink_river_rocks.json
 07f80358338745dcda0272ee9d74976a298adfbe assets\fishy_fiesta\models\item\universe_banner_pattern.json
-49a8f5a52227cc522b990acf1751ad0247c40364 assets\fishy_fiesta\blockstates\orange_river_rocks.json
 eae94e7a85dc44d0624bb68262a3202ceebe8033 assets\fishy_fiesta\blockstates\green_river_rocks.json
+49a8f5a52227cc522b990acf1751ad0247c40364 assets\fishy_fiesta\blockstates\orange_river_rocks.json
 1f81a62c0133166a86ac1f567fee1ad0b577d5bb assets\fishy_fiesta\models\item\cold_thermoslate_brick_wall.json
 333ad2a22e80defcc76bb3429808222c81f85080 assets\fishy_fiesta\blockstates\ilmenite_ore.json
 a0f72a1533de0eb7613bfea0447db09f1e6270aa assets\fishy_fiesta\models\block\amefish_roe.json
@@ -186,6 +186,7 @@ e87729b9735808ff736a9c6ebe9e61680fcb713d assets\fishy_fiesta\models\item\dune_sa
 ee9ffa3ce126cbf4e985ce6202e01c9a6493894b assets\fishy_fiesta\models\item\bluepetra_brick_slab.json
 1606222f6227bb4ffee911ff629d6fb4fa35eea3 assets\fishy_fiesta\blockstates\white_river_rocks.json
 78447739a8abd4935f8adc21e648938eb1faa035 assets\fishy_fiesta\blockstates\dune_sand.json
+4dd5eb1fe11cd68acf4cc52d9df13b5a9dd2c0f4 assets\fishy_fiesta\models\item\clockwork_molding_template.json
 23f7d82fa3f5f48d3f946550c618c7d3640140bc assets\fishy_fiesta\models\item\silver_pearl_lantern.json
 01493a2dae9d503f31c993e23d0e81494dfd28dc assets\fishy_fiesta\blockstates\cod_roe.json
 8376a2e060881acf73c27d2823596350f60a3d9b assets\fishy_fiesta\models\block\cold_thermoslate_wall_side_tall.json

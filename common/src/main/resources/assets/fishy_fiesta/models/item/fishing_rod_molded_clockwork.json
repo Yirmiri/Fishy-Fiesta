@@ -1,0 +1,14 @@
+{
+    "parent": "item/handheld_rod",
+    "textures": {
+        "layer0": "fishy_fiesta:item/fishing_rod_molded_clockwork"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "cast": 1
+            },
+            "model": "fishy_fiesta:item/fishing_rod_cast_molded_clockwork"
+        }
+    ]
+}

@@ -104,6 +104,9 @@ public class FFProperties {
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.SHARP));
 
+        public static final Item.Properties CLOCKWORK_MOLDING_TEMPLATE = new Item.Properties()
+                .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.CLOCKWORK));
+
         //HOOKS
         public static final Item.Properties DEBUG_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)
                 .component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)

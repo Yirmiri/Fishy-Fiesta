@@ -53,6 +53,7 @@ public class FFItems {
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));
+    public static final Supplier<Item> CLOCKWORK_MOLDING_TEMPLATE = register("clockwork_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.CLOCKWORK_MOLDING_TEMPLATE));
 
     //INGREDIENTS
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));
