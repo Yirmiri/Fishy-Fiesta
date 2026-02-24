@@ -76,9 +76,9 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
                 startColor = 0xD7A6FC;
                 endColor = 0x9972E2;
             }
-            case PRISMATIC -> {
-                startColor = 0x76E0FC;
-                endColor = 0xFAC94A;
+            case STEELTIDE -> {
+                startColor = 0x734fbe;
+                endColor = 0x63e2d8;
             }
             case CORRODED -> {
                 startColor = 0x62373B;

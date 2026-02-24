@@ -37,7 +37,8 @@ public class FFItems {
     public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new Item(FFProperties.ItemP.PINEAPPLE_SLICE));
 
     //TOOLS
-    public static final Supplier<Item> PRISMATIC_PICKAXE = register("prismatic_pickaxe", () -> new PrismaticPickaxe(FFTiers.PRISMATIC, FFProperties.ItemP.PRISMATIC_PICKAXE));
+    public static final Supplier<Item> STEELTIDE_PICKAXE = register("steeltide_pickaxe", () -> new SteeltidePickaxeItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
+    public static final Supplier<Item> MOON_DIAL = register("moon_dial", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //HOOKS
     public static final Supplier<Item> DEBUG_HOOK = register("debug_hook", () -> new HookItem(FFProperties.ItemP.DEBUG_HOOK));
@@ -48,12 +49,13 @@ public class FFItems {
     public static final Supplier<Item> AMETHYST_HOOK = register("amethyst_hook", () -> new HookItem(FFProperties.ItemP.AMETHYST_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
     public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
-    public static final Supplier<Item> PRISMATIC_HOOK = register("prismatic_hook", () -> new HookItem(FFProperties.ItemP.PRISMATIC_HOOK));
+    public static final Supplier<Item> STEELTIDE_HOOK = register("steeltide_hook", () -> new HookItem(FFProperties.ItemP.STEELTIDE_HOOK));
     public static final Supplier<Item> PEARL_HOOK = register("pearl_hook", () -> new HookItem(FFProperties.ItemP.PEARL_HOOK));
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));
     public static final Supplier<Item> CLOCKWORK_MOLDING_TEMPLATE = register("clockwork_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.CLOCKWORK_MOLDING_TEMPLATE));
+    public static final Supplier<Item> RADIANT_MOLDING_TEMPLATE = register("radiant_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.RADIANT_MOLDING_TEMPLATE));
 
     //INGREDIENTS
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));

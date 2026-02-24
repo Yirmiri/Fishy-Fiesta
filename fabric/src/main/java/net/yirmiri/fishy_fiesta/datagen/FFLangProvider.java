@@ -56,7 +56,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
         build.add("component.fishy_fiesta.hook_type.effect.corroded", "All catches are vanilla loot (useful for other mod's loot)");
         build.add("component.fishy_fiesta.hook_type.effect.corroded.alt", "Allows catching Fishy Fiesta's loot");
-        build.add("component.fishy_fiesta.hook_type.prismatic", "Prismatic Hook");
+        build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
         build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava [unfinished]");
@@ -72,6 +72,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Shimmer Molding Template");
         build.add("component.fishy_fiesta.mold_type.clockwork", "Clockwork");
         build.add("component.fishy_fiesta.mold_type.stage.clockwork", "Clockwork Molding Template");
+        build.add("component.fishy_fiesta.mold_type.radiant", "Radiant");
+        build.add("component.fishy_fiesta.mold_type.stage.radiant", "Radiant Molding Template");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -244,7 +246,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_LAVA_BUCKET.get(), "Ilmenite Lava Bucket");
         build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
-        build.add(FFItems.PRISMATIC_PICKAXE.get(), "Prismatic Pickaxe");
+        build.add(FFItems.STEELTIDE_PICKAXE.get(), "Steeltide Pickaxe");
         build.add(FFItems.TETRA.get(), "Tetra");
         build.add(FFItems.TETRA_BUCKET.get(), "Bucket of Tetra");
         build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
@@ -252,11 +254,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.GOLDEN_HOOK.get(), "Golden Hook");
         build.add(FFItems.ILMENITE_HOOK.get(), "Ilmenite Hook");
         build.add(FFItems.OBSIDIAN_HOOK.get(), "Obsidian Hook");
-        build.add(FFItems.PRISMATIC_HOOK.get(), "Prismatic Hook");
+        build.add(FFItems.STEELTIDE_HOOK.get(), "Steeltide Hook");
         build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
         build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
+        build.add(FFItems.RADIANT_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
         build.add(FFItems.BASS.get(), "Raw Bass");
@@ -291,6 +294,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SILVER_KEY.get(), "Silver Key");
         build.add(FFItems.MURKY_KEY.get(), "Murky Key");
         build.add(FFItems.ROSE_KEY.get(), "Rose Key");
+        build.add(FFItems.MOON_DIAL.get(), "Moon Dial");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -330,8 +334,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.open_crate", "Handle with Care");
         build.add("advancement.fishy_fiesta.open_crate.desc", "Tear open a crate with an axe, a rare treasure fished from the ocean");
 
-        build.add("advancement.fishy_fiesta.obtain_prismatic_pickaxe", "Refracting Radiance");
-        build.add("advancement.fishy_fiesta.obtain_prismatic_pickaxe.desc", "Recover the prismatic pickaxe, a tool with a blade so sharp it slices through water");
+        build.add("advancement.fishy_fiesta.obtain_steeltide_pickaxe", "Refracting Radiance");
+        build.add("advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc", "Reclaim a steeltide pickaxe from a crate, a tool with a blade so sharp it slices through water");
 
         build.add("advancement.fishy_fiesta.fill_ilmenite_bucket", "It's More Efficient That Way");
         build.add("advancement.fishy_fiesta.fill_ilmenite_bucket.desc", "Fill an ilmenite bucket all the way to the point it peeks just over the brim");
@@ -349,7 +353,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.apply_hook.desc", "Upgrade a fishing rod by applying any hook to it");
 
         build.add("advancement.fishy_fiesta.double_fish", "One Fish Two Fish");
-        build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a prismatic hook");
+        build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a steeltide hook");
 
         build.add("advancement.fishy_fiesta.apply_mold", "I Will Mold You into My Own");
         build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
@@ -460,7 +464,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo make hammer coral plastic hammer reference
         addYT(build, FFBlocks.VALVE.get(), "NA"); //todo
         addYT(build, FFBlocks.ILMENITE_GRATE.get(), "NA"); //todo
-        addYT(build, FFItems.PRISMATIC_PICKAXE.get(), "NA"); //todo
+        addYT(build, FFItems.STEELTIDE_PICKAXE.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
         addYT(build, FFBlocks.TETRA_ROE.get(), "Small soft eggs that will grow into tetra");
@@ -494,6 +498,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.SILVER_KEY.get(), "A faintly shimmering key that can open chained crates");
         addYT(build, FFItems.MURKY_KEY.get(), "An adequately shimmering key that can open chained metal crates");
         addYT(build, FFItems.ROSE_KEY.get(), "An immensely shimmering key that can open chained rusty crates");
+        addYT(build, FFItems.MOON_DIAL.get(), "Displays the moon phase, weather, and current altitude");
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

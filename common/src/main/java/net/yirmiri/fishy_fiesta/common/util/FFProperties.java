@@ -12,7 +12,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
-import net.yirmiri.fishy_fiesta.common.item.PrismaticPickaxe;
+import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
@@ -107,6 +107,9 @@ public class FFProperties {
         public static final Item.Properties CLOCKWORK_MOLDING_TEMPLATE = new Item.Properties()
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.CLOCKWORK));
 
+        public static final Item.Properties RADIANT_MOLDING_TEMPLATE = new Item.Properties().rarity(Rarity.RARE)
+                .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.RADIANT));
+
         //HOOKS
         public static final Item.Properties DEBUG_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)
                 .component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
@@ -130,8 +133,8 @@ public class FFProperties {
         public static final Item.Properties AMETHYST_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.AMETHYST));
 
-        public static final Item.Properties PRISMATIC_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
-                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PRISMATIC));
+        public static final Item.Properties STEELTIDE_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.RARE)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.STEELTIDE));
 
         public static final Item.Properties OBSIDIAN_HOOK = new Item.Properties().stacksTo(1).fireResistant()
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.OBSIDIAN));
@@ -140,8 +143,8 @@ public class FFProperties {
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PEARL));
 
         //TOOLS
-        public static final Item.Properties PRISMATIC_PICKAXE = new Item.Properties().rarity(Rarity.UNCOMMON)
-                .attributes(PrismaticPickaxe.createAttributes(FFTiers.PRISMATIC, 1.0F, -2.8F));
+        public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
+                .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
     }
 
     public static class FoodP {

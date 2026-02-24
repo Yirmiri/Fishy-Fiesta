@@ -237,7 +237,7 @@ public abstract class FishingHookMixin {
 
         if (hook.level().isClientSide()) return;
 
-        if (getHookMaterial() == HookTypeComponent.HookMaterial.PRISMATIC && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
+        if (getHookMaterial() == HookTypeComponent.HookMaterial.STEELTIDE && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
             ServerLevel serverLevel = (ServerLevel) hook.level();
 
             List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(BuiltInLootTables.FISHING).getRandomItems(

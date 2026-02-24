@@ -8,7 +8,7 @@ import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import java.util.Calendar;
 
 public class FishyFiestaClient {
-    public static final boolean EVILbool = RandomSource.create().nextFloat() < 0.01F
+    public static final boolean EVILbool = RandomSource.create().nextFloat() < 0.001F
             || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
 
     public static void init() {

@@ -40,7 +40,7 @@ public class FFUtil {
                 }
 
                 if (deepslateLayer) {
-                    return FFLootTables.CAVERN_FISHING; //TODO change when i add deepslate fishing
+                    return FFLootTables.CAVERN_FISHING; //TODO change when i add deepslate fishing,,, actually maybe not idk, if i do i have to update moon dial
                 }
             }
         }

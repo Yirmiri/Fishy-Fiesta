@@ -8,6 +8,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
@@ -32,6 +33,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
+import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -42,6 +44,33 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
     public void onInitializeClient() {
         FishyFiestaClient.init();
         registerEvilFish();
+
+        ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("moon_phase"),
+                (stack, level, entity, seed) -> {
+                    if (entity == null || level == null) return -1.0F;
+                    return level.getMoonPhase();
+                });
+
+        ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("is_raining"),
+                (stack, level, entity, seed) -> {
+                    if (entity == null || level == null) return 0.0F;
+                    return (level.isRaining() || level.isThundering()) ? 1.0F : 0.0F;
+                });
+
+        ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("height"),
+                (stack, level, entity, seed) -> {
+                    if (entity == null || level == null) return 2.0F;
+                    double y = entity.getY();
+
+                    if (y <= FFUtil.CAVERN_START) {
+                        return 1.0F;
+                    }
+
+                    if (y >= FFUtil.SKY_START) {
+                        return 3.0F;
+                    }
+                    return 2.0F;
+                });
 
         EntityRendererRegistry.register(FFEntities.SEA_URCHIN.get(), SeaUrchinRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
@@ -81,7 +110,7 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
     }
 
     public static void registerEvilFish() {
-        ResourceLocation EVIL_ID = RunicLib.customid(FishyFiesta.MOD_ID, "evil");
+        ResourceLocation EVIL_ID = ResourceLocation.parse("evil");
         float isEvil = FishyFiestaClient.EVILbool ? 1.0F : 0.0F;
         ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
         ItemProperties.register(FFItems.SACABAMBASPIS_BUCKET.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);

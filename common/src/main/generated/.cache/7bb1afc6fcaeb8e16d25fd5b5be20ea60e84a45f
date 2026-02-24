@@ -1,4 +1,4 @@
-// 1.21.1	2026-02-23T06:39:30.0648562	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-02-24T08:52:40.2968299	Fishy Fiesta/Block Loot Tables
 3ba208bf074375642226f6f833ea40b3a40ce589 data\fishy_fiesta\loot_table\blocks\pineapple.json
 a93cc84896111ea48e0c0a55276f5fbf6f1b11a1 data\fishy_fiesta\loot_table\blocks\ilmenite_bars.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
@@ -9,7 +9,7 @@ ed8fa9873ffb06c02ad44629b54926153fe9930c data\fishy_fiesta\loot_table\blocks\blu
 7bfa8f0053576f22f857553d03c7164bd43b94ea data\fishy_fiesta\loot_table\blocks\tepid_tetrite_wall.json
 6784eee738afc2dfd3ad03749799ea5cd69b0bd1 data\fishy_fiesta\loot_table\blocks\ilmenite_grate.json
 d967f2ef0fb50c0f216d7cc172153943c2b5c182 data\fishy_fiesta\loot_table\blocks\clement_tetrite_slab.json
-dca4d01494127fdf588d27353dfc504f45f5fb08 data\fishy_fiesta\loot_table\blocks\ilmenite_ore.json
+25c856a521bab05504dd109b71e5f17508014bcb data\fishy_fiesta\loot_table\blocks\ilmenite_ore.json
 f148a8d97eedf94412aed540e4303cf2cb6b3c01 data\fishy_fiesta\loot_table\blocks\green_river_rocks.json
 647a146f994b735735081992044f5169f4274c31 data\fishy_fiesta\loot_table\blocks\algid_tetrite.json
 59727b1dccec969ef7a29cb361e40732ddc99ded data\fishy_fiesta\loot_table\blocks\bluepetra_bricks.json

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fishy_fiesta:item/sacabambaspis"
+  },
+  "overrides": [
+    {
+      "predicate": { "evil": 1 }, "model": "fishy_fiesta:item/sacabambaspis_evil"
+    }
+  ]
+}

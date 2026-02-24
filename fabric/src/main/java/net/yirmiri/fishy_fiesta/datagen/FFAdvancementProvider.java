@@ -12,9 +12,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.advancement.*;
-import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
-import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.List;
@@ -59,15 +57,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("open_crate", OpenCrateAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":open_crate");
 
-        AdvancementHolder obtain_prismatic_pickaxe = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.PRISMATIC_PICKAXE.get()),
-                        Component.translatable("advancement.fishy_fiesta.obtain_prismatic_pickaxe"),
-                        Component.translatable("advancement.fishy_fiesta.obtain_prismatic_pickaxe.desc"),
+        AdvancementHolder obtain_steeltide_pickaxe = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.STEELTIDE_PICKAXE.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc"),
                         Optional.empty(), AdvancementType.CHALLENGE,
                         true, true, false))
                 .parent(open_crate)
-                .addCriterion("obtain_prismatic_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.PRISMATIC_PICKAXE.get()))
-                .save(consumer, FishyFiesta.MOD_ID + ":obtain_prismatic_pickaxe");
+                .addCriterion("obtain_steeltide_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.STEELTIDE_PICKAXE.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_steeltide_pickaxe");
 
         AdvancementHolder hatch_roe = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.SALMON_ROE.get().asItem()),
@@ -135,7 +133,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":apply_hook");
 
         AdvancementHolder double_fish = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.PRISMATIC_HOOK.get()),
+                .display(new DisplayInfo(new ItemStack(FFItems.STEELTIDE_HOOK.get()),
                         Component.translatable("advancement.fishy_fiesta.double_fish"),
                         Component.translatable("advancement.fishy_fiesta.double_fish.desc"),
                         Optional.empty(), AdvancementType.GOAL,

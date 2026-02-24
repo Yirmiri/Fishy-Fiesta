@@ -13,7 +13,6 @@ import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -114,7 +113,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.TETRA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.PRISMATIC_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.STEELTIDE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.HAMMER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
@@ -142,10 +141,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SILVER_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MURKY_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ROSE_PEARL.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.SACABAMBASPIS.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.SACABAMBASPIS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.SACABAMBASPIS_SPAWN_EGG.get(),
-                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_SPAWN_EGG.get(),
@@ -170,12 +165,13 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.IRON_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_HOOK.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.PRISMATIC_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.STEELTIDE_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.OBSIDIAN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CORRODED_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMETHYST_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RADIANT_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COPPER_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.PEARL_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BASS.get(), ModelTemplates.FLAT_ITEM);

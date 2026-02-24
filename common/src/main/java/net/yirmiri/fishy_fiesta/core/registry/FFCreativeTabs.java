@@ -24,7 +24,7 @@ public class FFCreativeTabs {
                         //SPECIAL HOOKS
                         entry.accept(FFItems.AMETHYST_HOOK.get());
                         entry.accept(FFItems.PEARL_HOOK.get());
-                        entry.accept(FFItems.PRISMATIC_HOOK.get());
+                        entry.accept(FFItems.STEELTIDE_HOOK.get());
                         entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.CORRODED_HOOK.get());
 
@@ -42,11 +42,12 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CHAINED_RUSTY_CRATE.get());
 
                         //TREASURE
-                        entry.accept(FFItems.PRISMATIC_PICKAXE.get());
+                        entry.accept(FFItems.STEELTIDE_PICKAXE.get());
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());
+                        entry.accept(FFItems.RADIANT_MOLDING_TEMPLATE.get());
 
                         entry.accept(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get());
                         entry.accept(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get());
@@ -148,8 +149,9 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
                         entry.accept(FFBlocks.ILMENITE_BARS.get());
-
                         entry.accept(FFBlocks.VALVE.get());
+
+                        entry.accept(FFItems.MOON_DIAL.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
                         ItemStack ilmeniteWaterBucket = new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()); ilmeniteWaterBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteWaterBucket);

@@ -175,7 +175,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
     public LootTable.Builder createIlmeniteOreDrops(Block block) {
         HolderLookup.RegistryLookup<Enchantment> registryLookup = registries.lookupOrThrow(Registries.ENCHANTMENT);
         return createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem.lootTableItem(FFItems.RAW_ILMENITE.get())
-                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
+                .apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 6.0F)))
                 .apply(ApplyBonusCount.addOreBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))));
     }
 

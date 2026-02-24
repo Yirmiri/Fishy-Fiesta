@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "1": {
+      "item": "fishy_fiesta:silver_pearl"
+    },
+    "2": {
+      "item": "fishy_fiesta:murky_pearl"
+    },
+    "3": {
+      "item": "fishy_fiesta:rose_pearl"
+    },
+    "@": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "###",
+    "2@3",
+    "#1#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:moon_dial"
+  }
+}

@@ -32,6 +32,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
+import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -43,7 +44,34 @@ public class NeoForgeFishyFiestaClient {
         FishyFiestaClient.init();
 
         event.enqueueWork(() -> {
-            ResourceLocation EVIL_ID = RunicLib.customid(FishyFiesta.MOD_ID, "evil");
+            ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("moon_phase"),
+                    (stack, level, entity, seed) -> {
+                        if (entity == null || level == null) return -1.0F;
+                        return level.getMoonPhase();
+                    });
+
+            ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("is_raining"),
+                    (stack, level, entity, seed) -> {
+                        if (entity == null || level == null) return 0.0F;
+                        return (level.isRaining() || level.isThundering()) ? 1.0F : 0.0F;
+                    });
+
+            ItemProperties.register(FFItems.MOON_DIAL.get(), ResourceLocation.parse("height"),
+                    (stack, level, entity, seed) -> {
+                        if (entity == null || level == null) return 2.0F;
+                        double y = entity.getY();
+
+                        if (y <= FFUtil.CAVERN_START) {
+                            return 1.0F;
+                        }
+
+                        if (y >= FFUtil.SKY_START) {
+                            return 3.0F;
+                        }
+                        return 2.0F;
+                    });
+
+            ResourceLocation EVIL_ID = ResourceLocation.parse("evil");
 
             ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID,
                     (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);

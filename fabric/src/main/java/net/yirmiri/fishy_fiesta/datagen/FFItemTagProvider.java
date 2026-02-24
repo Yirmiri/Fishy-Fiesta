@@ -6,7 +6,6 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
-import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -57,7 +56,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.GOLDEN_HOOK.get())
                 .add(FFItems.ILMENITE_HOOK.get())
                 .add(FFItems.AMETHYST_HOOK.get())
-                .add(FFItems.PRISMATIC_HOOK.get())
+                .add(FFItems.STEELTIDE_HOOK.get())
                 .add(FFItems.CORRODED_HOOK.get())
                 .add(FFItems.OBSIDIAN_HOOK.get())
                 .add(FFItems.COPPER_HOOK.get())
@@ -70,6 +69,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(FFTags.ItemT.MOLDING_TEMPLATES)
                 .add(FFItems.SHARP_MOLDING_TEMPLATE.get())
                 .add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get())
+                .add(FFItems.RADIANT_MOLDING_TEMPLATE.get())
         ;
     }
 
@@ -138,7 +138,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     private void appendPickaxes() {
         getOrCreateTagBuilder(ItemTags.PICKAXES)
-                .add(FFItems.PRISMATIC_PICKAXE.get())
+                .add(FFItems.STEELTIDE_PICKAXE.get())
         ;
     }
 

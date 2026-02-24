@@ -29,6 +29,7 @@ public record MoldTypeComponent(MoldMaterial material) {
     public enum MoldMaterial {
         SHARP(() -> new ItemStack(FFItems.SHARP_MOLDING_TEMPLATE.get()), () -> new ItemStack(Items.AMETHYST_SHARD), "sharp", ChatFormatting.LIGHT_PURPLE),
         CLOCKWORK(() -> new ItemStack(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get()), () -> new ItemStack(Items.COPPER_INGOT), "clockwork", ChatFormatting.GOLD),
+        RADIANT(() -> new ItemStack(FFItems.RADIANT_MOLDING_TEMPLATE.get()), () -> ItemStack.EMPTY, "radiant", ChatFormatting.AQUA),
         ;
 
         private final Supplier<ItemStack> moldTemplate;
