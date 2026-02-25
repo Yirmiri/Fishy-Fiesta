@@ -161,12 +161,12 @@ public abstract class FishingHookMixin {
         }
     }
 
-    @ModifyVariable(method = "catchingFish", at = @At(value = "INVOKE_ASSIGN", target = "Lnet/minecraft/util/Mth;nextInt(Lnet/minecraft/util/RandomSource;II)I"))
+    @ModifyVariable(method = "catchingFish", at = @At(value = "INVOKE_ASSIGN", target = "Lnet/minecraft/util/Mth;nextInt(Lnet/minecraft/util/RandomSource;II)I", ordinal = 0))
     private int fishyFiesta$catchingFishTime(int time) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
 
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
-            return time / 2;
+            return (int) (time * 0.05);
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {
