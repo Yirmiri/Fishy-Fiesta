@@ -144,7 +144,7 @@ public abstract class FishingHookMixin {
         HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
         if (component == null) return;
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.AMETHYST) {
+        if (component.getMaterial() == HookTypeComponent.HookMaterial.GOLDEN) {
             player.addEffect(new MobEffectInstance(FFEffects.WARDING, 50, 0, true, false));
             player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 30, 0, true, false));
         }
@@ -153,7 +153,7 @@ public abstract class FishingHookMixin {
     @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
     private void fishyFiesta$retrieve(Args args) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
-        if (material != HookTypeComponent.HookMaterial.GOLDEN) return;
+        if (material != HookTypeComponent.HookMaterial.AMETHYST) return;
 
         int bound = args.get(0);
         if (bound == 6) {
@@ -161,50 +161,30 @@ public abstract class FishingHookMixin {
         }
     }
 
-    @ModifyArgs(method = "catchingFish", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/Mth;nextInt(Lnet/minecraft/util/RandomSource;II)I"))
-    private void fishyFiesta$catchingFish(Args args) {
-        Player player = this.getPlayerOwner();
+    @ModifyVariable(method = "catchingFish", at = @At(value = "INVOKE_ASSIGN", target = "Lnet/minecraft/util/Mth;nextInt(Lnet/minecraft/util/RandomSource;II)I"))
+    private int fishyFiesta$catchingFishTime(int time) {
+        HookTypeComponent.HookMaterial material = getHookMaterial();
 
-        if (player == null) return;
-
-        ItemStack mainHand = player.getMainHandItem();
-        ItemStack offHand = player.getOffhandItem();
-
-        ItemStack rodHand = ItemStack.EMPTY;
-
-        if (mainHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = mainHand;
-        } else if (offHand.is(FFTags.ItemT.HOOKABLE)) {
-            rodHand = offHand;
+        if (material == HookTypeComponent.HookMaterial.DEBUG) {
+            return time / 2;
         }
 
-        if (rodHand.isEmpty()) return;
-
-        HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
-        if (component == null) return;
-
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.DEBUG) {
-            int min = args.get(1);
-            int max = args.get(2);
-
-            if (min == 20 && max == 100) {
-                args.set(1, 20);
-            }
+        if (material == HookTypeComponent.HookMaterial.COPPER) {
+            return (int) (time * 0.75);
         }
 
-        if (component.getMaterial() == HookTypeComponent.HookMaterial.COPPER) {
-            int min = args.get(1);
-            int max = args.get(2);
-
-            if (min == 100 && max == 500) {
-                args.set(1, 60);
-            }
+        if (material == HookTypeComponent.HookMaterial.EMERALD) {
+            return (int) (time * 1.10);
         }
+        return time;
     }
 
     @ModifyVariable(method = "catchingFish", at = @At("STORE"), ordinal = 0)
     private int fishyFiesta$catchingFish(int lure) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
+        if (material == HookTypeComponent.HookMaterial.DEBUG) {
+            return lure + 5;
+        }
         if (material == HookTypeComponent.HookMaterial.IRON) {
             return lure + 1;
         }
@@ -217,17 +197,20 @@ public abstract class FishingHookMixin {
         if (material == null) return luck;
 
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
-            return luck + 20;
+            return luck + 25;
         }
 
         if (material == HookTypeComponent.HookMaterial.ILMENITE) {
             return luck + 1;
         }
 
-        if (material == HookTypeComponent.HookMaterial.COPPER) {
-            return luck - 2;
+        if (material == HookTypeComponent.HookMaterial.EMERALD) {
+            return luck + 2;
         }
 
+        if (material == HookTypeComponent.HookMaterial.COPPER) {
+            return luck - 3;
+        }
         return luck;
     }
 

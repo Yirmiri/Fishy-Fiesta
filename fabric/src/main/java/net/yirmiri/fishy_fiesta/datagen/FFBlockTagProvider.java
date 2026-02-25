@@ -222,6 +222,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.MOSSY_CRATE.get())
                 .add(FFBlocks.CHAINED_CRATE.get())
                 .add(FFBlocks.PINEAPPLE.get())
+                .add(FFBlocks.ANGLING_TABLE.get())
         ;
     }
 

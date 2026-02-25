@@ -42,30 +42,33 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_material.fishy_fiesta.ilmenite", "Ilmenite Material");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrades:");
+        build.add("container.fishy_fiesta.angling_table", "Angling Table");
 
         //HOOKS
         build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.iron", "Increases chance to catch something");
+        build.add("component.fishy_fiesta.hook_type.effect.iron", "Slightly increases chance to catch something");
         build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.golden", "Increases experience quantity from catches");
+        build.add("component.fishy_fiesta.hook_type.effect.golden", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.copper", "Greatly increases catch rate but decreases treasure chance");
+        build.add("component.fishy_fiesta.hook_type.effect.copper", "Increases catch rate by 25% but greatly decreases treasure chance");
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Increases chance to catch treasure");
+        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Slightly increases chance to catch treasure");
         build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
         build.add("component.fishy_fiesta.hook_type.effect.corroded", "All catches are vanilla loot (useful for other mod's loot)");
         build.add("component.fishy_fiesta.hook_type.effect.corroded.alt", "Allows catching Fishy Fiesta's loot");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
         build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava [unfinished]");
+        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Wards enemies away and regenerates health while fishing");
+        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience quantity from catches");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
         build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck");
+        build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.emerald", "Greatly increases treasure chance but decreases catch rate by 10%");
 
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
@@ -216,6 +219,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PINEAPPLE.get(), "Pineapple");
         build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
         build.add(FFBlocks.ILMENITE_BARS.get(), "Ilmenite Bars");
+        build.add(FFBlocks.ANGLING_TABLE.get(), "Angling Table");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -295,6 +299,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.MURKY_KEY.get(), "Murky Key");
         build.add(FFItems.ROSE_KEY.get(), "Rose Key");
         build.add(FFItems.MOON_DIAL.get(), "Moon Dial");
+        build.add(FFItems.ICON_ITEM.get(), "Icon Item");
+        build.add(FFItems.EMERALD_HOOK.get(), "Emerald Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -499,6 +505,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.MURKY_KEY.get(), "An adequately shimmering key that can open chained metal crates");
         addYT(build, FFItems.ROSE_KEY.get(), "An immensely shimmering key that can open chained rusty crates");
         addYT(build, FFItems.MOON_DIAL.get(), "Displays the moon phase, weather, and current altitude");
+        addYT(build, FFItems.ICON_ITEM.get(), "You probably shouldn't have this...");
+        //todo angling table
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

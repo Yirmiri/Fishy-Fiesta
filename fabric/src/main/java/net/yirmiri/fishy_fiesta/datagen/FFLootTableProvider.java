@@ -164,6 +164,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
                 .apply(LimitCount.limitCount(IntRange.upperBound(6))))));
 
         dropSelf(FFBlocks.PINEAPPLE_CROWN.get());
+        dropSelf(FFBlocks.ANGLING_TABLE.get());
     }
 
     private void addDyedRiverRocks() {

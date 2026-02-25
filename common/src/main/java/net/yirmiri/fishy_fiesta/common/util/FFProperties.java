@@ -47,6 +47,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SEA_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(1.0F);
         public static final BlockBehaviour.Properties PINEAPPLE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
         public static final BlockBehaviour.Properties SHORT_GRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).offsetType(BlockBehaviour.OffsetType.NONE);
+        public static final BlockBehaviour.Properties TABLE = BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
@@ -141,6 +142,9 @@ public class FFProperties {
 
         public static final Item.Properties PEARL_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.PEARL));
+
+        public static final Item.Properties EMERALD_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.EMERALD));
 
         //TOOLS
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)

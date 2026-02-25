@@ -62,6 +62,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.COPPER_HOOK.get())
                 .add(FFItems.PEARL_HOOK.get())
                 .add(FFItems.DEBUG_HOOK.get())
+                .add(FFItems.EMERALD_HOOK.get())
         ;
     }
 

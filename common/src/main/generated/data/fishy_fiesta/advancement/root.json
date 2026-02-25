@@ -19,7 +19,7 @@
     },
     "icon": {
       "count": 1,
-      "id": "minecraft:fishing_rod"
+      "id": "fishy_fiesta:icon_item"
     },
     "show_toast": false,
     "title": {

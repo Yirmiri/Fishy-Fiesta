@@ -38,6 +38,7 @@ public record HookTypeComponent(HookMaterial material) {
         STEELTIDE(() -> new ItemStack(FFItems.STEELTIDE_HOOK.get()), "prismatic", ChatFormatting.AQUA, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, SoundEvents.STONE_PLACE, true),
         PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, SoundEvents.AMETHYST_BLOCK_PLACE, false),
+        EMERALD(() -> new ItemStack(FFItems.EMERALD_HOOK.get()), "emerald", ChatFormatting.DARK_GREEN, SoundEvents.COPPER_PLACE, false),
         ;
 
         private final Supplier<ItemStack> hookType;

@@ -35,6 +35,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
     }
 
     public void crafting(RecipeOutput exporter) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.ANGLING_TABLE.get(), 1)
+                .define('#', ItemTags.PLANKS).define('@', FFItems.ILMENITE_INGOT.get())
+                .pattern("@@")
+                .pattern("##")
+                .pattern("##")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ANGLING_TABLE.get())));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.RIVER_ROCKS.get(), 4)
                 .define('#', Items.GRAVEL).define('@', ItemTags.STONE_CRAFTING_MATERIALS)
                 .pattern("#@")

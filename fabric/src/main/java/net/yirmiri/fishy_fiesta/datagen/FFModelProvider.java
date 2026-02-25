@@ -13,6 +13,7 @@ import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -100,6 +101,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.RAINY_CLOUD_BLOCK.get());
         generator.createTrivialCube(FFBlocks.STORMY_CLOUD_BLOCK.get());
 
+        createAnglingTable(generator);
         createBars(generator, FFBlocks.ILMENITE_BARS.get());
     }
 
@@ -166,6 +168,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.GOLDEN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.STEELTIDE_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.EMERALD_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.OBSIDIAN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CORRODED_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMETHYST_HOOK.get(), ModelTemplates.FLAT_ITEM);
@@ -217,6 +220,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SEA_URCHIN_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.CELESTIAL_POTTERY_SHERD.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ICON_ITEM.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {
@@ -239,5 +243,10 @@ public class FFModelProvider extends FabricModelProvider {
         ResourceLocation r6 = ModelLocationUtils.getModelLocation(block, "_side_alt");
         generator.blockStateOutput.accept(MultiPartGenerator.multiPart(block).with(Variant.variant().with(VariantProperties.MODEL, r)).with(Condition.condition().term(BlockStateProperties.NORTH, false).term(BlockStateProperties.EAST, false).term(BlockStateProperties.SOUTH, false).term(BlockStateProperties.WEST, false), Variant.variant().with(VariantProperties.MODEL, r2)).with(Condition.condition().term(BlockStateProperties.NORTH, true).term(BlockStateProperties.EAST, false).term(BlockStateProperties.SOUTH, false).term(BlockStateProperties.WEST, false), Variant.variant().with(VariantProperties.MODEL, r3)).with(Condition.condition().term(BlockStateProperties.NORTH, false).term(BlockStateProperties.EAST, true).term(BlockStateProperties.SOUTH, false).term(BlockStateProperties.WEST, false), Variant.variant().with(VariantProperties.MODEL, r3).with(VariantProperties.Y_ROT, VariantProperties.Rotation.R90)).with(Condition.condition().term(BlockStateProperties.NORTH, false).term(BlockStateProperties.EAST, false).term(BlockStateProperties.SOUTH, true).term(BlockStateProperties.WEST, false), Variant.variant().with(VariantProperties.MODEL, r4)).with(Condition.condition().term(BlockStateProperties.NORTH, false).term(BlockStateProperties.EAST, false).term(BlockStateProperties.SOUTH, false).term(BlockStateProperties.WEST, true), Variant.variant().with(VariantProperties.MODEL, r4).with(VariantProperties.Y_ROT, VariantProperties.Rotation.R90)).with(Condition.condition().term(BlockStateProperties.NORTH, true), Variant.variant().with(VariantProperties.MODEL, r5)).with(Condition.condition().term(BlockStateProperties.EAST, true), Variant.variant().with(VariantProperties.MODEL, r5).with(VariantProperties.Y_ROT, VariantProperties.Rotation.R90)).with(Condition.condition().term(BlockStateProperties.SOUTH, true), Variant.variant().with(VariantProperties.MODEL, r6)).with(Condition.condition().term(BlockStateProperties.WEST, true), Variant.variant().with(VariantProperties.MODEL, r6).with(VariantProperties.Y_ROT, VariantProperties.Rotation.R90)));
         generator.createSimpleFlatItemModel(block);
+    }
+
+    private void createAnglingTable(BlockModelGenerators generator) {
+        TextureMapping textureMapping = (new TextureMapping()).put(TextureSlot.PARTICLE, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.DOWN, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_bottom")).put(TextureSlot.UP, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_top")).put(TextureSlot.NORTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.SOUTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.EAST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side")).put(TextureSlot.WEST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side"));
+        generator.blockStateOutput.accept(generator.createSimpleBlock(FFBlocks.ANGLING_TABLE.get(), ModelTemplates.CUBE.create(FFBlocks.ANGLING_TABLE.get(), textureMapping, generator.modelOutput)));
     }
 }

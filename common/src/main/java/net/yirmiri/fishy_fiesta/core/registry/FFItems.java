@@ -22,6 +22,7 @@ public class FFItems {
     public static final Supplier<Item> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.STORMY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
 
     //MISC
+    public static final Supplier<Item> ICON_ITEM = register("icon_item", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_WATER_BUCKET = register("ilmenite_water_bucket", () -> new IlmeniteBucketItem(0x345fda, Fluids.WATER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
@@ -51,6 +52,7 @@ public class FFItems {
     public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
     public static final Supplier<Item> STEELTIDE_HOOK = register("steeltide_hook", () -> new HookItem(FFProperties.ItemP.STEELTIDE_HOOK));
     public static final Supplier<Item> PEARL_HOOK = register("pearl_hook", () -> new HookItem(FFProperties.ItemP.PEARL_HOOK));
+    public static final Supplier<Item> EMERALD_HOOK = register("emerald_hook", () -> new HookItem(FFProperties.ItemP.EMERALD_HOOK));
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));

@@ -23,5 +23,8 @@ public class FishyFiesta {
         FFLootConditions.load();
     }
 }
-//consider making the fishing rod cut the line when switching to another fishing rod to prevent stacking hooks
 //make barnacles generate naturally
+//villager trades fabric
+//angling table
+//sea urchin
+//sea otter
