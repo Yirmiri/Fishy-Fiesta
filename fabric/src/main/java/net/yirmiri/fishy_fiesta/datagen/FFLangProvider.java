@@ -51,7 +51,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
         build.add("component.fishy_fiesta.hook_type.effect.golden", "Wards enemies away and regenerates health while fishing");
         build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.copper", "Increases catch rate by 25% but decreases treasure chance");
+        build.add("component.fishy_fiesta.hook_type.effect.copper", "Increases catch rate by 25% but decreases treasure chance"); //also has additional lure
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
         build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Slightly increases chance to catch treasure");
         build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
@@ -63,10 +63,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava");
         build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience quantity from catches");
+        build.add("component.fishy_fiesta.hook_type.effect.amethyst.old", "Has a small chance to duplicate catches");
+        build.add("component.fishy_fiesta.hook_type.stained", "Stained Hook");
+        build.add("component.fishy_fiesta.hook_type.effect.stained", "Increases experience quantity from catches");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck");
+        build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck"); //also has increased catch rate
         build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
         build.add("component.fishy_fiesta.hook_type.effect.emerald", "Increases treasure chance but decreases catch rate by 10%");
 
