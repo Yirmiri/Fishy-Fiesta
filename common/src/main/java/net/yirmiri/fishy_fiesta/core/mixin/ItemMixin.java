@@ -50,11 +50,11 @@ public abstract class ItemMixin {
         }
 
 
-        if (stack.is(FFTags.ItemT.FISHING_HOOKS) && hookTypeComponent != null) {
-            tooltip.add(Component.translatable("component.fishy_fiesta.hook_type.effect").withStyle(ChatFormatting.GRAY));
-            tooltip.add(Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_type.effect." + hookTypeComponent.getMaterial().getTooltip()))
-                    .withStyle(hookTypeComponent.getMaterial().getTooltipColor()));
-        }
+        //if (stack.is(FFTags.ItemT.FISHING_HOOKS) && hookTypeComponent != null) {
+        //    tooltip.add(Component.translatable("component.fishy_fiesta.hook_type.effect").withStyle(ChatFormatting.GRAY));
+        //    tooltip.add(Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_type.effect." + hookTypeComponent.getMaterial().getTooltip()))
+        //            .withStyle(hookTypeComponent.getMaterial().getTooltipColor()));
+        //}
 
         if (stack.is(FFTags.ItemT.MOLDING_TEMPLATES) && moldTypeComponent != null) {
             tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.stage." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));

@@ -73,6 +73,23 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
         build.add("component.fishy_fiesta.hook_type.effect.emerald", "Increases treasure chance but decreases catch rate by 10%");
 
+        //HOOK ATTRIBUTES
+        String hook_effect = "component.fishy_fiesta.hook_effect.";
+        build.add("item.modifiers.fishy_fiesta.fishing_hook", "Hook Properties:");
+        build.add(hook_effect + "plus_catch_rate", "+%s%% Catch Rate");
+        build.add(hook_effect + "minus_catch_rate", "-%s%% Catch Rate");
+        build.add(hook_effect + "plus_luck", "+%s Fishing Luck");
+        build.add(hook_effect + "minus_luck", "-%s Fishing Luck");
+        build.add(hook_effect + "plus_lure", "+%s Fishing Lure");
+        build.add(hook_effect + "minus_lure", "-%s Fishing Lure");
+        build.add(hook_effect + "lavaproof", "Lavaproof");
+        build.add(hook_effect + "vanilla_loot", "Default Fishing Loot");
+        build.add(hook_effect + "bonus_item", "Bonus Item Chance");
+        build.add(hook_effect + "bonus_night_crates", "Bonus Crates at Night");
+        build.add(hook_effect + "bonus_exp", "Bonus Experience");
+        build.add(hook_effect + "regeneration", "Health Regeneration");
+        build.add(hook_effect + "low_spawns", "Wards Monsters");
+
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
         build.add("component.fishy_fiesta.mold_type.stage.sharp", "Shimmer Molding Template");
