@@ -14,6 +14,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -81,7 +82,7 @@ public class OpenableCrateBlock extends Block {
             }
 
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
-        } else {
+        } else if (!(player.getItemInHand(hand).getItem() instanceof BlockItem)) {
             RandomSource random = level.getRandom();
             level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM_FAIL, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
         }
