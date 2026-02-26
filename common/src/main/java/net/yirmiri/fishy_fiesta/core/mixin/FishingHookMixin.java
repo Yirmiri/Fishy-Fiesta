@@ -98,25 +98,28 @@ public abstract class FishingHookMixin {
             return original;
         }
 
-        if (component != null && component.getMaterial().canLavaFish()) {
-            if (level.getBiome(pos).is(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)) {
-                ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
-                if (key != null) {
-                    return server.getServer().reloadableRegistries().getLootTable(key);
+        if (component != null) {
+            if (component.getMaterial().canLavaFish()) {
+                if (level.getBiome(pos).is(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)) {
+                    ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
+                    if (key != null) {
+                        return server.getServer().reloadableRegistries().getLootTable(key);
+                    }
+                } else {
+                    if (level.dimension() == Level.NETHER) {
+                        return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_NETHER_FISHING);
+                    } else {
+                        return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_LAVA_FISHING);
+                    }
                 }
+                return original;
             } else {
-                if (level.dimension() == Level.NETHER) {
-                    return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_NETHER_FISHING);
+                if (level.getBiome(pos).is(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)) {
+                    ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
+                    if (key != null) {
+                        return server.getServer().reloadableRegistries().getLootTable(key);
+                    }
                 }
-                else return server.getServer().reloadableRegistries().getLootTable(FFLootTables.GENERIC_LAVA_FISHING);
-            }
-            return original;
-        }
-
-        if (level.getBiome(pos).is(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)) {
-            ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
-            if (key != null) {
-                return server.getServer().reloadableRegistries().getLootTable(key);
             }
         }
         return original;
@@ -205,7 +208,7 @@ public abstract class FishingHookMixin {
         }
 
         if (material == HookTypeComponent.HookMaterial.EMERALD) {
-            return luck + 2;
+            return luck + 3;
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {

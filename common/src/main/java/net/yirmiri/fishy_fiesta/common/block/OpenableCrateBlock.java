@@ -94,7 +94,7 @@ public class OpenableCrateBlock extends Block {
         level.setBlock(pos, baseState.getBlock().defaultBlockState().setValue(BlockStateProperties.OPEN, true), 3);
 
         if (itemTag == FFTags.ItemT.WOODEN_CRATE_KEYS || itemTag == FFTags.ItemT.METAL_CRATE_KEYS || itemTag == FFTags.ItemT.RUSTY_CRATE_KEYS) {
-            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
+            //level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
         } else {
             level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), FFSounds.CRATE_OPEN, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
         }

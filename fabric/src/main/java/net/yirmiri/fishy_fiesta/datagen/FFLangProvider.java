@@ -41,37 +41,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("trim_material.fishy_fiesta.rose_pearl", "Rose Material");
         build.add("trim_material.fishy_fiesta.ilmenite", "Ilmenite Material");
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
-        build.add("component.fishy_fiesta.rod.upgrade", "Upgrades:");
+        build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
-
-        //HOOKS
-        build.add("component.fishy_fiesta.hook_type.effect", "Hook Effect:");
-        build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.iron", "Slightly increases chance to catch something");
-        build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.golden", "Wards enemies away and regenerates health while fishing");
-        build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.copper", "Increases catch rate by 25% but decreases treasure chance"); //also has additional lure
-        build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.ilmenite", "Slightly increases chance to catch treasure");
-        build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.corroded", "All catches are vanilla loot (useful for other mod's loot)");
-        build.add("component.fishy_fiesta.hook_type.effect.corroded.alt", "Allows catching Fishy Fiesta's loot");
-        build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.prismatic", "Has a chance to reel up an additional item");
-        build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.obsidian", "Allows the ability to fish in lava");
-        build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.amethyst", "Increases experience quantity from catches");
-        build.add("component.fishy_fiesta.hook_type.effect.amethyst.old", "Has a small chance to duplicate catches");
-        build.add("component.fishy_fiesta.hook_type.stained", "Stained Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.stained", "Increases experience quantity from catches");
-        build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.pearl", "Increases chance to catch crates while night");
-        build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.debug", "For testing, enables lava fishing & increased lure/luck"); //also has increased catch rate
-        build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
-        build.add("component.fishy_fiesta.hook_type.effect.emerald", "Increases treasure chance but decreases catch rate by 10%");
 
         //HOOK ATTRIBUTES
         String hook_effect = "component.fishy_fiesta.hook_effect.";
@@ -139,9 +110,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SILVER_PEARL_LANTERN.get(), "Silver Pearl Lantern");
         build.add(FFBlocks.MURKY_PEARL_LANTERN.get(), "Murky Pearl Lantern");
         build.add(FFBlocks.ROSE_PEARL_LANTERN.get(), "Rose Pearl Lantern");
-        build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearl");
-        build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearl");
-        build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearl");
+        build.add(FFBlocks.SILVER_PEARL_BLOCK.get(), "Block of Silver Pearls");
+        build.add(FFBlocks.MURKY_PEARL_BLOCK.get(), "Block of Murky Pearls");
+        build.add(FFBlocks.ROSE_PEARL_BLOCK.get(), "Block of Rose Pearls");
         build.add(FFBlocks.PUFFER_BLOCK.get(), "Puffer Block");
         build.add(FFBlocks.CRATE.get(), "Crate");
         build.add(FFBlocks.MOSSY_CRATE.get(), "Mossy Crate");
@@ -452,9 +423,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.WARM_THERMOSLATE_BRICK_WALL.get(), "A tough wall that can connect to other walls, too high to jump over");
         addYT(build, FFItems.GOLDFISH.get(), "A large size 1 fish found in rivers");
         addYT(build, FFItems.GOLDFISH_SPAWN_EGG.get(), "A large size 1 fish that lives in rivers");
-        addYT(build, FFBlocks.SILVER_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
-        addYT(build, FFBlocks.MURKY_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
-        addYT(build, FFBlocks.ROSE_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase");
+        addYT(build, FFBlocks.SILVER_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase, toggle lunamancy with redstone");
+        addYT(build, FFBlocks.MURKY_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase, toggle lunamancy with redstone");
+        addYT(build, FFBlocks.ROSE_PEARL_LANTERN.get(), "A cold light that shimmers based on the moon phase, toggle lunamancy with redstone");
         addYT(build, FFBlocks.SILVER_PEARL_BLOCK.get(), "A heap of cold orbs that faintly shimmer in the moonlight");
         addYT(build, FFBlocks.MURKY_PEARL_BLOCK.get(), "A heap of cold orbs that adequately shimmer in the moonlight");
         addYT(build, FFBlocks.ROSE_PEARL_BLOCK.get(), "A heap of cold orbs that immensely shimmer in the moonlight");

@@ -3,6 +3,10 @@ package net.yirmiri.fishy_fiesta.common.block;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -35,6 +39,8 @@ public class PearlLanternBlock extends BaseEntityBlock implements SimpleWaterlog
     public static final IntegerProperty LUMINANCE = IntegerProperty.create("luminance", 0, 15);
     public static final ToIntFunction<BlockState> STATE_TO_LUMINANCE = state -> state.getValue(LUMINANCE);
     public static final DirectionProperty FACING = BlockStateProperties.FACING;
+    public static final BooleanProperty POWERED = BooleanProperty.create("powered");
+    public static final BooleanProperty LUNAMANCY = BooleanProperty.create("lunamancy");
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final MapCodec<PearlLanternBlock> CODEC = simpleCodec(PearlLanternBlock::new);
 
@@ -43,6 +49,8 @@ public class PearlLanternBlock extends BaseEntityBlock implements SimpleWaterlog
         this.registerDefaultState(this.getStateDefinition().any()
                 .setValue(FACING, Direction.UP)
                 .setValue(WATERLOGGED, false)
+                .setValue(LUNAMANCY, false)
+                .setValue(POWERED, false)
         );
     }
 
@@ -63,11 +71,41 @@ public class PearlLanternBlock extends BaseEntityBlock implements SimpleWaterlog
         };
     }
 
+    @Override
+    protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
+        if (oldState.getBlock() != state.getBlock() && level instanceof ServerLevel serverlevel) {
+            this.checkAndFlip(state, serverlevel, pos);
+        }
+
+    }
+
+    @Override
+    protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block neighborBlock, BlockPos neighborPos, boolean movedByPiston) {
+        if (level instanceof ServerLevel serverlevel) {
+            this.checkAndFlip(state, serverlevel, pos);
+        }
+
+    }
+
+    public void checkAndFlip(BlockState state, ServerLevel level, BlockPos pos) {
+        boolean flag = level.hasNeighborSignal(pos);
+        if (flag != state.getValue(POWERED)) {
+            BlockState blockstate = state;
+            if (!(Boolean)state.getValue(POWERED)) {
+                blockstate = state.cycle(LUNAMANCY);
+                level.playSound(null, pos, blockstate.getValue(LUNAMANCY) ? SoundEvents.COPPER_BULB_TURN_ON : SoundEvents.COPPER_BULB_TURN_OFF, SoundSource.BLOCKS);
+            }
+            level.setBlock(pos, blockstate.setValue(POWERED, flag), 3);
+        }
+    }
+
+    @Override
     public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         boolean bl = ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER;
         return this.defaultBlockState().setValue(FACING, ctx.getClickedFace()).setValue(WATERLOGGED, bl);
     }
 
+    @Override
     protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor world, BlockPos pos, BlockPos neighborPos) {
         if (state.getValue(WATERLOGGED)) {
             world.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(world));
@@ -75,13 +113,14 @@ public class PearlLanternBlock extends BaseEntityBlock implements SimpleWaterlog
         return super.updateShape(state, direction, neighborState, world, pos, neighborPos);
     }
 
+    @Override
     protected FluidState getFluidState(BlockState state) {
         return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING, WATERLOGGED, LUMINANCE);
+        builder.add(FACING, WATERLOGGED, LUMINANCE, LUNAMANCY, POWERED);
         super.createBlockStateDefinition(builder);
     }
 
@@ -103,17 +142,16 @@ public class PearlLanternBlock extends BaseEntityBlock implements SimpleWaterlog
     }
 
     public static void lightLevelFromMoonPhase(Level world, BlockState state, BlockPos pos) {
-        if (world.dimensionType().hasSkyLight()) {
+        if (world.dimensionType().hasSkyLight() && state.getValue(LUNAMANCY)) {
             switch (world.getMoonPhase()) {
                 case 0 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 15)); //full moon
-                case 1, 7 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 13));
-                case 2, 6 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 11));
-                case 3, 5 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 9));
+                case 1, 7 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 13)); //gibbious
+                case 2, 6 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 11)); //half
+                case 3, 5 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 9)); //crescent
                 case 4 -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 7)); //new moon
-                default -> world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 8)); //fallback
             }
         } else {
-            world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 8));
+            world.setBlockAndUpdate(pos, state.setValue(LUMINANCE, 14));
         }
     }
 

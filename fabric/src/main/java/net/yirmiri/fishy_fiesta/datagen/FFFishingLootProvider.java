@@ -44,8 +44,8 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
 
         //=====================CRATE TYPES=====================
         builder.accept(FFLootTables.OVERWORLD_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(90).setQuality(0))
-                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(10).setQuality(1))
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(75).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(25).setQuality(1))
         ));
 
         builder.accept(FFLootTables.UNDERGROUND_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -54,10 +54,10 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         ));
 
         builder.accept(FFLootTables.SKY_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(45).setQuality(0))
-                .add(LootItem.lootTableItem(FFBlocks.CHAINED_RUSTY_CRATE.get()).setWeight(37).setQuality(1))
-                .add(LootItem.lootTableItem(FFBlocks.MOSSY_METAL_CRATE.get()).setWeight(15).setQuality(1))
-                .add(LootItem.lootTableItem(FFBlocks.CHAINED_METAL_CRATE.get()).setWeight(3).setQuality(2))
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_CRATE.get()).setWeight(36).setQuality(-1))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_CRATE.get()).setWeight(40).setQuality(0))
+                .add(LootItem.lootTableItem(FFBlocks.MOSSY_METAL_CRATE.get()).setWeight(16).setQuality(1))
+                .add(LootItem.lootTableItem(FFBlocks.CHAINED_METAL_CRATE.get()).setWeight(8).setQuality(2))
         ));
 
         builder.accept(FFLootTables.NETHER_CRATES, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -76,19 +76,19 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
                 .add(item(Items.TRIPWIRE_HOOK, 16, 0))
                 .add(item(Items.STRING, 16, 0))
-                .add(item(Items.LEATHER, 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+                .add(item(Items.LEATHER, 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                 .add(item(Items.FISHING_ROD, 12, 1).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.77F, 0.92F))))
                 .add(item(Items.INK_SAC, 1, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(10F, 10F))))
-                .add(item(Items.GLASS_BOTTLE, 14, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F)))
+                .add(item(Items.GLASS_BOTTLE, 14, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
         ));
 
         builder.accept(FFLootTables.GENERIC_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
                 .add(item(FFItems.SILVER_PEARL.get(), 12, 2))
                 .add(item(Items.NAUTILUS_SHELL, 20, 0))
                 .add(item(Items.NAME_TAG, 20, 0))
-                .add(item(Items.ENCHANTED_BOOK, 12, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.15F, 0.22F)))
-                .add(item(Items.FISHING_ROD, 14, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.17F, 0.20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F)))
-                .add(item(Items.BOW, 14, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.17F, 0.20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F)))
+                .add(item(Items.BOOK, 12, 2).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(15F, 22F))))
+                .add(item(Items.FISHING_ROD, 14, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(17F, 20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F))))
+                .add(item(Items.BOW, 14, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(17F, 20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F))))
         ));
 
         biomeLoot(FFLootTables.GENERIC_LAVA_FISHING, FFLootTables.GENERIC_LAVA_FISH, FFLootTables.GENERIC_LAVA_JUNK,
@@ -132,7 +132,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         ));
 
         builder.accept(FFLootTables.SWAMP_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(Items.SLIME_BALL, 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+                .add(item(Items.SLIME_BALL, 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                 .add(item(Items.STICK, 18, -2))
                 .add(item(Items.BOWL, 20, -1))
                 .add(item(Items.BONE, 20, -1))
@@ -142,10 +142,10 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
                 .add(item(Items.TRIPWIRE_HOOK, 16, 0))
                 .add(item(Items.STRING, 16, 0))
-                .add(item(Items.LEATHER, 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+                .add(item(Items.LEATHER, 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                 .add(item(Items.FISHING_ROD, 12, 1).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.77F, 0.92F))))
                 .add(item(Items.INK_SAC, 1, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(10F, 10F))))
-                .add(item(Items.GLASS_BOTTLE, 14, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F)))
+                .add(item(Items.GLASS_BOTTLE, 14, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
         ));
 
         //=====================RIVER=====================
@@ -174,29 +174,29 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.COAL, 18, 0))
                 .add(item(Items.BOWL, 18, -1))
                 .add(item(Items.BONE, 20, -1))
-                .add(item(Items.GUNPOWDER, 4, 2)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F)))
-                .add(item(Items.ROTTEN_FLESH, 14, -1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
-                .add(item(Items.AMETHYST_SHARD, 12, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F)))
-                .add(item(Items.POINTED_DRIPSTONE, 12, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 5F)))
+                .add(item(Items.GUNPOWDER, 4, 2).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
+                .add(item(Items.ROTTEN_FLESH, 14, -1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
+                .add(item(Items.AMETHYST_SHARD, 12, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
+                .add(item(Items.POINTED_DRIPSTONE, 12, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 5F))))
                 .add(item(Items.SADDLE, 12, 1))
                 .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
                 .add(item(Items.TRIPWIRE_HOOK, 16, 0))
                 .add(item(Items.STRING, 16, 0))
-                .add(item(Items.LEATHER, 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F)))
+                .add(item(Items.LEATHER, 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                 .add(item(Items.FISHING_ROD, 12, 1).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.77F, 0.92F))))
                 .add(item(Items.GLOW_INK_SAC, 1, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(10F, 10F))))
-                .add(item(Items.GLASS_BOTTLE, 14, 0)).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F)))
+                .add(item(Items.GLASS_BOTTLE, 14, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
         ));
 
         builder.accept(FFLootTables.CAVERN_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
                 .add(item(Items.DIAMOND, 1, 3))
-                .add(item(FFItems.MURKY_PEARL.get(), 2, 3))
-                .add(item(FFItems.SILVER_PEARL.get(), 14, 2))
-                .add(item(Items.NAUTILUS_SHELL, 10, 0))
+                .add(item(FFItems.MURKY_PEARL.get(), 5, 2))
+                .add(item(FFItems.SILVER_PEARL.get(), 15, 1))
+                .add(item(Items.NAUTILUS_SHELL, 12, 0))
                 .add(item(Items.NAME_TAG, 20, 0))
-                .add(item(Items.ENCHANTED_BOOK, 13, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.25F, 0.30F)))
-                .add(item(Items.FISHING_ROD, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
-                .add(item(Items.BOW, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
+                .add(item(Items.BOOK, 15, 2).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(25F, 30F))))
+                .add(item(Items.FISHING_ROD, 16, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
+                .add(item(Items.BOW, 16, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
         ));
 
         //=====================SKY=====================
@@ -208,17 +208,17 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         ));
 
         builder.accept(FFLootTables.SKY_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
-                .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
-                .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1)).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F)))
-                .add(item(Items.DIAMOND, 1, 3))
-                .add(item(FFItems.MURKY_PEARL.get(), 1, 3))
-                .add(item(FFItems.SILVER_PEARL.get(), 12, 2))
-                .add(item(Items.NAUTILUS_SHELL, 10, 0))
+                .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
+                .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
+                .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
+                .add(item(FFItems.ROSE_PEARL.get(), 8, 2))
+                .add(item(FFItems.MURKY_PEARL.get(), 8, 2).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
+                .add(item(FFItems.SILVER_PEARL.get(), 16, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
+                .add(item(Items.NAUTILUS_SHELL, 12, 0))
                 .add(item(Items.NAME_TAG, 20, 0))
-                .add(item(Items.ENCHANTED_BOOK, 13, 2)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.25F, 0.30F)))
-                .add(item(Items.FISHING_ROD, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
-                .add(item(Items.BOW, 15, 1)).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(0.20F, 0.22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F)))
+                .add(item(Items.BOOK, 16, 2).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(25F, 30F))))
+                .add(item(Items.FISHING_ROD, 16, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
+                .add(item(Items.BOW, 16, 1).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
         ));
     }
 
@@ -243,8 +243,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
 
                 //bonus crate chance with pearl hook at night
                 .add(NestedLootTable.lootTableReference(crateLoot).setWeight(3).setQuality(1)
-                    .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.PEARL))
-                        .when(IsNightLootCondition.isNight(true))
+                    .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.PEARL)).when(IsNightLootCondition.isNight(true))
                         .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
                                 .subPredicate(FishingHookPredicate.inOpenWater(true)))))
         ));

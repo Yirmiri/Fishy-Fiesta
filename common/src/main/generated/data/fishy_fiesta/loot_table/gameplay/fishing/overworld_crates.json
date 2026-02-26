@@ -7,13 +7,13 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:mossy_crate",
-          "weight": 90
+          "weight": 75
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:chained_rusty_crate",
           "quality": 1,
-          "weight": 10
+          "weight": 25
         }
       ],
       "rolls": 1.0

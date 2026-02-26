@@ -7,7 +7,7 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFLootTables {
-    //CRATES
+    //CRATE LOOT
     public static ResourceKey<LootTable> MOSSY_CRATE = register("gameplay/crates/mossy_crate");
     public static ResourceKey<LootTable> CHAINED_CRATE = register("gameplay/crates/chained_crate");
 
@@ -16,6 +16,8 @@ public class FFLootTables {
 
     public static ResourceKey<LootTable> MOSSY_RUSTY_CRATE = register("gameplay/crates/mossy_rusty_crate");
     public static ResourceKey<LootTable> CHAINED_RUSTY_CRATE = register("gameplay/crates/chained_rusty_crate");
+
+    //=====================FISHING=====================
 
     //CRATE TYPES
     public static ResourceKey<LootTable> OVERWORLD_CRATES = register("gameplay/fishing/overworld_crates");
