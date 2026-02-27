@@ -7,6 +7,11 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:kindlefin",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bone_fish",
           "weight": 55
         }
       ],

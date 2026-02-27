@@ -292,6 +292,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.MOON_DIAL.get(), "Moon Dial");
         build.add(FFItems.ICON_ITEM.get(), "Icon Item");
         build.add(FFItems.EMERALD_HOOK.get(), "Emerald Hook");
+        build.add(FFItems.MAGMAFISH.get(), "Magmafish");
+        build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
+        build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
+        build.add(FFItems.BONE_FISH.get(), "Bone Fish");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -498,6 +502,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.MOON_DIAL.get(), "Displays the moon phase, weather, and current altitude");
         addYT(build, FFItems.ICON_ITEM.get(), "You probably shouldn't have this...");
         //todo angling table
+        //todo nether fish
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

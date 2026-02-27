@@ -95,6 +95,15 @@ public class FFItems {
     public static final Supplier<Item> SEA_URCHIN_SPAWN_EGG = register("sea_urchin_spawn_egg", () -> new SpawnEggItem(FFEntities.SEA_URCHIN.get(), 0x302231, 0x5f4c5d, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SEA_URCHIN_BUCKET = register("sea_urchin_bucket", () -> new MobBucketItem(FFEntities.SEA_URCHIN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //NO ENTITY FISH
+    public static final Supplier<Item> KINDLEFIN = register("kindlefin", () -> new FireFoodItem(FFProperties.ItemP.KINDLEFIN));
+    public static final Supplier<Item> ANIMA_SOLA = register("anima_sola", () -> new Item(FFProperties.ItemP.ANIMA_SOLA));
+    public static final Supplier<Item> QUARTZFIN = register("quartzfin", () -> new Item(FFProperties.ItemP.QUARTZFIN));
+    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new Item(FFProperties.ItemP.MAGMAFISH));
+
+    //BONE FISH
+    public static final Supplier<Item> BONE_FISH = register("bone_fish", () -> new Item(FFProperties.ItemP.BONE_FISH));
+
     //MACKEREL
     public static final Supplier<Item> MACKEREL_SPAWN_EGG = register("mackerel_spawn_egg", () -> new SpawnEggItem(FFEntities.MACKEREL.get(), 0x5ba799, 0x2d7997, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> MACKEREL = register("mackerel", () -> new Item(FFProperties.ItemP.MACKEREL));
@@ -143,9 +152,6 @@ public class FFItems {
     public static final Supplier<Item> CARP = register("carp", () -> new Item(FFProperties.ItemP.CARP));
     public static final Supplier<Item> COOKED_CARP = register("cooked_carp", () -> new Item(FFProperties.ItemP.COOKED_CARP));
     public static final Supplier<Item> CARP_BUCKET = register("carp_bucket", () -> new MobBucketItem(FFEntities.CARP.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
-
-    //KINDLEFIN
-    public static final Supplier<Item> KINDLEFIN = register("kindlefin", () -> new FireFoodItem(FFProperties.ItemP.KINDLEFIN));
 
     //SANDFISH
     public static final Supplier<Item> SANDFISH_SPAWN_EGG = register("sandfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SANDFISH.get(), 0xc09c73, 0xe7e4bb, FFProperties.ItemP.GENERIC));

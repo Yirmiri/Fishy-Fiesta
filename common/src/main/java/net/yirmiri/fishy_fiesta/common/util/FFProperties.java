@@ -1,6 +1,9 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
+import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -100,6 +103,10 @@ public class FFProperties {
         public static final Item.Properties COOKED_CARP = new Item.Properties().food(FoodP.COOKED_CARP);
         public static final Item.Properties SANDFISH = new Item.Properties().food(FoodP.SANDFISH);
         public static final Item.Properties KINDLEFIN = new Item.Properties().food(FoodP.KINDLEFIN).fireResistant();
+        public static final Item.Properties ANIMA_SOLA = new Item.Properties().food(FoodP.ANIMA_SOLA).fireResistant();
+        public static final Item.Properties QUARTZFIN = new Item.Properties().food(FoodP.QUARTZFIN).fireResistant();
+        public static final Item.Properties MAGMAFISH = new Item.Properties().food(FoodP.MAGMAFISH).fireResistant();
+        public static final Item.Properties BONE_FISH = new Item.Properties().food(FoodP.BONE_FISH).fireResistant();
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -168,10 +175,22 @@ public class FFProperties {
         public static final FoodProperties RED_SNAPPER = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
         public static final FoodProperties COOKED_RED_SNAPPER = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties CARBONFIN = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
-        public static final FoodProperties AMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.3F).build();
+        public static final FoodProperties AMEFISH = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5F).build();
         public static final FoodProperties CARP = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
         public static final FoodProperties COOKED_CARP = new FoodProperties.Builder().nutrition(7).saturationModifier(0.7F).build();
         public static final FoodProperties SANDFISH = new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build();
-        public static final FoodProperties KINDLEFIN = new FoodProperties.Builder().nutrition(4).saturationModifier(0.4F).build();
+        public static final FoodProperties KINDLEFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.4F).build();
+        public static final FoodProperties QUARTZFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
+        public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
+
+        //SPECIAL FISH
+        public static final FoodProperties MAGMAFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
+                .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, 200, 0), 1.0F)
+                .build();
+
+        public static final FoodProperties ANIMA_SOLA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.6F).alwaysEdible()
+                .effect(new MobEffectInstance(MobEffects.REGENERATION, 200, 0), 1.0F)
+                .effect(new MobEffectInstance(RLMobEffects.CONFUSION, 200, 0), 1.0F)
+                .build();
     }
 }

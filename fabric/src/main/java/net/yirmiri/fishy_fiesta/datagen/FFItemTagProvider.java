@@ -47,6 +47,10 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.CARP.get())
                 .add(FFItems.SANDFISH.get())
                 .add(FFItems.KINDLEFIN.get())
+                .add(FFItems.ANIMA_SOLA.get())
+                .add(FFItems.MAGMAFISH.get())
+                .add(FFItems.QUARTZFIN.get())
+                .add(FFItems.BONE_FISH.get())
         ;
     }
 

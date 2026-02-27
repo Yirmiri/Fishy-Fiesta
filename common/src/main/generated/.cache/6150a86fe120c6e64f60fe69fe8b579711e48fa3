@@ -1,10 +1,10 @@
-// 1.21.1	2026-02-26T08:35:04.7766102	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21.1	2026-02-26T21:20:53.04876	Fishy Fiesta/minecraft:fishing Loot Table
 833463839913b34d981c2c8b2828dee76f70e62c data\fishy_fiesta\loot_table\gameplay\fishing\biome\swamp.json
 811bc440efee81a05b0dc5ed20cbe0e314e55690 data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest.json
-6efd85c864af8fc269812ab3ac5c358d6026d6c3 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_nether.json
+3a9afd32570740617c0f05b4a022ed83239e97a0 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_nether.json
 350f835146e66f2ca80f295b2cf789a0c0cfa1dd data\fishy_fiesta\loot_table\gameplay\fishing\biome\river_fish.json
 82329766e01ef4dd30ea3a930c52f9ac99f60809 data\fishy_fiesta\loot_table\gameplay\fishing\nether_crates.json
-fff4a6d71268b22f16a5c45d752642192ca69c17 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_lava_fish.json
+77e3b49b76629b406181b46b5aca33856e3a8fb5 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_lava_fish.json
 a00bbffee7a6138d61af6d3a85336b158154db02 data\fishy_fiesta\loot_table\gameplay\fishing\overworld_crates.json
 71e7fd85321865369d68dd6869407aec562709bb data\fishy_fiesta\loot_table\gameplay\fishing\biome\sky_fish.json
 6eb9a01d0b9614f54e99ee634d52292779c0c4ad data\fishy_fiesta\loot_table\gameplay\fishing\underground_crates.json
@@ -13,6 +13,7 @@ cb91760184ea6441ed9d9e7924a773043fa6d39e data\fishy_fiesta\loot_table\gameplay\f
 f95dff544d7b58742a1ca418e1cfdf2d0bf0436e data\fishy_fiesta\loot_table\gameplay\fishing\biome\river.json
 cb91760184ea6441ed9d9e7924a773043fa6d39e data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_lava_junk.json
 c2f7f0f5b698863cdacedb358c83626c0c545ba0 data\fishy_fiesta\loot_table\gameplay\fishing\biome\sky.json
+319265bcdd802b60301353e1a46b515722cee0f2 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_nether_fish.json
 14489b45e294b747b1f3ee520de841a3a878cebd data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest_fish.json
 6451173099b9e64ec655eba9f36351ee6d0f0f59 data\fishy_fiesta\loot_table\gameplay\fishing\generic_treasure.json
 5f29818f9f9f2a8feb11aeff8e5ce21963f29b33 data\fishy_fiesta\loot_table\gameplay\fishing\biome\cavern_fish.json

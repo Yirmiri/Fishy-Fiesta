@@ -12,9 +12,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.advancement.*;
-import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
-import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.List;
@@ -121,6 +119,10 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_carp", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.CARP.get()))
                 .addCriterion("obtain_sandfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SANDFISH.get()))
                 .addCriterion("obtain_kindlefin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.KINDLEFIN.get()))
+                .addCriterion("obtain_anima_sola", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ANIMA_SOLA.get()))
+                .addCriterion("obtain_magmafish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MAGMAFISH.get()))
+                .addCriterion("obtain_quartzfin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.QUARTZFIN.get()))
+                .addCriterion("obtain_bone_fish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.BONE_FISH.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
 

@@ -122,7 +122,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.AMEFISH_SPAWN_EGG.get());
 
                         //NETHER FISH
+                        entry.accept(FFItems.BONE_FISH.get());
                         entry.accept(FFItems.KINDLEFIN.get());
+                        entry.accept(FFItems.QUARTZFIN.get());
+                        entry.accept(FFItems.MAGMAFISH.get());
+                        entry.accept(FFItems.ANIMA_SOLA.get());
 
                         //ROE
                         entry.accept(FFBlocks.COD_ROE.get());

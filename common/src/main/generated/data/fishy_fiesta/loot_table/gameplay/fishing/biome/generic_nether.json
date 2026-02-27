@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "fishy_fiesta:gameplay/fishing/biome/generic_lava_fish",
+          "value": "fishy_fiesta:gameplay/fishing/biome/generic_nether_fish",
           "weight": 82
         },
         {
