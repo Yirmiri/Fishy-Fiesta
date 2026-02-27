@@ -44,6 +44,19 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
 
+        //HOOKS
+        build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
+        build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
+        build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
+        build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
+        build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
+        build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
+        build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
+        build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
+        build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
+        build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
+        build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
+
         //HOOK ATTRIBUTES
         String hook_effect = "component.fishy_fiesta.hook_effect.";
         build.add("item.modifiers.fishy_fiesta.fishing_hook", "Hook Properties:");
