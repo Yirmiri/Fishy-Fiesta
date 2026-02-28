@@ -56,6 +56,11 @@ public class FFTags {
         public static final TagKey<Biome> FISHING_IN_FOREST = create("fishing_in_forest");
         public static final TagKey<Biome> FISHING_IN_SWAMP = create("fishing_in_swamp");
         public static final TagKey<Biome> FISHING_IN_RIVER = create("fishing_in_river");
+        public static final TagKey<Biome> FISHING_IN_OCEAN = create("fishing_in_ocean");
+        public static final TagKey<Biome> FISHING_IN_WARM_OCEAN = create("fishing_in_warm_ocean");
+        public static final TagKey<Biome> FISHING_IN_COLD_OCEAN = create("fishing_in_cold_ocean");
+        public static final TagKey<Biome> FISHING_IN_SNOW = create("fishing_in_snow");
+        public static final TagKey<Biome> FISHING_IN_DESERT = create("fishing_in_desert");
 
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");

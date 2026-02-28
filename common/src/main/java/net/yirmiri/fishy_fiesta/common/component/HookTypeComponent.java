@@ -170,8 +170,8 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
                 BONUS_NIGHT_CRATE
         );
         private static final List<Component> EMERALD = List.of(
-                plusLuck(3),
-                minusRate(10)
+                plusLuck(2),
+                minusRate(8)
         );
     }
 }

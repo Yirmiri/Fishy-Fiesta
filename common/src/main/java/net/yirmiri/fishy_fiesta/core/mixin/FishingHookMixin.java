@@ -177,7 +177,7 @@ public abstract class FishingHookMixin {
         }
 
         if (material == HookTypeComponent.HookMaterial.EMERALD) {
-            return (int) (time * 1.10);
+            return (int) (time * 1.08);
         }
         return time;
     }
@@ -208,7 +208,7 @@ public abstract class FishingHookMixin {
         }
 
         if (material == HookTypeComponent.HookMaterial.EMERALD) {
-            return luck + 3;
+            return luck + 2;
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {

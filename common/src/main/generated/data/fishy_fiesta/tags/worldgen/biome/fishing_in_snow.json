@@ -1,0 +1,17 @@
+{
+  "values": [
+    {
+      "id": "#minecraft:spawns_snow_foxes",
+      "required": false
+    },
+    {
+      "id": "#minecraft:has_structure/village_snowy",
+      "required": false
+    },
+    "minecraft:snowy_plains",
+    {
+      "id": "#minecraft:is_mountain",
+      "required": false
+    }
+  ]
+}

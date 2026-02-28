@@ -11,8 +11,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:chained_rusty_crate",
-          "quality": 1,
+          "name": "fishy_fiesta:chained_crate",
           "weight": 25
         }
       ],

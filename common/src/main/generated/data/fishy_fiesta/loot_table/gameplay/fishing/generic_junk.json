@@ -30,6 +30,17 @@
         },
         {
           "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 12.0,
+                "min": 4.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
           "name": "minecraft:lily_pad",
           "weight": 25
         },
@@ -119,17 +130,6 @@
           ],
           "name": "minecraft:glass_bottle",
           "weight": 14
-        }
-      ],
-      "functions": [
-        {
-          "add": false,
-          "count": {
-            "type": "minecraft:uniform",
-            "max": 12.0,
-            "min": 4.0
-          },
-          "function": "minecraft:set_count"
         }
       ],
       "rolls": 1.0

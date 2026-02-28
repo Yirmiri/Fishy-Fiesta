@@ -350,10 +350,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.MOON_DIAL.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get()).define('@', Items.REDSTONE)
-                .define('1', FFItems.SILVER_PEARL.get()).define('2', FFItems.MURKY_PEARL.get()).define('3', FFItems.ROSE_PEARL.get())
-                .pattern("###")
-                .pattern("2@3")
-                .pattern("#1#")
+                .define('1', FFItems.SILVER_PEARL.get())
+                .pattern(" # ")
+                .pattern("#@#")
+                .pattern(" 1 ")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.MOON_DIAL.get())));
     }

@@ -29,6 +29,24 @@ public class FFUtil {
             if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_RIVER)) {
                 return FFLootTables.RIVER_FISHING;
             }
+
+
+            //TODO TEMPORARY, ADD PROPER CORRESPONDING TABLE
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_WARM_OCEAN)) {
+                return FFLootTables.RIVER_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_COLD_OCEAN)) {
+                return FFLootTables.RIVER_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_OCEAN)) {
+                return FFLootTables.RIVER_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_SNOW)) {
+                return FFLootTables.RIVER_FISHING;
+            }
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_DESERT)) {
+                return FFLootTables.RIVER_FISHING;
+            }
         } else {
             if (level.dimension() == Level.OVERWORLD) { //make tag maybe?
                 if (skyLayer) {

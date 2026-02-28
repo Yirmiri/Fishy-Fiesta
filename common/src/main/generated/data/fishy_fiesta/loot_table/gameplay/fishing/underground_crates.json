@@ -12,7 +12,6 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:chained_metal_crate",
-          "quality": 1,
           "weight": 18
         }
       ],

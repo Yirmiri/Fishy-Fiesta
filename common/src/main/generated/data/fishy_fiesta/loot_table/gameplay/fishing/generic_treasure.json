@@ -7,7 +7,7 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:silver_pearl",
-          "quality": 2,
+          "quality": 1,
           "weight": 12
         },
         {
@@ -24,17 +24,12 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 22.0,
-                "min": 15.0
-              },
+              "function": "minecraft:enchant_randomly",
               "options": "#minecraft:on_random_loot"
             }
           ],
           "name": "minecraft:book",
-          "quality": 2,
+          "quality": 1,
           "weight": 12
         },
         {
@@ -60,7 +55,6 @@
             }
           ],
           "name": "minecraft:fishing_rod",
-          "quality": 1,
           "weight": 14
         },
         {
@@ -86,7 +80,6 @@
             }
           ],
           "name": "minecraft:bow",
-          "quality": 1,
           "weight": 14
         }
       ],

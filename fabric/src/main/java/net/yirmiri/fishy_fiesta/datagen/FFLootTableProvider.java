@@ -102,6 +102,14 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.MOSSY_CRATE.get());
         dropSelf(FFBlocks.CHAINED_CRATE.get());
 
+        dropSelf(FFBlocks.METAL_CRATE.get());
+        dropSelf(FFBlocks.MOSSY_METAL_CRATE.get());
+        dropSelf(FFBlocks.CHAINED_METAL_CRATE.get());
+
+        dropSelf(FFBlocks.RUSTY_CRATE.get());
+        dropSelf(FFBlocks.MOSSY_RUSTY_CRATE.get());
+        dropSelf(FFBlocks.CHAINED_RUSTY_CRATE.get());
+
         dropWhenSilkTouch(FFBlocks.COD_ROE.get());
         dropWhenSilkTouch(FFBlocks.SALMON_ROE.get());
         dropWhenSilkTouch(FFBlocks.TROPICAL_FISH_ROE.get());

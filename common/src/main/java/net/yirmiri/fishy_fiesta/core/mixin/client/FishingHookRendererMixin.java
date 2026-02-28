@@ -7,6 +7,7 @@ import net.minecraft.client.renderer.entity.FishingHookRenderer;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
@@ -91,6 +92,10 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
             case PEARL -> {
                 startColor = 0xF76894;
                 endColor = 0x293B7F;
+            }
+            case EMERALD -> {
+                startColor = 0x00aa2c;
+                endColor = 0xaffdcd;
             }
         }
 

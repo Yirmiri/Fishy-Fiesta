@@ -7,13 +7,13 @@
         {
           "type": "minecraft:loot_table",
           "value": "fishy_fiesta:gameplay/fishing/biome/swamp_fish",
-          "weight": 82
+          "weight": 84
         },
         {
           "type": "minecraft:loot_table",
           "quality": -1,
           "value": "fishy_fiesta:gameplay/fishing/biome/swamp_junk",
-          "weight": 10
+          "weight": 9
         },
         {
           "type": "minecraft:loot_table",
@@ -31,7 +31,7 @@
           ],
           "quality": 1,
           "value": "fishy_fiesta:gameplay/fishing/generic_treasure",
-          "weight": 6
+          "weight": 5
         },
         {
           "type": "minecraft:loot_table",
@@ -73,7 +73,6 @@
               }
             }
           ],
-          "quality": 1,
           "value": "fishy_fiesta:gameplay/fishing/overworld_crates",
           "weight": 3
         }
