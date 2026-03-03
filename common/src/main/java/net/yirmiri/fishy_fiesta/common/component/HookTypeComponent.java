@@ -3,20 +3,16 @@ package net.yirmiri.fishy_fiesta.common.component;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.ChatFormatting;
-import net.minecraft.Util;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
-import net.minecraft.world.item.armortrim.TrimMaterial;
-import net.minecraft.world.item.armortrim.TrimPattern;
 import net.minecraft.world.item.component.TooltipProvider;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -57,6 +53,7 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, HookComponents.OBSIDIAN, SoundEvents.STONE_PLACE, true),
         PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, HookComponents.PEARL, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         EMERALD(() -> new ItemStack(FFItems.EMERALD_HOOK.get()), "emerald", ChatFormatting.DARK_GREEN, HookComponents.EMERALD, SoundEvents.COPPER_PLACE, false),
+        DIAMOND(() -> new ItemStack(FFItems.DIAMOND_HOOK.get()), "diamond", ChatFormatting.AQUA, HookComponents.DIAMOND, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         ;
 
         private final Supplier<ItemStack> hookType;
@@ -123,6 +120,9 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         private static Component minusLure(int value) {
             return Component.translatable("component.fishy_fiesta.hook_effect.minus_lure", String.valueOf(value)).withStyle(ChatFormatting.RED);
         }
+        private static Component plusUndergroundLure(int value) {
+            return Component.translatable("component.fishy_fiesta.hook_effect.bonus_underground_lure", String.valueOf(value)).withStyle(ChatFormatting.BLUE);
+        }
 
         private static final Component TITLE = Component.translatable("item.modifiers.fishy_fiesta.fishing_hook").withStyle(ChatFormatting.GRAY);
 
@@ -136,23 +136,23 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
 
         private static final List<Component> DEBUG = List.of(
                 plusRate(95),
-                plusLuck(25),
+                plusLuck(3),
                 plusLure(3),
                 LAVAPROOF
         );
         private static final List<Component> IRON = List.of(
-                plusLure(1)
+                plusRate(8)
         );
         private static final List<Component> GOLDEN = List.of(
                 REGEN,
                 MOBS
         );
         private static final List<Component> COPPER = List.of(
-                plusRate(25),
+                plusRate(50),
                 minusLuck(3)
         );
         private static final List<Component> ILMENITE = List.of(
-                plusLuck(1)
+                plusLure(1)
         );
         private static final List<Component> CORRODED = List.of(
                 VANILLA
@@ -172,6 +172,10 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         private static final List<Component> EMERALD = List.of(
                 plusLuck(2),
                 minusRate(8)
+        );
+        private static final List<Component> DIAMOND = List.of(
+                plusLuck(1),
+                plusUndergroundLure(1)
         );
     }
 }

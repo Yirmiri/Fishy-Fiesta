@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "  #",
+    "# #",
+    "## "
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:diamond_hook"
+  }
+}

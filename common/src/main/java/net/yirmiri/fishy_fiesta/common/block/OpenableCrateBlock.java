@@ -79,7 +79,9 @@ public class OpenableCrateBlock extends Block {
 
             if (!player.isCreative()) {
                 stack.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);
-                stack.shrink(1);
+                if (!stack.isDamageableItem()) {
+                    stack.shrink(1);
+                }
             }
 
             return ItemInteractionResult.sidedSuccess(level.isClientSide);

@@ -173,11 +173,15 @@ public abstract class FishingHookMixin {
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {
-            return (int) (time * 0.75);
+            return (int) (time * 0.50);
         }
 
         if (material == HookTypeComponent.HookMaterial.EMERALD) {
             return (int) (time * 1.08);
+        }
+
+        if (material == HookTypeComponent.HookMaterial.IRON) {
+            return (int) (time * 0.92);
         }
         return time;
     }
@@ -188,7 +192,10 @@ public abstract class FishingHookMixin {
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
             return lure + 5;
         }
-        if (material == HookTypeComponent.HookMaterial.IRON) {
+        if (material == HookTypeComponent.HookMaterial.ILMENITE) {
+            return lure + 1;
+        }
+        if (material == HookTypeComponent.HookMaterial.DIAMOND && hook.getY() <= FFUtil.CAVERN_START) {
             return lure + 1;
         }
         return lure;
@@ -200,10 +207,10 @@ public abstract class FishingHookMixin {
         if (material == null) return luck;
 
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
-            return luck + 25;
+            return luck + 3;
         }
 
-        if (material == HookTypeComponent.HookMaterial.ILMENITE) {
+        if (material == HookTypeComponent.HookMaterial.DIAMOND) {
             return luck + 1;
         }
 
@@ -226,7 +233,7 @@ public abstract class FishingHookMixin {
         if (getHookMaterial() == HookTypeComponent.HookMaterial.STEELTIDE && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
             ServerLevel serverLevel = (ServerLevel) hook.level();
 
-            List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(BuiltInLootTables.FISHING).getRandomItems(
+            List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(FFUtil.getModdedFishingLoot(serverLevel, hook.blockPosition())).getRandomItems(
                     new LootParams.Builder(serverLevel)
                             .withParameter(LootContextParams.ORIGIN, hook.position())
                             .withParameter(LootContextParams.TOOL, player.getMainHandItem())

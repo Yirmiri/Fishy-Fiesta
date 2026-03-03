@@ -21,6 +21,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.COPPER_HOOK.get());
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
+                        entry.accept(FFItems.DIAMOND_HOOK.get());
                         //SPECIAL HOOKS
                         entry.accept(FFItems.EMERALD_HOOK.get());
                         entry.accept(FFItems.AMETHYST_HOOK.get());

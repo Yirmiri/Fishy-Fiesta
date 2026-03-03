@@ -56,6 +56,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
         build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
+        build.add("component.fishy_fiesta.hook_type.diamond", "Diamond Hook");
 
         //HOOK ATTRIBUTES
         String hook_effect = "component.fishy_fiesta.hook_effect.";
@@ -73,6 +74,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(hook_effect + "bonus_exp", "Bonus Experience");
         build.add(hook_effect + "regeneration", "Health Regeneration");
         build.add(hook_effect + "low_spawns", "Wards Monsters");
+        build.add(hook_effect + "bonus_underground_lure", "+%s Fishing Lure Underground");
 
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
@@ -309,6 +311,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
+        build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

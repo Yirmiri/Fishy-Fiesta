@@ -2,6 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
+    "!": {
+      "item": "fishy_fiesta:diamond_hook"
+    },
     "#": {
       "item": "minecraft:obsidian"
     },
@@ -12,7 +15,7 @@
   "pattern": [
     "  #",
     "@ #",
-    "@# "
+    "@! "
   ],
   "result": {
     "count": 1,

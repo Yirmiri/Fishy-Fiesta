@@ -225,6 +225,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.ANIMA_SOLA.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MAGMAFISH.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BONE_FISH.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DIAMOND_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

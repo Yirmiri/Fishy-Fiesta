@@ -153,6 +153,9 @@ public class FFProperties {
         public static final Item.Properties EMERALD_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.EMERALD));
 
+        public static final Item.Properties DIAMOND_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.DIAMOND));
+
         //TOOLS
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
                 .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));

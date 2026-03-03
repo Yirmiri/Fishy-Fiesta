@@ -315,15 +315,18 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.AMETHYST_HOOK.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.OBSIDIAN_HOOK.get(), 1)
-                .define('#', Items.OBSIDIAN).define('@', Items.NETHERITE_SCRAP)
+                .define('#', Items.OBSIDIAN).define('@', Items.NETHERITE_SCRAP).define('!', FFItems.DIAMOND_HOOK.get())
                 .pattern("  #")
                 .pattern("@ #")
-                .pattern("@# ")
-                .unlockedBy(getHasName(Items.NETHERITE_SCRAP), has(Items.NETHERITE_SCRAP))
+                .pattern("@! ")
+                .unlockedBy(getHasName(FFItems.DIAMOND_HOOK.get()), has(FFItems.DIAMOND_HOOK.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.OBSIDIAN_HOOK.get())));
 
         createGenericHook(FFItems.COPPER_HOOK.get(), Items.COPPER_INGOT)
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.COPPER_HOOK.get())));
+
+        createGenericHook(FFItems.DIAMOND_HOOK.get(), Items.DIAMOND)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.DIAMOND_HOOK.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.PEARL_HOOK.get(), 1)
                 .define('#', FFItems.SILVER_PEARL.get()).define('@', FFItems.MURKY_PEARL.get()).define('!', FFItems.ROSE_PEARL.get())
