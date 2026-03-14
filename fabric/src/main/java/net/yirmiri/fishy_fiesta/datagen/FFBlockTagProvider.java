@@ -92,6 +92,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get())
                 
                 .add(FFBlocks.ILMENITE_BLOCK.get())
+                .add(FFBlocks.CUT_ILMENITE.get())
+                .add(FFBlocks.CUT_ILMENITE_STAIRS.get())
+                .add(FFBlocks.CUT_ILMENITE_SLAB.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
 
                 .add(FFBlocks.ILMENITE_BARS.get())
@@ -193,6 +196,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendNeedsStoneTool() {
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
+                .add(FFBlocks.CUT_ILMENITE.get())
+                .add(FFBlocks.CUT_ILMENITE_STAIRS.get())
+                .add(FFBlocks.CUT_ILMENITE_SLAB.get())
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
                 .add(FFBlocks.ILMENITE_ORE.get())

@@ -129,6 +129,10 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.ILMENITE_BLOCK.get());
         add(FFBlocks.ILMENITE_ORE.get(), this::createIlmeniteOreDrops);
         dropSelf(FFBlocks.ILMENITE_BARS.get());
+        dropSelf(FFBlocks.CUT_ILMENITE.get());
+        dropSelf(FFBlocks.ILMENITE_CHAIN.get());
+        dropSelf(FFBlocks.CUT_ILMENITE_STAIRS.get());
+        add(FFBlocks.CUT_ILMENITE_SLAB.get(), createSlabItemTable(FFBlocks.CUT_ILMENITE_SLAB.get()));
 
         dropSelf(FFBlocks.TEPID_TETRITE.get());
         dropSelf(FFBlocks.TEPID_TETRITE_STAIRS.get());

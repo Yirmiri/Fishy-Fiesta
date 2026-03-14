@@ -17,6 +17,7 @@ public class FishyFiestaClient {
 //        RLServices.loadClient().registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
 
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_CHAIN.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_BARS.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.PINEAPPLE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.PINEAPPLE_CROWN.get(), RenderType.cutout());

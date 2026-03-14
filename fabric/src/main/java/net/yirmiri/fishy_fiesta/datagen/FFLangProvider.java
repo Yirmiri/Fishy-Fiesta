@@ -146,6 +146,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.GOLDFISH_ROE.get(), "Goldfish Roe");
         build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
         build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
+        build.add(FFBlocks.CUT_ILMENITE.get(), "Cut Ilmenite");
+        build.add(FFBlocks.ILMENITE_CHAIN.get(), "Ilmenite Chain");
         build.add(FFBlocks.RAW_ILMENITE_BLOCK.get(), "Block of Raw Ilmenite");
         build.add(FFBlocks.ILMENITE_ORE.get(), "Ilmenite Ore");
         build.add(FFBlocks.TEPID_TETRITE.get(), "Tepid Tetrite");
@@ -226,10 +228,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
         build.add(FFBlocks.ILMENITE_BARS.get(), "Ilmenite Bars");
         build.add(FFBlocks.ANGLING_TABLE.get(), "Angling Table");
+        build.add(FFBlocks.CUT_ILMENITE_STAIRS.get(), "Cut Ilmenite Stairs");
+        build.add(FFBlocks.CUT_ILMENITE_SLAB.get(), "Cut Ilmenite Slab");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
         build.add(FFItems.ILMENITE_INGOT.get(), "Ilmenite Ingot");
+        build.add(FFItems.ILMENITE_NUGGET.get(), "Ilmenite Nugget");
         build.add(FFItems.COOKED_ROE.get(), "Cooked Roe");
         build.add(FFItems.MEANDER_BANNER_PATTERN.get(), "Banner Pattern");
         build.add(FFItems.LUNARY_BANNER_PATTERN.get(), "Banner Pattern");
@@ -372,7 +377,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.double_fish", "One Fish Two Fish");
         build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a steeltide hook");
 
-        build.add("advancement.fishy_fiesta.apply_mold", "I Will Mold You into My Own");
+        build.add("advancement.fishy_fiesta.apply_mold", "I Will Trust the Artist Molding Me");
         build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
 
         build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Angler's Treasure");
@@ -470,8 +475,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo literally all tetrite
         addYT(build, FFBlocks.ILMENITE_ORE.get(), "NA"); //todo
         addYT(build, FFBlocks.ILMENITE_BLOCK.get(), "NA"); //todo
+        addYT(build, FFBlocks.CUT_ILMENITE.get(), "NA"); //todo
+        addYT(build, FFBlocks.CUT_ILMENITE_STAIRS.get(), "NA"); //todo
+        addYT(build, FFBlocks.CUT_ILMENITE_SLAB.get(), "NA"); //todo
+        addYT(build, FFBlocks.ILMENITE_CHAIN.get(), "NA"); //todo
         addYT(build, FFBlocks.RAW_ILMENITE_BLOCK.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_INGOT.get(), "NA"); //todo
+        addYT(build, FFItems.ILMENITE_NUGGET.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_BUCKET.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_WATER_BUCKET.get(), "NA"); //todo
         addYT(build, FFItems.ILMENITE_LAVA_BUCKET.get(), "NA"); //todo

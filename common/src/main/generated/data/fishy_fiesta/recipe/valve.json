@@ -4,12 +4,15 @@
   "key": {
     "#": {
       "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "@": {
+      "item": "fishy_fiesta:ilmenite_nugget"
     }
   },
   "pattern": [
-    " # ",
-    "# #",
-    " # "
+    "#@#",
+    "@ @",
+    "#@#"
   ],
   "result": {
     "count": 2,

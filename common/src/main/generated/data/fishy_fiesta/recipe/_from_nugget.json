@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
+    {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:ilmenite_ingot"
+  }
+}

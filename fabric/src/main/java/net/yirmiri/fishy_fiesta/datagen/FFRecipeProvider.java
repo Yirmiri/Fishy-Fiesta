@@ -250,6 +250,28 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BLOCK.get());
         nineBlockStorageRecipes(exporter, RecipeCategory.MISC, FFItems.RAW_ILMENITE.get(), RecipeCategory.BUILDING_BLOCKS, FFBlocks.RAW_ILMENITE_BLOCK.get());
 
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CUT_ILMENITE.get(), FFBlocks.ILMENITE_BLOCK.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CUT_ILMENITE.get(), FFBlocks.ILMENITE_BLOCK.get(), 4);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CUT_ILMENITE_STAIRS.get(), FFBlocks.CUT_ILMENITE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CUT_ILMENITE_SLAB.get(), FFBlocks.CUT_ILMENITE.get(), 2);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_GRATE.get(), FFBlocks.ILMENITE_BLOCK.get(), 4);
+
+        stairBuilder(FFBlocks.CUT_ILMENITE_STAIRS.get(), Ingredient.of(FFBlocks.CUT_ILMENITE.get()))
+                .unlockedBy(getHasName(FFBlocks.CUT_ILMENITE.get()), has(FFBlocks.CUT_ILMENITE.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.CUT_ILMENITE_SLAB.get(), Ingredient.of(FFBlocks.CUT_ILMENITE.get()))
+                .unlockedBy(getHasName(FFBlocks.CUT_ILMENITE.get()), has(FFBlocks.CUT_ILMENITE.get())).save(exporter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.ILMENITE_CHAIN.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("@")
+                .pattern("#")
+                .pattern("@")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_CHAIN.get())));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFItems.ILMENITE_BUCKET.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get())
                 .pattern("# #")
@@ -287,10 +309,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.MURKY_TETRITE.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.VALVE.get(), 2)
-                .define('#', FFItems.ILMENITE_INGOT.get())
-                .pattern(" # ")
-                .pattern("# #")
-                .pattern(" # ")
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("#@#")
+                .pattern("@ @")
+                .pattern("#@#")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.VALVE.get())));
 
@@ -339,7 +361,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET)
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get())));
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 4)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 2)
                 .requires(Blocks.TUFF)
                 .unlockedBy(getHasName(Blocks.TUFF), has(Blocks.TUFF))
                 .save(exporter);
@@ -359,6 +381,18 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" 1 ")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.MOON_DIAL.get())));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, FFItems.ILMENITE_NUGGET.get(), 9)
+                .requires(FFItems.ILMENITE_INGOT.get())
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 1)
+                .requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get())
+                .requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get())
+                .requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get())
+                .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
+                .save(exporter, "_from_nugget");
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

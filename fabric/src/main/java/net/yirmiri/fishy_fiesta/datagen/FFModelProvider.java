@@ -95,6 +95,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.ILMENITE_ORE.get());
         generator.createTrivialCube(FFBlocks.ILMENITE_GRATE.get());
 
+        BlockModelGenerators.BlockFamilyProvider cutIlmenite = generator.family(FFBlocks.CUT_ILMENITE.get());
+        cutIlmenite.stairs(FFBlocks.CUT_ILMENITE_STAIRS.get());
+        cutIlmenite.slab(FFBlocks.CUT_ILMENITE_SLAB.get());
+
         generator.createMultiface(FFBlocks.BARNACLES.get());
 
         generator.createTrivialCube(FFBlocks.CLOUD_BLOCK.get());
@@ -133,6 +137,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.ILMENITE_MILK_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RAW_ILMENITE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_NUGGET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CROWN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MACKEREL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_MACKEREL.get(), ModelTemplates.FLAT_ITEM);

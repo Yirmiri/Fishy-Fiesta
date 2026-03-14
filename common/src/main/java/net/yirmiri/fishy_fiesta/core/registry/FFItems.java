@@ -66,6 +66,7 @@ public class FFItems {
     public static final Supplier<Item> ROSE_PEARL = register("rose_pearl", () -> new Item(FFProperties.ItemP.EPIC));
     public static final Supplier<Item> RAW_ILMENITE = register("raw_ilmenite", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_INGOT = register("ilmenite_ingot", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> ILMENITE_NUGGET = register("ilmenite_nugget", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //COLLECTABLES
     public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));

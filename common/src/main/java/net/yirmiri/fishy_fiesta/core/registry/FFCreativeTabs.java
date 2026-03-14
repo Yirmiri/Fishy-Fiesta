@@ -148,15 +148,20 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.AMEFISH_ROE.get());
 
                         //ILMENITE
-                        entry.accept(FFBlocks.ILMENITE_BLOCK.get());
-                        entry.accept(FFItems.ILMENITE_INGOT.get());
-
                         entry.accept(FFBlocks.ILMENITE_ORE.get());
-                        entry.accept(FFBlocks.RAW_ILMENITE_BLOCK.get());
                         entry.accept(FFItems.RAW_ILMENITE.get());
+                        entry.accept(FFBlocks.RAW_ILMENITE_BLOCK.get());
+                        entry.accept(FFItems.ILMENITE_INGOT.get());
+                        entry.accept(FFItems.ILMENITE_NUGGET.get());
+
+                        entry.accept(FFBlocks.ILMENITE_BLOCK.get());
+                        entry.accept(FFBlocks.CUT_ILMENITE.get());
+                        entry.accept(FFBlocks.CUT_ILMENITE_STAIRS.get());
+                        entry.accept(FFBlocks.CUT_ILMENITE_SLAB.get());
 
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
                         entry.accept(FFBlocks.ILMENITE_BARS.get());
+                        entry.accept(FFBlocks.ILMENITE_CHAIN.get());
                         entry.accept(FFBlocks.VALVE.get());
 
                         entry.accept(FFItems.MOON_DIAL.get());

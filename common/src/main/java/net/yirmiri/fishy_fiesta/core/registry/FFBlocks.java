@@ -54,6 +54,10 @@ public class FFBlocks {
     public static final Supplier<Block> VALVE = register("valve", () -> new ValveBlock(FFProperties.BlockP.VALVE), true);
     public static final Supplier<Block> ILMENITE_GRATE = register("ilmenite_grate", () -> new PublicWaterloggedTransparentBlock(FFProperties.BlockP.ILMENITE_GRATE), true);
     public static final Supplier<Block> ILMENITE_BARS = register("ilmenite_bars", () -> new PublicIronBarsBlock(FFProperties.BlockP.ILMENITE_BARS), true);
+    public static final Supplier<Block> ILMENITE_CHAIN = register("ilmenite_chain", () -> new ChainBlock(FFProperties.BlockP.ILMENITE_CHAIN), true);
+    public static final Supplier<Block> CUT_ILMENITE = register("cut_ilmenite", () -> new Block(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> CUT_ILMENITE_STAIRS = register("cut_ilmenite_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> CUT_ILMENITE_SLAB = register("cut_ilmenite_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
