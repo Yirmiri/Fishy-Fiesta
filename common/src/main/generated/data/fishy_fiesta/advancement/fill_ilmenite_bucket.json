@@ -1,0 +1,26 @@
+{
+  "parent": "fishy_fiesta:obtain_ilmenite",
+  "criteria": {
+    "fill_ilmenite_bucket": {
+      "trigger": "fishy_fiesta:fill_ilmenite_bucket"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.fill_ilmenite_bucket.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:ilmenite_water_bucket"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.fill_ilmenite_bucket"
+    }
+  },
+  "requirements": [
+    [
+      "fill_ilmenite_bucket"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

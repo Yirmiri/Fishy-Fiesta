@@ -1,0 +1,268 @@
+{
+  "parent": "fishy_fiesta:hatch_roe_sac",
+  "criteria": {
+    "obtain_amefish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:amefish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_anima_sola": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:anima_sola"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_bass": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:bass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_bone_fish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:bone_fish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_carbonfin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:carbonfin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_carp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:carp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_cod": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cod"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_goldfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:goldfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_kindlefin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:kindlefin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_mackerel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:mackerel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_magmafish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:magmafish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_pufferfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:pufferfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_quartzfin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:quartzfin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_red_snapper": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:red_snapper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_sacabambaspis": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sacabambaspis"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_salmon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:salmon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_sandfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sandfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_tetra": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tetra"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_tropical_fish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tropical_fish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.obtain_all_fish.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:goldfish"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.obtain_all_fish"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_cod"
+    ],
+    [
+      "obtain_salmon"
+    ],
+    [
+      "obtain_tropical_fish"
+    ],
+    [
+      "obtain_pufferfish"
+    ],
+    [
+      "obtain_mackerel"
+    ],
+    [
+      "obtain_goldfish"
+    ],
+    [
+      "obtain_bass"
+    ],
+    [
+      "obtain_red_snapper"
+    ],
+    [
+      "obtain_tetra"
+    ],
+    [
+      "obtain_sacabambaspis"
+    ],
+    [
+      "obtain_carbonfin"
+    ],
+    [
+      "obtain_amefish"
+    ],
+    [
+      "obtain_carp"
+    ],
+    [
+      "obtain_sandfish"
+    ],
+    [
+      "obtain_kindlefin"
+    ],
+    [
+      "obtain_anima_sola"
+    ],
+    [
+      "obtain_magmafish"
+    ],
+    [
+      "obtain_quartzfin"
+    ],
+    [
+      "obtain_bone_fish"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

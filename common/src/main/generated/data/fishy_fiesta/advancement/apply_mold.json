@@ -1,0 +1,26 @@
+{
+  "parent": "fishy_fiesta:open_crate",
+  "criteria": {
+    "apply_mold": {
+      "trigger": "fishy_fiesta:apply_mold"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.apply_mold.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:sharp_molding_template"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.apply_mold"
+    }
+  },
+  "requirements": [
+    [
+      "apply_mold"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

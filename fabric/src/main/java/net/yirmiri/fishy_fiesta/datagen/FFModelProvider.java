@@ -89,6 +89,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.CARBONFIN_ROE.get());
         createRoe(generator, FFBlocks.AMEFISH_ROE.get());
         createRoe(generator, FFBlocks.CARP_ROE.get());
+        createRoe(generator, FFBlocks.SANDFISH_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());

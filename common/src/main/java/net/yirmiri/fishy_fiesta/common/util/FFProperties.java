@@ -65,6 +65,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15);
+        public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
