@@ -51,6 +51,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties PINEAPPLE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
         public static final BlockBehaviour.Properties SHORT_GRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).offsetType(BlockBehaviour.OffsetType.NONE);
         public static final BlockBehaviour.Properties TABLE = BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE);
+        public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(2.0F, 50.0F);
 
         //METALS
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
@@ -59,7 +60,11 @@ public class FFProperties {
         public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE);
         public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK);
-        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN);
+        public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

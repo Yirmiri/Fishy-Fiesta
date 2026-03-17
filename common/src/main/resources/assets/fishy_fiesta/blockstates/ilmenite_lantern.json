@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "state=0": {
+      "model": "fishy_fiesta:block/ilmenite_lantern"
+    },
+    "state=1": {
+      "model": "fishy_fiesta:block/hanging_ilmenite_lantern"
+    },
+    "state=2": {
+      "model": "fishy_fiesta:block/floor_ilmenite_lantern"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "fishy_fiesta:block/ilmenite_tiles",
+    "side": "fishy_fiesta:block/ilmenite_tiles",
+    "top": "fishy_fiesta:block/ilmenite_tiles"
+  }
+}

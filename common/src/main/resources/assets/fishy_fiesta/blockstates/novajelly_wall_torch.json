@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "fishy_fiesta:block/novajelly_wall_torch"
+    },
+    "facing=north": {
+      "model": "fishy_fiesta:block/novajelly_wall_torch",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "fishy_fiesta:block/novajelly_wall_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "fishy_fiesta:block/novajelly_wall_torch",
+      "y": 180
+    }
+  }
+}

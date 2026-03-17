@@ -16,7 +16,6 @@
     "client.ItemStackMixin"
   ],
   "client": [
-    "client.FishingHookRendererMixin",
     "client.GameRendererMixin",
     "client.ItemRendererMixin",
     "client.ModelBakeryMixin"

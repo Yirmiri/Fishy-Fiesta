@@ -1,6 +1,5 @@
 package net.yirmiri.fishy_fiesta;
 
-import net.azurune.runiclib.RunicLib;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
@@ -8,6 +7,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;

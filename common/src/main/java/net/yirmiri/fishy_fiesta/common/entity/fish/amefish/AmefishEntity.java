@@ -31,7 +31,7 @@ public class AmefishEntity extends AbstractCoolerFish {
     public static boolean canSpawn(EntityType<AmefishEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
-        boolean biomeCondition = biome.is(BiomeTags.IS_OVERWORLD);
+        boolean biomeCondition = biome.is(BiomeTags.IS_OVERWORLD) && !biome.is(BiomeTags.IS_OCEAN);
         boolean yCondition = pos.getY() <= FFUtil.CAVERN_START && pos.getY() >= FFUtil.DEEPSLATE_START;
 
         return basicCondition && biomeCondition && yCondition && !level.canSeeSky(pos);

@@ -230,6 +230,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerSeaGlassRecipe(exporter, FFBlocks.MURKY_SEA_GLASS.get(), FFItems.MURKY_PEARL.get());
         offerSeaGlassRecipe(exporter, FFBlocks.ROSE_SEA_GLASS.get(), FFItems.ROSE_PEARL.get());
 
+        offerEnameledGlassRecipe(exporter, FFBlocks.SILVER_ENAMELED_GLASS.get(), FFItems.SILVER_PEARL.get());
+        offerEnameledGlassRecipe(exporter, FFBlocks.MURKY_ENAMELED_GLASS.get(), FFItems.MURKY_PEARL.get());
+        offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
+
         offerKeyRecipe(exporter, FFItems.SILVER_KEY.get(), FFItems.SILVER_PEARL.get());
         offerKeyRecipe(exporter, FFItems.MURKY_KEY.get(), FFItems.MURKY_PEARL.get());
         offerKeyRecipe(exporter, FFItems.ROSE_KEY.get(), FFItems.ROSE_PEARL.get());
@@ -393,6 +397,40 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get()).requires(FFItems.ILMENITE_NUGGET.get())
                 .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
                 .save(exporter, "_from_nugget");
+
+        pressurePlate(exporter, FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get(), FFItems.ILMENITE_INGOT.get());
+        doorBuilder(FFBlocks.ILMENITE_DOOR.get(), Ingredient.of(FFItems.ILMENITE_INGOT.get())).unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get())).save(exporter);
+        twoByTwoPacker(exporter, RecipeCategory.REDSTONE, FFBlocks.ILMENITE_TRAPDOOR.get(), FFItems.ILMENITE_INGOT.get());
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_LADDER.get(), 3)
+                .define('#', FFItems.ILMENITE_NUGGET.get())
+                .pattern("# #")
+                .pattern("###")
+                .pattern("# #")
+                .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_LADDER.get())));
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.CUT_ILMENITE.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.CUT_ILMENITE.get(), 1);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_STAIRS.get(), FFBlocks.ILMENITE_TILES.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), FFBlocks.ILMENITE_TILES.get(), 2);
+
+        stairBuilder(FFBlocks.ILMENITE_TILE_STAIRS.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_LAMP.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', Items.PRISMARINE_CRYSTALS)
+                .pattern("#@#")
+                .pattern("@@@")
+                .pattern("#@#")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_LAMP.get())));
+
+        chiseled(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_PILLAR.get(), FFBlocks.CUT_ILMENITE.get());
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -487,6 +525,16 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .pattern(" # ")
                 .pattern("## ")
+                .unlockedBy(getHasName(input), has(input))
+                .save(exporter);
+    }
+
+    public void offerEnameledGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
+                .define('@', Items.GLASS).define('#', input).define('!', FFItems.ILMENITE_INGOT.get())
+                .pattern("!@!")
+                .pattern("@#@")
+                .pattern("!@!")
                 .unlockedBy(getHasName(input), has(input))
                 .save(exporter);
     }

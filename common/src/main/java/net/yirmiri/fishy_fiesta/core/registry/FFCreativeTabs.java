@@ -158,10 +158,21 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CUT_ILMENITE.get());
                         entry.accept(FFBlocks.CUT_ILMENITE_STAIRS.get());
                         entry.accept(FFBlocks.CUT_ILMENITE_SLAB.get());
+                        entry.accept(FFBlocks.ILMENITE_TILES.get());
+                        entry.accept(FFBlocks.ILMENITE_TILE_STAIRS.get());
+                        entry.accept(FFBlocks.ILMENITE_TILE_SLAB.get());
 
+                        entry.accept(FFBlocks.ILMENITE_PILLAR.get());
+                        entry.accept(FFBlocks.ILMENITE_LAMP.get());
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
+
+                        entry.accept(FFBlocks.ILMENITE_DOOR.get());
+                        entry.accept(FFBlocks.ILMENITE_TRAPDOOR.get());
+                        entry.accept(FFBlocks.ILMENITE_LADDER.get());
                         entry.accept(FFBlocks.ILMENITE_BARS.get());
                         entry.accept(FFBlocks.ILMENITE_CHAIN.get());
+
+                        entry.accept(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get());
                         entry.accept(FFBlocks.VALVE.get());
 
                         entry.accept(FFItems.MOON_DIAL.get());
@@ -180,6 +191,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SILVER_PEARL_BLOCK.get());
                         entry.accept(FFBlocks.MURKY_PEARL_BLOCK.get());
                         entry.accept(FFBlocks.ROSE_PEARL_BLOCK.get());
+
+                        entry.accept(FFBlocks.SILVER_ENAMELED_GLASS.get());
+                        entry.accept(FFBlocks.MURKY_ENAMELED_GLASS.get());
+                        entry.accept(FFBlocks.ROSE_ENAMELED_GLASS.get());
 
                         entry.accept(FFBlocks.SILVER_SEA_GLASS.get());
                         entry.accept(FFBlocks.MURKY_SEA_GLASS.get());

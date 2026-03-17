@@ -95,7 +95,24 @@ public class GoldfishEntity extends AbstractCoolerFish {
         if (spawnReason == MobSpawnType.BUCKET) {
             return entityData;
         } else if (this.getAttribute(Attributes.SCALE) != null) {
-            this.getAttribute(Attributes.SCALE).setBaseValue(random.nextInt(10007) == 0 ? 10.0F : 1.0F + (random.nextFloat() < 0.1F ? 1.0F : 0.0F));
+            float scale;
+
+            if (random.nextInt(10007) == 0) {
+                scale = 10.0F;
+            } else {
+                scale = 1.0F;
+
+                while (random.nextFloat() < 0.5F && scale > 0.5F && scale < 2.0F) {
+                    float step = 0.1F * (random.nextBoolean() ? 1.0F : -1.0F);
+
+                    if (scale + step < 0.5F || scale + step > 2.0F) {
+                        break;
+                    }
+                    scale += step;
+                }
+            }
+
+            this.getAttribute(Attributes.SCALE).setBaseValue(scale);
             return super.finalizeSpawn(world, difficulty, spawnReason, entityData);
         } else {
             return super.finalizeSpawn(world, difficulty, spawnReason, entityData);

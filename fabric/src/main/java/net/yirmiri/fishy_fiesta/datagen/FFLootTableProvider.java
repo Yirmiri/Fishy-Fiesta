@@ -110,6 +110,11 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.MOSSY_RUSTY_CRATE.get());
         dropSelf(FFBlocks.CHAINED_RUSTY_CRATE.get());
 
+        dropSelf(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get());
+        dropSelf(FFBlocks.ILMENITE_TRAPDOOR.get());
+        add(FFBlocks.ILMENITE_DOOR.get(), createDoorTable(FFBlocks.ILMENITE_DOOR.get()));
+        dropSelf(FFBlocks.ILMENITE_LADDER.get());
+
         dropWhenSilkTouch(FFBlocks.COD_ROE.get());
         dropWhenSilkTouch(FFBlocks.SALMON_ROE.get());
         dropWhenSilkTouch(FFBlocks.TROPICAL_FISH_ROE.get());
@@ -129,10 +134,19 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.ILMENITE_BLOCK.get());
         add(FFBlocks.ILMENITE_ORE.get(), this::createIlmeniteOreDrops);
         dropSelf(FFBlocks.ILMENITE_BARS.get());
-        dropSelf(FFBlocks.CUT_ILMENITE.get());
         dropSelf(FFBlocks.ILMENITE_CHAIN.get());
+        dropSelf(FFBlocks.CUT_ILMENITE.get());
         dropSelf(FFBlocks.CUT_ILMENITE_STAIRS.get());
         add(FFBlocks.CUT_ILMENITE_SLAB.get(), createSlabItemTable(FFBlocks.CUT_ILMENITE_SLAB.get()));
+        dropSelf(FFBlocks.ILMENITE_TILES.get());
+        dropSelf(FFBlocks.ILMENITE_TILE_STAIRS.get());
+        add(FFBlocks.ILMENITE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.ILMENITE_TILE_SLAB.get()));
+        dropSelf(FFBlocks.ILMENITE_LAMP.get());
+        dropSelf(FFBlocks.ILMENITE_PILLAR.get());
+
+        dropSelf(FFBlocks.SILVER_ENAMELED_GLASS.get());
+        dropSelf(FFBlocks.MURKY_ENAMELED_GLASS.get());
+        dropSelf(FFBlocks.ROSE_ENAMELED_GLASS.get());
 
         dropSelf(FFBlocks.TEPID_TETRITE.get());
         dropSelf(FFBlocks.TEPID_TETRITE_STAIRS.get());

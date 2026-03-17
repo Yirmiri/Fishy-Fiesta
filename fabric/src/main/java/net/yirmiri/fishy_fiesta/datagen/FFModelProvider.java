@@ -105,8 +105,20 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.RAINY_CLOUD_BLOCK.get());
         generator.createTrivialCube(FFBlocks.STORMY_CLOUD_BLOCK.get());
 
+        generator.createWeightedPressurePlate(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get(), FFBlocks.ILMENITE_BLOCK.get());
+        generator.createDoor(FFBlocks.ILMENITE_DOOR.get());
+        generator.createOrientableTrapdoor(FFBlocks.ILMENITE_TRAPDOOR.get());
+        generator.createSimpleFlatItemModel(FFBlocks.ILMENITE_LADDER.get());
+
         createAnglingTable(generator);
         createBars(generator, FFBlocks.ILMENITE_BARS.get());
+
+        BlockModelGenerators.BlockFamilyProvider ilmeniteTiles = generator.family(FFBlocks.ILMENITE_TILES.get());
+        ilmeniteTiles.stairs(FFBlocks.ILMENITE_TILE_STAIRS.get());
+        ilmeniteTiles.slab(FFBlocks.ILMENITE_TILE_SLAB.get());
+
+        generator.createTrivialCube(FFBlocks.ILMENITE_LAMP.get());
+        generator.createAxisAlignedPillarBlock(FFBlocks.ILMENITE_PILLAR.get(), TexturedModel.COLUMN);
     }
 
     @Override
@@ -215,22 +227,22 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SANDFISH_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.SANDFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DEBUG_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.KINDLEFIN.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.PINEAPPLE_SLICE.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.WAVETIDE_POTTERY_SHERD.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DEBUG_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.KINDLEFIN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.PINEAPPLE_SLICE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.WAVETIDE_POTTERY_SHERD.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SEA_OTTER_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
-        generator.generateFlatItem(FFItems.SEA_URCHIN_BUCKET.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SEA_URCHIN_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SEA_URCHIN_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
-        generator.generateFlatItem(FFItems.CELESTIAL_POTTERY_SHERD.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.ICON_ITEM.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.QUARTZFIN.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.ANIMA_SOLA.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.MAGMAFISH.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.BONE_FISH.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DIAMOND_HOOK.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CELESTIAL_POTTERY_SHERD.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ICON_ITEM.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.QUARTZFIN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ANIMA_SOLA.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MAGMAFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BONE_FISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DIAMOND_HOOK.get(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

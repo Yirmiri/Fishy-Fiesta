@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_redstone_torch",
+  "textures": {
+    "torch": "fishy_fiesta:block/novajelly_torch"
+  }
+}

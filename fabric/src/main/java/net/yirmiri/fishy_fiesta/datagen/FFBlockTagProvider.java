@@ -32,10 +32,19 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendCorals();
         appendCoralPlants();
         appendWallCorals();
+        appendPressurePlates();
+        appendDoors();
+        appendClimbable();
+        appendTrapdoors();
+        appendInsideStepSoundBlocks();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
+                .add(FFBlocks.MURKY_ENAMELED_GLASS.get())
+                .add(FFBlocks.ROSE_ENAMELED_GLASS.get())
+
                 .add(FFBlocks.BARNACLES.get())
 
                 .add(FFBlocks.METAL_CRATE.get())
@@ -96,6 +105,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CUT_ILMENITE_STAIRS.get())
                 .add(FFBlocks.CUT_ILMENITE_SLAB.get())
                 .add(FFBlocks.RAW_ILMENITE_BLOCK.get())
+                .add(FFBlocks.ILMENITE_TILES.get())
+                .add(FFBlocks.ILMENITE_TILE_STAIRS.get())
+                .add(FFBlocks.ILMENITE_TILE_SLAB.get())
 
                 .add(FFBlocks.ILMENITE_BARS.get())
 
@@ -152,6 +164,12 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
                 .add(FFBlocks.VALVE.get())
                 .add(FFBlocks.ILMENITE_GRATE.get())
+                .add(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get())
+                .add(FFBlocks.ILMENITE_DOOR.get())
+                .add(FFBlocks.ILMENITE_TRAPDOOR.get())
+                .add(FFBlocks.ILMENITE_LADDER.get())
+                .add(FFBlocks.ILMENITE_LAMP.get())
+                .add(FFBlocks.ILMENITE_PILLAR.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -196,6 +214,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendNeedsStoneTool() {
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
+                .add(FFBlocks.ILMENITE_LAMP.get())
+                .add(FFBlocks.ILMENITE_DOOR.get())
+                .add(FFBlocks.ILMENITE_TRAPDOOR.get())
                 .add(FFBlocks.CUT_ILMENITE.get())
                 .add(FFBlocks.CUT_ILMENITE_STAIRS.get())
                 .add(FFBlocks.CUT_ILMENITE_SLAB.get())
@@ -205,6 +226,10 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.VALVE.get())
                 .add(FFBlocks.ILMENITE_GRATE.get())
                 .add(FFBlocks.ILMENITE_BARS.get())
+                .add(FFBlocks.ILMENITE_LADDER.get())
+                .add(FFBlocks.ILMENITE_TILES.get())
+                .add(FFBlocks.ILMENITE_TILE_STAIRS.get())
+                .add(FFBlocks.ILMENITE_TILE_SLAB.get())
         ;
     }
 
@@ -229,6 +254,36 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CHAINED_CRATE.get())
                 .add(FFBlocks.PINEAPPLE.get())
                 .add(FFBlocks.ANGLING_TABLE.get())
+        ;
+    }
+
+    private void appendClimbable() {
+        getOrCreateTagBuilder(BlockTags.CLIMBABLE)
+                .add(FFBlocks.ILMENITE_LADDER.get())
+        ;
+    }
+
+    private void appendInsideStepSoundBlocks() {
+        getOrCreateTagBuilder(BlockTags.INSIDE_STEP_SOUND_BLOCKS)
+                .add(FFBlocks.BARNACLES.get())
+        ;
+    }
+
+    private void appendPressurePlates() {
+        getOrCreateTagBuilder(BlockTags.PRESSURE_PLATES)
+                .add(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get())
+        ;
+    }
+
+    private void appendDoors() {
+        getOrCreateTagBuilder(BlockTags.DOORS)
+                .add(FFBlocks.ILMENITE_DOOR.get())
+        ;
+    }
+
+    private void appendTrapdoors() {
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS)
+                .add(FFBlocks.ILMENITE_TRAPDOOR.get())
         ;
     }
 

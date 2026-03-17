@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "@": {
+      "item": "minecraft:prismarine_crystals"
+    }
+  },
+  "pattern": [
+    "#@#",
+    "@@@",
+    "#@#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:ilmenite_lamp"
+  }
+}

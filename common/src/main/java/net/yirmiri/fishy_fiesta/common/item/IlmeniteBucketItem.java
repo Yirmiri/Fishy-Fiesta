@@ -1,10 +1,12 @@
 package net.yirmiri.fishy_fiesta.common.item;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.stats.Stats;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
@@ -186,16 +188,16 @@ public class IlmeniteBucketItem extends Item {
                 if (container.canPlaceLiquid(player, level, pos, state, Fluids.WATER)) {
                     container.placeLiquid(level, pos, state, Fluids.WATER.defaultFluidState());
                     level.playSound(player, pos, SoundEvents.BUCKET_EMPTY, SoundSource.BLOCKS, 1.0F, 1.0F);
-
-                    int newUses = usesLeft - 1;
-                    if (newUses <= 0) {
-                        ItemStack newStack = new ItemStack(FFItems.ILMENITE_BUCKET.get());
-                        return InteractionResultHolder.sidedSuccess(newStack, level.isClientSide());
-                    }
-
-                    stack.set(FFComponents.USES_LEFT.get(), newUses);
-                    return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
                 }
+
+                int newUses = usesLeft - 1;
+                if (newUses <= 0) {
+                    ItemStack newStack = new ItemStack(FFItems.ILMENITE_BUCKET.get());
+                    return InteractionResultHolder.sidedSuccess(newStack, level.isClientSide());
+                }
+
+                stack.set(FFComponents.USES_LEFT.get(), newUses);
+                return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
             }
 
             if (this.emptyContents(player, level, placePos)) {
@@ -261,6 +263,18 @@ public class IlmeniteBucketItem extends Item {
                 level.playSound(player, pos, content == Fluids.LAVA ? SoundEvents.BUCKET_EMPTY_LAVA : SoundEvents.BUCKET_EMPTY, SoundSource.BLOCKS, 1.0F, 1.0F);
                 return true;
             }
+        }
+
+        if (level.dimensionType().ultraWarm()) {
+            int i = pos.getX();
+            int j = pos.getY();
+            int k = pos.getZ();
+            level.playSound(player, pos, SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS, 0.5F, 2.6F + (level.random.nextFloat() - level.random.nextFloat()) * 0.8F);
+
+            for (int l = 0; l < 8; ++l) {
+                level.addParticle(ParticleTypes.LARGE_SMOKE, (double) i + Math.random(), (double) j + Math.random(), (double) k + Math.random(), 0.0F, 0.0F, 0.0F);
+            }
+            return true;
         }
 
         if (state.getFluidState().getType() == this.content) {

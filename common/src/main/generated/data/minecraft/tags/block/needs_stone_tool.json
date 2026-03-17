@@ -1,5 +1,8 @@
 {
   "values": [
+    "fishy_fiesta:ilmenite_lamp",
+    "fishy_fiesta:ilmenite_door",
+    "fishy_fiesta:ilmenite_trapdoor",
     "fishy_fiesta:cut_ilmenite",
     "fishy_fiesta:cut_ilmenite_stairs",
     "fishy_fiesta:cut_ilmenite_slab",
@@ -8,6 +11,10 @@
     "fishy_fiesta:ilmenite_ore",
     "fishy_fiesta:valve",
     "fishy_fiesta:ilmenite_grate",
-    "fishy_fiesta:ilmenite_bars"
+    "fishy_fiesta:ilmenite_bars",
+    "fishy_fiesta:ilmenite_ladder",
+    "fishy_fiesta:ilmenite_tiles",
+    "fishy_fiesta:ilmenite_tile_stairs",
+    "fishy_fiesta:ilmenite_tile_slab"
   ]
 }

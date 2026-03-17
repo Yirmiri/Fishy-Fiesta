@@ -146,7 +146,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.GOLDFISH_ROE.get(), "Goldfish Roe");
         build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
         build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
-        build.add(FFBlocks.CUT_ILMENITE.get(), "Cut Ilmenite");
         build.add(FFBlocks.ILMENITE_CHAIN.get(), "Ilmenite Chain");
         build.add(FFBlocks.RAW_ILMENITE_BLOCK.get(), "Block of Raw Ilmenite");
         build.add(FFBlocks.ILMENITE_ORE.get(), "Ilmenite Ore");
@@ -228,8 +227,21 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
         build.add(FFBlocks.ILMENITE_BARS.get(), "Ilmenite Bars");
         build.add(FFBlocks.ANGLING_TABLE.get(), "Angling Table");
+        build.add(FFBlocks.CUT_ILMENITE.get(), "Cut Ilmenite");
         build.add(FFBlocks.CUT_ILMENITE_STAIRS.get(), "Cut Ilmenite Stairs");
         build.add(FFBlocks.CUT_ILMENITE_SLAB.get(), "Cut Ilmenite Slab");
+        build.add(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get(), "Perceptive Pressure Plate");
+        build.add(FFBlocks.ILMENITE_DOOR.get(), "Ilmenite Door");
+        build.add(FFBlocks.ILMENITE_TRAPDOOR.get(), "Ilmenite Trapdoor");
+        build.add(FFBlocks.ILMENITE_LADDER.get(), "Ilmenite Ladder");
+        build.add(FFBlocks.ILMENITE_TILES.get(), "Ilmenite Tiles");
+        build.add(FFBlocks.ILMENITE_TILE_STAIRS.get(), "Ilmenite Tile Stairs");
+        build.add(FFBlocks.ILMENITE_TILE_SLAB.get(), "Ilmenite Tile Slab");
+        build.add(FFBlocks.ILMENITE_PILLAR.get(), "Ilmenite Pillar");
+        build.add(FFBlocks.ILMENITE_LAMP.get(), "Ilmenite Lamp");
+        build.add(FFBlocks.SILVER_ENAMELED_GLASS.get(), "Silver Enameled Glass");
+        build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
+        build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -317,6 +329,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
         build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
+        //build.add(FFItems.NOVAJELLY.get(), "Novajelly");
+        //build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -529,6 +543,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.ICON_ITEM.get(), "You probably shouldn't have this...");
         //todo angling table
         //todo nether fish
+        //todo ilmenite decorations
+        //todo enameled glass
+        //todo novajelly sutff
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

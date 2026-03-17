@@ -1,7 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.common.publicized.PublicIronBarsBlock;
-import net.azurune.runiclib.common.publicized.PublicStairBlock;
+import net.azurune.runiclib.common.publicized.*;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.util.ColorRGBA;
@@ -9,9 +8,11 @@ import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
+import net.yirmiri.fishy_fiesta.core.init.FFBlockSets;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 
@@ -58,6 +59,15 @@ public class FFBlocks {
     public static final Supplier<Block> CUT_ILMENITE = register("cut_ilmenite", () -> new Block(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> CUT_ILMENITE_STAIRS = register("cut_ilmenite_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> CUT_ILMENITE_SLAB = register("cut_ilmenite_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> PERCEPTIVE_PRESSURE_PLATE = register("perceptive_pressure_plate", () -> new IlmenitePressurePlate(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_PLATE), true);
+    public static final Supplier<Block> ILMENITE_DOOR = register("ilmenite_door", () -> new PublicDoorBlock(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_DOOR), true);
+    public static final Supplier<Block> ILMENITE_TRAPDOOR = register("ilmenite_trapdoor", () -> new PublicTrapdoorBlock(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_TRAPDOOR), true);
+    public static final Supplier<Block> ILMENITE_LADDER = register("ilmenite_ladder", () -> new PublicLadderBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_TILES = register("ilmenite_tiles", () -> new Block(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_TILE_STAIRS = register("ilmenite_tile_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_TILE_SLAB = register("ilmenite_tile_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_LAMP = register("ilmenite_lamp", () -> new Block(FFProperties.BlockP.ILMENITE_LAMP), true);
+    public static final Supplier<Block> ILMENITE_PILLAR = register("ilmenite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.ILMENITE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
@@ -69,6 +79,9 @@ public class FFBlocks {
     public static final Supplier<Block> SILVER_SEA_GLASS = register("silver_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
     public static final Supplier<Block> MURKY_SEA_GLASS = register("murky_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
     public static final Supplier<Block> ROSE_SEA_GLASS = register("rose_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
+    public static final Supplier<Block> SILVER_ENAMELED_GLASS = register("silver_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
+    public static final Supplier<Block> MURKY_ENAMELED_GLASS = register("murky_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
+    public static final Supplier<Block> ROSE_ENAMELED_GLASS = register("rose_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

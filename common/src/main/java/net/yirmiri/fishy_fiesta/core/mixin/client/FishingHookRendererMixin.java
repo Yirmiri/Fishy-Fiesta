@@ -97,6 +97,10 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
                 startColor = 0x00aa2c;
                 endColor = 0xaffdcd;
             }
+            case DIAMOND -> {
+                startColor = 0x29ebdc;
+                endColor = 0xc5fef2;
+            }
         }
 
         int startRed = (startColor >> 16) & 255;

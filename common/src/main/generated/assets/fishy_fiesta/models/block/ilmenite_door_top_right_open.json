@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right_open",
+  "textures": {
+    "bottom": "fishy_fiesta:block/ilmenite_door_bottom",
+    "top": "fishy_fiesta:block/ilmenite_door_top"
+  }
+}

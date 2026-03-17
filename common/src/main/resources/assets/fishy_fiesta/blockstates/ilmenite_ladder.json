@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "fishy_fiesta:block/ilmenite_ladder",
+      "uvlock": false
+    },
+    "facing=south": {
+      "model": "fishy_fiesta:block/ilmenite_ladder",
+      "y": 180,
+      "uvlock": false
+    },
+    "facing=west": {
+      "model": "fishy_fiesta:block/ilmenite_ladder",
+      "y": 270,
+      "uvlock": false
+    },
+    "facing=east": {
+      "model": "fishy_fiesta:block/ilmenite_ladder",
+      "y": 90,
+      "uvlock": false
+    }
+  }
+}
