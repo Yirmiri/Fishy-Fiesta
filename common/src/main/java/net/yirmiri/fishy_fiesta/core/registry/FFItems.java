@@ -1,8 +1,10 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.RLServices;
+import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.Direction;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
@@ -13,6 +15,7 @@ import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 public class FFItems {
@@ -35,7 +38,7 @@ public class FFItems {
 
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
-    public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new Item(FFProperties.ItemP.PINEAPPLE_SLICE));
+    public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));
 
     //TOOLS
     public static final Supplier<Item> STEELTIDE_PICKAXE = register("steeltide_pickaxe", () -> new SteeltidePickaxeItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
@@ -101,7 +104,7 @@ public class FFItems {
     public static final Supplier<Item> KINDLEFIN = register("kindlefin", () -> new FireFoodItem(FFProperties.ItemP.KINDLEFIN));
     public static final Supplier<Item> ANIMA_SOLA = register("anima_sola", () -> new Item(FFProperties.ItemP.ANIMA_SOLA));
     public static final Supplier<Item> QUARTZFIN = register("quartzfin", () -> new Item(FFProperties.ItemP.QUARTZFIN));
-    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new Item(FFProperties.ItemP.MAGMAFISH));
+    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new EffectItem(List.of(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, FFProperties.FoodP.TINY_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.MAGMAFISH));
 
     //BONE FISH
     public static final Supplier<Item> BONE_FISH = register("bone_fish", () -> new Item(FFProperties.ItemP.BONE_FISH));

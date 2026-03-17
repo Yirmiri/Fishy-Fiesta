@@ -18,6 +18,7 @@ import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 
 public class FFProperties {
@@ -169,9 +170,18 @@ public class FFProperties {
     }
 
     public static class FoodP {
+        public static int TINY_DUR = 200;
+        public static int SHORT_DUR = 1800;
+
+        public static int NO_AMP = 0;
+
         //MISC
         public static final FoodProperties COOKED_ROE = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).fast().build();
-        public static final FoodProperties PINEAPPLE_SLICE = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5F).fast().build();
+
+        //SPECIAL
+        public static final FoodProperties PINEAPPLE_SLICE = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5F).alwaysEdible()
+                .effect(new MobEffectInstance(FFEffects.IRON_LUNG, SHORT_DUR, NO_AMP), 1.0F)
+                .build();
 
         //FISH
         public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
@@ -195,12 +205,12 @@ public class FFProperties {
 
         //SPECIAL FISH
         public static final FoodProperties MAGMAFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
-                .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, 200, 0), 1.0F)
+                .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, TINY_DUR, NO_AMP), 1.0F)
                 .build();
 
         public static final FoodProperties ANIMA_SOLA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.6F).alwaysEdible()
-                .effect(new MobEffectInstance(MobEffects.REGENERATION, 200, 0), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.CONFUSION, 200, 0), 1.0F)
+                .effect(new MobEffectInstance(MobEffects.REGENERATION, TINY_DUR, NO_AMP), 1.0F)
+                .effect(new MobEffectInstance(RLMobEffects.CONFUSION, TINY_DUR, NO_AMP), 1.0F)
                 .build();
     }
 }

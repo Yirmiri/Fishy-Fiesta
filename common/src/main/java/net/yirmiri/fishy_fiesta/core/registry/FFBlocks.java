@@ -62,7 +62,7 @@ public class FFBlocks {
     public static final Supplier<Block> PERCEPTIVE_PRESSURE_PLATE = register("perceptive_pressure_plate", () -> new IlmenitePressurePlate(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_PLATE), true);
     public static final Supplier<Block> ILMENITE_DOOR = register("ilmenite_door", () -> new PublicDoorBlock(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_DOOR), true);
     public static final Supplier<Block> ILMENITE_TRAPDOOR = register("ilmenite_trapdoor", () -> new PublicTrapdoorBlock(FFBlockSets.ILMENITE, FFProperties.BlockP.ILMENITE_TRAPDOOR), true);
-    public static final Supplier<Block> ILMENITE_LADDER = register("ilmenite_ladder", () -> new PublicLadderBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_LADDER = register("ilmenite_ladder", () -> new PublicLadderBlock(FFProperties.BlockP.ILMENITE_LADDER), true);
     public static final Supplier<Block> ILMENITE_TILES = register("ilmenite_tiles", () -> new Block(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> ILMENITE_TILE_STAIRS = register("ilmenite_tile_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> ILMENITE_TILE_SLAB = register("ilmenite_tile_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);

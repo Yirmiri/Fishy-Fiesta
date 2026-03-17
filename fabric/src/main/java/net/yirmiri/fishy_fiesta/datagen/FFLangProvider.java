@@ -349,6 +349,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
         build.add("effect.fishy_fiesta.warding.description", "Disables enemies from spawning in a radius around the player.");
+        build.add(FFEffects.IRON_LUNG.value(), "Iron Lung");
+        build.add("effect.fishy_fiesta.iron_lung.description", "Improves breathing and movement while underwater.");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
@@ -546,6 +548,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo ilmenite decorations
         //todo enameled glass
         //todo novajelly sutff
+        
+        //POTION
+        build.add("effect.fishy_fiesta.brimstone_vision", "Brimstone Vision");
+        build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");
+        build.add("item.minecraft.potion.effect.fishy_fiesta.long_brimstone_vision", "Potion of Brimstone Vision");
+        build.add("item.minecraft.splash_potion.effect.fishy_fiesta.brimstone_vision", "Splash Potion of Brimstone Vision");
+        build.add("item.minecraft.splash_potion.effect.fishy_fiesta.long_brimstone_vision", "Splash Potion of Brimstone Vision");
+        build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.brimstone_vision", "Lingering Potion of Brimstone Vision");
+        build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.long_brimstone_vision", "Lingering Potion of Brimstone Vision");
+        build.add("item.minecraft.tipped_arrow.effect.fishy_fiesta.brimstone_vision", "Arrow of Brimstone Vision");
+        build.add("item.minecraft.tipped_arrow.effect.fishy_fiesta.long_brimstone_vision", "Arrow of Brimstone Vision");
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");
