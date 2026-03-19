@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta;
 
+import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -21,6 +22,10 @@ public class FishyFiesta {
         FFAdvancements.load();
         FFEffects.load();
         FFLootConditions.load();
+    }
+
+    public static ResourceLocation id(String id) {
+        return ResourceLocation.fromNamespaceAndPath(MOD_ID, id);
     }
 }
 //make barnacles generate naturally

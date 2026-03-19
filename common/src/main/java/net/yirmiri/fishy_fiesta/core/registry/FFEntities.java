@@ -8,6 +8,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
@@ -57,6 +58,9 @@ public class FFEntities {
 
     public static final Supplier<EntityType<SandfishEntity>> SANDFISH = register("sandfish", () -> EntityType.Builder.of(SandfishEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "sandfish"));
+
+    public static final Supplier<EntityType<DrZeusFish>> DRZEUS = register("drzeus", () -> EntityType.Builder.of(DrZeusFish::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "drzeus"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

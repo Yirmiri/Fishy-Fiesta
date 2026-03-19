@@ -11,7 +11,6 @@ base {
     archivesName = "neoforge-${mod_id}-${minecraft_version}"
 }
 
-
 neoForge {
     version = neoforge_version
     // Automatically enable neoforge AccessTransformers if the file exists
@@ -36,8 +35,7 @@ neoForge {
 
             // DataGen can be run by - "./gradlew :neoforge:runData" in Terminal.
             // Specify the modid for data generation, where to output the resulting resource, and where to look for existing resources.
-            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
-
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('../common/src/main/soundgen').getAbsolutePath(), '--existing',file('../common/src/main/resources/').getAbsolutePath()
         }
         server {
             server()
@@ -54,6 +52,11 @@ dependencies {
     //RUNICLIB
     implementation("curse.maven:runiclib-880879:${neoforge_runiclib}")
     //implementation "curse.maven:biolith-852512:${neoforge_biolith}"
+}
+
+processResources {
+    from project(":common").sourceSets.main.resources
+    duplicatesStrategy = DuplicatesStrategy.WARN
 }
 
 sourceSets.main.resources { srcDir project(":common").file('src/main/generated/').getAbsolutePath() }

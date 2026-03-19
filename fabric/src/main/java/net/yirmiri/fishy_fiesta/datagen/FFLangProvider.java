@@ -310,6 +310,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SANDFISH.get(), "Sandfish");
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
+        build.add(FFItems.DRZEUS.get(), "Dr. Zeus");
+        build.add(FFItems.DRZEUS_BUCKET.get(), "Bucket of Dr. Zeus");
+        build.add(FFItems.DRZEUS_SPAWN_EGG.get(), "Dr. Zeus Spawn Egg");
         build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
         build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
         build.add(FFItems.PINEAPPLE_SLICE.get(), "Pineapple Slice");

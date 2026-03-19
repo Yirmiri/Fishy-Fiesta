@@ -3,9 +3,11 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.Direction;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.*;
+import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -15,6 +17,7 @@ import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
+import java.awt.*;
 import java.util.List;
 import java.util.function.Supplier;
 
@@ -162,6 +165,11 @@ public class FFItems {
     public static final Supplier<Item> SANDFISH_SPAWN_EGG = register("sandfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SANDFISH.get(), 0xc09c73, 0xe7e4bb, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SANDFISH = register("sandfish", () -> new Item(FFProperties.ItemP.SANDFISH));
     public static final Supplier<Item> SANDFISH_BUCKET = register("sandfish_bucket", () -> new MobBucketItem(FFEntities.SANDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    // DR ZEUS FISH!!
+    public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), new Color(227, 164, 246).getRGB(), new Color(219, 38, 232).getRGB(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
+    public static final Supplier<Item> DRZEUS_BUCKET = register("drzeus_bucket", () -> new MobBucketItem(FFEntities.DRZEUS.get(), Fluids.WATER, SoundEvents.LIGHTNING_BOLT_THUNDER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);

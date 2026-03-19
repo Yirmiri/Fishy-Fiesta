@@ -6,6 +6,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 
 public class FFSounds {
     //BIOME MUSIC
@@ -28,6 +29,24 @@ public class FFSounds {
     public static final Holder<SoundEvent> SOFT_ROCK_BREAK = register("block.soft_rock.break");
     public static final Holder<SoundEvent> SOFT_ROCK_FALL = register("block.soft_rock.fall");
     public static final Holder<SoundEvent> SOFT_ROCK_HIT = register("block.soft_rock.hit");
+
+    // DR ZEUS!!!
+    public static final Holder<SoundEvent> MISC = register("dr_zeus_misc");
+    public static final Holder<SoundEvent> RARE = register("dr_zeus_rare");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> FUN_FACTS = register("fun_fact");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> BOOM_1 = register("boom1");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> BOOM_2 = register("boom2");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> MITOSIS = register("mitosis");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> INSPO = register("inspo");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> SLEEP = register("sleep");
+    @AutoDiscoverSound
+    public static final Holder<SoundEvent> LOOK = register("look");
 
     private static Holder<SoundEvent> register(String id) {
         return RLServices.REGISTRY.registerForHolder(BuiltInRegistries.SOUND_EVENT, FishyFiesta.MOD_ID, id, SoundEvent.createVariableRangeEvent(RunicLib.customid(FishyFiesta.MOD_ID, id)));
