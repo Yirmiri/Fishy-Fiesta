@@ -560,6 +560,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo ilmenite decorations
         //todo enameled glass
         //todo novajelly sutff
+        addYT(build, FFItems.ILMENITE_BOOTS.get(), "Lightweight boots which provide improvement in movement and swimming speed");
         
         //POTION
         build.add("effect.fishy_fiesta.brimstone_vision", "Brimstone Vision");
