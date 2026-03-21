@@ -14,6 +14,7 @@ public class FFSounds {
 
     //MISC
     public static final Holder<SoundEvent> CRATE_OPEN = register("block.crate.open");
+    public static final Holder<SoundEvent> PINEAPPLE_SMACK = register("block.pineapple.smack");
 
     //PUFFER BLOCK
     public static final Holder<SoundEvent> PUFFER_BLOCK_BURP = register("block.puffer_block.burp");

@@ -1,4 +1,9 @@
 {
+  "block.pineapple.smack": {
+    "sounds": [
+      "fishy_fiesta:block/pineapple/smack"
+    ]
+  },
   "boom1": {
     "sounds": [
       "fishy_fiesta:zeus/boom1"
