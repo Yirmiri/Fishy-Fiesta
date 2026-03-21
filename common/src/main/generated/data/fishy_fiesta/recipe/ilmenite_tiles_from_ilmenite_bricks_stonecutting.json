@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "fishy_fiesta:cut_ilmenite"
+    "item": "fishy_fiesta:ilmenite_bricks"
   },
   "result": {
     "count": 1,

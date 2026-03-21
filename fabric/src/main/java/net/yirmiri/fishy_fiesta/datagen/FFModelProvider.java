@@ -118,8 +118,13 @@ public class FFModelProvider extends FabricModelProvider {
         ilmeniteTiles.stairs(FFBlocks.ILMENITE_TILE_STAIRS.get());
         ilmeniteTiles.slab(FFBlocks.ILMENITE_TILE_SLAB.get());
 
+        BlockModelGenerators.BlockFamilyProvider ilmeniteBricks = generator.family(FFBlocks.ILMENITE_BRICKS.get());
+        ilmeniteBricks.stairs(FFBlocks.ILMENITE_BRICK_STAIRS.get());
+        ilmeniteBricks.slab(FFBlocks.ILMENITE_BRICK_SLAB.get());
+
         generator.createTrivialCube(FFBlocks.ILMENITE_LAMP.get());
         generator.createAxisAlignedPillarBlock(FFBlocks.ILMENITE_PILLAR.get(), TexturedModel.COLUMN);
+        generator.createTrivialCube(FFBlocks.CHISELED_ILMENITE.get());
     }
 
     @Override
@@ -189,7 +194,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.EMERALD_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.OBSIDIAN_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CORRODED_HOOK.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.AMETHYST_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RADIANT_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
@@ -244,6 +248,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MAGMAFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BONE_FISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.DIAMOND_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_BOOTS.get(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

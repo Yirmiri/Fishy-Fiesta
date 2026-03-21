@@ -43,6 +43,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
+        build.add("tooltip.fishy_fiesta.add_swim_speed", "+ Swimming Speed");
 
         //HOOKS
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
@@ -52,7 +53,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
-        build.add("component.fishy_fiesta.hook_type.amethyst", "Amethyst Hook");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
         build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
@@ -75,6 +75,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(hook_effect + "regeneration", "Health Regeneration");
         build.add(hook_effect + "low_spawns", "Wards Monsters");
         build.add(hook_effect + "bonus_underground_lure", "+%s Fishing Lure Underground");
+        build.add(hook_effect + "wip", "[under construction]");
 
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
@@ -242,6 +243,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SILVER_ENAMELED_GLASS.get(), "Silver Enameled Glass");
         build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
         build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
+        build.add(FFBlocks.ILMENITE_BRICKS.get(), "Ilmenite Bricks");
+        build.add(FFBlocks.ILMENITE_BRICK_STAIRS.get(), "Ilmenite Brick Stairs");
+        build.add(FFBlocks.ILMENITE_BRICK_SLAB.get(), "Ilmenite Brick Slab");
+        build.add(FFBlocks.CHISELED_ILMENITE.get(), "Chiseled Ilmenite");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -282,7 +287,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_HOOK.get(), "Ilmenite Hook");
         build.add(FFItems.OBSIDIAN_HOOK.get(), "Obsidian Hook");
         build.add(FFItems.STEELTIDE_HOOK.get(), "Steeltide Hook");
-        build.add(FFItems.AMETHYST_HOOK.get(), "Amethyst Hook");
         build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
@@ -332,8 +336,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
         build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
-        //build.add(FFItems.NOVAJELLY.get(), "Novajelly");
-        //build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
+        build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -368,6 +371,12 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
+
+        build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "10,000 Leagues Under the Sea");
+        build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
+
+        build.add("advancement.fishy_fiesta.use_anchor", "10,000 Leagues Under the Sea");
+        build.add("advancement.fishy_fiesta.use_anchor.desc", "Use an anchor, a heavy tool that is used to walk amongst the sea floor");
 
         build.add("advancement.fishy_fiesta.obtain_all_pearls", "A Glimmer in the Dark");
         build.add("advancement.fishy_fiesta.obtain_all_pearls.desc", "Attain each of the pearls, a precious gemstone with a deep connection to the moon");

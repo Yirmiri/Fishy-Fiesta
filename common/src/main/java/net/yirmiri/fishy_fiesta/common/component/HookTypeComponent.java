@@ -48,7 +48,6 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         COPPER(() -> new ItemStack(FFItems.COPPER_HOOK.get()), "copper", ChatFormatting.GOLD, HookComponents.COPPER, SoundEvents.COPPER_PLACE, false),
         ILMENITE(() -> new ItemStack(FFItems.ILMENITE_HOOK.get()), "ilmenite", ChatFormatting.BLUE, HookComponents.ILMENITE, SoundEvents.NETHERITE_BLOCK_PLACE, false),
         CORRODED(() -> new ItemStack(FFItems.CORRODED_HOOK.get()), "corroded", ChatFormatting.GRAY, HookComponents.CORRODED, SoundEvents.COPPER_TRAPDOOR_OPEN, false),
-        AMETHYST(() -> new ItemStack(FFItems.AMETHYST_HOOK.get()), "amethyst", ChatFormatting.LIGHT_PURPLE, HookComponents.AMETHYST, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         STEELTIDE(() -> new ItemStack(FFItems.STEELTIDE_HOOK.get()), "prismatic", ChatFormatting.AQUA, HookComponents.STEELTIDE, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, HookComponents.OBSIDIAN, SoundEvents.STONE_PLACE, true),
         PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, HookComponents.PEARL, SoundEvents.AMETHYST_BLOCK_PLACE, false),
@@ -100,8 +99,7 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
                 buf -> buf.readEnum(HookMaterial.class));
     }
 
-    private static class HookComponents
-    {
+    private static class HookComponents {
         private static Component plusRate(int value) {
             return Component.translatable("component.fishy_fiesta.hook_effect.plus_catch_rate", String.valueOf(value)).withStyle(ChatFormatting.BLUE);
         }
@@ -126,9 +124,10 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
 
         private static final Component TITLE = Component.translatable("item.modifiers.fishy_fiesta.fishing_hook").withStyle(ChatFormatting.GRAY);
 
+        private static final Component WIP = Component.translatable("component.fishy_fiesta.hook_effect.wip").withStyle(ChatFormatting.GOLD);
         private static final Component LAVAPROOF = Component.translatable("component.fishy_fiesta.hook_effect.lavaproof").withStyle(ChatFormatting.GOLD);
         private static final Component REGEN = Component.translatable("component.fishy_fiesta.hook_effect.regeneration").withStyle(ChatFormatting.GOLD);
-        private static final Component MOBS = Component.translatable("component.fishy_fiesta.hook_effect.low_spawns").withStyle(ChatFormatting.GOLD);
+        private static final Component WARDING = Component.translatable("component.fishy_fiesta.hook_effect.low_spawns").withStyle(ChatFormatting.GOLD);
         private static final Component VANILLA = Component.translatable("component.fishy_fiesta.hook_effect.vanilla_loot").withStyle(ChatFormatting.GOLD);
         private static final Component BONUS_EXP = Component.translatable("component.fishy_fiesta.hook_effect.bonus_exp").withStyle(ChatFormatting.GOLD);
         private static final Component BONUS_ITEM = Component.translatable("component.fishy_fiesta.hook_effect.bonus_item").withStyle(ChatFormatting.GOLD);
@@ -145,20 +144,18 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         );
         private static final List<Component> GOLDEN = List.of(
                 REGEN,
-                MOBS
+                WARDING
         );
         private static final List<Component> COPPER = List.of(
                 plusRate(50),
-                minusLuck(3)
+                minusLuck(4),
+                BONUS_EXP
         );
         private static final List<Component> ILMENITE = List.of(
-                plusLure(1)
+                WIP
         );
         private static final List<Component> CORRODED = List.of(
                 VANILLA
-        );
-        private static final List<Component> AMETHYST = List.of(
-                BONUS_EXP
         );
         private static final List<Component> STEELTIDE = List.of(
                 BONUS_ITEM

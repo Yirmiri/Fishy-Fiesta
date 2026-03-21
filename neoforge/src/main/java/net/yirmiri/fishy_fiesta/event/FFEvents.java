@@ -30,10 +30,6 @@ public class FFEvents {
 
             event.getTrades().get(4).add(new BasicItemListing(
                     new ItemStack(Items.EMERALD, 8), new ItemStack(FFBlocks.RED_SNAPPER_ROE.get(), 1), 3, 30, 0.05F));
-
-            //LEVEL 5
-            event.getTrades().get(5).add(new BasicItemListing(
-                    new ItemStack(Items.EMERALD, 52), new ItemStack(FFItems.EMERALD_HOOK.get(), 1), 3, 30, 0.05F));
         }
     }
 
@@ -47,8 +43,5 @@ public class FFEvents {
 
         trade.add(new BasicItemListing(
                 new ItemStack(Items.EMERALD, 8), new ItemStack(FFBlocks.AMEFISH_ROE.get(), 1), 3, 30, 0.05F));
-
-        rareTrade.add(new BasicItemListing(
-                new ItemStack(Items.EMERALD, 16), new ItemStack(FFItems.EMERALD_HOOK.get(), 1), 3, 30, 0.05F));
     }
 }

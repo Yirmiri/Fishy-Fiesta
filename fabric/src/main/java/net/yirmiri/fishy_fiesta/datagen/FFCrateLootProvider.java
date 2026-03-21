@@ -68,7 +68,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(FFBlocks.CLAM.get(), 7, 0))
                         .add(item(FFItems.MURKY_PEARL.get(), 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
-                        .add(item(Items.TRIDENT, 7, 0)
+                        .add(item(Items.TRIDENT, 6, 0)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.88F, 0.99F))))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
@@ -126,10 +126,10 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                 .withPool(LootPool.lootPool() //TREASURE POOL
                         .add(item(Items.DIAMOND, 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
-                        .add(item(Items.TRIDENT, 10, 0)
+                        .add(item(Items.TRIDENT, 9, 0)
                                 .apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(30F, 35F)))
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
-                        .add(item(FFItems.STEELTIDE_PICKAXE.get(), 8, 0)
+                        .add(item(FFItems.STEELTIDE_PICKAXE.get(), 8, 1)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
                         .add(item(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 10, 0))
                         .add(item(Items.BOOK, 13, 2)
@@ -137,6 +137,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(FFItems.ROSE_PEARL.get(), 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(Items.ENCHANTED_GOLDEN_APPLE, 2, 1))
+                        .add(item(FFItems.OBSIDIAN_HOOK.get(), 7, 1))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.IRON_INGOT, 20, 0)

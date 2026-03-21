@@ -16,6 +16,7 @@ import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -49,17 +50,8 @@ public abstract class ItemMixin {
             }
         }
 
-
-        //if (stack.is(FFTags.ItemT.FISHING_HOOKS) && hookTypeComponent != null) {
-        //    tooltip.add(Component.translatable("component.fishy_fiesta.hook_type.effect").withStyle(ChatFormatting.GRAY));
-        //    tooltip.add(Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_type.effect." + hookTypeComponent.getMaterial().getTooltip()))
-        //            .withStyle(hookTypeComponent.getMaterial().getTooltipColor()));
-        //}
-
-        if (stack.is(FFTags.ItemT.MOLDING_TEMPLATES) && moldTypeComponent != null) {
-            tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.stage." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));
-            tooltip.add(Component.literal(""));
-            tooltip.add(Component.literal("Temporarily applies on left click (will be changed before v1)").withStyle(ChatFormatting.BLUE));
+        if (stack.is(FFItems.ILMENITE_BOOTS.get())) {
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.add_swim_speed").withStyle(ChatFormatting.GOLD));
         }
     }
 

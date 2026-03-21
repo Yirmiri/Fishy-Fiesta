@@ -66,8 +66,12 @@ public class FFBlocks {
     public static final Supplier<Block> ILMENITE_TILES = register("ilmenite_tiles", () -> new Block(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> ILMENITE_TILE_STAIRS = register("ilmenite_tile_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> ILMENITE_TILE_SLAB = register("ilmenite_tile_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_BRICKS = register("ilmenite_bricks", () -> new Block(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_BRICK_STAIRS = register("ilmenite_brick_stairs", () -> new PublicStairBlock(CUT_ILMENITE.get().defaultBlockState(), FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_BRICK_SLAB = register("ilmenite_brick_slab", () -> new SlabBlock(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> ILMENITE_LAMP = register("ilmenite_lamp", () -> new Block(FFProperties.BlockP.ILMENITE_LAMP), true);
     public static final Supplier<Block> ILMENITE_PILLAR = register("ilmenite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> CHISELED_ILMENITE = register("chiseled_ilmenite", () -> new Block(FFProperties.BlockP.ILMENITE), true);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);

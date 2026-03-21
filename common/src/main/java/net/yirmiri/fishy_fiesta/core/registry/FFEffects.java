@@ -16,7 +16,6 @@ public class FFEffects {
     public static final Holder<MobEffect> WARDING = register("warding", new WardingEffect(MobEffectCategory.BENEFICIAL, 0x3ac6c8));
     public static final Holder<MobEffect> IRON_LUNG = register("iron_lung", new PublicMobEffect(MobEffectCategory.BENEFICIAL, 0x9aa0cf)
             .addAttributeModifier(Attributes.OXYGEN_BONUS, RunicLib.modid("iron_lung.attack_damage"), 1.0, AttributeModifier.Operation.ADD_VALUE)
-            .addAttributeModifier(Attributes.WATER_MOVEMENT_EFFICIENCY, RunicLib.modid("iron_lung.water_movement_efficiency"), 0.2, AttributeModifier.Operation.ADD_VALUE)
             .addAttributeModifier(Attributes.SUBMERGED_MINING_SPEED, RunicLib.modid("iron_lung.submerged_mining_speed"), 0.12, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
     );
 

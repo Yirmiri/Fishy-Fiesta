@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "fishy_fiesta:block/ilmenite_bricks",
+    "side": "fishy_fiesta:block/ilmenite_bricks",
+    "top": "fishy_fiesta:block/ilmenite_bricks"
+  }
+}

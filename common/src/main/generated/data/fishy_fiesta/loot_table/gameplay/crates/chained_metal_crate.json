@@ -44,7 +44,7 @@
             }
           ],
           "name": "minecraft:trident",
-          "weight": 10
+          "weight": 9
         },
         {
           "type": "minecraft:item",
@@ -60,6 +60,7 @@
             }
           ],
           "name": "fishy_fiesta:steeltide_pickaxe",
+          "quality": 1,
           "weight": 8
         },
         {
@@ -101,6 +102,12 @@
           "name": "minecraft:enchanted_golden_apple",
           "quality": 1,
           "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:obsidian_hook",
+          "quality": 1,
+          "weight": 7
         }
       ],
       "rolls": 1.0

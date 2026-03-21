@@ -156,7 +156,7 @@ public abstract class FishingHookMixin {
     @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
     private void fishyFiesta$retrieve(Args args) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
-        if (material != HookTypeComponent.HookMaterial.AMETHYST) return;
+        if (material != HookTypeComponent.HookMaterial.COPPER) return;
 
         int bound = args.get(0);
         if (bound == 6) {
@@ -192,9 +192,6 @@ public abstract class FishingHookMixin {
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
             return lure + 5;
         }
-        if (material == HookTypeComponent.HookMaterial.ILMENITE) {
-            return lure + 1;
-        }
         if (material == HookTypeComponent.HookMaterial.DIAMOND && hook.getY() <= FFUtil.CAVERN_START) {
             return lure + 1;
         }
@@ -219,7 +216,7 @@ public abstract class FishingHookMixin {
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {
-            return luck - 3;
+            return luck - 4;
         }
         return luck;
     }

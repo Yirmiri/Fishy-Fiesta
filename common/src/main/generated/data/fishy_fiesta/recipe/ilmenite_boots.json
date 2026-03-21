@@ -3,16 +3,18 @@
   "category": "equipment",
   "key": {
     "#": {
-      "item": "minecraft:iron_nugget"
+      "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "@": {
+      "item": "fishy_fiesta:ilmenite_block"
     }
   },
   "pattern": [
-    "  #",
     "# #",
-    "## "
+    "@ @"
   ],
   "result": {
     "count": 1,
-    "id": "fishy_fiesta:corroded_hook"
+    "id": "fishy_fiesta:ilmenite_boots"
   }
 }

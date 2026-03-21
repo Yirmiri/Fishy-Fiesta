@@ -108,6 +108,10 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.ILMENITE_TILES.get())
                 .add(FFBlocks.ILMENITE_TILE_STAIRS.get())
                 .add(FFBlocks.ILMENITE_TILE_SLAB.get())
+                .add(FFBlocks.ILMENITE_BRICKS.get())
+                .add(FFBlocks.ILMENITE_BRICK_STAIRS.get())
+                .add(FFBlocks.ILMENITE_BRICK_SLAB.get())
+                .add(FFBlocks.CHISELED_ILMENITE.get())
 
                 .add(FFBlocks.ILMENITE_BARS.get())
 
@@ -230,6 +234,10 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.ILMENITE_TILES.get())
                 .add(FFBlocks.ILMENITE_TILE_STAIRS.get())
                 .add(FFBlocks.ILMENITE_TILE_SLAB.get())
+                .add(FFBlocks.ILMENITE_BRICKS.get())
+                .add(FFBlocks.ILMENITE_BRICK_STAIRS.get())
+                .add(FFBlocks.ILMENITE_BRICK_SLAB.get())
+                .add(FFBlocks.CHISELED_ILMENITE.get())
         ;
     }
 

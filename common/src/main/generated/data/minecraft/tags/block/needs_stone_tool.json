@@ -15,6 +15,10 @@
     "fishy_fiesta:ilmenite_ladder",
     "fishy_fiesta:ilmenite_tiles",
     "fishy_fiesta:ilmenite_tile_stairs",
-    "fishy_fiesta:ilmenite_tile_slab"
+    "fishy_fiesta:ilmenite_tile_slab",
+    "fishy_fiesta:ilmenite_bricks",
+    "fishy_fiesta:ilmenite_brick_stairs",
+    "fishy_fiesta:ilmenite_brick_slab",
+    "fishy_fiesta:chiseled_ilmenite"
   ]
 }

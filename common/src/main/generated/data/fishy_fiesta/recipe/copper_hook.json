@@ -4,11 +4,14 @@
   "key": {
     "#": {
       "item": "minecraft:copper_ingot"
+    },
+    "@": {
+      "item": "minecraft:amethyst_shard"
     }
   },
   "pattern": [
-    "  #",
-    "# #",
+    "  @",
+    "@ #",
     "## "
   ],
   "result": {

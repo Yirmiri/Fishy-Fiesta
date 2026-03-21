@@ -1,10 +1,9 @@
 package net.yirmiri.fishy_fiesta.core.mixin;
 
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.level.material.FluidState;
-import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.spongepowered.asm.mixin.Final;
@@ -13,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin {
@@ -30,8 +28,12 @@ public abstract class LivingEntityMixin {
 
     @ModifyArg(method = "travel", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;moveRelative(FLnet/minecraft/world/phys/Vec3;)V", ordinal = 0))
     private float fishyFiesta$travel(float v) {
-        if (!living.hasEffect(FFEffects.IRON_LUNG)) {
-            return v;
-        } else return v + ((float) living.getEffect(FFEffects.IRON_LUNG).getAmplifier() / 10) + 0.05F;
+        if (living.getItemBySlot(EquipmentSlot.FEET).is(FFItems.ILMENITE_BOOTS.get())) {
+            v += 0.03F;
+        }
+        if (living.hasEffect(FFEffects.IRON_LUNG)) {
+            v += 0.02F;
+        }
+        return v;
     }
 }

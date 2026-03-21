@@ -143,6 +143,10 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         add(FFBlocks.ILMENITE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.ILMENITE_TILE_SLAB.get()));
         dropSelf(FFBlocks.ILMENITE_LAMP.get());
         dropSelf(FFBlocks.ILMENITE_PILLAR.get());
+        dropSelf(FFBlocks.ILMENITE_BRICKS.get());
+        dropSelf(FFBlocks.ILMENITE_BRICK_STAIRS.get());
+        add(FFBlocks.ILMENITE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.ILMENITE_BRICK_SLAB.get()));
+        dropSelf(FFBlocks.CHISELED_ILMENITE.get());
 
         dropSelf(FFBlocks.SILVER_ENAMELED_GLASS.get());
         dropSelf(FFBlocks.MURKY_ENAMELED_GLASS.get());

@@ -1,17 +1,23 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
+import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
@@ -90,6 +96,17 @@ public class FFProperties {
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
         public static final Item.Properties FIRE_RESISTANT = new Item.Properties().fireResistant();
 
+        //ARMOR
+        public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(
+                ItemAttributeModifiers.builder()
+                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_armor"), 2.0F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
+                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_armor_toughness"), 0.5F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
+                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_speed"), 0.01F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
+                        .build());
+
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);
         public static final Item.Properties PINEAPPLE_SLICE = new Item.Properties().food(FoodP.PINEAPPLE_SLICE);
@@ -100,7 +117,6 @@ public class FFProperties {
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
         public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
-        public static final Item.Properties COOKED_TETRA = new Item.Properties().food(FoodP.COOKED_TETRA).stacksTo(99);
         public static final Item.Properties BASS = new Item.Properties().food(FoodP.BASS);
         public static final Item.Properties COOKED_BASS = new Item.Properties().food(FoodP.COOKED_BASS);
         public static final Item.Properties RED_SNAPPER = new Item.Properties().food(FoodP.RED_SNAPPER);
@@ -145,9 +161,6 @@ public class FFProperties {
 
         public static final Item.Properties CORRODED_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.CORRODED));
-
-        public static final Item.Properties AMETHYST_HOOK = new Item.Properties().stacksTo(1)
-                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.AMETHYST));
 
         public static final Item.Properties STEELTIDE_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.RARE)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.STEELTIDE));

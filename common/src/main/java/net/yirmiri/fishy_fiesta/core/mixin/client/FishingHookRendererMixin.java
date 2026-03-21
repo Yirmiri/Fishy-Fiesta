@@ -73,10 +73,6 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
                 startColor = 0xFDF55F;
                 endColor = 0xE29415;
             }
-            case AMETHYST -> {
-                startColor = 0xD7A6FC;
-                endColor = 0x9972E2;
-            }
             case STEELTIDE -> {
                 startColor = 0x734fbe;
                 endColor = 0x63e2d8;

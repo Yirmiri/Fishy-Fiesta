@@ -337,18 +337,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         createGenericHook(FFItems.ILMENITE_HOOK.get(), FFItems.ILMENITE_INGOT.get())
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HOOK.get())));
 
-        createGenericHook(FFItems.AMETHYST_HOOK.get(), Items.AMETHYST_SHARD)
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.AMETHYST_HOOK.get())));
+        createGenericHook(FFItems.EMERALD_HOOK.get(), Items.EMERALD)
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.EMERALD_HOOK.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.OBSIDIAN_HOOK.get(), 1)
-                .define('#', Items.OBSIDIAN).define('@', Items.NETHERITE_SCRAP).define('!', FFItems.DIAMOND_HOOK.get())
-                .pattern("  #")
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.COPPER_HOOK.get(), 1)
+                .define('#', Items.COPPER_INGOT).define('@', Items.AMETHYST_SHARD)
+                .pattern("  @")
                 .pattern("@ #")
-                .pattern("@! ")
-                .unlockedBy(getHasName(FFItems.DIAMOND_HOOK.get()), has(FFItems.DIAMOND_HOOK.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.OBSIDIAN_HOOK.get())));
-
-        createGenericHook(FFItems.COPPER_HOOK.get(), Items.COPPER_INGOT)
+                .pattern("## ")
+                .unlockedBy(getHasName(Items.COPPER_INGOT), has(Items.COPPER_INGOT))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.COPPER_HOOK.get())));
 
         createGenericHook(FFItems.DIAMOND_HOOK.get(), Items.DIAMOND)
@@ -362,10 +359,16 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ROSE_PEARL.get()), has(FFItems.ROSE_PEARL.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.PEARL_HOOK.get())));
 
-        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET)
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get())));
+        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_iron_nugget"));
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 2)
+        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.GOLD_NUGGET).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_gold_nugget"));
+
+        createGenericHook(FFItems.CORRODED_HOOK.get(), FFItems.ILMENITE_NUGGET.get()).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_ilmenite_nugget"));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 4)
                 .requires(Blocks.TUFF)
                 .unlockedBy(getHasName(Blocks.TUFF), has(Blocks.TUFF))
                 .save(exporter);
@@ -410,17 +413,17 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_LADDER.get())));
 
-        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.CUT_ILMENITE.get());
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BRICKS.get(), FFBlocks.CUT_ILMENITE.get());
 
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.CUT_ILMENITE.get(), 1);
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_STAIRS.get(), FFBlocks.ILMENITE_TILES.get());
-        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), FFBlocks.ILMENITE_TILES.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BRICKS.get(), FFBlocks.CUT_ILMENITE.get(), 1);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BRICK_STAIRS.get(), FFBlocks.ILMENITE_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BRICK_SLAB.get(), FFBlocks.ILMENITE_BRICKS.get(), 2);
 
-        stairBuilder(FFBlocks.ILMENITE_TILE_STAIRS.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
-                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+        stairBuilder(FFBlocks.ILMENITE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.ILMENITE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_BRICKS.get()), has(FFBlocks.ILMENITE_BRICKS.get())).save(exporter);
 
-        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
-                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.ILMENITE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_BRICKS.get()), has(FFBlocks.ILMENITE_BRICKS.get())).save(exporter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_LAMP.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get()).define('@', Items.PRISMARINE_CRYSTALS)
@@ -430,7 +433,35 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_LAMP.get())));
 
-        chiseled(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_PILLAR.get(), FFBlocks.CUT_ILMENITE.get());
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_PILLAR.get(), 2)
+                .define('#', FFBlocks.CUT_ILMENITE.get())
+                .pattern("#")
+                .pattern("#")
+                .unlockedBy(getHasName(FFBlocks.CUT_ILMENITE.get()), has(FFBlocks.CUT_ILMENITE.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_PILLAR.get())));
+
+        chiseled(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_ILMENITE.get(), FFBlocks.CUT_ILMENITE_SLAB.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_PILLAR.get(), FFBlocks.CUT_ILMENITE.get(), 1);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_ILMENITE.get(), FFBlocks.CUT_ILMENITE.get(), 1);
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.ILMENITE_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILES.get(), FFBlocks.ILMENITE_BRICKS.get(), 1);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_STAIRS.get(), FFBlocks.ILMENITE_TILES.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), FFBlocks.ILMENITE_TILES.get(), 2);
+
+        stairBuilder(FFBlocks.ILMENITE_TILE_STAIRS.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_TILE_SLAB.get(), Ingredient.of(FFBlocks.ILMENITE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_BOOTS.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFBlocks.ILMENITE_BLOCK.get())
+                .pattern("# #")
+                .pattern("@ @")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BOOTS.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

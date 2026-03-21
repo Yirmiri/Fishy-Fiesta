@@ -33,6 +33,10 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendWoodenCrateKeys();
         appendMetalCrateKeys();
         appendRustyCrateKeys();
+        appendFootArmor();
+        appendTrimmableArmor();
+        appendFootArmorEnchantable();
+        appendArmorEnchantable();
     }
 
     private void appendFishes() {
@@ -59,7 +63,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.IRON_HOOK.get())
                 .add(FFItems.GOLDEN_HOOK.get())
                 .add(FFItems.ILMENITE_HOOK.get())
-                .add(FFItems.AMETHYST_HOOK.get())
                 .add(FFItems.STEELTIDE_HOOK.get())
                 .add(FFItems.CORRODED_HOOK.get())
                 .add(FFItems.OBSIDIAN_HOOK.get())
@@ -139,6 +142,30 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.ILMENITE_LAVA_BUCKET.get())
                 .add(FFItems.ILMENITE_MILK_BUCKET.get())
                 .add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get())
+        ;
+    }
+
+    private void appendTrimmableArmor() {
+        getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
+                .add(FFItems.ILMENITE_BOOTS.get())
+        ;
+    }
+
+    private void appendFootArmor() {
+        getOrCreateTagBuilder(ItemTags.FOOT_ARMOR)
+                .add(FFItems.ILMENITE_BOOTS.get())
+        ;
+    }
+
+    private void appendFootArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.FOOT_ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_BOOTS.get())
+        ;
+    }
+
+    private void appendArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_BOOTS.get())
         ;
     }
 

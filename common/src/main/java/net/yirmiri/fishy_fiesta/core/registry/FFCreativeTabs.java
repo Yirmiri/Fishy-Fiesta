@@ -21,13 +21,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.COPPER_HOOK.get());
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
-                        entry.accept(FFItems.DIAMOND_HOOK.get());
-                        //SPECIAL HOOKS
                         entry.accept(FFItems.EMERALD_HOOK.get());
-                        entry.accept(FFItems.AMETHYST_HOOK.get());
+                        entry.accept(FFItems.DIAMOND_HOOK.get());
+                        entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.PEARL_HOOK.get());
                         entry.accept(FFItems.STEELTIDE_HOOK.get());
-                        entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.CORRODED_HOOK.get());
 
                         //IMPORTANT BLOCKS
@@ -158,10 +156,14 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CUT_ILMENITE.get());
                         entry.accept(FFBlocks.CUT_ILMENITE_STAIRS.get());
                         entry.accept(FFBlocks.CUT_ILMENITE_SLAB.get());
+                        entry.accept(FFBlocks.ILMENITE_BRICKS.get());
+                        entry.accept(FFBlocks.ILMENITE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.ILMENITE_BRICK_SLAB.get());
                         entry.accept(FFBlocks.ILMENITE_TILES.get());
                         entry.accept(FFBlocks.ILMENITE_TILE_STAIRS.get());
                         entry.accept(FFBlocks.ILMENITE_TILE_SLAB.get());
 
+                        entry.accept(FFBlocks.CHISELED_ILMENITE.get());
                         entry.accept(FFBlocks.ILMENITE_PILLAR.get());
                         entry.accept(FFBlocks.ILMENITE_LAMP.get());
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
@@ -176,6 +178,8 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.VALVE.get());
 
                         entry.accept(FFItems.MOON_DIAL.get());
+
+                        entry.accept(FFItems.ILMENITE_BOOTS.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
                         ItemStack ilmeniteWaterBucket = new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()); ilmeniteWaterBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteWaterBucket);

@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_cut_ilmenite": {
+    "has_ilmenite_nugget": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:cut_ilmenite"
+            "items": "fishy_fiesta:ilmenite_nugget"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:ilmenite_tiles_from_cut_ilmenite_stonecutting"
+        "recipe": "fishy_fiesta:corroded_hook_from_ilmenite_nugget"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_cut_ilmenite"
+      "has_ilmenite_nugget"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:ilmenite_tiles_from_cut_ilmenite_stonecutting"
+      "fishy_fiesta:corroded_hook_from_ilmenite_nugget"
     ]
   }
 }

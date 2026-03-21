@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_iron_nugget": {
+    "has_gold_nugget": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:iron_nugget"
+            "items": "minecraft:gold_nugget"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "fishy_fiesta:corroded_hook"
+        "recipe": "fishy_fiesta:corroded_hook_from_gold_nugget"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_iron_nugget"
+      "has_gold_nugget"
     ]
   ],
   "rewards": {
     "recipes": [
-      "fishy_fiesta:corroded_hook"
+      "fishy_fiesta:corroded_hook_from_gold_nugget"
     ]
   }
 }

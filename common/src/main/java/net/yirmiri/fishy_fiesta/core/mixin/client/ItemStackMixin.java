@@ -33,8 +33,6 @@ public abstract class ItemStackMixin {
     @Shadow public abstract boolean is(TagKey<Item> tag);
     @Shadow public abstract <T extends TooltipProvider> void addToTooltip(DataComponentType<T> component, Item.TooltipContext context, Consumer<Component> tooltipAdder, TooltipFlag tooltipFlag);
 
-    @Shadow public abstract InteractionResult interactLivingEntity(Player player, LivingEntity entity, InteractionHand usedHand);
-
     @WrapOperation(method = "getTooltipLines", at = @At(
             value = "INVOKE",
             target = "Lnet/minecraft/world/item/ItemStack;addToTooltip(Lnet/minecraft/core/component/DataComponentType;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/function/Consumer;Lnet/minecraft/world/item/TooltipFlag;)V",

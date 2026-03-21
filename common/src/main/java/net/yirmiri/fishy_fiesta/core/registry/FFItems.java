@@ -1,13 +1,19 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
+import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -30,14 +36,17 @@ public class FFItems {
     //MISC
     public static final Supplier<Item> ICON_ITEM = register("icon_item", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> CROWN = register("crown", () -> new CrownItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> SILVER_KEY = register("silver_key", () -> new Item(FFProperties.ItemP.UNCOMMON));
+    public static final Supplier<Item> MURKY_KEY = register("murky_key", () -> new Item(FFProperties.ItemP.RARE));
+    public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
+
+    //ILMENITE
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_WATER_BUCKET = register("ilmenite_water_bucket", () -> new IlmeniteBucketItem(0x345fda, Fluids.WATER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
-    public static final Supplier<Item> SILVER_KEY = register("silver_key", () -> new Item(FFProperties.ItemP.UNCOMMON));
-    public static final Supplier<Item> MURKY_KEY = register("murky_key", () -> new Item(FFProperties.ItemP.RARE));
-    public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
+    public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
 
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
@@ -53,7 +62,6 @@ public class FFItems {
     public static final Supplier<Item> GOLDEN_HOOK = register("golden_hook", () -> new HookItem(FFProperties.ItemP.GOLDEN_HOOK));
     public static final Supplier<Item> COPPER_HOOK = register("copper_hook", () -> new HookItem(FFProperties.ItemP.COPPER_HOOK));
     public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
-    public static final Supplier<Item> AMETHYST_HOOK = register("amethyst_hook", () -> new HookItem(FFProperties.ItemP.AMETHYST_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
     public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
     public static final Supplier<Item> STEELTIDE_HOOK = register("steeltide_hook", () -> new HookItem(FFProperties.ItemP.STEELTIDE_HOOK));
@@ -166,7 +174,7 @@ public class FFItems {
     public static final Supplier<Item> SANDFISH = register("sandfish", () -> new Item(FFProperties.ItemP.SANDFISH));
     public static final Supplier<Item> SANDFISH_BUCKET = register("sandfish_bucket", () -> new MobBucketItem(FFEntities.SANDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    // DR ZEUS FISH!!
+    //DR ZEUS FISH!!
     public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), new Color(227, 164, 246).getRGB(), new Color(219, 38, 232).getRGB(), FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
     public static final Supplier<Item> DRZEUS_BUCKET = register("drzeus_bucket", () -> new MobBucketItem(FFEntities.DRZEUS.get(), Fluids.WATER, SoundEvents.LIGHTNING_BOLT_THUNDER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
