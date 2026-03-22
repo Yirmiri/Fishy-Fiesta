@@ -31,6 +31,16 @@ public class FFSounds {
     public static final Holder<SoundEvent> SOFT_ROCK_FALL = register("block.soft_rock.fall");
     public static final Holder<SoundEvent> SOFT_ROCK_HIT = register("block.soft_rock.hit");
 
+    //ILMENITE
+    public static final Holder<SoundEvent> ILMENITE_PLACE = register("block.ilmenite.place");
+    public static final Holder<SoundEvent> ILMENITE_STEP = register("block.ilmenite.step");
+    public static final Holder<SoundEvent> ILMENITE_BREAK = register("block.ilmenite.break");
+    public static final Holder<SoundEvent> ILMENITE_FALL = register("block.ilmenite.fall");
+    public static final Holder<SoundEvent> ILMENITE_HIT = register("block.ilmenite.hit");
+
+    public static final Holder<SoundEvent> ILMENITE_NOTE = register("block.ilmenite.note");
+    public static final Holder<SoundEvent> VALVE_TURN = register("block.valve.turn");
+
     // DR ZEUS!!!
     public static final Holder<SoundEvent> MISC = register("dr_zeus_misc");
     public static final Holder<SoundEvent> RARE = register("dr_zeus_rare");

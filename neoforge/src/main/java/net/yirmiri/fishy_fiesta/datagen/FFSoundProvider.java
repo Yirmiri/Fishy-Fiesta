@@ -30,7 +30,7 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
 
     @Override
     public void registerSounds() {
-        add(FFSounds.MISC, "zeus",
+        add(FFSounds.MISC, "entity/zeus",
                 "bleh",
                 "collect",
                 "dox",
@@ -50,7 +50,7 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
                 "fishy",
                 "misc1"
         );
-        add(FFSounds.RARE, "zeus",
+        add(FFSounds.RARE, "entity/zeus",
                 "claude",
                 "hey_robert",
                 "jackpot",
@@ -62,7 +62,33 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
                 "dontevenjokelad"
         );
 
+        //BLOCKS
         add(FFSounds.PINEAPPLE_SMACK, "block/pineapple", "smack");
+
+        add(FFSounds.CRATE_OPEN, "block/crate/misc", "open1");
+
+        add(FFSounds.ILMENITE_BREAK, "block/ilmenite", "break1", "break2", "break3", "break4");
+        add(FFSounds.ILMENITE_PLACE, "block/ilmenite", "break1", "break2", "break3", "break4");
+        add(FFSounds.ILMENITE_STEP, "block/ilmenite", "step1", "step2", "step3", "step4");
+        add(FFSounds.ILMENITE_HIT, "block/ilmenite", "step1", "step2", "step3", "step4");
+        add(FFSounds.ILMENITE_FALL, "block/ilmenite", "step1", "step2", "step3", "step4");
+
+        add(FFSounds.ILMENITE_NOTE, "block/ilmenite/misc", "note");
+        add(FFSounds.VALVE_TURN, "block/ilmenite/misc", "valve_turn");
+
+        add(FFSounds.PUFFER_BLOCK_BREAK, "block/puffer_block", "break1", "break2", "break3", "break4");
+        add(FFSounds.PUFFER_BLOCK_PLACE, "block/puffer_block", "place1", "place2", "place3");
+        add(FFSounds.PUFFER_BLOCK_STEP, "block/puffer_block", "step1");
+        add(FFSounds.PUFFER_BLOCK_HIT, "block/puffer_block", "hit1", "hit2", "hit3");
+        add(FFSounds.PUFFER_BLOCK_FALL, "block/puffer_block", "step1");
+
+        add(FFSounds.PUFFER_BLOCK_BURP, "block/puffer_block/misc", "burp1");
+
+        add(FFSounds.SOFT_ROCK_BREAK, "block/soft_rock", "place1", "place2", "place3");
+        add(FFSounds.SOFT_ROCK_PLACE, "block/soft_rock", "place1", "place2", "place3");
+        add(FFSounds.SOFT_ROCK_STEP, "block/soft_rock", "hit1", "hit2", "hit3");
+        add(FFSounds.SOFT_ROCK_HIT, "block/soft_rock", "hit1", "hit2", "hit3");
+        add(FFSounds.SOFT_ROCK_FALL, "block/soft_rock", "hit1", "hit2", "hit3");
 
         registerAllDiscoverables();
     }

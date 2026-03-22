@@ -18,4 +18,12 @@ public class FFSoundTypes {
             FFSounds.PUFFER_BLOCK_HIT.value(),
             FFSounds.PUFFER_BLOCK_FALL.value()
     );
+
+    public static final SoundType ILMENITE = new SoundType(1.0F, 1.0F,
+            FFSounds.ILMENITE_BREAK.value(),
+            FFSounds.ILMENITE_STEP.value(),
+            FFSounds.ILMENITE_PLACE.value(),
+            FFSounds.ILMENITE_HIT.value(),
+            FFSounds.ILMENITE_FALL.value()
+    );
 }

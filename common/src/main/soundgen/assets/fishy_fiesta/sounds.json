@@ -1,88 +1,215 @@
 {
+  "block.crate.open": {
+    "sounds": [
+      "fishy_fiesta:block/crate/misc/open1"
+    ]
+  },
+  "block.ilmenite.break": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/break1",
+      "fishy_fiesta:block/ilmenite/break2",
+      "fishy_fiesta:block/ilmenite/break3",
+      "fishy_fiesta:block/ilmenite/break4"
+    ]
+  },
+  "block.ilmenite.fall": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/step1",
+      "fishy_fiesta:block/ilmenite/step2",
+      "fishy_fiesta:block/ilmenite/step3",
+      "fishy_fiesta:block/ilmenite/step4"
+    ]
+  },
+  "block.ilmenite.hit": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/step1",
+      "fishy_fiesta:block/ilmenite/step2",
+      "fishy_fiesta:block/ilmenite/step3",
+      "fishy_fiesta:block/ilmenite/step4"
+    ]
+  },
+  "block.ilmenite.note": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/misc/note"
+    ]
+  },
+  "block.ilmenite.place": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/break1",
+      "fishy_fiesta:block/ilmenite/break2",
+      "fishy_fiesta:block/ilmenite/break3",
+      "fishy_fiesta:block/ilmenite/break4"
+    ]
+  },
+  "block.ilmenite.step": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/step1",
+      "fishy_fiesta:block/ilmenite/step2",
+      "fishy_fiesta:block/ilmenite/step3",
+      "fishy_fiesta:block/ilmenite/step4"
+    ]
+  },
   "block.pineapple.smack": {
     "sounds": [
       "fishy_fiesta:block/pineapple/smack"
     ]
   },
+  "block.puffer_block.break": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/break1",
+      "fishy_fiesta:block/puffer_block/break2",
+      "fishy_fiesta:block/puffer_block/break3",
+      "fishy_fiesta:block/puffer_block/break4"
+    ]
+  },
+  "block.puffer_block.burp": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/misc/burp1"
+    ]
+  },
+  "block.puffer_block.fall": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/step1"
+    ]
+  },
+  "block.puffer_block.hit": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/hit1",
+      "fishy_fiesta:block/puffer_block/hit2",
+      "fishy_fiesta:block/puffer_block/hit3"
+    ]
+  },
+  "block.puffer_block.place": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/place1",
+      "fishy_fiesta:block/puffer_block/place2",
+      "fishy_fiesta:block/puffer_block/place3"
+    ]
+  },
+  "block.puffer_block.step": {
+    "sounds": [
+      "fishy_fiesta:block/puffer_block/step1"
+    ]
+  },
+  "block.soft_rock.break": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/place1",
+      "fishy_fiesta:block/soft_rock/place2",
+      "fishy_fiesta:block/soft_rock/place3"
+    ]
+  },
+  "block.soft_rock.fall": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  },
+  "block.soft_rock.hit": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  },
+  "block.soft_rock.place": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/place1",
+      "fishy_fiesta:block/soft_rock/place2",
+      "fishy_fiesta:block/soft_rock/place3"
+    ]
+  },
+  "block.soft_rock.step": {
+    "sounds": [
+      "fishy_fiesta:block/soft_rock/hit1",
+      "fishy_fiesta:block/soft_rock/hit2",
+      "fishy_fiesta:block/soft_rock/hit3"
+    ]
+  },
+  "block.valve.turn": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite/misc/valve_turn"
+    ]
+  },
   "boom1": {
     "sounds": [
-      "fishy_fiesta:zeus/boom1"
+      "fishy_fiesta:entity/zeus/boom1"
     ]
   },
   "boom2": {
     "sounds": [
-      "fishy_fiesta:zeus/boom2"
+      "fishy_fiesta:entity/zeus/boom2"
     ]
   },
   "dr_zeus_misc": {
     "sounds": [
-      "fishy_fiesta:zeus/bleh",
-      "fishy_fiesta:zeus/collect",
-      "fishy_fiesta:zeus/dox",
-      "fishy_fiesta:zeus/dox2",
-      "fishy_fiesta:zeus/dox3",
-      "fishy_fiesta:zeus/dox4",
-      "fishy_fiesta:zeus/funny",
-      "fishy_fiesta:zeus/gulp",
-      "fishy_fiesta:zeus/help",
-      "fishy_fiesta:zeus/nah",
-      "fishy_fiesta:zeus/sand",
-      "fishy_fiesta:zeus/scp",
-      "fishy_fiesta:zeus/sukuna",
-      "fishy_fiesta:zeus/whats_going_on",
-      "fishy_fiesta:zeus/rot",
-      "fishy_fiesta:zeus/bedrock",
-      "fishy_fiesta:zeus/fishy",
-      "fishy_fiesta:zeus/misc1"
+      "fishy_fiesta:entity/zeus/bleh",
+      "fishy_fiesta:entity/zeus/collect",
+      "fishy_fiesta:entity/zeus/dox",
+      "fishy_fiesta:entity/zeus/dox2",
+      "fishy_fiesta:entity/zeus/dox3",
+      "fishy_fiesta:entity/zeus/dox4",
+      "fishy_fiesta:entity/zeus/funny",
+      "fishy_fiesta:entity/zeus/gulp",
+      "fishy_fiesta:entity/zeus/help",
+      "fishy_fiesta:entity/zeus/nah",
+      "fishy_fiesta:entity/zeus/sand",
+      "fishy_fiesta:entity/zeus/scp",
+      "fishy_fiesta:entity/zeus/sukuna",
+      "fishy_fiesta:entity/zeus/whats_going_on",
+      "fishy_fiesta:entity/zeus/rot",
+      "fishy_fiesta:entity/zeus/bedrock",
+      "fishy_fiesta:entity/zeus/fishy",
+      "fishy_fiesta:entity/zeus/misc1"
     ]
   },
   "dr_zeus_rare": {
     "sounds": [
-      "fishy_fiesta:zeus/claude",
-      "fishy_fiesta:zeus/hey_robert",
-      "fishy_fiesta:zeus/jackpot",
-      "fishy_fiesta:zeus/mojo",
-      "fishy_fiesta:zeus/nisha",
-      "fishy_fiesta:zeus/baldur",
-      "fishy_fiesta:zeus/warn",
-      "fishy_fiesta:zeus/drdog",
-      "fishy_fiesta:zeus/dontevenjokelad"
+      "fishy_fiesta:entity/zeus/claude",
+      "fishy_fiesta:entity/zeus/hey_robert",
+      "fishy_fiesta:entity/zeus/jackpot",
+      "fishy_fiesta:entity/zeus/mojo",
+      "fishy_fiesta:entity/zeus/nisha",
+      "fishy_fiesta:entity/zeus/baldur",
+      "fishy_fiesta:entity/zeus/warn",
+      "fishy_fiesta:entity/zeus/drdog",
+      "fishy_fiesta:entity/zeus/dontevenjokelad"
     ]
   },
   "fun_fact": {
     "sounds": [
-      "fishy_fiesta:zeus/fun_fact1",
-      "fishy_fiesta:zeus/fun_fact10",
-      "fishy_fiesta:zeus/fun_fact11",
-      "fishy_fiesta:zeus/fun_fact12",
-      "fishy_fiesta:zeus/fun_fact2",
-      "fishy_fiesta:zeus/fun_fact3",
-      "fishy_fiesta:zeus/fun_fact4",
-      "fishy_fiesta:zeus/fun_fact5",
-      "fishy_fiesta:zeus/fun_fact6",
-      "fishy_fiesta:zeus/fun_fact7",
-      "fishy_fiesta:zeus/fun_fact8",
-      "fishy_fiesta:zeus/fun_fact9"
+      "fishy_fiesta:entity/zeus/fun_fact1",
+      "fishy_fiesta:entity/zeus/fun_fact10",
+      "fishy_fiesta:entity/zeus/fun_fact11",
+      "fishy_fiesta:entity/zeus/fun_fact12",
+      "fishy_fiesta:entity/zeus/fun_fact2",
+      "fishy_fiesta:entity/zeus/fun_fact3",
+      "fishy_fiesta:entity/zeus/fun_fact4",
+      "fishy_fiesta:entity/zeus/fun_fact5",
+      "fishy_fiesta:entity/zeus/fun_fact6",
+      "fishy_fiesta:entity/zeus/fun_fact7",
+      "fishy_fiesta:entity/zeus/fun_fact8",
+      "fishy_fiesta:entity/zeus/fun_fact9"
     ]
   },
   "inspo": {
     "sounds": [
-      "fishy_fiesta:zeus/inspo"
+      "fishy_fiesta:entity/zeus/inspo"
     ]
   },
   "look": {
     "sounds": [
-      "fishy_fiesta:zeus/look"
+      "fishy_fiesta:entity/zeus/look"
     ]
   },
   "mitosis": {
     "sounds": [
-      "fishy_fiesta:zeus/mitosis"
+      "fishy_fiesta:entity/zeus/mitosis"
     ]
   },
   "sleep": {
     "sounds": [
-      "fishy_fiesta:zeus/sleep"
+      "fishy_fiesta:entity/zeus/sleep"
     ]
   }
 }
