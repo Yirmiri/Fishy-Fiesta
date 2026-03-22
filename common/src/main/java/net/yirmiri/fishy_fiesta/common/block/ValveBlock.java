@@ -27,6 +27,7 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 public class ValveBlock extends Block {
     public static final MapCodec<ValveBlock> CODEC = simpleCodec(ValveBlock::new);
@@ -120,13 +121,13 @@ public class ValveBlock extends Block {
         if (playerHolding) {
             if (power < 15) {
                 power++;
-                level.playSound(null, pos, SoundEvents.NETHERITE_BLOCK_STEP, SoundSource.BLOCKS,
+                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
                         0.7F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F);
             }
         } else {
             if (power > 0) {
                 power--;
-                level.playSound(null, pos, SoundEvents.NETHERITE_BLOCK_STEP, SoundSource.BLOCKS,
+                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
                         0.7F + random.nextFloat(), random.nextFloat() * 0.1F + 0.2F);
             }
         }
