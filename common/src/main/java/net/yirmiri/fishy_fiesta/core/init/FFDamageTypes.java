@@ -10,6 +10,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFDamageTypes {
     public static final ResourceKey<DamageType> CLAM_BITE = register("clam_bite");
+    public static final ResourceKey<DamageType> PINEAPPLE = register("pineapple");
 
     private static ResourceKey<DamageType> register(String id) {
         return ResourceKey.create(Registries.DAMAGE_TYPE, RunicLib.customid(FishyFiesta.MOD_ID, id));
