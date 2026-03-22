@@ -26,4 +26,12 @@ public class FFSoundTypes {
             FFSounds.ILMENITE_HIT.value(),
             FFSounds.ILMENITE_FALL.value()
     );
+
+    public static final SoundType ILMENITE_CHAIN = new SoundType(1.0F, 1.0F,
+            FFSounds.ILMENITE_CHAIN_BREAK.value(),
+            FFSounds.ILMENITE_CHAIN_STEP.value(),
+            FFSounds.ILMENITE_CHAIN_PLACE.value(),
+            FFSounds.ILMENITE_CHAIN_HIT.value(),
+            FFSounds.ILMENITE_CHAIN_FALL.value()
+    );
 }

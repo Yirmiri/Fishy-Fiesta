@@ -90,6 +90,12 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
         add(FFSounds.SOFT_ROCK_HIT, "block/soft_rock", "hit1", "hit2", "hit3");
         add(FFSounds.SOFT_ROCK_FALL, "block/soft_rock", "hit1", "hit2", "hit3");
 
+        add(FFSounds.ILMENITE_CHAIN_BREAK, "block/ilmenite_chain", "break1", "break2", "break3", "break4");
+        add(FFSounds.ILMENITE_CHAIN_PLACE, "block/ilmenite_chain", "break1", "break2", "break3", "break4");
+        add(FFSounds.ILMENITE_CHAIN_STEP, "block/ilmenite_chain", "step1", "step2", "step3", "step4");
+        add(FFSounds.ILMENITE_CHAIN_HIT, "block/ilmenite_chain", "step1", "step2", "step3", "step4");
+        add(FFSounds.ILMENITE_CHAIN_FALL, "block/ilmenite_chain", "break1", "break2", "break3", "break4");
+
         registerAllDiscoverables();
     }
 

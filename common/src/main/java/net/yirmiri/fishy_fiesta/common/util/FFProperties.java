@@ -69,7 +69,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE);
         public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN);
+        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(FFSoundTypes.ILMENITE_CHAIN);
         public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE);

@@ -42,6 +42,13 @@ public class FFSounds {
     public static final Holder<SoundEvent> VALVE_TURN = register("block.valve.turn");
     public static final Holder<SoundEvent> ARMOR_EQUIP_ILMENITE = register("armor.ilmenite.equip");
 
+    //ILMENITE CHAIN
+    public static final Holder<SoundEvent> ILMENITE_CHAIN_PLACE = register("block.ilmenite_chain.place");
+    public static final Holder<SoundEvent> ILMENITE_CHAIN_STEP = register("block.ilmenite_chain.step");
+    public static final Holder<SoundEvent> ILMENITE_CHAIN_BREAK = register("block.ilmenite_chain.break");
+    public static final Holder<SoundEvent> ILMENITE_CHAIN_FALL = register("block.ilmenite_chain.fall");
+    public static final Holder<SoundEvent> ILMENITE_CHAIN_HIT = register("block.ilmenite_chain.hit");
+
     // DR ZEUS!!!
     public static final Holder<SoundEvent> MISC = register("dr_zeus_misc");
     public static final Holder<SoundEvent> RARE = register("dr_zeus_rare");

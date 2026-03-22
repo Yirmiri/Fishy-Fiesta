@@ -57,6 +57,46 @@
       "fishy_fiesta:block/ilmenite/step4"
     ]
   },
+  "block.ilmenite_chain.break": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite_chain/break1",
+      "fishy_fiesta:block/ilmenite_chain/break2",
+      "fishy_fiesta:block/ilmenite_chain/break3",
+      "fishy_fiesta:block/ilmenite_chain/break4"
+    ]
+  },
+  "block.ilmenite_chain.fall": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite_chain/break1",
+      "fishy_fiesta:block/ilmenite_chain/break2",
+      "fishy_fiesta:block/ilmenite_chain/break3",
+      "fishy_fiesta:block/ilmenite_chain/break4"
+    ]
+  },
+  "block.ilmenite_chain.hit": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite_chain/step1",
+      "fishy_fiesta:block/ilmenite_chain/step2",
+      "fishy_fiesta:block/ilmenite_chain/step3",
+      "fishy_fiesta:block/ilmenite_chain/step4"
+    ]
+  },
+  "block.ilmenite_chain.place": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite_chain/break1",
+      "fishy_fiesta:block/ilmenite_chain/break2",
+      "fishy_fiesta:block/ilmenite_chain/break3",
+      "fishy_fiesta:block/ilmenite_chain/break4"
+    ]
+  },
+  "block.ilmenite_chain.step": {
+    "sounds": [
+      "fishy_fiesta:block/ilmenite_chain/step1",
+      "fishy_fiesta:block/ilmenite_chain/step2",
+      "fishy_fiesta:block/ilmenite_chain/step3",
+      "fishy_fiesta:block/ilmenite_chain/step4"
+    ]
+  },
   "block.pineapple.smack": {
     "sounds": [
       "fishy_fiesta:block/pineapple/smack"
