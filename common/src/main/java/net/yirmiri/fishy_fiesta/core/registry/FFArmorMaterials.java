@@ -23,7 +23,7 @@ public class FFArmorMaterials extends ArmorMaterials {
                 map.put(ArmorItem.Type.LEGGINGS, 5);
                 map.put(ArmorItem.Type.CHESTPLATE, 7);
                 map.put(ArmorItem.Type.HELMET, 2);
-            }), 17, SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(FFItems.ILMENITE_INGOT.get()),
+            }), 17, FFSounds.ARMOR_EQUIP_ILMENITE, () -> Ingredient.of(FFItems.ILMENITE_INGOT.get()),
                     List.of(new ArmorMaterial.Layer(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite"))), 0.5F, 0.0F));
 
     public static Holder<ArmorMaterial> register(String id, Supplier<ArmorMaterial> material) {

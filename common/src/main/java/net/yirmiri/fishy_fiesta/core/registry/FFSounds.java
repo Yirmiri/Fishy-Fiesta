@@ -40,6 +40,7 @@ public class FFSounds {
 
     public static final Holder<SoundEvent> ILMENITE_NOTE = register("block.ilmenite.note");
     public static final Holder<SoundEvent> VALVE_TURN = register("block.valve.turn");
+    public static final Holder<SoundEvent> ARMOR_EQUIP_ILMENITE = register("armor.ilmenite.equip");
 
     // DR ZEUS!!!
     public static final Holder<SoundEvent> MISC = register("dr_zeus_misc");

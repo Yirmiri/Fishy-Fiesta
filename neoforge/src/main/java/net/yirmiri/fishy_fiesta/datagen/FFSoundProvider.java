@@ -8,7 +8,6 @@ import net.minecraft.sounds.SoundEvent;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.common.data.SoundDefinition;
 import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
-import net.neoforged.neoforge.registries.DeferredHolder;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
@@ -75,6 +74,7 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
 
         add(FFSounds.ILMENITE_NOTE, "block/ilmenite/misc", "note");
         add(FFSounds.VALVE_TURN, "block/ilmenite/misc", "valve_turn");
+        add(FFSounds.ARMOR_EQUIP_ILMENITE, "misc/armor", "ilmenite1", "ilmenite2", "ilmenite3", "ilmenite4");
 
         add(FFSounds.PUFFER_BLOCK_BREAK, "block/puffer_block", "break1", "break2", "break3", "break4");
         add(FFSounds.PUFFER_BLOCK_PLACE, "block/puffer_block", "place1", "place2", "place3");
