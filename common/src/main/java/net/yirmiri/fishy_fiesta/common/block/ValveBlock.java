@@ -108,7 +108,7 @@ public class ValveBlock extends Block {
             if (player.isUsingItem()) continue;
 
             if (player.distanceToSqr(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5) < 25) {
-                if (player.swinging && player.getMainHandItem().isEmpty()) {
+                if (player.swinging && !player.isUsingItem()) {
                     playerHolding = true;
                     break;
                 }
@@ -118,26 +118,20 @@ public class ValveBlock extends Block {
         if (playerHolding) {
             if (power < 15) {
                 power++;
-                level.setBlock(pos, state, 3);
-                this.updateNeighbours(state, level, pos);
-                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
-                        0.7F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F);
+                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS, 1.0F, 1.0F);
             }
         } else {
             if (power > 0) {
                 power--;
-                level.setBlock(pos, state, 3);
-                this.updateNeighbours(state, level, pos);
-                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
-                        0.7F + random.nextFloat(), random.nextFloat() * 0.1F + 0.2F);
+                level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS, 1.0F, 0.5F);
             }
         }
 
         level.setBlock(pos, state.setValue(POWER, power).setValue(POWERED, power > 0), 3);
-        level.updateNeighborsAt(pos.relative(state.getValue(FACING)).relative(state.getValue(FACING)), this);
+        updateNeighbours(state, level, pos);
 
         if (power > 0 || playerHolding) {
-            level.scheduleTick(pos, this, 20);
+            level.scheduleTick(pos, this, 30);
         }
     }
 
