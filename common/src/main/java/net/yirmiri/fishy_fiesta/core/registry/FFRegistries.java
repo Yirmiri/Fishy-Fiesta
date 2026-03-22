@@ -5,7 +5,10 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 
 public class FFRegistries {
-    public static void loadRegistries() { loadPathables(); }
+    public static void loadRegistries() {
+        loadPathables();
+        FFDispenserActions.register();
+    }
     private static void loadPathables() {
         RLToolActions.addPathable(Blocks.SAND, FFBlocks.DUNE_SAND.get());
     }

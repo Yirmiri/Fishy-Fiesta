@@ -364,6 +364,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
                 "%2$s watched %1$s get their hand bitten off by Clam");
+        addDamage(build, FFDamageTypes.PINEAPPLE, "%1$s was made into a fruit salad",
+                "%1$s was made into a fruit salad just for %2$s");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");

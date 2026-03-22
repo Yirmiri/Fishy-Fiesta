@@ -15,18 +15,22 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 
 import java.util.function.Supplier;
 
 public class FFEntities {
-    //MISC
+    // MISC
     public static final Supplier<EntityType<SeaOtterEntity>> SEA_OTTER = register("sea_otter", () -> EntityType.Builder.of(SeaOtterEntity::new,
             MobCategory.WATER_CREATURE).sized(0.9F, 0.6F).build(FishyFiesta.MOD_ID + ":" + "sea_otter"));
 
     public static final Supplier<EntityType<SeaUrchinEntity>> SEA_URCHIN = register("sea_urchin", () -> EntityType.Builder.of(SeaUrchinEntity::new,
             MobCategory.WATER_CREATURE).sized(0.5F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "sea_urchin"));
+
+    //public static final Supplier<EntityType<PineappleEntity>> PINEAPPLE = register("pineapple", () -> EntityType.Builder.of(PineappleEntity::new,
+    //        MobCategory.MISC).sized(0.8F, 0.8F).build(FishyFiesta.MOD_ID + ":" + "pineapple"));
 
     //FISH
     public static final Supplier<EntityType<MackerelEntity>> MACKEREL = register("mackerel", () -> EntityType.Builder.of(MackerelEntity::new,
