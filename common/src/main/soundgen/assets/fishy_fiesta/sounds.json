@@ -1,4 +1,12 @@
 {
+  "armor.ilmenite.equip": {
+    "sounds": [
+      "fishy_fiesta:misc/armor/ilmenite1",
+      "fishy_fiesta:misc/armor/ilmenite2",
+      "fishy_fiesta:misc/armor/ilmenite3",
+      "fishy_fiesta:misc/armor/ilmenite4"
+    ]
+  },
   "block.crate.open": {
     "sounds": [
       "fishy_fiesta:block/crate/misc/open1"
@@ -14,10 +22,10 @@
   },
   "block.ilmenite.fall": {
     "sounds": [
-      "fishy_fiesta:block/ilmenite/step1",
-      "fishy_fiesta:block/ilmenite/step2",
-      "fishy_fiesta:block/ilmenite/step3",
-      "fishy_fiesta:block/ilmenite/step4"
+      "fishy_fiesta:block/ilmenite/break1",
+      "fishy_fiesta:block/ilmenite/break2",
+      "fishy_fiesta:block/ilmenite/break3",
+      "fishy_fiesta:block/ilmenite/break4"
     ]
   },
   "block.ilmenite.hit": {
