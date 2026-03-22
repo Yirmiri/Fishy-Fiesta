@@ -255,6 +255,11 @@
       "fishy_fiesta:entity/zeus/mitosis"
     ]
   },
+  "music.biome.scarlet_shallows": {
+    "sounds": [
+      "fishy_fiesta:music/biome/siren"
+    ]
+  },
   "sleep": {
     "sounds": [
       "fishy_fiesta:entity/zeus/sleep"

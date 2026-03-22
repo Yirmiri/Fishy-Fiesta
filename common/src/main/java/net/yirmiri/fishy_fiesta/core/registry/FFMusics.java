@@ -8,7 +8,7 @@ public class FFMusics {
     public static final Music MUSIC_SCARLET_SHALLOWS = createGameMusic(FFSounds.SCARLET_SHALLOWS);
 
     public static Music createGameMusic(Holder<SoundEvent> event) {
-        return new Music(event, 12000, 24000, false);
+        return new Music(event, 12000, 24000, true);
     }
 
     public static void load() {

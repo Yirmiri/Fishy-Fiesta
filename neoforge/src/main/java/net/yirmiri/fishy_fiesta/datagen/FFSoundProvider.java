@@ -96,6 +96,8 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
         add(FFSounds.ILMENITE_CHAIN_HIT, "block/ilmenite_chain", "step1", "step2", "step3", "step4");
         add(FFSounds.ILMENITE_CHAIN_FALL, "block/ilmenite_chain", "break1", "break2", "break3", "break4");
 
+        add(FFSounds.SCARLET_SHALLOWS, "music/biome", "siren");
+
         registerAllDiscoverables();
     }
 
