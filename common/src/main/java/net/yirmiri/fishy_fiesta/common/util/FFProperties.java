@@ -27,6 +27,7 @@ import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
+import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 
 public class FFProperties {
@@ -51,7 +52,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_WALL_FAN);
         public static final BlockBehaviour.Properties DEAD_CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_WALL_FAN);
         public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
-        public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE);
+        public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties RUSTY_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(6.0F, 6.0F).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties BARNACLES = BlockBehaviour.Properties.of().mapColor(MapColor.GLOW_LICHEN).replaceable().noCollission().strength(0.5F).sound(SoundType.TUFF).pushReaction(PushReaction.DESTROY);
         public static final BlockBehaviour.Properties CLOUD = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(0.5F).noOcclusion().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false);
@@ -62,22 +63,19 @@ public class FFProperties {
         public static final BlockBehaviour.Properties TABLE = BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE);
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(2.0F, 50.0F);
 
-        //ILMENITE
-        public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE);
+        //METALS
+        public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
         public static final BlockBehaviour.Properties RAW_ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_ORE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).sound(SoundType.SUSPICIOUS_SAND).requiresCorrectToolForDrops();
-        public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE);
-        public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(FFSoundTypes.ILMENITE_CHAIN);
-        public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE);
-        public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE);
-
-        //NOVAJELLY
-        public static final BlockBehaviour.Properties NOVAJELLY_TORCH = BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH).lightLevel(s -> 13);
+        public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(FFSoundTypes.ILMENITE_CHAIN).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

@@ -4,9 +4,10 @@
   "package": "net.yirmiri.fishy_fiesta.mixin",
   "refmap": "${mod_id}.refmap.json",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "NoteBlockMixinFabric"
+  ],
   "client": [
-
   ],
   "server": [],
   "injectors": {
