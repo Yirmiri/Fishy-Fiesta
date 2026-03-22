@@ -462,6 +462,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("@ @")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BOOTS.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.KNIFE.get(), 4)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("  #")
+                .pattern(" # ")
+                .pattern("@  ")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get())) //todo
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.KNIFE.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

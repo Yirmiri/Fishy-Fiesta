@@ -337,6 +337,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
         build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
         build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
+        build.add(FFItems.KNIFE.get(), "Knife");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -561,6 +562,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo enameled glass
         //todo novajelly sutff
         addYT(build, FFItems.ILMENITE_BOOTS.get(), "Lightweight boots which provide improvement in movement and swimming speed");
+        addYT(build, FFItems.KNIFE.get(), "A lightweight tool that can be used to attack quickly or thrown");
         
         //POTION
         build.add("effect.fishy_fiesta.brimstone_vision", "Brimstone Vision");

@@ -11,6 +11,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -21,6 +22,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
+import net.yirmiri.fishy_fiesta.common.item.KnifeItem;
 import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
@@ -96,6 +98,13 @@ public class FFProperties {
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
         public static final Item.Properties FIRE_RESISTANT = new Item.Properties().fireResistant();
 
+        //TOOLS
+        public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
+                .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
+
+        public static final Item.Properties KNIFE = new Item.Properties().stacksTo(64)
+                .attributes(KnifeItem.createAttributes(FFTiers.ILMENITE, 2, -1.6F));
+
         //ARMOR
         public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(
                 ItemAttributeModifiers.builder()
@@ -103,7 +112,7 @@ public class FFProperties {
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_armor_toughness"), 0.5F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
-                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_speed"), 0.008F,
+                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_speed"), 0.01F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .build());
 
@@ -176,10 +185,6 @@ public class FFProperties {
 
         public static final Item.Properties DIAMOND_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.DIAMOND));
-
-        //TOOLS
-        public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
-                .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
     }
 
     public static class FoodP {

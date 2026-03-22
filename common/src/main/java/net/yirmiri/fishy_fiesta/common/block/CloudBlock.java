@@ -59,7 +59,7 @@ public class CloudBlock extends Block {
     @Override
     protected VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         if (context instanceof EntityCollisionContext entityCtx && !((entityCtx.getEntity() instanceof FishingHook) || (entityCtx.getEntity() instanceof ItemEntity))) {
-            return Block.box(0.0F, 0.0F, 0.0F, 16.0F, 10.0F, 16.0F);
+            return Block.box(0.0F, 0.0F, 0.0F, 16.0F, 12.0F, 16.0F);
         } else return super.getCollisionShape(state, level, pos, context);
     }
 

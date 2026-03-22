@@ -47,7 +47,7 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
-
+    public static final Supplier<Item> KNIFE = register("knife", () -> new KnifeItem(FFTiers.ILMENITE, FFProperties.ItemP.KNIFE));
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
     public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));

@@ -179,6 +179,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.MOON_DIAL.get());
 
+                        entry.accept(FFItems.KNIFE.get());
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());

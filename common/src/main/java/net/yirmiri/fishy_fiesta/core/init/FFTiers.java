@@ -7,12 +7,14 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Block;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
 import java.util.Objects;
 import java.util.function.Supplier;
 
 public enum FFTiers implements Tier {
-    STEELTIDE(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 781, 7.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY));
+    STEELTIDE(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 781, 7.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY)),
+    ILMENITE(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 452, 8.0F, 1.5F, 17, () -> Ingredient.of(FFItems.ILMENITE_INGOT.get()));
 
     private final TagKey<Block> inverseTag;
     private final int itemDurability;
