@@ -109,9 +109,6 @@ public class FFProperties {
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
                 .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
 
-        public static final Item.Properties KNIFE = new Item.Properties().stacksTo(64)
-                .attributes(KnifeItem.createAttributes(FFTiers.ILMENITE, 2, -1.6F));
-
         //ARMOR
         public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(
                 ItemAttributeModifiers.builder()
@@ -147,6 +144,7 @@ public class FFProperties {
         public static final Item.Properties QUARTZFIN = new Item.Properties().food(FoodP.QUARTZFIN).fireResistant();
         public static final Item.Properties MAGMAFISH = new Item.Properties().food(FoodP.MAGMAFISH).fireResistant();
         public static final Item.Properties BONE_FISH = new Item.Properties().food(FoodP.BONE_FISH).fireResistant();
+        public static final Item.Properties SILVER_FISH = new Item.Properties().food(FoodP.SILVER_FISH);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -229,6 +227,7 @@ public class FFProperties {
         public static final FoodProperties KINDLEFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.4F).build();
         public static final FoodProperties QUARTZFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
+        public static final FoodProperties SILVER_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
 
         //SPECIAL FISH
         public static final FoodProperties MAGMAFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()

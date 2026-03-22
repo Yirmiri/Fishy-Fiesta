@@ -13,6 +13,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:amefish",
           "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:silver_fish",
+          "weight": 40
         }
       ],
       "rolls": 1.0

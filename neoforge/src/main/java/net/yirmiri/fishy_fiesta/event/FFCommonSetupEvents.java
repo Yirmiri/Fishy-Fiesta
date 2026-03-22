@@ -26,7 +26,9 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -60,11 +62,15 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes().build());
         event.put(FFEntities.SEA_OTTER.get(), SeaOtterEntity.createAttributes().build());
         event.put(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes().build());
-        //event.put(FFEntities.DRZEUS.get(), DrZeusFish.createAttributes().build());
+        event.put(FFEntities.NOVAJELLY.get(), NovajellyEntity.createAttributes().build());
+        event.put(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes().build());
     }
 
     @SubscribeEvent
     public static void onRegisterSpawnPlacementsEvent(RegisterSpawnPlacementsEvent event) {
+        event.register(FFEntities.NOVAJELLY.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                NovajellyEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
         event.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 MackerelEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
 
@@ -91,5 +97,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.SANDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SandfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.SILVER_FISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                SilverFishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

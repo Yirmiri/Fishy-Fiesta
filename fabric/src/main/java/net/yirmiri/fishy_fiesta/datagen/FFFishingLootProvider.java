@@ -177,6 +177,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         builder.accept(FFLootTables.CAVERN_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
                 .add(item(FFItems.CARBONFIN.get(), 55, 0))
                 .add(item(FFItems.AMEFISH.get(), 40, 0))
+                .add(item(FFItems.SILVER_FISH.get(), 40, 0))
         ));
 
         builder.accept(FFLootTables.CAVERN_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()

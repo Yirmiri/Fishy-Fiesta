@@ -27,7 +27,7 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:anima_sola",
-          "weight": 32
+          "weight": 16
         }
       ],
       "rolls": 1.0

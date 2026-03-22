@@ -24,7 +24,9 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
@@ -53,7 +55,8 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SEA_OTTER.get(), SeaOtterEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes());
-        //FabricDefaultAttributeRegistry.register(FFEntities.DRZEUS.get(), DrZeusFish.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY.get(), NovajellyEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -91,6 +94,14 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.SANDFISH.get(), 4, 1, 1);
         SpawnPlacements.register(FFEntities.SANDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SandfishEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.UNDERGROUND_WATER_CREATURE,
+                FFEntities.NOVAJELLY.get(), 2, 2, 4);
+        SpawnPlacements.register(FFEntities.NOVAJELLY.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, NovajellyEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.SILVER_FISH.get(), 2, 1, 1);
+        SpawnPlacements.register(FFEntities.SILVER_FISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SilverFishEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

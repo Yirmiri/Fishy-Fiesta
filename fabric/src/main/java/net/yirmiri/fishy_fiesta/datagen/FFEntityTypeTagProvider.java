@@ -37,6 +37,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.AMEFISH.get())
                 .add(FFEntities.CARP.get())
                 .add(FFEntities.SANDFISH.get())
+                .add(FFEntities.SILVER_FISH.get())
         ;
     }
 
@@ -45,6 +46,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .addTag(FFTags.EntityTypeT.FISHY_FIESTA_FISHES)
                 .add(FFEntities.SEA_OTTER.get())
                 .add(FFEntities.SEA_URCHIN.get())
+                .add(FFEntities.NOVAJELLY.get())
         ;
     }
 

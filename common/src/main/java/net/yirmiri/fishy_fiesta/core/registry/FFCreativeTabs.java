@@ -115,6 +115,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());
 
                         //UNDERGROUND FISH
+                        entry.accept(FFItems.SILVER_FISH.get());
+                        entry.accept(FFItems.SILVER_FISH_BUCKET.get());
+                        entry.accept(FFItems.SILVER_FISH_SPAWN_EGG.get());
+
                         entry.accept(FFItems.CARBONFIN.get());
                         entry.accept(FFItems.CARBONFIN_BUCKET.get());
                         entry.accept(FFItems.CARBONFIN_SPAWN_EGG.get());
@@ -145,6 +149,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SANDFISH_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
+                        entry.accept(FFBlocks.SILVER_FISH_ROE.get());
                         entry.accept(FFBlocks.CARBONFIN_ROE.get());
                         entry.accept(FFBlocks.AMEFISH_ROE.get());
 
@@ -182,7 +187,6 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.MOON_DIAL.get());
 
-                        entry.accept(FFItems.KNIFE.get());
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
@@ -217,9 +221,13 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.ROSE_KEY.get());
 
                         //NOVAJELLY
+                        entry.accept(FFItems.NOVAJELLY_BUCKET.get());
+                        entry.accept(FFItems.NOVAJELLY_SPAWN_EGG.get());
+
                         entry.accept(FFItems.NOVAJELLY.get());
                         entry.accept(FFItems.NOVAJELLY_TORCH.get());
                         entry.accept(FFBlocks.NOVAJELLY_CANDLE.get());
+
                         entry.accept(FFBlocks.SHOCKER.get());
 
                         //MISC

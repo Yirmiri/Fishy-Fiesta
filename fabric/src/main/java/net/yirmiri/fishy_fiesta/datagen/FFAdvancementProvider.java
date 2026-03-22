@@ -53,7 +53,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Component.translatable("advancement.fishy_fiesta.obtain_ilmenite_boots.desc"),
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
-                .parent(root)
+                .parent(obtain_ilmenite)
                 .addCriterion("obtain_ilmenite_boots", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ILMENITE_BOOTS.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_ilmenite_boots");
 
@@ -133,6 +133,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_magmafish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MAGMAFISH.get()))
                 .addCriterion("obtain_quartzfin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.QUARTZFIN.get()))
                 .addCriterion("obtain_bone_fish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.BONE_FISH.get()))
+                .addCriterion("obtain_silver_fish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_FISH.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
 

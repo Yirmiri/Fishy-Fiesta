@@ -171,6 +171,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_silver_fish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:silver_fish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_tetra": {
       "conditions": {
         "items": [
@@ -262,6 +272,9 @@
     ],
     [
       "obtain_bone_fish"
+    ],
+    [
+      "obtain_silver_fish"
     ]
   ],
   "sends_telemetry_event": true

@@ -218,6 +218,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.RED_SNAPPER_ROE.get(), "Red Snapper Roe");
         build.add(FFBlocks.AMEFISH_ROE.get(), "Amefish Roe");
         build.add(FFBlocks.CARP_ROE.get(), "Carp Roe");
+        build.add(FFBlocks.SILVER_FISH_ROE.get(), "Silver Fish Roe");
         build.add(FFBlocks.SANDFISH_ROE.get(), "Sandfish Roe");
         build.add(FFBlocks.CARBONFIN_ROE.get(), "Carbonfin Roe");
         build.add(FFBlocks.SILVER_SEA_GLASS.get(), "Silver Sea Glass");
@@ -308,6 +309,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CARBONFIN.get(), "Carbonfin");
         build.add(FFItems.CARBONFIN_BUCKET.get(), "Bucket of Carbonfin");
         build.add(FFItems.CARBONFIN_SPAWN_EGG.get(), "Carbonfin Spawn Egg");
+        build.add(FFItems.SILVER_FISH.get(), "Silver Fish");
+        build.add(FFItems.SILVER_FISH_BUCKET.get(), "Bucket of Silver Fish");
+        build.add(FFItems.SILVER_FISH_SPAWN_EGG.get(), "Silver Fish Spawn Egg");
         build.add(FFItems.AMEFISH.get(), "Amefish");
         build.add(FFItems.AMEFISH_BUCKET.get(), "Bucket of Amefish");
         build.add(FFItems.AMEFISH_SPAWN_EGG.get(), "Amefish Spawn Egg");
@@ -341,10 +345,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
         build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
         build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
-        build.add(FFItems.KNIFE.get(), "Knife");
         build.add(FFItems.NOVAJELLY.get(), "Novajelly");
         build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
         build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
+        build.add(FFItems.NOVAJELLY_SPAWN_EGG.get(), "Novajelly Spawn Egg");
+        build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -359,6 +364,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.sandfish", "Sandfish");
         build.add("entity.fishy_fiesta.sea_otter", "Sea Otter");
         build.add("entity.fishy_fiesta.sea_urchin", "Sea Urchin");
+        build.add("entity.fishy_fiesta.novajelly", "Novajelly");
+        build.add("entity.fishy_fiesta.silver_fish", "Silver Fish");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -371,6 +378,8 @@ public class FFLangProvider extends FabricLanguageProvider {
                 "%2$s watched %1$s get their hand bitten off by Clam");
         addDamage(build, FFDamageTypes.PINEAPPLE, "%1$s was made into a fruit salad",
                 "%1$s was made into a fruit salad just for %2$s");
+        addDamage(build, FFDamageTypes.SHOCK, "%1$s was zapped into a smouldering pile of ash",
+                "%2$s watched as %1$s was zapped into a smouldering pile of ash");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
@@ -572,11 +581,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo nether fish
         //todo ilmenite decorations
         //todo enameled glass
-        //todo novajelly sutff
+        //todo novajelly sutff + entity etc
         addYT(build, FFItems.ILMENITE_BOOTS.get(), "Lightweight boots which provide improvement in movement and swimming speed");
-        addYT(build, FFItems.KNIFE.get(), "A lightweight tool that can be used to attack quickly or thrown");
         //todo shocker
-        
+        //todo silverfish stuff
+        addYT(build, FFBlocks.SILVER_FISH_ROE.get(), "Small soft eggs that will grow into silver fish");
+
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");
         build.add("item.minecraft.splash_potion.effect.fishy_fiesta.brimstone_vision", "Splash Potion of Brimstone Vision");

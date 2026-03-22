@@ -5,6 +5,8 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.item.KnifeItem;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -41,13 +43,21 @@ public abstract class LivingEntityMixin {
     }
 
     @ModifyArg(method = "travel", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;moveRelative(FLnet/minecraft/world/phys/Vec3;)V", ordinal = 0))
-    private float fishyFiesta$travel(float v) {
+    private float fishyFiesta$travel(float speed) {
         if (living.getItemBySlot(EquipmentSlot.FEET).is(FFItems.ILMENITE_BOOTS.get())) {
-            v += 0.03F;
+            speed += 0.03F;
         }
         if (living.hasEffect(FFEffects.IRON_LUNG)) {
-            v += 0.02F;
+            speed += 0.02F;
         }
-        return v;
+        return speed;
+    }
+
+    @ModifyArg(method = "travel", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;moveRelative(FLnet/minecraft/world/phys/Vec3;)V", ordinal = 1))
+    private float fishyFiesta$travelLava(float speed) {
+        if (living.isInLava() && living.getItemBySlot(EquipmentSlot.FEET).is(FFItems.ILMENITE_BOOTS.get())) {
+            speed *= 4.0F;
+        }
+        return speed;
     }
 }

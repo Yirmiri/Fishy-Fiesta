@@ -37,9 +37,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendTrimmableArmor();
         appendFootArmorEnchantable();
         appendArmorEnchantable();
-        appendSwordEnchantable();
-        appendSwords();
-        appendSharpWeaponEnchantable();
         appendCandles();
     }
 
@@ -59,6 +56,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MAGMAFISH.get())
                 .add(FFItems.QUARTZFIN.get())
                 .add(FFItems.BONE_FISH.get())
+                .add(FFItems.SILVER_FISH.get())
         ;
     }
 
@@ -147,24 +145,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.ILMENITE_LAVA_BUCKET.get())
                 .add(FFItems.ILMENITE_MILK_BUCKET.get())
                 .add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get())
-        ;
-    }
-
-    private void appendSwords() {
-        getOrCreateTagBuilder(ItemTags.SWORDS)
-                .add(FFItems.KNIFE.get())
-        ;
-    }
-
-    private void appendSwordEnchantable() {
-        getOrCreateTagBuilder(ItemTags.SWORD_ENCHANTABLE)
-                .add(FFItems.KNIFE.get())
-        ;
-    }
-
-    private void appendSharpWeaponEnchantable() {
-        getOrCreateTagBuilder(ItemTags.SHARP_WEAPON_ENCHANTABLE)
-                .add(FFItems.KNIFE.get())
         ;
     }
 

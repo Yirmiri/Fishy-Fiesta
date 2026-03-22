@@ -55,25 +55,25 @@ public class NovajellyWallTorchBlock extends NovajellyTorchBlock {
         return $$5.isFaceSturdy(p_58134_, $$4, $$3);
     }
 
-    public BlockState getStateForPlacement(BlockPlaceContext p_58126_) {
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         BlockState $$1 = this.defaultBlockState();
-        LevelReader $$2 = p_58126_.getLevel();
-        BlockPos $$3 = p_58126_.getClickedPos();
-        Direction[] $$4 = p_58126_.getNearestLookingDirections();
+        LevelReader $$2 = ctx.getLevel();
+        BlockPos $$3 = ctx.getClickedPos();
+        Direction[] $$4 = ctx.getNearestLookingDirections();
         Direction[] var6 = $$4;
         int var7 = $$4.length;
 
-        for(int var8 = 0; var8 < var7; ++var8) {
+        for (int var8 = 0; var8 < var7; ++var8) {
             Direction $$5 = var6[var8];
             if ($$5.getAxis().isHorizontal()) {
                 Direction $$6 = $$5.getOpposite();
                 $$1 = $$1.setValue(FACING, $$6);
                 if ($$1.canSurvive($$2, $$3)) {
-                    return $$1;
+                    return $$1.setValue(WATERLOGGED, Boolean.valueOf(ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER));
                 }
             }
         }
-
         return null;
     }
 

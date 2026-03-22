@@ -42,7 +42,6 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
-    public static final Supplier<Item> KNIFE = register("knife", () -> new KnifeItem(FFTiers.ILMENITE, FFProperties.ItemP.KNIFE));
 
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
@@ -104,6 +103,10 @@ public class FFItems {
     public static final Supplier<Item> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
     public static final Supplier<Item> DEAD_HAMMER_CORAL_FAN = register("dead_hammer_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.DEAD_HAMMER_CORAL_FAN.get(), FFBlocks.DEAD_HAMMER_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
 
+    //NOVAJELLY
+    public static final Supplier<Item> NOVAJELLY_SPAWN_EGG = register("novajelly_spawn_egg", () -> new SpawnEggItem(FFEntities.NOVAJELLY.get(), 0x1c6165, 0x71d683, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> NOVAJELLY_BUCKET = register("novajelly_bucket", () -> new MobBucketItem(FFEntities.NOVAJELLY.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     //MISC ENTITIES
     public static final Supplier<Item> SEA_OTTER_SPAWN_EGG = register("sea_otter_spawn_egg", () -> new SpawnEggItem(FFEntities.SEA_OTTER.get(), 0x5c463a, 0xb19a7d, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SEA_URCHIN_SPAWN_EGG = register("sea_urchin_spawn_egg", () -> new SpawnEggItem(FFEntities.SEA_URCHIN.get(), 0x302231, 0x5f4c5d, FFProperties.ItemP.GENERIC));
@@ -150,6 +153,11 @@ public class FFItems {
     public static final Supplier<Item> RED_SNAPPER = register("red_snapper", () -> new Item(FFProperties.ItemP.RED_SNAPPER));
     public static final Supplier<Item> COOKED_RED_SNAPPER = register("cooked_red_snapper", () -> new Item(FFProperties.ItemP.COOKED_RED_SNAPPER));
     public static final Supplier<Item> RED_SNAPPER_BUCKET = register("red_snapper_bucket", () -> new MobBucketItem(FFEntities.RED_SNAPPER.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //SILVER FISH
+    public static final Supplier<Item> SILVER_FISH_SPAWN_EGG = register("silver_fish_spawn_egg", () -> new SpawnEggItem(FFEntities.SILVER_FISH.get(), 0xafb0a6, 0xdce1dc, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SILVER_FISH = register("silver_fish", () -> new Item(FFProperties.ItemP.SILVER_FISH));
+    public static final Supplier<Item> SILVER_FISH_BUCKET = register("silver_fish_bucket", () -> new MobBucketItem(FFEntities.SILVER_FISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //CARBONFIN
     public static final Supplier<Item> CARBONFIN_SPAWN_EGG = register("carbonfin_spawn_egg", () -> new SpawnEggItem(FFEntities.CARBONFIN.get(), 0x2b232d, 0x393e46, FFProperties.ItemP.GENERIC));

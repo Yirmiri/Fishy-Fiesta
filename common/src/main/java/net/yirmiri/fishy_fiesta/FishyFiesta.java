@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta;
 
+import net.azurune.runiclib.RunicLib;
 import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
@@ -28,11 +29,6 @@ public class FishyFiesta {
     }
 
     public static ResourceLocation id(String id) {
-        return ResourceLocation.fromNamespaceAndPath(MOD_ID, id);
+        return RunicLib.customid(MOD_ID, id);
     }
 }
-//make barnacles generate naturally
-//villager trades fabric
-//angling table
-//sea urchin
-//sea otter

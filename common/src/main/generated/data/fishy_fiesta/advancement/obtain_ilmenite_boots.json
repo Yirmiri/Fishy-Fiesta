@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:root",
+  "parent": "fishy_fiesta:obtain_ilmenite",
   "criteria": {
     "obtain_ilmenite_boots": {
       "conditions": {
