@@ -3,8 +3,10 @@ package net.yirmiri.fishy_fiesta;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
+import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.minecraft.client.particle.FlameParticle;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
@@ -35,6 +37,7 @@ import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
 
 @Environment(EnvType.CLIENT)
 public class FabricFishyFiestaClient implements ClientModInitializer {
@@ -70,6 +73,10 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
                     return 2.0F;
                 });
 
+        //PARTICLES
+        ParticleFactoryRegistry.getInstance().register(FFParticles.NOVA_FLAME.get(), FlameParticle.Provider::new);
+
+        //ENTITY
         EntityRendererRegistry.register(FFEntities.SEA_URCHIN.get(), SeaUrchinRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
 

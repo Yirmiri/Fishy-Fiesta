@@ -8,3 +8,4 @@ public class KnifeItem extends SwordItem {
         super(tier, properties);
     }
 }
+//todo throwing knife

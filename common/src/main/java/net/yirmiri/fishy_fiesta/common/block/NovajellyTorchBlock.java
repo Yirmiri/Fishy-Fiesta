@@ -26,6 +26,9 @@ public class NovajellyTorchBlock extends Block implements SimpleWaterloggedBlock
 
     public NovajellyTorchBlock(Properties properties) {
         super(properties);
+        this.registerDefaultState(this.stateDefinition.any()
+                .setValue(WATERLOGGED, false)
+        );
     }
 
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext ctx) {

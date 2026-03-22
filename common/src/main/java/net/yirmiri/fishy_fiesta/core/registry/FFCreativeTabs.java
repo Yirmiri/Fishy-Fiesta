@@ -213,6 +213,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MURKY_KEY.get());
                         entry.accept(FFItems.ROSE_KEY.get());
 
+                        //NOVAJELLY
+                        entry.accept(FFItems.NOVAJELLY.get());
+                        entry.accept(FFItems.NOVAJELLY_TORCH.get());
+
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());

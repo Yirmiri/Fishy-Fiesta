@@ -1,0 +1,33 @@
+{
+  "parent": "fishy_fiesta:obtain_ilmenite",
+  "criteria": {
+    "shocker_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:novajelly"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.shocker_block.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:novajelly"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.shocker_block"
+    }
+  },
+  "requirements": [
+    [
+      "shocker_block"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

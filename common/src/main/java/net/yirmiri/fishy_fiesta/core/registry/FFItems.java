@@ -1,19 +1,13 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
-import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.EquipmentSlotGroup;
-import net.minecraft.world.entity.ai.attributes.AttributeModifier;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.CustomData;
-import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -32,6 +26,7 @@ public class FFItems {
     public static final Supplier<Item> CLOUD_BLOCK = register("cloud_block", () -> new AirPlaceBlockItem(FFBlocks.CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.RAINY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.STORMY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> NOVAJELLY_TORCH = register("novajelly_torch", () -> new StandingAndWallBlockItem(FFBlocks.NOVAJELLY_TORCH.get(), FFBlocks.WALL_NOVAJELLY_TORCH.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
 
     //MISC
     public static final Supplier<Item> ICON_ITEM = register("icon_item", () -> new Item(FFProperties.ItemP.GENERIC));
@@ -48,6 +43,7 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
     public static final Supplier<Item> KNIFE = register("knife", () -> new KnifeItem(FFTiers.ILMENITE, FFProperties.ItemP.KNIFE));
+
     //FOODS
     public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
     public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));
@@ -81,6 +77,7 @@ public class FFItems {
     public static final Supplier<Item> RAW_ILMENITE = register("raw_ilmenite", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_INGOT = register("ilmenite_ingot", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_NUGGET = register("ilmenite_nugget", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> NOVAJELLY = register("novajelly", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //COLLECTABLES
     public static final Supplier<Item> WAVE_ARMOR_TRIM_SMITHING_TEMPLATE = register("wave_armor_trim_smithing_template", () -> SmithingTemplateItem.createArmorTrimTemplate(FFTrimPatterns.WAVE));
