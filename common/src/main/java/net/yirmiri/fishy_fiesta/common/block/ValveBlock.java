@@ -16,10 +16,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.BooleanProperty;
-import net.minecraft.world.level.block.state.properties.DirectionProperty;
-import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.block.state.properties.*;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
@@ -75,11 +72,11 @@ public class ValveBlock extends Block {
     }
 
     @Override
-    protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor world, BlockPos pos, BlockPos neighborPos) {
+    protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
         if (state.getValue(WATERLOGGED)) {
-            world.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(world));
+            level.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
         }
-        return super.updateShape(state, direction, neighborState, world, pos, neighborPos);
+        return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
     }
 
     @Override
@@ -121,12 +118,16 @@ public class ValveBlock extends Block {
         if (playerHolding) {
             if (power < 15) {
                 power++;
+                level.setBlock(pos, state, 3);
+                this.updateNeighbours(state, level, pos);
                 level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
                         0.7F + random.nextFloat(), random.nextFloat() * 0.7F + 0.6F);
             }
         } else {
             if (power > 0) {
                 power--;
+                level.setBlock(pos, state, 3);
+                this.updateNeighbours(state, level, pos);
                 level.playSound(null, pos, FFSounds.VALVE_TURN.value(), SoundSource.BLOCKS,
                         0.7F + random.nextFloat(), random.nextFloat() * 0.1F + 0.2F);
             }
@@ -140,8 +141,32 @@ public class ValveBlock extends Block {
         }
     }
 
+    private void updateNeighbours(BlockState state, Level level, BlockPos pos) {
+        level.updateNeighborsAt(pos, this);
+        level.updateNeighborsAt(pos.relative(getConnectedDirection(state).getOpposite()), this);
+    }
+
+    protected static Direction getConnectedDirection(BlockState state) {
+        return state.getValue(FACING);
+    }
+
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean isMoving) {
+        if (!isMoving && !state.is(newState.getBlock())) {
+            if (state.getValue(POWERED)) {
+                this.updateNeighbours(state, level, pos);
+            }
+            super.onRemove(state, level, pos, newState, isMoving);
+        }
+    }
+
     @Override
     public int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+        return state.getValue(POWER);
+    }
+
+    @Override
+    protected int getDirectSignal(BlockState state, BlockGetter blockAccess, BlockPos pos, Direction side) {
         return state.getValue(POWER);
     }
 
