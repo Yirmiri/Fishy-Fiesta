@@ -29,6 +29,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.RendererForThatStupidJoke;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
@@ -100,6 +101,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.SANDFISH.get(), SandfishRenderer::new);
         event.registerEntityRenderer(FFEntities.SEA_OTTER.get(), SeaOtterRenderer::new);
         event.registerEntityRenderer(FFEntities.SEA_URCHIN.get(), SeaUrchinRenderer::new);
+        event.registerEntityRenderer(FFEntities.PINEAPPLE.get(), RendererForThatStupidJoke::new);
     }
 
     @SubscribeEvent

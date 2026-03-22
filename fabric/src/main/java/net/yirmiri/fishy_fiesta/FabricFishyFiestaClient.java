@@ -29,6 +29,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.RendererForThatStupidJoke;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
@@ -112,6 +113,8 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.SANDFISH.get(), SandfishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SANDFISH, SandfishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.PINEAPPLE.get(), RendererForThatStupidJoke::new);
     }
 
     public static void registerEvilFish() {

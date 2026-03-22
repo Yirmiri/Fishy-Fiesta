@@ -29,8 +29,8 @@ public class FFEntities {
     public static final Supplier<EntityType<SeaUrchinEntity>> SEA_URCHIN = register("sea_urchin", () -> EntityType.Builder.of(SeaUrchinEntity::new,
             MobCategory.WATER_CREATURE).sized(0.5F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "sea_urchin"));
 
-    //public static final Supplier<EntityType<PineappleEntity>> PINEAPPLE = register("pineapple", () -> EntityType.Builder.of(PineappleEntity::new,
-    //        MobCategory.MISC).sized(0.8F, 0.8F).build(FishyFiesta.MOD_ID + ":" + "pineapple"));
+    public static final Supplier<EntityType<PineappleEntity>> PINEAPPLE = register("pineapple", () -> EntityType.Builder.<PineappleEntity>of(PineappleEntity::new,
+            MobCategory.MISC).sized(0.8F, 0.8F).build(FishyFiesta.MOD_ID + ":" + "pineapple"));
 
     //FISH
     public static final Supplier<EntityType<MackerelEntity>> MACKEREL = register("mackerel", () -> EntityType.Builder.of(MackerelEntity::new,
