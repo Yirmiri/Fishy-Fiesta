@@ -42,7 +42,7 @@ public class PufferBlock extends HorizontalDirectionalBlock {
 
     @Override
     public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult result) {
-        if (player.getItemInHand(player.getUsedItemHand()).is(Items.CARROT) || player.getItemInHand(player.getUsedItemHand()).is(Items.GOLDEN_CARROT)) {
+        if (player.getItemInHand(hand).is(Items.CARROT) || player.getItemInHand(hand).is(Items.GOLDEN_CARROT)) {
             level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), FFSounds.PUFFER_BLOCK_BURP, SoundSource.BLOCKS, 0.6F, 0.9F + level.random.nextFloat() / 2);
             if (state.getValue(FACING) == Direction.NORTH) {
                 for (int i = 0; i < 4 + level.random.nextInt(0, 4); i++) {

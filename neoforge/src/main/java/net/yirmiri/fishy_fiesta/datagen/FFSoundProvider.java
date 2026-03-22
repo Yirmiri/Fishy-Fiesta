@@ -62,6 +62,8 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
                 "dontevenjokelad"
         );
 
+        add(FFSounds.PINEAPPLE_SMACK, "block/pineapple", "smack");
+
         registerAllDiscoverables();
     }
 
