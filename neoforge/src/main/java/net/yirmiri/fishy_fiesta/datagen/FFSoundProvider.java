@@ -71,7 +71,7 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
         add(FFSounds.ILMENITE_PLACE, "block/ilmenite", "break1", "break2", "break3", "break4");
         add(FFSounds.ILMENITE_STEP, "block/ilmenite", "step1", "step2", "step3", "step4");
         add(FFSounds.ILMENITE_HIT, "block/ilmenite", "step1", "step2", "step3", "step4");
-        add(FFSounds.ILMENITE_FALL, "block/ilmenite", "step1", "step2", "step3", "step4");
+        add(FFSounds.ILMENITE_FALL, "block/ilmenite", "break1", "break2", "break3", "break4");
 
         add(FFSounds.ILMENITE_NOTE, "block/ilmenite/misc", "note");
         add(FFSounds.VALVE_TURN, "block/ilmenite/misc", "valve_turn");
