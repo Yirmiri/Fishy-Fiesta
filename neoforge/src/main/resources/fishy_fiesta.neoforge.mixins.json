@@ -3,7 +3,9 @@
   "minVersion": "0.8",
   "package": "net.yirmiri.fishy_fiesta.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "NoteBlockMixinNF"
+  ],
   "client": [
   ],
   "server": [],

@@ -18,6 +18,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
@@ -52,6 +53,7 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SEA_OTTER.get(), SeaOtterEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes());
+        //FabricDefaultAttributeRegistry.register(FFEntities.DRZEUS.get(), DrZeusFish.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,

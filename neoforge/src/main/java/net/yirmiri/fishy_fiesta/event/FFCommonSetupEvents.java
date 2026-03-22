@@ -20,6 +20,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
@@ -31,6 +32,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
+import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 import java.util.List;
 
@@ -38,6 +40,9 @@ public class FFCommonSetupEvents {
 
     @SubscribeEvent
     public static void commonSetup(final FMLCommonSetupEvent event) {
+        // Note block post-reg
+        FFRegistries.NoteBlockInst.FF_GUITAR.soundEvent = FFSounds.ILMENITE_NOTE.getDelegate();
+
         FFRegistries.loadRegistries();
     }
 
@@ -55,6 +60,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.SANDFISH.get(), SandfishEntity.createAttributes().build());
         event.put(FFEntities.SEA_OTTER.get(), SeaOtterEntity.createAttributes().build());
         event.put(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes().build());
+        //event.put(FFEntities.DRZEUS.get(), DrZeusFish.createAttributes().build());
     }
 
     @SubscribeEvent
