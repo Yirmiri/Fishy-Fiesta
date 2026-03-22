@@ -1,0 +1,51 @@
+{
+  "variants": {
+    "facing=east,on=false": {
+      "model": "fishy_fiesta:block/shocker",
+      "y": 90
+    },
+    "facing=north,on=false": {
+      "model": "fishy_fiesta:block/shocker"
+    },
+    "facing=south,on=false": {
+      "model": "fishy_fiesta:block/shocker",
+      "y": 180
+    },
+    "facing=west,on=false": {
+      "model": "fishy_fiesta:block/shocker",
+      "y": 270
+    },
+    "facing=up,on=false": {
+      "model": "fishy_fiesta:block/shocker",
+      "x": -90
+    },
+    "facing=down,on=false": {
+      "model": "fishy_fiesta:block/shocker",
+      "x": 90
+    },
+
+    "facing=east,on=true": {
+      "model": "fishy_fiesta:block/shocker_on",
+      "y": 90
+    },
+    "facing=north,on=true": {
+      "model": "fishy_fiesta:block/shocker_on"
+    },
+    "facing=south,on=true": {
+      "model": "fishy_fiesta:block/shocker_on",
+      "y": 180
+    },
+    "facing=west,on=true": {
+      "model": "fishy_fiesta:block/shocker_on",
+      "y": 270
+    },
+    "facing=up,on=true": {
+      "model": "fishy_fiesta:block/shocker_on",
+      "x": -90
+    },
+    "facing=down,on=true": {
+      "model": "fishy_fiesta:block/shocker_on",
+      "x": 90
+    }
+  }
+}

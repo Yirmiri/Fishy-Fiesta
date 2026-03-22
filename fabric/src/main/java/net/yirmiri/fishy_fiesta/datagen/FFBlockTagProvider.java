@@ -37,6 +37,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendClimbable();
         appendTrapdoors();
         appendInsideStepSoundBlocks();
+        appendCandles();
     }
 
     private void appendMineableWithPickaxe() {
@@ -174,6 +175,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.ILMENITE_LADDER.get())
                 .add(FFBlocks.ILMENITE_LAMP.get())
                 .add(FFBlocks.ILMENITE_PILLAR.get())
+
+                .add(FFBlocks.SHOCKER.get())
+                .add(FFBlocks.NOVAJELLY_CANDLE.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -345,6 +349,12 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendSand() {
         getOrCreateTagBuilder(BlockTags.SAND)
                 .add(FFBlocks.DUNE_SAND.get())
+        ;
+    }
+
+    private void appendCandles() {
+        getOrCreateTagBuilder(BlockTags.CANDLES)
+                .add(FFBlocks.NOVAJELLY_CANDLE.get())
         ;
     }
 

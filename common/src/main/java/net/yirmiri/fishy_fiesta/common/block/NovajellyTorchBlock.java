@@ -20,6 +20,7 @@ import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
 
 public class NovajellyTorchBlock extends Block implements SimpleWaterloggedBlock {
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
@@ -51,7 +52,7 @@ public class NovajellyTorchBlock extends Block implements SimpleWaterloggedBlock
         double $$5 = (double)pos.getY() + 0.7;
         double $$6 = (double)pos.getZ() + 0.5;
         level.addParticle(ParticleTypes.SMOKE, $$4, $$5, $$6, 0.0, 0.0, 0.0);
-        //level.addParticle(FFParticles.NOVAJELLY_FLAME.get(), $$4, $$5, $$6, 0.0, 0.0, 0.0);
+        level.addParticle(FFParticles.NOVA_FLAME.get(), $$4, $$5, $$6, 0.0, 0.0, 0.0);
     }
 
     @Override

@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
 
 import java.util.Map;
 
@@ -92,7 +93,7 @@ public class NovajellyWallTorchBlock extends NovajellyTorchBlock {
         double $$9 = 0.27;
         Direction $$10 = $$4.getOpposite();
         p_222661_.addParticle(ParticleTypes.SMOKE, $$5 + 0.27 * (double)$$10.getStepX(), $$6 + 0.22, $$7 + 0.27 * (double)$$10.getStepZ(), 0.0, 0.0, 0.0);
-        //p_222661_.addParticle(FFParticles.NOVAJELLY_FLAME.get(), $$5 + 0.27 * (double)$$10.getStepX(), $$6 + 0.22, $$7 + 0.27 * (double)$$10.getStepZ(), 0.0, 0.0, 0.0);
+        p_222661_.addParticle(FFParticles.NOVA_FLAME.get(), $$5 + 0.27 * (double)$$10.getStepX(), $$6 + 0.22, $$7 + 0.27 * (double)$$10.getStepZ(), 0.0, 0.0, 0.0);
     }
 
     public BlockState rotate(BlockState p_58140_, Rotation p_58141_) {

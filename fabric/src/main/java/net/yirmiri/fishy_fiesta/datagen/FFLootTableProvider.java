@@ -195,6 +195,10 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
 
         dropSelf(FFBlocks.PINEAPPLE_CROWN.get());
         dropSelf(FFBlocks.ANGLING_TABLE.get());
+
+        dropSelf(FFBlocks.NOVAJELLY_TORCH.get());
+        dropSelf(FFBlocks.SHOCKER.get());
+        dropSelf(FFBlocks.NOVAJELLY_CANDLE.get());
     }
 
     private void addDyedRiverRocks() {

@@ -90,6 +90,8 @@ public class FFBlocks {
     //NOVAJELLY
     public static final Supplier<Block> NOVAJELLY_TORCH = register("novajelly_torch", () -> new NovajellyTorchBlock(FFProperties.BlockP.NOVAJELLY_TORCH), false);
     public static final Supplier<Block> WALL_NOVAJELLY_TORCH = register("wall_novajelly_torch", () -> new NovajellyWallTorchBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WALL_TORCH).dropsLike(NOVAJELLY_TORCH.get()).lightLevel(s -> 12)), false);
+    public static final Supplier<Block> NOVAJELLY_CANDLE = register("novajelly_candle", () -> new NovajellyCandleBlock(FFProperties.BlockP.NOVAJELLY_CANDLE), true);
+    public static final Supplier<Block> SHOCKER = register("shocker", () -> new ShockerBlock(FFProperties.BlockP.SHOCKER), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

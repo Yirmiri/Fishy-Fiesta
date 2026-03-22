@@ -40,6 +40,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendSwordEnchantable();
         appendSwords();
         appendSharpWeaponEnchantable();
+        appendCandles();
     }
 
     private void appendFishes() {
@@ -82,6 +83,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SHARP_MOLDING_TEMPLATE.get())
                 .add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get())
                 .add(FFItems.RADIANT_MOLDING_TEMPLATE.get())
+                .add(FFItems.ANCHOR_MOLDING_TEMPLATE.get())
         ;
     }
 
@@ -193,6 +195,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendPickaxes() {
         getOrCreateTagBuilder(ItemTags.PICKAXES)
                 .add(FFItems.STEELTIDE_PICKAXE.get())
+        ;
+    }
+
+    private void appendCandles() {
+        getOrCreateTagBuilder(ItemTags.CANDLES)
+                .add(FFBlocks.NOVAJELLY_CANDLE.get().asItem())
         ;
     }
 

@@ -16,6 +16,7 @@ import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -79,6 +80,8 @@ public class FFProperties {
 
         //NOVAJELLY
         public static final BlockBehaviour.Properties NOVAJELLY_TORCH = BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH).lightLevel(s -> 13);
+        public static final BlockBehaviour.Properties NOVAJELLY_CANDLE = BlockBehaviour.Properties.ofFullCopy(Blocks.CANDLE).sound(SoundType.LANTERN).lightLevel(s -> s.getValue(BlockStateProperties.LIT) ? 13 : 0);
+        public static final BlockBehaviour.Properties SHOCKER = BlockBehaviour.Properties.ofFullCopy(Blocks.DISPENSER).sound(FFSoundTypes.ILMENITE);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
@@ -154,6 +157,9 @@ public class FFProperties {
 
         public static final Item.Properties RADIANT_MOLDING_TEMPLATE = new Item.Properties().rarity(Rarity.RARE)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.RADIANT));
+
+        public static final Item.Properties ANCHOR_MOLDING_TEMPLATE = new Item.Properties()
+                .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.ANCHOR));
 
         //HOOKS
         public static final Item.Properties DEBUG_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)

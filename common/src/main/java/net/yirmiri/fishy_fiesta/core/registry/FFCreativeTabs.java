@@ -29,7 +29,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CORRODED_HOOK.get());
 
                         //IMPORTANT BLOCKS
-                        //entry.accept(FFBlocks.ANGLING_TABLE.get());
+                        entry.accept(FFBlocks.ANGLING_TABLE.get());
 
                         entry.accept(FFBlocks.CRATE.get());
                         entry.accept(FFBlocks.MOSSY_CRATE.get());
@@ -48,6 +48,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());
+                        entry.accept(FFItems.ANCHOR_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.RADIANT_MOLDING_TEMPLATE.get());
 
@@ -216,6 +217,8 @@ public class FFCreativeTabs {
                         //NOVAJELLY
                         entry.accept(FFItems.NOVAJELLY.get());
                         entry.accept(FFItems.NOVAJELLY_TORCH.get());
+                        entry.accept(FFBlocks.NOVAJELLY_CANDLE.get());
+                        entry.accept(FFBlocks.SHOCKER.get());
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());

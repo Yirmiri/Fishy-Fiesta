@@ -157,7 +157,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":double_fish");
 
         AdvancementHolder apply_mold = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.SHARP_MOLDING_TEMPLATE.get()),
+                .display(new DisplayInfo(new ItemStack(FFItems.ANCHOR_MOLDING_TEMPLATE.get()),
                         Component.translatable("advancement.fishy_fiesta.apply_mold"),
                         Component.translatable("advancement.fishy_fiesta.apply_mold.desc"),
                         Optional.empty(), AdvancementType.TASK,
@@ -223,13 +223,13 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":lava_fishing");
 
         AdvancementHolder shocker_block = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.NOVAJELLY.get()),
+                .display(new DisplayInfo(new ItemStack(FFBlocks.SHOCKER.get()),
                         Component.translatable("advancement.fishy_fiesta.shocker_block"),
                         Component.translatable("advancement.fishy_fiesta.shocker_block.desc"),
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
                 .parent(obtain_ilmenite)
-                .addCriterion("shocker_block", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.NOVAJELLY.get()))
+                .addCriterion("shocker_block", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SHOCKER.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":shocker_block");
     }
 }

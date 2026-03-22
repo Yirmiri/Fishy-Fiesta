@@ -482,6 +482,24 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("#")
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_TORCH.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, FFBlocks.SHOCKER.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', ItemTags.STONE_CRAFTING_MATERIALS).define('!', Items.REDSTONE)
+                .define('$', FFItems.NOVAJELLY.get())
+                .pattern("@#@")
+                .pattern("$!$")
+                .pattern("@#@")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SHOCKER.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.NOVAJELLY_CANDLE.get(), 3)
+                .define('X', Items.STRING).define('#', FFItems.ILMENITE_INGOT.get()).define('S', FFItems.NOVAJELLY.get())
+                .pattern(" X ")
+                .pattern("#S#")
+                .pattern(" # ")
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.NOVAJELLY_CANDLE.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "!": {
+      "item": "minecraft:redstone"
+    },
+    "#": {
+      "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "$": {
+      "item": "fishy_fiesta:novajelly"
+    },
+    "@": {
+      "tag": "minecraft:stone_crafting_materials"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "$!$",
+    "@#@"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:shocker"
+  }
+}

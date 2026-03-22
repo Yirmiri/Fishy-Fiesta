@@ -50,6 +50,10 @@ public abstract class ItemMixin {
             }
         }
 
+        if (stack.is(FFTags.ItemT.MOLDING_TEMPLATES) && moldTypeComponent != null) {
+            tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.stage." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));
+        }
+
         if (stack.is(FFItems.ILMENITE_BOOTS.get())) {
             tooltip.add(Component.translatable("tooltip.fishy_fiesta.add_swim_speed").withStyle(ChatFormatting.GOLD));
         }

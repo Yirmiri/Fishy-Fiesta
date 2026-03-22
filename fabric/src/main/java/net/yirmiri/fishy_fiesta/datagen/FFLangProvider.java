@@ -84,6 +84,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.mold_type.stage.clockwork", "Clockwork Molding Template");
         build.add("component.fishy_fiesta.mold_type.radiant", "Radiant");
         build.add("component.fishy_fiesta.mold_type.stage.radiant", "Radiant Molding Template");
+        build.add("component.fishy_fiesta.mold_type.anchor", "Anchor");
+        build.add("component.fishy_fiesta.mold_type.stage.anchor", "Anchor Molding Template");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -247,6 +249,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.ILMENITE_BRICK_STAIRS.get(), "Ilmenite Brick Stairs");
         build.add(FFBlocks.ILMENITE_BRICK_SLAB.get(), "Ilmenite Brick Slab");
         build.add(FFBlocks.CHISELED_ILMENITE.get(), "Chiseled Ilmenite");
+        build.add(FFBlocks.SHOCKER.get(), "Shocker");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -291,6 +294,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.RADIANT_MOLDING_TEMPLATE.get(), "Molding Template");
+        build.add(FFItems.ANCHOR_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
         build.add(FFItems.BASS.get(), "Raw Bass");
@@ -340,6 +344,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.KNIFE.get(), "Knife");
         build.add(FFItems.NOVAJELLY.get(), "Novajelly");
         build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
+        build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -570,6 +575,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo novajelly sutff
         addYT(build, FFItems.ILMENITE_BOOTS.get(), "Lightweight boots which provide improvement in movement and swimming speed");
         addYT(build, FFItems.KNIFE.get(), "A lightweight tool that can be used to attack quickly or thrown");
+        //todo shocker
         
         //POTION
         build.add("effect.fishy_fiesta.brimstone_vision", "Brimstone Vision");

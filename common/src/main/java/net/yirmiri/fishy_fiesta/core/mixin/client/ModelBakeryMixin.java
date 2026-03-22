@@ -27,5 +27,8 @@ public abstract class ModelBakeryMixin {
 
         loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_radiant")));
         loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_radiant")));
+
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_anchor")));
+        loadSpecialItemModelAndDependencies(ModelResourceLocation.inventory(RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_anchor")));
     }
 }

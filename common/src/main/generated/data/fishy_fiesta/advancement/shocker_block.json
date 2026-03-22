@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:novajelly"
+            "items": "fishy_fiesta:shocker"
           }
         ]
       },
@@ -18,7 +18,7 @@
     },
     "icon": {
       "count": 1,
-      "id": "fishy_fiesta:novajelly"
+      "id": "fishy_fiesta:shocker"
     },
     "title": {
       "translate": "advancement.fishy_fiesta.shocker_block"

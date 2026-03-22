@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "fishy_fiesta:block/novajelly_candle"
+    },
+    "lit=true": {
+      "model": "fishy_fiesta:block/novajelly_candle_lit"
+    }
+  }
+}
