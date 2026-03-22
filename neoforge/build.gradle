@@ -61,4 +61,7 @@ processResources {
     duplicatesStrategy = DuplicatesStrategy.WARN
 }
 
-sourceSets.main.resources { srcDir project(":common").file('src/main/generated/').getAbsolutePath() }
+sourceSets.main.resources {
+    srcDir project(":common").file('src/main/generated/').getAbsolutePath()
+    srcDir project(":common").file('src/main/soundgen/').getAbsolutePath()
+}
