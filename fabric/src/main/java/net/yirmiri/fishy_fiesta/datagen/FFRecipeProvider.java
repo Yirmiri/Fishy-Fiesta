@@ -463,13 +463,25 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BOOTS.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.KNIFE.get(), 4)
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.KNIFE.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
                 .pattern("  #")
                 .pattern(" # ")
                 .pattern("@  ")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get())) //todo
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.KNIFE.get())));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.GLOW_INK_SAC, 2)
+                .requires(FFItems.NOVAJELLY.get()).requires(Items.INK_SAC)
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get())).save(exporter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.NOVAJELLY_TORCH.get(), 4)
+                .define('X', Ingredient.of(Items.COAL, Items.CHARCOAL)).define('#', Items.STICK).define('S', FFItems.NOVAJELLY.get())
+                .pattern("S")
+                .pattern("X")
+                .pattern("#")
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_TORCH.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

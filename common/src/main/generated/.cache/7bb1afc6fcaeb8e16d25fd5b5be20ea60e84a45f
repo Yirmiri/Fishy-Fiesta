@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-21T06:53:47.4192057	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-03-22T00:01:50.2509895	Fishy Fiesta/Block Loot Tables
 3ba208bf074375642226f6f833ea40b3a40ce589 data\fishy_fiesta\loot_table\blocks\pineapple.json
 a93cc84896111ea48e0c0a55276f5fbf6f1b11a1 data\fishy_fiesta\loot_table\blocks\ilmenite_bars.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
@@ -70,8 +70,8 @@ c24ad4d114173bc65c9e553fe98117e35db755c6 data\fishy_fiesta\loot_table\blocks\blu
 300a2ef3fb955e733fb1255e432edda5dbc85215 data\fishy_fiesta\loot_table\blocks\cold_thermoslate.json
 320af815b069b9cc6f4395a37441d0ccfc1d0cd9 data\fishy_fiesta\loot_table\blocks\ilmenite_lamp.json
 1f720804eb624d6de49d54e72076ccbf59b3b5d4 data\fishy_fiesta\loot_table\blocks\tepid_tetrite_slab.json
-dc1832532c1bdd4118614f4ebd55a32824fded44 data\fishy_fiesta\loot_table\blocks\murky_tetrite_wall.json
 ed17bf90659f5494f39fbf6c9a0bade8272f2d0f data\fishy_fiesta\loot_table\blocks\smooth_clement_tetrite.json
+dc1832532c1bdd4118614f4ebd55a32824fded44 data\fishy_fiesta\loot_table\blocks\murky_tetrite_wall.json
 6b13c69c46e74bae9de498305644e453d8d3c870 data\fishy_fiesta\loot_table\blocks\murky_tetrite.json
 babd11379ea95fd97c279c4b0e95a1b5655bcc26 data\fishy_fiesta\loot_table\blocks\ilmenite_tile_stairs.json
 c578126642dfdecb74d637b15908490b30f66f20 data\fishy_fiesta\loot_table\blocks\warm_thermoslate_stairs.json

@@ -29,7 +29,10 @@ public class NovajellyWallTorchBlock extends NovajellyTorchBlock {
 
     public NovajellyWallTorchBlock(BlockBehaviour.Properties properties) {
         super(properties);
-        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
+        this.registerDefaultState(this.stateDefinition.any()
+                .setValue(FACING, Direction.NORTH)
+                .setValue(WATERLOGGED, false)
+        );
     }
 
     public String getDescriptionId() {

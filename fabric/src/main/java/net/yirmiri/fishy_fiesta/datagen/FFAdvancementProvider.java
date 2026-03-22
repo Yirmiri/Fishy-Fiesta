@@ -221,5 +221,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(apply_hook)
                 .addCriterion("lava_fishing", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.OBSIDIAN_HOOK.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":lava_fishing");
+
+        AdvancementHolder shocker_block = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.NOVAJELLY.get()),
+                        Component.translatable("advancement.fishy_fiesta.shocker_block"),
+                        Component.translatable("advancement.fishy_fiesta.shocker_block.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(obtain_ilmenite)
+                .addCriterion("shocker_block", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.NOVAJELLY.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":shocker_block");
     }
 }

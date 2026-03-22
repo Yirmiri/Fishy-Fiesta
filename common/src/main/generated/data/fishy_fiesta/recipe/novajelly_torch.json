@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "S": {
+      "item": "fishy_fiesta:novajelly"
+    },
+    "X": [
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
+    ]
+  },
+  "pattern": [
+    "S",
+    "X",
+    "#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "fishy_fiesta:novajelly_torch"
+  }
+}

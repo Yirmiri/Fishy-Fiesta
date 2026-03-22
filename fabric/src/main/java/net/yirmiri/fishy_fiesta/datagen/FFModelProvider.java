@@ -250,6 +250,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.DIAMOND_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_BOOTS.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.KNIFE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.NOVAJELLY.get(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

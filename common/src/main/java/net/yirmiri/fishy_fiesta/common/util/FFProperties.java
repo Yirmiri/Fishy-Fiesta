@@ -51,7 +51,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_WALL_FAN);
         public static final BlockBehaviour.Properties DEAD_CORAL_WALL_FAN = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_WALL_FAN);
         public static final BlockBehaviour.Properties CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS);
-        public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(SoundType.NETHERITE_BLOCK);
+        public static final BlockBehaviour.Properties METAL_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties RUSTY_CRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(6.0F, 6.0F).sound(SoundType.NETHERITE_BLOCK);
         public static final BlockBehaviour.Properties BARNACLES = BlockBehaviour.Properties.of().mapColor(MapColor.GLOW_LICHEN).replaceable().noCollission().strength(0.5F).sound(SoundType.TUFF).pushReaction(PushReaction.DESTROY);
         public static final BlockBehaviour.Properties CLOUD = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).strength(0.5F).noOcclusion().isViewBlocking((s, l, p) -> false).isSuffocating((s, l, p) -> false);
@@ -62,7 +62,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties TABLE = BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE);
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(2.0F, 50.0F);
 
-        //METALS
+        //ILMENITE
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties RAW_ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_ORE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).sound(SoundType.SUSPICIOUS_SAND).requiresCorrectToolForDrops();
@@ -75,6 +75,9 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE);
         public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE);
+
+        //NOVAJELLY
+        public static final BlockBehaviour.Properties NOVAJELLY_TORCH = BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH).lightLevel(s -> 13);
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);

@@ -338,6 +338,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
         build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
         build.add(FFItems.KNIFE.get(), "Knife");
+        build.add(FFItems.NOVAJELLY.get(), "Novajelly");
+        build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -372,6 +374,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
+
+        build.add("advancement.fishy_fiesta.shocker_block", "Reach For the Sun and Burn, Burn, Burn!");
+        build.add("advancement.fishy_fiesta.shocker_block.desc", "Activate a shocker block and zap something into a fine paste");
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "10,000 Leagues Under the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");

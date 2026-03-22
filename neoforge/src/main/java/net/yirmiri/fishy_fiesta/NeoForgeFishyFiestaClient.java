@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta;
 
+import net.minecraft.client.particle.FlameParticle;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
@@ -36,6 +37,7 @@ import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
+import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
 
 @EventBusSubscriber(modid = FishyFiesta.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class NeoForgeFishyFiestaClient {
@@ -114,5 +116,10 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SANDFISH, SandfishModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SEA_OTTER, SeaOtterModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
+    }
+
+    @SubscribeEvent
+    public static void onRegisterParticles(RegisterParticleProvidersEvent event) {
+        event.registerSpriteSet(FFParticles.NOVA_FLAME.get(), FlameParticle.Provider::new);
     }
 }

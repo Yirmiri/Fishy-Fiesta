@@ -23,6 +23,7 @@ public class FishyFiesta {
         FFEffects.load();
         FFLootConditions.load();
         FFArmorMaterials.load();
+        FFParticles.load();
     }
 
     public static ResourceLocation id(String id) {
