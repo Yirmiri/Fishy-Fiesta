@@ -5,6 +5,8 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 import java.util.function.Supplier;
@@ -371,6 +373,21 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PURPLE.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.MAGENTA.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
+
+                        //POTIONS
+                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.LONG_BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.LONG_BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.LONG_BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.BRIMSTONE_VISION));
+                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.LONG_BRIMSTONE_VISION));
+
+                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.WARDING));
+                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.WARDING));
+                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.WARDING));
+                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.WARDING));
                     }).build());
 
     public static void load() {

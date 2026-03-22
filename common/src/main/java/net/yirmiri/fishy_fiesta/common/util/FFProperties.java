@@ -217,7 +217,6 @@ public class FFProperties {
         public static final FoodProperties SACABAMBASPIS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build();
         public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
         public static final FoodProperties TETRA = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).fast().build();
-        public static final FoodProperties COOKED_TETRA = new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).fast().build();
         public static final FoodProperties BASS = new FoodProperties.Builder().nutrition(4).saturationModifier(0.3F).build();
         public static final FoodProperties COOKED_BASS = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties RED_SNAPPER = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
@@ -237,7 +236,7 @@ public class FFProperties {
                 .build();
 
         public static final FoodProperties ANIMA_SOLA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.6F).alwaysEdible()
-                .effect(new MobEffectInstance(MobEffects.REGENERATION, TINY_DUR, NO_AMP), 1.0F)
+                .effect(new MobEffectInstance(FFEffects.WARDING, TINY_DUR, NO_AMP), 1.0F)
                 .effect(new MobEffectInstance(RLMobEffects.CONFUSION, TINY_DUR, NO_AMP), 1.0F)
                 .build();
     }

@@ -500,6 +500,10 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.NOVAJELLY_CANDLE.get())));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.BONE_MEAL, 3).group("bonemeal")
+                .requires(FFItems.BONE_FISH.get())
+                .unlockedBy(getHasName(FFItems.BONE_FISH.get()), has(FFItems.BONE_FISH.get())).save(exporter);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

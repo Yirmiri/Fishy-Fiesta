@@ -113,7 +113,7 @@ public class FFItems {
     public static final Supplier<Item> KINDLEFIN = register("kindlefin", () -> new FireFoodItem(FFProperties.ItemP.KINDLEFIN));
     public static final Supplier<Item> ANIMA_SOLA = register("anima_sola", () -> new Item(FFProperties.ItemP.ANIMA_SOLA));
     public static final Supplier<Item> QUARTZFIN = register("quartzfin", () -> new Item(FFProperties.ItemP.QUARTZFIN));
-    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new EffectItem(List.of(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, FFProperties.FoodP.TINY_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.MAGMAFISH));
+    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new Item(FFProperties.ItemP.MAGMAFISH));
 
     //BONE FISH
     public static final Supplier<Item> BONE_FISH = register("bone_fish", () -> new Item(FFProperties.ItemP.BONE_FISH));

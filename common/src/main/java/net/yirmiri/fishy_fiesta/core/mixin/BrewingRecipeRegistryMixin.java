@@ -14,8 +14,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class BrewingRecipeRegistryMixin {
 
     @Inject(method = "addVanillaMixes", at = @At("TAIL"))
-    private static void registerDefaults(PotionBrewing.Builder builder, CallbackInfo ci) {
+    private static void fishyFiesta$addVanillaMixes(PotionBrewing.Builder builder, CallbackInfo ci) {
         builder.addMix(Potions.AWKWARD, FFItems.MAGMAFISH.get(), FFPotions.BRIMSTONE_VISION);
         builder.addMix(FFPotions.BRIMSTONE_VISION, Items.REDSTONE, FFPotions.LONG_BRIMSTONE_VISION);
+
+        builder.addMix(Potions.AWKWARD, FFItems.ANIMA_SOLA.get(), FFPotions.WARDING);
     }
 }

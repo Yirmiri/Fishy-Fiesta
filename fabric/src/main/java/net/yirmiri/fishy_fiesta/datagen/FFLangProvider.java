@@ -578,15 +578,20 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo shocker
         
         //POTION
-        build.add("effect.fishy_fiesta.brimstone_vision", "Brimstone Vision");
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");
-        build.add("item.minecraft.potion.effect.fishy_fiesta.long_brimstone_vision", "Potion of Brimstone Vision");
         build.add("item.minecraft.splash_potion.effect.fishy_fiesta.brimstone_vision", "Splash Potion of Brimstone Vision");
-        build.add("item.minecraft.splash_potion.effect.fishy_fiesta.long_brimstone_vision", "Splash Potion of Brimstone Vision");
         build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.brimstone_vision", "Lingering Potion of Brimstone Vision");
-        build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.long_brimstone_vision", "Lingering Potion of Brimstone Vision");
         build.add("item.minecraft.tipped_arrow.effect.fishy_fiesta.brimstone_vision", "Arrow of Brimstone Vision");
+
+        build.add("item.minecraft.potion.effect.fishy_fiesta.long_brimstone_vision", "Potion of Brimstone Vision");
+        build.add("item.minecraft.splash_potion.effect.fishy_fiesta.long_brimstone_vision", "Splash Potion of Brimstone Vision");
+        build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.long_brimstone_vision", "Lingering Potion of Brimstone Vision");
         build.add("item.minecraft.tipped_arrow.effect.fishy_fiesta.long_brimstone_vision", "Arrow of Brimstone Vision");
+
+        build.add("item.minecraft.potion.effect.fishy_fiesta.warding", "Potion of Warding");
+        build.add("item.minecraft.splash_potion.effect.fishy_fiesta.warding", "Splash Potion of Warding");
+        build.add("item.minecraft.lingering_potion.effect.fishy_fiesta.warding", "Lingering Potion of Warding");
+        build.add("item.minecraft.tipped_arrow.effect.fishy_fiesta.warding", "Arrow of Warding");
 
         //MEANDER BANNER
         build.add("item.fishy_fiesta.meander_banner_pattern.desc", "Meander");

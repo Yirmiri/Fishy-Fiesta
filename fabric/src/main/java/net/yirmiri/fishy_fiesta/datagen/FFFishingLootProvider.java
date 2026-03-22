@@ -96,16 +96,16 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 FFLootTables.GENERIC_LAVA_TREASURE, FFLootTables.UNDERGROUND_CRATES, builder);
 
         builder.accept(FFLootTables.GENERIC_LAVA_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.KINDLEFIN.get(), 45, 0))
-                .add(item(FFItems.BONE_FISH.get(), 55, 0))
+                .add(item(FFItems.KINDLEFIN.get(), 25, 0))
+                .add(item(FFItems.BONE_FISH.get(), 50, 0))
         ));
 
         builder.accept(FFLootTables.GENERIC_LAVA_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.KINDLEFIN.get(), 20, 0)) //todo
+                .add(item(FFItems.BONE_FISH.get(), 20, 0)) //todo
         ));
 
         builder.accept(FFLootTables.GENERIC_LAVA_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.KINDLEFIN.get(), 20, 0)) //todo
+                .add(item(FFItems.BONE_FISH.get(), 20, 0)) //todo
         ));
 
         biomeLoot(FFLootTables.GENERIC_NETHER_FISHING, FFLootTables.GENERIC_NETHER_FISH, FFLootTables.GENERIC_LAVA_JUNK,
@@ -116,7 +116,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.BONE_FISH.get(), 40, 0))
                 .add(item(FFItems.QUARTZFIN.get(), 45, 0))
                 .add(item(FFItems.MAGMAFISH.get(), 38, 0))
-                .add(item(FFItems.ANIMA_SOLA.get(), 32, 0)) //todo
+                .add(item(FFItems.ANIMA_SOLA.get(), 16, 0)) //todo make soul sand valley
         ));
 
         //=====================FOREST=====================
