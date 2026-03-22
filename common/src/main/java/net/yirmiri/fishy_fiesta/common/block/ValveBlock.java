@@ -131,7 +131,7 @@ public class ValveBlock extends Block {
         updateNeighbours(state, level, pos);
 
         if (power > 0 || playerHolding) {
-            level.scheduleTick(pos, this, 30);
+            level.scheduleTick(pos, this, 25); //todo maybe make 20 for going up in power but 40 for going down
         }
     }
 

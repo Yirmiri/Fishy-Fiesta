@@ -13,7 +13,7 @@
 			"shade": false,
 			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
-				"north": {"uv": [10, 0, 5, 16], "texture": "#all"},
+				"north": {"uv": [5, 0, 10, 16], "texture": "#all"},
 				"south": {"uv": [5, 0, 10, 16], "texture": "#all"}
 			}
 		},
@@ -24,7 +24,7 @@
 			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
 			"faces": {
 				"east": {"uv": [5, 0, 10, 16], "texture": "#all"},
-				"west": {"uv": [10, 0, 5, 16], "texture": "#all"}
+				"west": {"uv": [5, 0, 10, 16], "texture": "#all"}
 			}
 		}
 	]
