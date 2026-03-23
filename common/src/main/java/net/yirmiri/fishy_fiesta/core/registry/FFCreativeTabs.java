@@ -107,6 +107,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
 
                         entry.accept(FFItems.SANDFISH.get());
+                        entry.accept(FFItems.COOKED_SANDFISH.get());
                         entry.accept(FFItems.SANDFISH_BUCKET.get());
                         entry.accept(FFItems.SANDFISH_SPAWN_EGG.get());
 

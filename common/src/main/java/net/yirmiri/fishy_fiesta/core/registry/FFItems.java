@@ -178,6 +178,7 @@ public class FFItems {
     //SANDFISH
     public static final Supplier<Item> SANDFISH_SPAWN_EGG = register("sandfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SANDFISH.get(), 0xc09c73, 0xe7e4bb, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SANDFISH = register("sandfish", () -> new Item(FFProperties.ItemP.SANDFISH));
+    public static final Supplier<Item> COOKED_SANDFISH = register("cooked_sandfish", () -> new Item(FFProperties.ItemP.COOKED_SANDFISH));
     public static final Supplier<Item> SANDFISH_BUCKET = register("sandfish_bucket", () -> new MobBucketItem(FFEntities.SANDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //DR ZEUS FISH!!

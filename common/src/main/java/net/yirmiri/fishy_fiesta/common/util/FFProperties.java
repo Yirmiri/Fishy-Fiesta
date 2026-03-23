@@ -139,6 +139,7 @@ public class FFProperties {
         public static final Item.Properties CARP = new Item.Properties().food(FoodP.CARP);
         public static final Item.Properties COOKED_CARP = new Item.Properties().food(FoodP.COOKED_CARP);
         public static final Item.Properties SANDFISH = new Item.Properties().food(FoodP.SANDFISH);
+        public static final Item.Properties COOKED_SANDFISH = new Item.Properties().food(FoodP.COOKED_SANDFISH);
         public static final Item.Properties KINDLEFIN = new Item.Properties().food(FoodP.KINDLEFIN).fireResistant();
         public static final Item.Properties ANIMA_SOLA = new Item.Properties().food(FoodP.ANIMA_SOLA).fireResistant();
         public static final Item.Properties QUARTZFIN = new Item.Properties().food(FoodP.QUARTZFIN).fireResistant();
@@ -224,6 +225,7 @@ public class FFProperties {
         public static final FoodProperties CARP = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
         public static final FoodProperties COOKED_CARP = new FoodProperties.Builder().nutrition(7).saturationModifier(0.7F).build();
         public static final FoodProperties SANDFISH = new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build();
+        public static final FoodProperties COOKED_SANDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties KINDLEFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.4F).build();
         public static final FoodProperties QUARTZFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();

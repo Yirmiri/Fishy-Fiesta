@@ -320,6 +320,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CARP_BUCKET.get(), "Bucket of Carp");
         build.add(FFItems.CARP_SPAWN_EGG.get(), "Carp Spawn Egg");
         build.add(FFItems.SANDFISH.get(), "Sandfish");
+        build.add(FFItems.COOKED_SANDFISH.get(), "Cooked Sandfish");
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
         build.add(FFItems.DRZEUS.get(), "Dr. Zeus");
