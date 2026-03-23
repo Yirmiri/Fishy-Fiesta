@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.core.registry;
+package net.yirmiri.fishy_fiesta.core.init;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -9,6 +9,7 @@ import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
 public class FFDispenserActions {
     private static final DefaultDispenseItemBehavior MORE_PIGS = new DefaultDispenseItemBehavior() {

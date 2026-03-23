@@ -5,8 +5,7 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
-import net.minecraft.world.phys.Vec3;
-import net.yirmiri.fishy_fiesta.core.registry.FFPayloads;
+import net.yirmiri.fishy_fiesta.core.init.FFPayloads;
 
 /** It's one event, it's not worth writing a whole new runic system - artyrian */
 public record PineapplePayload(double x, double y, double z, BlockPos hitBlock, int data) implements CustomPacketPayload {

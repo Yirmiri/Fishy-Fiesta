@@ -45,7 +45,7 @@ import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
-import net.yirmiri.fishy_fiesta.core.registry.FFPayloads;
+import net.yirmiri.fishy_fiesta.core.init.FFPayloads;
 
 @Environment(EnvType.CLIENT)
 public class FabricFishyFiestaClient implements ClientModInitializer {

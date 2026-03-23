@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.core.registry;
+package net.yirmiri.fishy_fiesta.core.init;
 
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
@@ -13,6 +13,7 @@ import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 public class FFPayloads {
     public static final ResourceLocation PINEAPPLE = FishyFiesta.id("pineapple");
