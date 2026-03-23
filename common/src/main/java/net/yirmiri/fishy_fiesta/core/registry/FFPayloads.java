@@ -11,6 +11,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 
 public class FFPayloads {
@@ -22,7 +23,7 @@ public class FFPayloads {
         Level level = player.level();
 
         if (data == 0) {
-            for(int i = 0; i < 20; ++i) {
+            for (int i = 0; i < 20; ++i) {
                 double d0 = level.random.nextGaussian() * 0.02;
                 double d1 = level.random.nextGaussian() * 0.02;
                 double d2 = level.random.nextGaussian() * 0.02;
@@ -36,6 +37,15 @@ public class FFPayloads {
             }
 
             level.playLocalSound(BlockPos.containing(vec), toPlay, SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
+        } else if (data == 1) {
+
+            for (int i = 0; i < 20; ++i) {
+                double d0 = level.random.nextGaussian() * 0.02;
+                double d1 = level.random.nextGaussian() * 0.02;
+                double d2 = level.random.nextGaussian() * 0.02;
+                level.addParticle(PineappleEntity.PINEAPPLE_POP, vec.x() - d0 * 10.0, (vec.y() + 0.8F) - d1 * 10.0, vec.z() - d2 * 10.0, d0, d1, d2);
+            }
+            level.playLocalSound(BlockPos.containing(vec), FFSounds.PINEAPPLE_SMACK.value(), SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
         }
     }
 }
