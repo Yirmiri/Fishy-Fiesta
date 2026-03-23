@@ -178,6 +178,29 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
                 .add(FFBlocks.SHOCKER.get())
                 .add(FFBlocks.NOVAJELLY_CANDLE.get())
+
+                .add(FFBlocks.PRISTINE_PRISMARINE.get())
+                .add(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get())
+                .add(FFBlocks.PRISTINE_PRISMARINE_SLAB.get())
+
+                .add(FFBlocks.PRISMARINE_TILES.get())
+                .add(FFBlocks.PRISMARINE_TILE_STAIRS.get())
+                .add(FFBlocks.PRISMARINE_TILE_SLAB.get())
+
+                .add(FFBlocks.PRISTINE_DARK_PRISMARINE.get())
+                .add(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get())
+                .add(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get())
+
+                .add(FFBlocks.DARK_PRISMARINE_BRICKS.get())
+                .add(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get())
+                .add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get())
+
+                .add(FFBlocks.DARK_PRISMARINE_TILES.get())
+                .add(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get())
+                .add(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get())
+
+                .add(FFBlocks.PRISMARINE_TILE_WALL.get())
+                .add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -218,6 +241,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.CLEMENT_TETRITE_WALL.get())
                 .add(FFBlocks.ALGID_TETRITE_WALL.get())
                 .add(FFBlocks.TEPID_TETRITE_WALL.get())
+                .add(FFBlocks.PRISMARINE_TILE_WALL.get())
+                .add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get())
         ;
     }
 

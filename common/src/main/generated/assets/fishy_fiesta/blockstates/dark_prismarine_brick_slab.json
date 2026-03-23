@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "fishy_fiesta:block/dark_prismarine_brick_slab"
+    },
+    "type=double": {
+      "model": "fishy_fiesta:block/dark_prismarine_bricks"
+    },
+    "type=top": {
+      "model": "fishy_fiesta:block/dark_prismarine_brick_slab_top"
+    }
+  }
+}

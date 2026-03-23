@@ -173,6 +173,29 @@ public class FFBlocks {
     public static final Supplier<Block> SMOOTH_MURKY_TETRITE_STAIRS = register("smooth_murky_tetrite_stairs", () -> new PublicStairBlock(SMOOTH_MURKY_TETRITE.get().defaultBlockState(), FFProperties.BlockP.TETRITE), true);
     public static final Supplier<Block> SMOOTH_MURKY_TETRITE_SLAB = register("smooth_murky_tetrite_slab", () -> new SlabBlock(FFProperties.BlockP.TETRITE), true);
 
+    //PRISMARINE
+    public static final Supplier<Block> PRISTINE_PRISMARINE = register("pristine_prismarine", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISTINE_PRISMARINE_STAIRS = register("pristine_prismarine_stairs", () -> new PublicStairBlock(PRISTINE_PRISMARINE.get().defaultBlockState(), FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISTINE_PRISMARINE_SLAB = register("pristine_prismarine_slab", () -> new SlabBlock(FFProperties.BlockP.PRISMARINE), true);
+
+    public static final Supplier<Block> PRISMARINE_TILES = register("prismarine_tiles", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISMARINE_TILE_STAIRS = register("prismarine_tile_stairs", () -> new PublicStairBlock(PRISMARINE_TILES.get().defaultBlockState(), FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISMARINE_TILE_SLAB = register("prismarine_tile_slab", () -> new SlabBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISMARINE_TILE_WALL = register("prismarine_tile_wall", () -> new WallBlock(FFProperties.BlockP.PRISMARINE), true);
+
+    public static final Supplier<Block> DARK_PRISMARINE_BRICKS = register("dark_prismarine_bricks", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> DARK_PRISMARINE_BRICK_STAIRS = register("dark_prismarine_brick_stairs", () -> new PublicStairBlock(DARK_PRISMARINE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> DARK_PRISMARINE_BRICK_SLAB = register("dark_prismarine_brick_slab", () -> new SlabBlock(FFProperties.BlockP.PRISMARINE), true);
+
+    public static final Supplier<Block> PRISTINE_DARK_PRISMARINE = register("pristine_dark_prismarine", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISTINE_DARK_PRISMARINE_STAIRS = register("pristine_dark_prismarine_stairs", () -> new PublicStairBlock(PRISTINE_DARK_PRISMARINE.get().defaultBlockState(), FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> PRISTINE_DARK_PRISMARINE_SLAB = register("pristine_dark_prismarine_slab", () -> new SlabBlock(FFProperties.BlockP.PRISMARINE), true);
+
+    public static final Supplier<Block> DARK_PRISMARINE_TILES = register("dark_prismarine_tiles", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> DARK_PRISMARINE_TILE_STAIRS = register("dark_prismarine_tile_stairs", () -> new PublicStairBlock(DARK_PRISMARINE_TILES.get().defaultBlockState(), FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> DARK_PRISMARINE_TILE_SLAB = register("dark_prismarine_tile_slab", () -> new SlabBlock(FFProperties.BlockP.PRISMARINE), true);
+    public static final Supplier<Block> DARK_PRISMARINE_TILE_WALL = register("dark_prismarine_tile_wall", () -> new WallBlock(FFProperties.BlockP.PRISMARINE), true);
+
     //ROE
     public static final Supplier<Block> COD_ROE = register("cod_roe", () -> new RoeBlock(() -> EntityType.COD,
             2, 5, 6000, FFProperties.BlockP.ROE), true);

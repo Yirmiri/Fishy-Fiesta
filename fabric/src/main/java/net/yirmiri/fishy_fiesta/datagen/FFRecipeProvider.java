@@ -496,6 +496,69 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.BONE_MEAL, 3).group("bonemeal")
                 .requires(FFItems.BONE_FISH.get())
                 .unlockedBy(getHasName(FFItems.BONE_FISH.get()), has(FFItems.BONE_FISH.get())).save(exporter);
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILES.get(), Blocks.PRISMARINE_BRICKS);
+
+        stairBuilder(FFBlocks.PRISMARINE_TILE_STAIRS.get(), Ingredient.of(FFBlocks.PRISMARINE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISMARINE_TILES.get()), has(FFBlocks.PRISMARINE_TILES.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILE_SLAB.get(), Ingredient.of(FFBlocks.PRISMARINE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISMARINE_TILES.get()), has(FFBlocks.PRISMARINE_TILES.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.PRISMARINE_TILE_WALL.get(), FFBlocks.PRISMARINE_TILES.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILES.get(), Blocks.PRISMARINE_BRICKS);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILE_STAIRS.get(), FFBlocks.PRISMARINE_TILES.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILE_SLAB.get(), FFBlocks.PRISMARINE_TILES.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISMARINE_TILE_WALL.get(), FFBlocks.PRISMARINE_TILES.get());
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILES.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get());
+
+        stairBuilder(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get(), Ingredient.of(FFBlocks.DARK_PRISMARINE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.DARK_PRISMARINE_TILES.get()), has(FFBlocks.DARK_PRISMARINE_TILES.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILE_SLAB.get(), Ingredient.of(FFBlocks.DARK_PRISMARINE_TILES.get()))
+                .unlockedBy(getHasName(FFBlocks.DARK_PRISMARINE_TILES.get()), has(FFBlocks.DARK_PRISMARINE_TILES.get())).save(exporter);
+
+        wall(exporter, RecipeCategory.DECORATIONS, FFBlocks.DARK_PRISMARINE_TILE_WALL.get(), FFBlocks.DARK_PRISMARINE_TILES.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILES.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get());
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get(), FFBlocks.DARK_PRISMARINE_TILES.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILE_SLAB.get(), FFBlocks.DARK_PRISMARINE_TILES.get(), 2);
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_TILE_WALL.get(), FFBlocks.DARK_PRISMARINE_TILES.get());
+
+        stairBuilder(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get(), Ingredient.of(FFBlocks.PRISTINE_PRISMARINE.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISTINE_PRISMARINE.get()), has(FFBlocks.PRISTINE_PRISMARINE.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_PRISMARINE_SLAB.get(), Ingredient.of(FFBlocks.PRISTINE_PRISMARINE.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISTINE_PRISMARINE.get()), has(FFBlocks.PRISTINE_PRISMARINE.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_PRISMARINE_STAIRS.get(), FFBlocks.PRISTINE_PRISMARINE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_PRISMARINE_SLAB.get(), FFBlocks.PRISTINE_PRISMARINE.get(), 2);
+
+        stairBuilder(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get(), Ingredient.of(FFBlocks.PRISTINE_DARK_PRISMARINE.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISTINE_DARK_PRISMARINE.get()), has(FFBlocks.PRISTINE_DARK_PRISMARINE.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get(), Ingredient.of(FFBlocks.PRISTINE_DARK_PRISMARINE.get()))
+                .unlockedBy(getHasName(FFBlocks.PRISTINE_DARK_PRISMARINE.get()), has(FFBlocks.PRISTINE_DARK_PRISMARINE.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get(), FFBlocks.PRISTINE_DARK_PRISMARINE.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get(), FFBlocks.PRISTINE_DARK_PRISMARINE.get(), 2);
+
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICKS.get(), Blocks.DARK_PRISMARINE);
+
+        stairBuilder(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.DARK_PRISMARINE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.DARK_PRISMARINE_BRICKS.get()), has(FFBlocks.DARK_PRISMARINE_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), Ingredient.of(FFBlocks.DARK_PRISMARINE_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.DARK_PRISMARINE_BRICKS.get()), has(FFBlocks.DARK_PRISMARINE_BRICKS.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICKS.get(), Blocks.DARK_PRISMARINE);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get(), 2);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -529,6 +592,12 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         SimpleCookingRecipeBuilder.smelting(Ingredient.of(FFBlocks.BLUEPETRA_BRICKS.get()), RecipeCategory.BUILDING_BLOCKS, FFBlocks.CRACKED_BLUEPETRA_BRICKS.get(),
                 0.1F, 200).unlockedBy(getHasName(FFBlocks.BLUEPETRA_BRICKS.get()), has(FFBlocks.BLUEPETRA_BRICKS.get())).save(exporter);
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(Blocks.PRISMARINE), RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_PRISMARINE.get(),
+                0.1F, 200).unlockedBy(getHasName(Blocks.PRISMARINE), has(Blocks.PRISMARINE)).save(exporter);
+
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(Blocks.DARK_PRISMARINE), RecipeCategory.BUILDING_BLOCKS, FFBlocks.PRISTINE_DARK_PRISMARINE.get(),
+                0.1F, 200).unlockedBy(getHasName(Blocks.DARK_PRISMARINE), has(Blocks.DARK_PRISMARINE)).save(exporter);
 
         final ImmutableList<ItemLike> ILMENITE_SMELTABLES = ImmutableList.of(FFBlocks.ILMENITE_ORE.get(), FFItems.RAW_ILMENITE.get());
         oreSmelting(exporter, ILMENITE_SMELTABLES, RecipeCategory.MISC, FFItems.ILMENITE_INGOT.get(), 0.4F, 200, "ilmenite");

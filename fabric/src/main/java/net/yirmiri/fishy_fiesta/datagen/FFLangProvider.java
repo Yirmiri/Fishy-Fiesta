@@ -251,6 +251,23 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.ILMENITE_BRICK_SLAB.get(), "Ilmenite Brick Slab");
         build.add(FFBlocks.CHISELED_ILMENITE.get(), "Chiseled Ilmenite");
         build.add(FFBlocks.SHOCKER.get(), "Shocker");
+        build.add(FFBlocks.PRISTINE_PRISMARINE.get(), "Pristine Prismarine");
+        build.add(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get(), "Pristine Prismarine Stairs");
+        build.add(FFBlocks.PRISTINE_PRISMARINE_SLAB.get(), "Pristine Prismarine Slab");
+        build.add(FFBlocks.PRISMARINE_TILES.get(), "Prismarine Tiles");
+        build.add(FFBlocks.PRISMARINE_TILE_STAIRS.get(), "Prismarine Tile Stairs");
+        build.add(FFBlocks.PRISMARINE_TILE_SLAB.get(), "Prismarine Tile Slab");
+        build.add(FFBlocks.PRISMARINE_TILE_WALL.get(), "Prismarine Tile Wall");
+        build.add(FFBlocks.PRISTINE_DARK_PRISMARINE.get(), "Pristine Dark Prismarine");
+        build.add(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get(), "Pristine Dark Prismarine Stairs");
+        build.add(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get(), "Pristine Dark Prismarine Slab");
+        build.add(FFBlocks.DARK_PRISMARINE_TILES.get(), "Dark Prismarine Tiles");
+        build.add(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get(), "Dark Prismarine Tile Stairs");
+        build.add(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get(), "Dark Prismarine Tile Slab");
+        build.add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get(), "Dark Prismarine Tile Wall");
+        build.add(FFBlocks.DARK_PRISMARINE_BRICKS.get(), "Dark Prismarine Bricks");
+        build.add(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), "Dark Prismarine Brick Stairs");
+        build.add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), "Dark Prismarine Brick Slab");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -587,6 +604,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo shocker
         //todo silverfish stuff
         addYT(build, FFBlocks.SILVER_FISH_ROE.get(), "Small soft eggs that will grow into silver fish");
+        //todo prismarine additions
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

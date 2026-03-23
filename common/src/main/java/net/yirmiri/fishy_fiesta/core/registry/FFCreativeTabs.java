@@ -323,6 +323,29 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get());
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get());
 
+                        //PRISMARINE
+                        entry.accept(FFBlocks.PRISTINE_PRISMARINE.get());
+                        entry.accept(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get());
+                        entry.accept(FFBlocks.PRISTINE_PRISMARINE_SLAB.get());
+
+                        entry.accept(FFBlocks.PRISMARINE_TILES.get());
+                        entry.accept(FFBlocks.PRISMARINE_TILE_STAIRS.get());
+                        entry.accept(FFBlocks.PRISMARINE_TILE_SLAB.get());
+                        entry.accept(FFBlocks.PRISMARINE_TILE_WALL.get());
+
+                        entry.accept(FFBlocks.PRISTINE_DARK_PRISMARINE.get());
+                        entry.accept(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get());
+                        entry.accept(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get());
+
+                        entry.accept(FFBlocks.DARK_PRISMARINE_BRICKS.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get());
+
+                        entry.accept(FFBlocks.DARK_PRISMARINE_TILES.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_TILE_WALL.get());
+
                         //CORAL
                         entry.accept(FFBlocks.FLOWER_CORAL_BLOCK.get());
                         entry.accept(FFBlocks.FLOWER_CORAL.get());

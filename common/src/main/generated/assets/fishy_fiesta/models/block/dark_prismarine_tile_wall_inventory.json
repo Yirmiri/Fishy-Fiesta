@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "fishy_fiesta:block/dark_prismarine_tiles"
+  }
+}

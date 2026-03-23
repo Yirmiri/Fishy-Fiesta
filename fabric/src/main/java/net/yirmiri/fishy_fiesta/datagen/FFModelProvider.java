@@ -13,7 +13,6 @@ import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -126,6 +125,28 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.ILMENITE_LAMP.get());
         generator.createAxisAlignedPillarBlock(FFBlocks.ILMENITE_PILLAR.get(), TexturedModel.COLUMN);
         generator.createTrivialCube(FFBlocks.CHISELED_ILMENITE.get());
+
+        BlockModelGenerators.BlockFamilyProvider polishedPrismarine = generator.family(FFBlocks.PRISTINE_PRISMARINE.get());
+        polishedPrismarine.stairs(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get());
+        polishedPrismarine.slab(FFBlocks.PRISTINE_PRISMARINE_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider prismarineTiles = generator.family(FFBlocks.PRISMARINE_TILES.get());
+        prismarineTiles.stairs(FFBlocks.PRISMARINE_TILE_STAIRS.get());
+        prismarineTiles.slab(FFBlocks.PRISMARINE_TILE_SLAB.get());
+        prismarineTiles.wall(FFBlocks.PRISMARINE_TILE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider polishedDarkPrismarine = generator.family(FFBlocks.PRISTINE_DARK_PRISMARINE.get());
+        polishedDarkPrismarine.stairs(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get());
+        polishedDarkPrismarine.slab(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider darkPrismarineTiles = generator.family(FFBlocks.DARK_PRISMARINE_TILES.get());
+        darkPrismarineTiles.stairs(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get());
+        darkPrismarineTiles.slab(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get());
+        darkPrismarineTiles.wall(FFBlocks.DARK_PRISMARINE_TILE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider darkPrismarineBricks = generator.family(FFBlocks.DARK_PRISMARINE_BRICKS.get());
+        darkPrismarineBricks.stairs(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
+        darkPrismarineBricks.slab(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get());
     }
 
     @Override

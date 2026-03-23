@@ -91,6 +91,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE);
         public static final BlockBehaviour.Properties POLISHED_BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.POLISHED_DEEPSLATE);
         public static final BlockBehaviour.Properties BLUEPETRA_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE_BRICKS);
+        public static final BlockBehaviour.Properties PRISMARINE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE);
     }
 
     public static class ItemP {

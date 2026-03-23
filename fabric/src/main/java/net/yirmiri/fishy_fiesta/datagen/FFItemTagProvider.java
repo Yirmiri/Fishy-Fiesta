@@ -119,6 +119,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFBlocks.CLEMENT_TETRITE_WALL.get().asItem())
                 .add(FFBlocks.ALGID_TETRITE_WALL.get().asItem())
                 .add(FFBlocks.TEPID_TETRITE_WALL.get().asItem())
+                .add(FFBlocks.PRISMARINE_TILE_WALL.get().asItem())
+                .add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get().asItem())
         ;
     }
 

@@ -200,6 +200,28 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.NOVAJELLY_TORCH.get());
         dropSelf(FFBlocks.SHOCKER.get());
         dropSelf(FFBlocks.NOVAJELLY_CANDLE.get());
+
+        dropSelf(FFBlocks.PRISTINE_PRISMARINE.get());
+        dropSelf(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get());
+        add(FFBlocks.PRISTINE_PRISMARINE_SLAB.get(), createSlabItemTable(FFBlocks.PRISTINE_PRISMARINE_SLAB.get()));
+
+        dropSelf(FFBlocks.PRISMARINE_TILES.get());
+        dropSelf(FFBlocks.PRISMARINE_TILE_STAIRS.get());
+        add(FFBlocks.PRISMARINE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.PRISMARINE_TILE_SLAB.get()));
+        dropSelf(FFBlocks.PRISMARINE_TILE_WALL.get());
+
+        dropSelf(FFBlocks.PRISTINE_DARK_PRISMARINE.get());
+        dropSelf(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get());
+        add(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get(), createSlabItemTable(FFBlocks.PRISTINE_DARK_PRISMARINE_SLAB.get()));
+
+        dropSelf(FFBlocks.DARK_PRISMARINE_TILES.get());
+        dropSelf(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get());
+        add(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get()));
+        dropSelf(FFBlocks.DARK_PRISMARINE_TILE_WALL.get());
+
+        dropSelf(FFBlocks.DARK_PRISMARINE_BRICKS.get());
+        dropSelf(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
+        add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get()));
     }
 
     private void addDyedRiverRocks() {
