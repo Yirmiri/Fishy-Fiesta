@@ -6,6 +6,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageType;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFDamageTypes {
@@ -19,5 +20,9 @@ public class FFDamageTypes {
 
     public static DamageSource getDamageSource(Level level, ResourceKey<DamageType> type) {
         return new DamageSource(level.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(type));
+    }
+
+    public static DamageSource getDamageSource(Level world, ResourceKey<DamageType> key, Vec3 vec3) {
+        return new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(key), vec3);
     }
 }
