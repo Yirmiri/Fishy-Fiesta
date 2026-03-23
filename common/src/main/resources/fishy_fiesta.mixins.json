@@ -17,6 +17,7 @@
     "client.ItemStackMixin"
   ],
   "client": [
+    "client.AdvancementTabMixin",
     "client.GameRendererMixin",
     "client.ItemRendererMixin",
     "client.ModelBakeryMixin"

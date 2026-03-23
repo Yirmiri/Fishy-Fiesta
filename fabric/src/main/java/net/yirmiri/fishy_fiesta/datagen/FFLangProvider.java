@@ -461,6 +461,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.lava_fishing", "Hot Reels");
         build.add("advancement.fishy_fiesta.lava_fishing.desc", "Attain an obsidian hook to catch fish in molten lava");
 
+        build.add("advancement.fishy_fiesta.ilmenite_golem", "Do Golems Dream of Eternal Sleep?");
+        build.add("advancement.fishy_fiesta.ilmenite_golem.desc", "Construct an ilmenite golem from ilmenite and a pumpkin");
+
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
             String dyeString = StringUtils.capitalize(StringUtils.replace(StringUtils.replace(StringUtils.replace(colors.getName(),

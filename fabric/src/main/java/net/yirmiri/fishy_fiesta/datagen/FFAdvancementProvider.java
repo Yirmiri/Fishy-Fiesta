@@ -232,5 +232,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(obtain_ilmenite)
                 .addCriterion("shocker_block", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SHOCKER.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":shocker_block");
+
+        AdvancementHolder ilmenite_golem = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.ILMENITE_BLOCK.get()),
+                        Component.translatable("advancement.fishy_fiesta.ilmenite_golem"),
+                        Component.translatable("advancement.fishy_fiesta.ilmenite_golem.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(obtain_ilmenite)
+                .addCriterion("ilmenite_golem", IlmeniteGolemAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":ilmenite_golem");
     }
 }
