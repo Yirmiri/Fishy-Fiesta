@@ -39,13 +39,18 @@ public class FFPayloads {
 
             level.playLocalSound(BlockPos.containing(vec), toPlay, SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
         } else if (data == 1) {
-
             for (int i = 0; i < 20; ++i) {
                 double d0 = level.random.nextGaussian() * 0.02;
                 double d1 = level.random.nextGaussian() * 0.02;
                 double d2 = level.random.nextGaussian() * 0.02;
                 level.addParticle(PineappleEntity.PINEAPPLE_POP, vec.x() - d0 * 10.0, (vec.y() + 0.8F) - d1 * 10.0, vec.z() - d2 * 10.0, d0, d1, d2);
+
+                double d3 = level.random.nextGaussian() * 0.02;
+                double d4 = level.random.nextGaussian() * 0.02;
+                double d5 = level.random.nextGaussian() * 0.02;
+                level.addParticle(PineappleEntity.PINEAPPLE_CHUNKS, vec.x() - d3 * 10.0, (vec.y() + 0.8F) - d4 * 10.0, vec.z() - d5 * 10.0, d3, d4, d5);
             }
+
             level.playLocalSound(BlockPos.containing(vec), FFSounds.PINEAPPLE_SMACK.value(), SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
         }
     }

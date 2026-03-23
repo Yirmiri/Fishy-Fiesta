@@ -22,7 +22,9 @@ public class FFDispenserActions {
 
             PineappleEntity grah = new PineappleEntity(blockSource.level(), startCenter.x, startCenter.y, startCenter.z);
             grah.setStartPos(start);
-            grah.setDeltaMovement(new Vec3(direction.getStepX() * 0.25, direction.getStepY() * 0.25, direction.getStepZ() * 0.25));
+            Vec3 defDet = new Vec3(direction.getStepX() * 0.25, direction.getStepY() * 0.25, direction.getStepZ() * 0.25);
+            grah.setDeltaMovement(defDet);
+            grah.setDefaultDelta(defDet);
             blockSource.level().gameEvent(null, GameEvent.PROJECTILE_SHOOT, blockSource.pos());
             blockSource.level().addFreshEntity(grah);
 
