@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
@@ -38,11 +39,13 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
+import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
+import net.yirmiri.fishy_fiesta.core.registry.FFPayloads;
 
 @Environment(EnvType.CLIENT)
 public class FabricFishyFiestaClient implements ClientModInitializer {
@@ -125,6 +128,11 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);
+
+        //CLIENT NETWORKING
+        ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->
+                FFPayloads.areYouReadyKids(payload, context.player())
+        );
     }
 
     public static void registerEvilFish() {

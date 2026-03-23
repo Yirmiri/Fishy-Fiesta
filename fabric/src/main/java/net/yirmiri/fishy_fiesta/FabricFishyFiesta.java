@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper;
 import net.minecraft.tags.BiomeTags;
@@ -29,6 +30,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
+import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -139,5 +141,8 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.SINGLE_CLAM);
+
+        // NETWORKING
+        PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);
     }
 }

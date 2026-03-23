@@ -11,7 +11,6 @@ import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
 
 public class FFDispenserActions {
-
     private static final DefaultDispenseItemBehavior MORE_PIGS = new DefaultDispenseItemBehavior() {
         @Override
         public ItemStack execute(BlockSource blockSource, ItemStack stack) {

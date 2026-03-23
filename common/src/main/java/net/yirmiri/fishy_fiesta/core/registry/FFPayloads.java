@@ -1,0 +1,41 @@
+package net.yirmiri.fishy_fiesta.core.registry;
+
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+
+public class FFPayloads {
+    public static final ResourceLocation PINEAPPLE = FishyFiesta.id("pineapple");
+
+    public static void areYouReadyKids(PineapplePayload payload, LocalPlayer player) {
+        Vec3 vec = new Vec3(payload.x(), payload.y(), payload.z());
+        int data = payload.data();
+        Level level = player.level();
+
+        if (data == 0) {
+            for(int i = 0; i < 20; ++i) {
+                double d0 = level.random.nextGaussian() * 0.02;
+                double d1 = level.random.nextGaussian() * 0.02;
+                double d2 = level.random.nextGaussian() * 0.02;
+                level.addParticle(ParticleTypes.POOF, vec.x() - d0 * 10.0, (vec.y() + 0.8F) - d1 * 10.0, vec.z() - d2 * 10.0, d0, d1, d2);
+            }
+
+            SoundEvent toPlay = SoundEvents.WOOD_BREAK;
+            BlockState of = level.getBlockState(payload.hitBlock());
+            if (!of.isAir()) {
+                toPlay = of.getSoundType().getBreakSound();
+            }
+
+            level.playLocalSound(BlockPos.containing(vec), toPlay, SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
+        }
+    }
+}
