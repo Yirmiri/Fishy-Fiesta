@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 
 public class FFSoundTypes {
@@ -33,5 +34,13 @@ public class FFSoundTypes {
             FFSounds.ILMENITE_CHAIN_PLACE.value(),
             FFSounds.ILMENITE_CHAIN_HIT.value(),
             FFSounds.ILMENITE_CHAIN_FALL.value()
+    );
+
+    public static final SoundType CLOUD = new SoundType(1.0F, 1.0F,
+            SoundEvents.POWDER_SNOW_BREAK,
+            SoundEvents.EMPTY,
+            SoundEvents.POWDER_SNOW_PLACE,
+            SoundEvents.POWDER_SNOW_HIT,
+            SoundEvents.EMPTY
     );
 }
