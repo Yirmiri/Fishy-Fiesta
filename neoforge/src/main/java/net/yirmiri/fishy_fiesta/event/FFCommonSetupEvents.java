@@ -1,6 +1,7 @@
 package net.yirmiri.fishy_fiesta.event;
 
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
+import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.SpawnPlacementTypes;
@@ -16,6 +17,9 @@ import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 import net.neoforged.neoforge.event.village.VillagerTradesEvent;
 import net.neoforged.neoforge.event.village.WandererTradesEvent;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
+import net.neoforged.neoforge.network.registration.HandlerThread;
+import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
@@ -31,10 +35,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
-import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFItems;
-import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
-import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
+import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.core.registry.*;
 
 import java.util.List;
 
@@ -46,6 +48,22 @@ public class FFCommonSetupEvents {
         FFRegistries.NoteBlockInst.FF_GUITAR.soundEvent = FFSounds.ILMENITE_NOTE.getDelegate();
 
         FFRegistries.loadRegistries();
+    }
+
+    @SubscribeEvent
+    public static void networkingSetup(final RegisterPayloadHandlersEvent event) {
+        final PayloadRegistrar reg = event.registrar("FV1").executesOn(HandlerThread.NETWORK);
+
+        // Sanity
+        reg.playToClient(
+                PineapplePayload.ID,
+                PineapplePayload.CODEC,
+                (payload, ctx) -> {
+                    ctx.enqueueWork(() -> {
+                        FFPayloads.areYouReadyKids(payload, (LocalPlayer)ctx.player());
+                    });
+                }
+        );
     }
 
     @SubscribeEvent

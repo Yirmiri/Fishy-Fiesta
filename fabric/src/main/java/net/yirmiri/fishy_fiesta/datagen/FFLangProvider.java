@@ -367,6 +367,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.sea_urchin", "Sea Urchin");
         build.add("entity.fishy_fiesta.novajelly", "Novajelly");
         build.add("entity.fishy_fiesta.silver_fish", "Silver Fish");
+        build.add("entity.fishy_fiesta.pineapple", "Heat-Seeking Pineapple");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -570,7 +571,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo sea glass
         //todo cloud blocks
         //todo kindlefin
-        //todo pineapple stuff
+        addYT(build, FFBlocks.PINEAPPLE.get(), "He can't call me that and get away with it...");
+        addYT(build, FFBlocks.PINEAPPLE_CROWN.get(), "Unfortunately does not make you the ruler of pineapples");
+        addYT(build, FFItems.PINEAPPLE_SLICE.get(), "A delicious slice of juicy, tropical fruit");
         //todo sherd
         //todo sea otter/urchin
         addYT(build, FFItems.SILVER_KEY.get(), "A faintly shimmering key that can open chained crates");

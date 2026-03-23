@@ -14,6 +14,7 @@ public class NeoForgeFishyFiesta {
         FFRegistryAliases.load();
 
         eventBus.addListener(FFCommonSetupEvents::commonSetup);
+        eventBus.addListener(FFCommonSetupEvents::networkingSetup);
         eventBus.addListener(FFCommonSetupEvents::registerEntityAttributes);
         eventBus.addListener(FFCommonSetupEvents::onRegisterSpawnPlacementsEvent);
         eventBus.addListener(NeoForgeItemGroupAdditions::buildCreativeTabs);

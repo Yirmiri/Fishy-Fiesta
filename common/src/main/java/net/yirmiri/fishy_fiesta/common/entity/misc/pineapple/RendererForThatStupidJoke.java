@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.common.entity.misc.pineapple;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.block.BlockRenderDispatcher;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
@@ -57,7 +58,7 @@ public class RendererForThatStupidJoke extends EntityRenderer<PineappleEntity>
                 crown,
                 blockpos,
                 poseStack,
-                buffer.getBuffer(ItemBlockRenderTypes.getMovingBlockRenderType(crown)),
+                buffer.getBuffer(RenderType.cutoutMipped()),
                 false,
                 source,
                 crown.getSeed(entity.getStartPos()), OverlayTexture.NO_OVERLAY
