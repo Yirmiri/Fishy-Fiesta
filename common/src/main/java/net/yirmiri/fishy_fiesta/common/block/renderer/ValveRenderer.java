@@ -43,58 +43,48 @@ public class ValveRenderer implements BlockEntityRenderer<ValveBlockEntity> {
         if (blockState.getBlock() instanceof ValveBlock) {
             VertexConsumer vertexConsumer = buffers.getBuffer(RenderType.entityCutoutNoCull(TEXTURE));
             Direction dir = blockState.getValue(ValveBlock.FACING);
+            boolean upOrDown = (dir.equals(Direction.UP) || dir.equals(Direction.DOWN));
 
-            this.rotate(poseStack, dir);
+            if (upOrDown) poseStack.translate(0.5, 0.5, 0.5);
+            else poseStack.translate(0.5, 0.0, 0.5);
 
-            this.wheel.render(poseStack, vertexConsumer, light, overlay);
+            switch (dir) {
+                case Direction.UP -> poseStack.mulPose(Axis.XP.rotationDegrees(90));
+                case Direction.DOWN -> poseStack.mulPose(Axis.XP.rotationDegrees(-90));
+                case Direction.NORTH -> poseStack.mulPose(Axis.YP.rotationDegrees(0F));
+                case Direction.SOUTH -> poseStack.mulPose(Axis.YP.rotationDegrees(180F));
+                case Direction.EAST -> poseStack.mulPose(Axis.YP.rotationDegrees(-90F));
+                case Direction.WEST -> poseStack.mulPose(Axis.YP.rotationDegrees(90F));
+            }
+
+            if (upOrDown) poseStack.translate(0.0, -2.0, 0.0);
+            else {
+                poseStack.mulPose(Axis.ZP.rotationDegrees(180F));
+                poseStack.translate(0.0, -2.5, 0.0);
+            }
+
             this.base.render(poseStack, vertexConsumer, light, overlay);
+
+            float pre = entity.getTwist() - entity.getDeltaTwist();
+            float twist = entity.getDeltaTwist() + pre * v;
+
+            poseStack.rotateAround(Axis.ZP.rotationDegrees(twist), 0F, 2F, 2F);
+            this.wheel.render(poseStack, vertexConsumer, light, overlay);
         }
         poseStack.popPose();
-    }
-
-    private void rotate(PoseStack stack, Direction dir) {
-        switch (dir) {
-            case Direction.UP: {
-                stack.mulPose(Axis.XP.rotationDegrees(90));
-                break;
-            }
-            case Direction.DOWN: {
-                stack.mulPose(Axis.XP.rotationDegrees(-90));
-                break;
-            }
-            case Direction.NORTH: {
-                stack.translate(0.5F, -1.5F, 0.5F);
-                break;
-            }
-            case Direction.SOUTH: {
-                stack.mulPose(Axis.ZN.rotationDegrees(90));
-                //stack.translate(0.5F, -1.5F, 0.5F);
-                break;
-            }
-            case Direction.EAST: {
-                stack.mulPose(Axis.YN.rotationDegrees(90));
-                stack.translate(0.5F, -0.5F, -0.5F);
-                break;
-            }
-            case Direction.WEST: {
-                stack.mulPose(Axis.YP.rotationDegrees(90));
-                stack.translate(-0.5F, -0.5F, 0.5F);
-                break;
-            }
-        }
     }
 
     public static LayerDefinition getTexModel() {
         MeshDefinition meshdefinition = new MeshDefinition();
         PartDefinition partdefinition = meshdefinition.getRoot();
 
-        PartDefinition wheel = partdefinition.addOrReplaceChild(WHEEL_NAME, CubeListBuilder.create().texOffs(0, 0).addBox(-8.0F, 5.0F, 0.0F, 16.0F, 3.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(0, 5).addBox(-8.0F, -8.0F, 0.0F, 16.0F, 3.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(0, 22).addBox(-5.0F, -5.0F, 1.0F, 10.0F, 10.0F, 0.0F, new CubeDeformation(0.0F))
-                .texOffs(36, 0).addBox(-8.0F, -5.0F, 0.0F, 3.0F, 10.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(24, 10).addBox(5.0F, -5.0F, 0.0F, 3.0F, 10.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 16.0F, 0.0F));
+        PartDefinition wheel = partdefinition.addOrReplaceChild(WHEEL_NAME, CubeListBuilder.create().texOffs(0, 0).addBox(-6.0F, 15.0F, -2.0F, 16.0F, 3.0F, 2.0F, new CubeDeformation(0.0F))
+                .texOffs(0, 5).addBox(-6.0F, 2.0F, -2.0F, 16.0F, 3.0F, 2.0F, new CubeDeformation(0.0F))
+                .texOffs(0, 22).addBox(-3.0F, 5.0F, -1.0F, 10.0F, 10.0F, 0.0F, new CubeDeformation(0.0F))
+                .texOffs(36, 0).addBox(-6.0F, 5.0F, -2.0F, 3.0F, 10.0F, 2.0F, new CubeDeformation(0.0F))
+                .texOffs(24, 10).addBox(7.0F, 5.0F, -2.0F, 3.0F, 10.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(-2.0F, 22.0F, 2.0F));
 
-        PartDefinition base = partdefinition.addOrReplaceChild(BASE_NAME, CubeListBuilder.create().texOffs(0, 10).addBox(-2.0F, -10.0F, 0.0F, 4.0F, 4.0F, 8.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 24.0F, 0.0F));
+        PartDefinition base = partdefinition.addOrReplaceChild(BASE_NAME, CubeListBuilder.create().texOffs(0, 10).addBox(-2.0F, 6.0F, 0.0F, 4.0F, 4.0F, 8.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 24.0F, 0.0F));
 
         return LayerDefinition.create(meshdefinition, 64, 32);
     }

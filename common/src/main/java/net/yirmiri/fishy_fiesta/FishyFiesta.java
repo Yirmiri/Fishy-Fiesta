@@ -26,6 +26,7 @@ public class FishyFiesta {
         FFArmorMaterials.load();
         FFParticles.load();
         FFPotions.load();
+        FFTrades.load();
     }
 
     public static ResourceLocation id(String id) {
