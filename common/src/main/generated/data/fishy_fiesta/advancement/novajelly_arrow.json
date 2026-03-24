@@ -1,0 +1,33 @@
+{
+  "parent": "fishy_fiesta:novajelly",
+  "criteria": {
+    "novajelly_arrow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:novajelly_arrow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.novajelly_arrow.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:novajelly_arrow"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.novajelly_arrow"
+    }
+  },
+  "requirements": [
+    [
+      "novajelly_arrow"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

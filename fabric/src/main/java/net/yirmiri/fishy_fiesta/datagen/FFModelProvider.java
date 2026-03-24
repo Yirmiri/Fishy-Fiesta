@@ -151,6 +151,7 @@ public class FFModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.NOVAJELLY_ARROW.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_KEY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MURKY_KEY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ROSE_KEY.get(), ModelTemplates.FLAT_ITEM);

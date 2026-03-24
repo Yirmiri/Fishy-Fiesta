@@ -559,6 +559,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get(), 2);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.NOVAJELLY_ARROW.get(), 6)
+                .define('#', Items.ARROW).define('X', FFItems.NOVAJELLY.get())
+                .pattern(" # ")
+                .pattern("#X#")
+                .pattern(" # ")
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_ARROW.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

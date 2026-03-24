@@ -229,6 +229,8 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.NOVAJELLY_TORCH.get());
                         entry.accept(FFBlocks.NOVAJELLY_CANDLE.get());
 
+                        entry.accept(FFItems.NOVAJELLY_ARROW.get());
+
                         entry.accept(FFBlocks.SHOCKER.get());
 
                         //MISC

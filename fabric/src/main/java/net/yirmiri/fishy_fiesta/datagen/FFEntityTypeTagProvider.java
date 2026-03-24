@@ -23,6 +23,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
         appendFishyFiestaFishes();
         appendAxolotlHuntTargets();
         appendNotScaryForPufferfish();
+        appendArrows();
     }
 
     private void appendFishyFiestaFishes() {
@@ -60,6 +61,12 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
         getOrCreateTagBuilder(EntityTypeTags.NOT_SCARY_FOR_PUFFERFISH)
                 .add(FFEntities.SEA_OTTER.get())
                 .add(FFEntities.SEA_URCHIN.get())
+        ;
+    }
+
+    private void appendArrows() {
+        getOrCreateTagBuilder(EntityTypeTags.ARROWS)
+                .add(FFEntities.NOVAJELLY_ARROW.get())
         ;
     }
 }

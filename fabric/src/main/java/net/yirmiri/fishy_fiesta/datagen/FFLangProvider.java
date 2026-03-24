@@ -368,6 +368,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
         build.add(FFItems.NOVAJELLY_SPAWN_EGG.get(), "Novajelly Spawn Egg");
         build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
+        build.add(FFItems.NOVAJELLY_ARROW.get(), "Vendetta Arrow");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -385,6 +386,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.novajelly", "Novajelly");
         build.add("entity.fishy_fiesta.silver_fish", "Silver Fish");
         build.add("entity.fishy_fiesta.pineapple", "Heat-Seeking Pineapple");
+        build.add("entity.fishy_fiesta.novajelly_arrow", "Vendetta Arrow");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -403,7 +405,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
 
-        //ADVANCEMENTS
+        //ADVANCEMENTS (selftodo uppercase some words)
         build.add("advancement.fishy_fiesta.root", "Fishy Fiesta");
         build.add("advancement.fishy_fiesta.root.desc", "Teach someone to fish and you feed them for a lifetime");
 
@@ -480,7 +482,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.scarlet_shallows.desc", "Locate and enter a scarlet shallows");
 
         build.add("advancement.fishy_fiesta.feed_otter", "Otterly Adorable");
-        build.add("advancement.fishy_fiesta.feed_otter.desc", "Give a sea otter a shell or urchin to crack open for a reward");
+        build.add("advancement.fishy_fiesta.feed_otter.desc", "Give a sea otter shellfish so it can crack open it and leave a reward");
+
+        build.add("advancement.fishy_fiesta.novajelly_arrow", "It Creeps Ever Closer");
+        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Craft a vendetta arrow, when shot it will seek out targets");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {

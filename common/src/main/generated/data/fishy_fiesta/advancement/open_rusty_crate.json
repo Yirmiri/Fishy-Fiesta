@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:open_crate",
+  "parent": "fishy_fiesta:lava_fishing",
   "criteria": {
     "open_rusty_crate": {
       "trigger": "fishy_fiesta:open_rusty_crate"

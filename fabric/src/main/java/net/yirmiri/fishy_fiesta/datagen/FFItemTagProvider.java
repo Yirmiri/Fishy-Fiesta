@@ -38,6 +38,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendFootArmorEnchantable();
         appendArmorEnchantable();
         appendCandles();
+        appendArrows();
     }
 
     private void appendFishes() {
@@ -201,6 +202,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendRustyCrateKeys() {
         getOrCreateTagBuilder(FFTags.ItemT.RUSTY_CRATE_KEYS)
                 .add(FFItems.ROSE_KEY.get())
+        ;
+    }
+
+    private void appendArrows() {
+        getOrCreateTagBuilder(ItemTags.ARROWS)
+                .add(FFItems.NOVAJELLY_ARROW.get())
         ;
     }
 }

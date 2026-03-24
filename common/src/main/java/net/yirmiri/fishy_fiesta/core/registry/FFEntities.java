@@ -17,6 +17,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly_arrow.NovajellyArrowEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
@@ -37,6 +38,10 @@ public class FFEntities {
     public static final Supplier<EntityType<NovajellyEntity>> NOVAJELLY = register("novajelly", () -> EntityType.Builder.of(NovajellyEntity::new,
             MobCategory.UNDERGROUND_WATER_CREATURE).sized(1.0F, 1.0F).canSpawnFarFromPlayer().clientTrackingRange(16)
             .build(FishyFiesta.MOD_ID + ":" + "novajelly"));
+
+    public static final Supplier<EntityType<NovajellyArrowEntity>> NOVAJELLY_ARROW = register("novajelly_arrow", () ->
+            EntityType.Builder.<NovajellyArrowEntity>of(NovajellyArrowEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F).clientTrackingRange(4).updateInterval(20).build(FishyFiesta.MOD_ID + ":" + "novajelly_arrow"));
 
     //FISH
     public static final Supplier<EntityType<MackerelEntity>> MACKEREL = register("mackerel", () -> EntityType.Builder.of(MackerelEntity::new,

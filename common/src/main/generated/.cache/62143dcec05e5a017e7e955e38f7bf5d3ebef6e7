@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-23T19:54:22.2773567	Fishy Fiesta/Advancements
+// 1.21.1	2026-03-24T01:27:00.4111907	Fishy Fiesta/Advancements
 490ea9ce02de42ff8345c70e497151d139850bd5 data\fishy_fiesta\advancement\obtain_ilmenite.json
 53707ed0a11f67aeb7fefd1028a466c09fce9cd4 data\fishy_fiesta\advancement\obtain_steeltide_pickaxe.json
 06c8d7d65905f7157090a022cf5d3a12dc36c3cf data\fishy_fiesta\advancement\double_fish.json
@@ -19,8 +19,9 @@ d8a4d028896f85b169793472102a05d9a2c3a750 data\fishy_fiesta\advancement\root.json
 33b846910807383b6f017c75b0cdcd41a466df9b data\fishy_fiesta\advancement\fill_ilmenite_bucket.json
 ba1bc22a8ee17adf143689220d337be3949568bc data\fishy_fiesta\advancement\obtain_any_cloud.json
 d9f0ac9ec35646705a31174f7999520d1f75fc06 data\fishy_fiesta\advancement\apply_mold.json
-c6a47784da60eded6704dbec7b81798a09302cbf data\fishy_fiesta\advancement\open_rusty_crate.json
+54b37410849c73879aec7c11140de27d2b0630f0 data\fishy_fiesta\advancement\open_rusty_crate.json
 ec4177d5c38e7d92e099070455501dc98bfb676a data\fishy_fiesta\advancement\hatch_roe_sac.json
 68c98c270b6c7d3f5cc8eb80df6af1d988382189 data\fishy_fiesta\advancement\obtain_all_pearls.json
 0470d86e85f478cf8e7b38eda3a22a4024b99d63 data\fishy_fiesta\advancement\ilmenite_golem.json
+867b12acb8ec35bf9406138429ae8242714560be data\fishy_fiesta\advancement\novajelly_arrow.json
 21ba03fb9bbc75f881c8830488b677777e4faa76 data\fishy_fiesta\advancement\feed_otter.json
