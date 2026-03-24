@@ -32,6 +32,7 @@ public class FFCreativeTabs {
 
                         //IMPORTANT BLOCKS
                         entry.accept(FFBlocks.ANGLING_TABLE.get());
+                        entry.accept(FFBlocks.FISH_PLAQUE.get());
 
                         entry.accept(FFBlocks.CRATE.get());
                         entry.accept(FFBlocks.MOSSY_CRATE.get());

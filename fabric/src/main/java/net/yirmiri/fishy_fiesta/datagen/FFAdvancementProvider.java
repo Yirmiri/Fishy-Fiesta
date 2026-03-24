@@ -294,6 +294,26 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("shock_5_different_entities", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
                 .save(consumer, FishyFiesta.MOD_ID + ":shock_5_different_entities");
 
+        AdvancementHolder follow_false_fish = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ICON_ITEM.get()),
+                        Component.translatable("advancement.fishy_fiesta.follow_false_fish"),
+                        Component.translatable("advancement.fishy_fiesta.follow_false_fish.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(ghost_reef)
+                .addCriterion("follow_false_fish", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":follow_false_fish");
+
+        AdvancementHolder encounter_leviathan = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ICON_ITEM.get()),
+                        Component.translatable("advancement.fishy_fiesta.encounter_leviathan"),
+                        Component.translatable("advancement.fishy_fiesta.encounter_leviathan.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, true))
+                .parent(follow_false_fish)
+                .addCriterion("encounter_leviathan", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":encounter_leviathan");
+
         AdvancementHolder ilmenite_golem = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.ILMENITE_BLOCK.get()),
                         Component.translatable("advancement.fishy_fiesta.ilmenite_golem"),
@@ -313,5 +333,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(lava_fishing)
                 .addCriterion("open_rusty_crate", OpenRustyCrateAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":open_rusty_crate");
+
+        AdvancementHolder fish_plaque = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.FISH_PLAQUE.get()),
+                        Component.translatable("advancement.fishy_fiesta.fish_plaque"),
+                        Component.translatable("advancement.fishy_fiesta.fish_plaque.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(obtain_ilmenite)
+                .addCriterion("fish_plaque", FishPlaqueAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":fish_plaque");
     }
 }

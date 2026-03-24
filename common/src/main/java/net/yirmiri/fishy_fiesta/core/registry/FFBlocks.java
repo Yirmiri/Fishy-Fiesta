@@ -34,6 +34,7 @@ public class FFBlocks {
     public static final Supplier<Block> PINEAPPLE = register("pineapple", () -> new PineappleBlock(FFProperties.BlockP.PINEAPPLE), true);
     public static final Supplier<Block> PINEAPPLE_CROWN = register("pineapple_crown", () -> new PineappleCrownBlock(FFProperties.BlockP.SHORT_GRASS), true);
     public static final Supplier<Block> ANGLING_TABLE = register("angling_table", () -> new AnglingTableBlock(FFProperties.BlockP.TABLE), true);
+    public static final Supplier<Block> FISH_PLAQUE = register("fish_plaque", () -> new FishPlaqueBlock(FFProperties.BlockP.PLAQUE), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);

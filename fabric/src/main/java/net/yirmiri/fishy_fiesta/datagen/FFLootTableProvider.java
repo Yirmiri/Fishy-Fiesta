@@ -34,6 +34,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
     public void generate() {
         HolderLookup.RegistryLookup<Enchantment> registryLookup = registries.lookupOrThrow(Registries.ENCHANTMENT);
 
+        dropSelf(FFBlocks.FISH_PLAQUE.get());
+
         add(FFBlocks.BARNACLES.get(), this::createNormalMultifaceBlockDrops);
 
         dropSelf(FFBlocks.ILMENITE_GRATE.get());

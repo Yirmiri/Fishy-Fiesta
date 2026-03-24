@@ -268,6 +268,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DARK_PRISMARINE_BRICKS.get(), "Dark Prismarine Bricks");
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), "Dark Prismarine Brick Stairs");
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), "Dark Prismarine Brick Slab");
+        build.add(FFBlocks.FISH_PLAQUE.get(), "Fish Plaque");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -479,7 +480,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.shock_5_different_entities", "Reach For the Sun and Burn, Burn, Burn!");
         build.add("advancement.fishy_fiesta.shock_5_different_entities.desc", "Shock five different entities to death with a shocker");
 
-        build.add("advancement.fishy_fiesta.scarlet_shallows", "Scarlet Shallows (temporary name)"); //todo
+        build.add("advancement.fishy_fiesta.scarlet_shallows", "wip name"); //todo
         build.add("advancement.fishy_fiesta.scarlet_shallows.desc", "Locate and enter a scarlet shallows");
 
         build.add("advancement.fishy_fiesta.feed_otter", "Otterly Adorable");
@@ -487,6 +488,15 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.novajelly_arrow", "It Creeps Ever Closer");
         build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Craft a vendetta arrow, when shot it will seek out targets");
+
+        build.add("advancement.fishy_fiesta.follow_false_fish", "Guiding Light");
+        build.add("advancement.fishy_fiesta.follow_false_fish.desc", "Follow the sparkling light, it's too dark to stay alone for long");
+
+        build.add("advancement.fishy_fiesta.encounter_leviathan", "There's Always a Bigger Fish...");
+        build.add("advancement.fishy_fiesta.encounter_leviathan.desc", "Encounter something big.");
+
+        build.add("advancement.fishy_fiesta.fish_plaque", "Today is a Good Morning");
+        build.add("advancement.fishy_fiesta.fish_plaque.desc", "Display a catch on a fish plaque");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -635,6 +645,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo silverfish stuff
         addYT(build, FFBlocks.SILVER_FISH_ROE.get(), "Small soft eggs that will grow into silver fish");
         //todo prismarine additions
+        addYT(build, FFBlocks.FISH_PLAQUE.get(), "Can be used to display various different fishes, however not all");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

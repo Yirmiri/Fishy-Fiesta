@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_tetra": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tetra"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_tetra_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tetra"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_tetra_from_smoking"
+    ]
+  }
+}

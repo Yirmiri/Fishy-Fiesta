@@ -1,0 +1,26 @@
+{
+  "parent": "fishy_fiesta:obtain_ilmenite",
+  "criteria": {
+    "fish_plaque": {
+      "trigger": "fishy_fiesta:fish_plaque"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.fish_plaque.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:fish_plaque"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.fish_plaque"
+    }
+  },
+  "requirements": [
+    [
+      "fish_plaque"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -134,10 +134,10 @@ public class NovajellyCandleBlock extends AbstractCandleBlock implements SimpleW
         p_220688_.addParticle(ParticleTypes.UNDERWATER, p_220689_.x, p_220689_.y, p_220689_.z, 0.0D, 0.0D, 0.0D);
     }
 
-    public BlockState getStateForPlacement(BlockPlaceContext p_152803_) {
-        FluidState fluidstate = p_152803_.getLevel().getFluidState(p_152803_.getClickedPos());
-        boolean flag = fluidstate.getType() == Fluids.WATER;
-        return super.getStateForPlacement(p_152803_).setValue(WATERLOGGED, flag);
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+        return super.getStateForPlacement(ctx)
+                .setValue(WATERLOGGED, ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER);
     }
 
     public FluidState getFluidState(BlockState p_152844_) {

@@ -567,6 +567,12 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_ARROW.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.FISH_PLAQUE.get(), 1)
+                .define('#', ItemTags.PLANKS).define('X', FFItems.ILMENITE_NUGGET.get())
+                .pattern("#X#")
+                .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.FISH_PLAQUE.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -575,6 +581,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.RED_SNAPPER.get(), FFItems.COOKED_RED_SNAPPER.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.CARP.get(), FFItems.COOKED_CARP.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.SANDFISH.get(), FFItems.COOKED_SANDFISH.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.TETRA.get(), FFItems.COOKED_TETRA.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);

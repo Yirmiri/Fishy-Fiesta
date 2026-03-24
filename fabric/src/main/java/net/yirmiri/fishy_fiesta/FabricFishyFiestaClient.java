@@ -13,6 +13,7 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.client.renderer.blockentity.ChestRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
+import net.yirmiri.fishy_fiesta.common.block.renderer.FishPlaqueRenderer;
 import net.yirmiri.fishy_fiesta.common.block.renderer.ValveRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
@@ -92,6 +93,7 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         //BLOCK ENTITY
         BlockEntityRenderers.register(FFBlockEntities.VALVE.get(), ValveRenderer::new);
+        BlockEntityRenderers.register(FFBlockEntities.FISH_PLAQUE.get(), FishPlaqueRenderer::new);
 
         //ENTITY
         EntityRendererRegistry.register(FFEntities.NOVAJELLY.get(), NovajellyRenderer::new);

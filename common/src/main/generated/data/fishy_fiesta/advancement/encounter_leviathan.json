@@ -1,0 +1,27 @@
+{
+  "parent": "fishy_fiesta:follow_false_fish",
+  "criteria": {
+    "encounter_leviathan": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.encounter_leviathan.desc"
+    },
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:icon_item"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.encounter_leviathan"
+    }
+  },
+  "requirements": [
+    [
+      "encounter_leviathan"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-24T01:57:35.290589	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-03-24T04:27:48.8031975	Fishy Fiesta/Block Loot Tables
 3ba208bf074375642226f6f833ea40b3a40ce589 data\fishy_fiesta\loot_table\blocks\pineapple.json
 a93cc84896111ea48e0c0a55276f5fbf6f1b11a1 data\fishy_fiesta\loot_table\blocks\ilmenite_bars.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
@@ -143,6 +143,7 @@ f0fe108139f5f5998b9cc152c508643dc1e549cf data\fishy_fiesta\loot_table\blocks\lig
 8c11abd5c54f557abe83831ec91696c0526532fc data\fishy_fiesta\loot_table\blocks\clement_tetrite_stairs.json
 56e0b827144a3415b02ae5aa769410807ed008f7 data\fishy_fiesta\loot_table\blocks\rose_pearl_block.json
 0e7c7a44415044ff709d324e90c2a051d83655b2 data\fishy_fiesta\loot_table\blocks\algid_tetrite_slab.json
+c59c2bbe00dc871ad2a8bf169fb0bb9b220f9fc2 data\fishy_fiesta\loot_table\blocks\fish_plaque.json
 f3a99b59913ab6c5e6d6ba8f7c7329db92089924 data\fishy_fiesta\loot_table\blocks\tepid_tetrite_stairs.json
 4de0a1bfc403cc4388eb11fd36a47de3c759b2ea data\fishy_fiesta\loot_table\blocks\bluepetra_stairs.json
 76f583fe90c911b884d61c92b47eb5069905befd data\fishy_fiesta\loot_table\blocks\ilmenite_door.json

@@ -9,6 +9,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
+import net.yirmiri.fishy_fiesta.common.block.renderer.FishPlaqueRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
@@ -41,6 +42,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
@@ -128,6 +130,12 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.NOVAJELLY, NovajellyModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);
+    }
+
+
+    @SubscribeEvent
+    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerBlockEntityRenderer(FFBlockEntities.FISH_PLAQUE.get(), FishPlaqueRenderer::new);
     }
 
     @SubscribeEvent

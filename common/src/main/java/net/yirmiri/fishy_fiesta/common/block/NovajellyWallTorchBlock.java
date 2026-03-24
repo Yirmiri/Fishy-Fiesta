@@ -17,6 +17,7 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -57,20 +58,16 @@ public class NovajellyWallTorchBlock extends NovajellyTorchBlock {
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-        BlockState $$1 = this.defaultBlockState();
-        LevelReader $$2 = ctx.getLevel();
-        BlockPos $$3 = ctx.getClickedPos();
-        Direction[] $$4 = ctx.getNearestLookingDirections();
-        Direction[] var6 = $$4;
-        int var7 = $$4.length;
-
-        for (int var8 = 0; var8 < var7; ++var8) {
-            Direction $$5 = var6[var8];
-            if ($$5.getAxis().isHorizontal()) {
-                Direction $$6 = $$5.getOpposite();
-                $$1 = $$1.setValue(FACING, $$6);
-                if ($$1.canSurvive($$2, $$3)) {
-                    return $$1.setValue(WATERLOGGED, Boolean.valueOf(ctx.getLevel().getFluidState(ctx.getClickedPos()).getType() == Fluids.WATER));
+        BlockState blockstate = this.defaultBlockState();
+        LevelReader reader = ctx.getLevel();
+        FluidState state = ctx.getLevel().getFluidState(ctx.getClickedPos());
+        BlockPos blockpos = ctx.getClickedPos();
+        for (Direction direction : ctx.getNearestLookingDirections()) {
+            if (direction.getAxis().isHorizontal()) {
+                Direction direction1 = direction.getOpposite();
+                blockstate = blockstate.setValue(FACING, direction1);
+                if (blockstate.canSurvive(reader, blockpos)) {
+                    return blockstate.setValue(WATERLOGGED, state.getType() == Fluids.WATER);
                 }
             }
         }

@@ -4,7 +4,6 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
@@ -28,11 +27,9 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.yirmiri.fishy_fiesta.common.block.entity.PearlLanternBlockEntity;
 import net.yirmiri.fishy_fiesta.common.block.entity.ValveBlockEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
-import org.jetbrains.annotations.Nullable;
 
 public class ValveBlock extends BaseEntityBlock {
     public static final MapCodec<ValveBlock> CODEC = simpleCodec(ValveBlock::new);
@@ -47,8 +44,15 @@ public class ValveBlock extends BaseEntityBlock {
         );
     }
 
-    @Override protected MapCodec<? extends BaseEntityBlock> codec() { return CODEC; }
-    @Nullable @Override public BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) { return new ValveBlockEntity(blockPos, blockState); }
+    @Override
+    protected MapCodec<? extends BaseEntityBlock> codec() {
+        return CODEC;
+    }
+
+    @Override
+    public BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) {
+        return new ValveBlockEntity(blockPos, blockState);
+    }
 
     @Override
     public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level world, BlockState state, BlockEntityType<T> type) {
