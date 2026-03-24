@@ -1,0 +1,28 @@
+{
+  "parent": "fishy_fiesta:shocker_block",
+  "criteria": {
+    "shock_5_different_entities": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.shock_5_different_entities.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:shocker"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.shock_5_different_entities"
+    }
+  },
+  "requirements": [
+    [
+      "shock_5_different_entities"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

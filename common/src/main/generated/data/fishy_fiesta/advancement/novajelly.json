@@ -1,0 +1,33 @@
+{
+  "parent": "fishy_fiesta:ghost_reef",
+  "criteria": {
+    "novajelly": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:novajelly"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.novajelly.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:novajelly"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.novajelly"
+    }
+  },
+  "requirements": [
+    [
+      "novajelly"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

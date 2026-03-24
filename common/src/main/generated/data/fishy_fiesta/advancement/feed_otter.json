@@ -1,0 +1,26 @@
+{
+  "parent": "fishy_fiesta:scarlet_shallows",
+  "criteria": {
+    "feed_otter": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.feed_otter.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:sea_urchin_bucket"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.feed_otter"
+    }
+  },
+  "requirements": [
+    [
+      "feed_otter"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
