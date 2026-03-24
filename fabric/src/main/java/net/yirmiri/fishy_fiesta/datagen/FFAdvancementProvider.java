@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
 import net.minecraft.advancements.*;
+import net.minecraft.advancements.critereon.ImpossibleTrigger;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.core.HolderLookup;
@@ -107,7 +108,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("hatch_roe_sac", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe_sac");
 
-        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement() //todo update when new fish is added
+        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFItems.GOLDFISH.get()),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish"),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish.desc"),
@@ -223,15 +224,75 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("lava_fishing", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.OBSIDIAN_HOOK.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":lava_fishing");
 
+        AdvancementHolder map_in_a_bottle = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(Items.GLASS_BOTTLE),
+                        Component.translatable("advancement.fishy_fiesta.map_in_a_bottle"),
+                        Component.translatable("advancement.fishy_fiesta.map_in_a_bottle.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("map_in_a_bottle", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":map_in_a_bottle");
+
+        AdvancementHolder scarlet_shallows = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(Items.FILLED_MAP),
+                        Component.translatable("advancement.fishy_fiesta.scarlet_shallows"),
+                        Component.translatable("advancement.fishy_fiesta.scarlet_shallows.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(map_in_a_bottle)
+                .addCriterion("scarlet_shallows", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":scarlet_shallows");
+
+        AdvancementHolder feed_otter = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.SEA_URCHIN_BUCKET.get()),
+                        Component.translatable("advancement.fishy_fiesta.feed_otter"),
+                        Component.translatable("advancement.fishy_fiesta.feed_otter.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(scarlet_shallows)
+                .addCriterion("feed_otter", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":feed_otter");
+
+        AdvancementHolder ghost_reef = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(Items.FILLED_MAP),
+                        Component.translatable("advancement.fishy_fiesta.ghost_reef"),
+                        Component.translatable("advancement.fishy_fiesta.ghost_reef.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(map_in_a_bottle)
+                .addCriterion("ghost_reef", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":ghost_reef");
+
+        AdvancementHolder novajelly = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.NOVAJELLY.get()),
+                        Component.translatable("advancement.fishy_fiesta.novajelly"),
+                        Component.translatable("advancement.fishy_fiesta.novajelly.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(ghost_reef)
+                .addCriterion("novajelly", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.NOVAJELLY.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":novajelly");
+
         AdvancementHolder shocker_block = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.SHOCKER.get()),
                         Component.translatable("advancement.fishy_fiesta.shocker_block"),
                         Component.translatable("advancement.fishy_fiesta.shocker_block.desc"),
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
-                .parent(obtain_ilmenite)
-                .addCriterion("shocker_block", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SHOCKER.get()))
+                .parent(novajelly)
+                .addCriterion("shocker_block", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
                 .save(consumer, FishyFiesta.MOD_ID + ":shocker_block");
+
+        AdvancementHolder shock_5_different_entities = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.SHOCKER.get()),
+                        Component.translatable("advancement.fishy_fiesta.shock_5_different_entities"),
+                        Component.translatable("advancement.fishy_fiesta.shock_5_different_entities.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, true))
+                .parent(shocker_block)
+                .addCriterion("shock_5_different_entities", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":shock_5_different_entities");
 
         AdvancementHolder ilmenite_golem = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.ILMENITE_BLOCK.get()),
@@ -240,7 +301,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
                 .parent(obtain_ilmenite)
-                .addCriterion("ilmenite_golem", IlmeniteGolemAdvancement.TriggerInstance.trigger())
+                .addCriterion("ilmenite_golem", IlmeniteGolemAdvancement.TriggerInstance.trigger()) //todo
                 .save(consumer, FishyFiesta.MOD_ID + ":ilmenite_golem");
     }
 }

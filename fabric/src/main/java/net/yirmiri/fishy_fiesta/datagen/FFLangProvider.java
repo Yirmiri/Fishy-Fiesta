@@ -410,9 +410,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
 
-        build.add("advancement.fishy_fiesta.shocker_block", "Reach For the Sun and Burn, Burn, Burn!");
-        build.add("advancement.fishy_fiesta.shocker_block.desc", "Activate a shocker block and zap something into a fine paste");
-
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "10,000 Leagues Under the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
 
@@ -463,6 +460,27 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.ilmenite_golem", "Do Golems Dream of Eternal Sleep?");
         build.add("advancement.fishy_fiesta.ilmenite_golem.desc", "Construct an ilmenite golem from ilmenite and a pumpkin");
+
+        build.add("advancement.fishy_fiesta.map_in_a_bottle", "'X' Marks the Spot");
+        build.add("advancement.fishy_fiesta.map_in_a_bottle.desc", "Break open a map in a bottle and discover it's mystery");
+
+        build.add("advancement.fishy_fiesta.ghost_reef", "Shocking Discovery");
+        build.add("advancement.fishy_fiesta.ghost_reef.desc", "Locate and enter a ghost reef");
+
+        build.add("advancement.fishy_fiesta.novajelly", "1.1 Volts");
+        build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a novajelly and obtain its shocking, glowing essence");
+
+        build.add("advancement.fishy_fiesta.shocker_block", "Death at 20,000 Volts");
+        build.add("advancement.fishy_fiesta.shocker_block.desc", "Activate a shocker block and zap something into a fine paste");
+
+        build.add("advancement.fishy_fiesta.shock_5_different_entities", "Reach For the Sun and Burn, Burn, Burn!");
+        build.add("advancement.fishy_fiesta.shock_5_different_entities.desc", "Shock five different entities to death with a shocker");
+
+        build.add("advancement.fishy_fiesta.scarlet_shallows", "Scarlet Shallows (temporary name)"); //todo
+        build.add("advancement.fishy_fiesta.scarlet_shallows.desc", "Locate and enter a scarlet shallows");
+
+        build.add("advancement.fishy_fiesta.feed_otter", "Otterly Adorable");
+        build.add("advancement.fishy_fiesta.feed_otter.desc", "Give a sea otter a shell or urchin to crack open for a reward");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
