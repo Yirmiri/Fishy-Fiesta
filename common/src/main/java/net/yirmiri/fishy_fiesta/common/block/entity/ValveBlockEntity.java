@@ -107,7 +107,7 @@ public class ValveBlockEntity extends BlockEntity {
 
     public void setTwisted() {
         this.movementTime = 10;
-        this.cooldown = 40;
+        this.cooldown = 30;
         this.setChanged();
     }
 

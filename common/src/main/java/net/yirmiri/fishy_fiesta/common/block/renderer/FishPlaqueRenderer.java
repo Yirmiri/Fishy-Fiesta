@@ -32,7 +32,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         poseStack.pushPose();
         poseStack.translate(0.5, 0.5, 0.5);
 
-        float rotation = switch (blockEntity.getBlockState().getValue(BlockStateProperties.FACING)) {
+        float rotation = switch (blockEntity.getBlockState().getValue(BlockStateProperties.HORIZONTAL_FACING)) {
             case NORTH -> 180F;
             case WEST -> 90F;
             case EAST -> -90F;

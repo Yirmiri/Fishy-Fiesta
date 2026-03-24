@@ -10,6 +10,7 @@ import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
 import net.yirmiri.fishy_fiesta.common.block.renderer.FishPlaqueRenderer;
+import net.yirmiri.fishy_fiesta.common.block.renderer.ValveRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
@@ -135,6 +136,7 @@ public class NeoForgeFishyFiestaClient {
 
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerBlockEntityRenderer(FFBlockEntities.VALVE.get(), ValveRenderer::new);
         event.registerBlockEntityRenderer(FFBlockEntities.FISH_PLAQUE.get(), FishPlaqueRenderer::new);
     }
 
