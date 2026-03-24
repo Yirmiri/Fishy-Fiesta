@@ -2,6 +2,7 @@ package net.yirmiri.fishy_fiesta;
 
 import net.azurune.runiclib.RunicLib;
 import net.minecraft.resources.ResourceLocation;
+import net.yirmiri.fishy_fiesta.core.init.FFTrades;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
