@@ -5,11 +5,15 @@ import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.particle.FlameParticle;
+import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.client.renderer.blockentity.ChestRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
+import net.yirmiri.fishy_fiesta.common.block.renderer.ValveRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
@@ -42,6 +46,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
@@ -83,6 +88,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         //PARTICLES
         ParticleFactoryRegistry.getInstance().register(FFParticles.NOVA_FLAME.get(), FlameParticle.Provider::new);
+
+        //BLOCK ENTITY
+        BlockEntityRenderers.register(FFBlockEntities.VALVE.get(), ValveRenderer::new);
 
         //ENTITY
         EntityRendererRegistry.register(FFEntities.NOVAJELLY.get(), NovajellyRenderer::new);

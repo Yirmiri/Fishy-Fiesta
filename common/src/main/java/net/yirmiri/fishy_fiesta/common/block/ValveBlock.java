@@ -13,7 +13,11 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.*;
@@ -24,23 +28,31 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.yirmiri.fishy_fiesta.common.block.entity.PearlLanternBlockEntity;
+import net.yirmiri.fishy_fiesta.common.block.entity.ValveBlockEntity;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
+import org.jetbrains.annotations.Nullable;
 
-public class ValveBlock extends Block {
+public class ValveBlock extends BaseEntityBlock {
     public static final MapCodec<ValveBlock> CODEC = simpleCodec(ValveBlock::new);
     public static final DirectionProperty FACING = BlockStateProperties.FACING;
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
-    public static final IntegerProperty POWER = BlockStateProperties.POWER;
-    public static final BooleanProperty POWERED = BlockStateProperties.POWERED;
 
     public ValveBlock(Properties properties) {
         super(properties);
         registerDefaultState(defaultBlockState()
                 .setValue(WATERLOGGED, false)
                 .setValue(FACING, Direction.NORTH)
-                .setValue(POWER, 0)
-                .setValue(POWERED, false)
         );
+    }
+
+    @Override protected MapCodec<? extends BaseEntityBlock> codec() { return CODEC; }
+    @Nullable @Override public BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) { return new ValveBlockEntity(blockPos, blockState); }
+
+    @Override
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level world, BlockState state, BlockEntityType<T> type) {
+        return createTickerHelper(type, FFBlockEntities.VALVE.get(), ValveBlockEntity::tick);
     }
 
     @Override
@@ -101,7 +113,7 @@ public class ValveBlock extends Block {
 
     @Override
     public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
-        int power = state.getValue(POWER);
+        int power = 0;//state.getValue(POWER);
         boolean playerHolding = false;
 
         for (Player player : level.players()) {
@@ -127,7 +139,7 @@ public class ValveBlock extends Block {
             }
         }
 
-        level.setBlock(pos, state.setValue(POWER, power).setValue(POWERED, power > 0), 3);
+        //level.setBlock(pos, state.setValue(POWER, power).setValue(POWERED, power > 0), 3);
         updateNeighbours(state, level, pos);
 
         if (power > 0 || playerHolding) {
@@ -147,40 +159,31 @@ public class ValveBlock extends Block {
     @Override
     protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean isMoving) {
         if (!isMoving && !state.is(newState.getBlock())) {
-            if (state.getValue(POWERED)) {
-                this.updateNeighbours(state, level, pos);
-            }
+            //if (state.getValue(POWERED)) {
+            //    this.updateNeighbours(state, level, pos);
+            //}
             super.onRemove(state, level, pos, newState, isMoving);
         }
     }
 
     @Override
     public int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-        return state.getValue(POWER);
+        //return state.getValue(POWER);
+        return 0;
     }
 
     @Override
     protected int getDirectSignal(BlockState state, BlockGetter blockAccess, BlockPos pos, Direction side) {
-        return state.getValue(POWER);
+        //return state.getValue(POWER);
+        return 0;
     }
 
-    @Override
-    public boolean isSignalSource(BlockState state) {
+    @Override public boolean isSignalSource(BlockState state) {
         return true;
     }
-
-    @Override
-    protected boolean hasAnalogOutputSignal(BlockState state) {
+    @Override protected boolean hasAnalogOutputSignal(BlockState state) {
         return true;
     }
-
-    @Override
-    protected int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos) {
-        return state.getValue(POWER);
-    }
-
-    @Override
-    public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING, POWERED, WATERLOGGED, POWER);
-    }
+    @Override protected int getAnalogOutputSignal(BlockState state, Level world, BlockPos pos) { return 0; }//return state.getValue(POWER); }
+    @Override public void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) { builder.add(FACING, WATERLOGGED); }
 }
