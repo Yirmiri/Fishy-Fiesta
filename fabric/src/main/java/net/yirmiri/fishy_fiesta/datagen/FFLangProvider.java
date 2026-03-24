@@ -301,6 +301,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
         build.add(FFItems.STEELTIDE_PICKAXE.get(), "Steeltide Pickaxe");
         build.add(FFItems.TETRA.get(), "Tetra");
+        build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
         build.add(FFItems.TETRA_BUCKET.get(), "Bucket of Tetra");
         build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
         build.add(FFItems.IRON_HOOK.get(), "Iron Hook");

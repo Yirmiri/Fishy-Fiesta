@@ -156,6 +156,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MURKY_KEY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ROSE_KEY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_TETRA.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));

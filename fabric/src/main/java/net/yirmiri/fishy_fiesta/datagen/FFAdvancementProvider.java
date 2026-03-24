@@ -108,7 +108,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("hatch_roe_sac", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe_sac");
 
-        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement()
+        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement() //TODO add fish here
                 .display(new DisplayInfo(new ItemStack(FFItems.GOLDFISH.get()),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish"),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish.desc"),

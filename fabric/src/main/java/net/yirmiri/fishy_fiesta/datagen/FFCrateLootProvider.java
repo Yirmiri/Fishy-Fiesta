@@ -91,7 +91,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
 
         builder.accept(FFLootTables.MOSSY_METAL_CRATE, LootTable.lootTable()
                 .withPool(LootPool.lootPool() //TREASURE POOL
-                        .add(item(FFItems.SHARP_MOLDING_TEMPLATE.get(), 10, 0))
+                        .add(item(FFItems.ANCHOR_MOLDING_TEMPLATE.get(), 9, 0))
                         .add(item(FFItems.CROWN.get(), 9, 0))
                         .add(item(FFItems.MURKY_PEARL.get(), 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
@@ -124,6 +124,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
 
         builder.accept(FFLootTables.CHAINED_METAL_CRATE, LootTable.lootTable()
                 .withPool(LootPool.lootPool() //TREASURE POOL
+                        .add(item(FFItems.SHARP_MOLDING_TEMPLATE.get(), 9, 0))
                         .add(item(Items.DIAMOND, 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                         .add(item(Items.TRIDENT, 9, 0)

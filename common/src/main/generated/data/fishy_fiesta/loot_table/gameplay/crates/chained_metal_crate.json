@@ -6,6 +6,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "fishy_fiesta:sharp_molding_template",
+          "weight": 9
+        },
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "add": false,

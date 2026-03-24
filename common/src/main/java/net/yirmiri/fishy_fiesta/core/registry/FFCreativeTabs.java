@@ -103,6 +103,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.RED_SNAPPER_SPAWN_EGG.get());
 
                         entry.accept(FFItems.TETRA.get());
+                        entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
 
