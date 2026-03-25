@@ -17,7 +17,7 @@ public class FishPlaqueBlockEntity extends BlockEntity {
         SALMON
     }
 
-    private FishType fishType = FishType.NONE;
+    private FishType fishType = FishType.COD;
     private ItemStack stack = ItemStack.EMPTY;
 
     public void setFishType(FishType type) {

@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.common.block.renderer;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
+import net.azurune.runiclib.RunicLib;
 import net.minecraft.client.model.CodModel;
 import net.minecraft.client.model.SalmonModel;
 import net.minecraft.client.model.geom.ModelLayers;
@@ -28,29 +29,36 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
     @Override
     public void render(FishPlaqueBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource buffer, int light, int overlay) {
         if (blockEntity.getFishType() == FishPlaqueBlockEntity.FishType.NONE) return;
+        Direction facing = blockEntity.getBlockState().getValue(BlockStateProperties.HORIZONTAL_FACING);
 
-        poseStack.pushPose();
-        poseStack.translate(0.5, 0.5, 0.5);
-
-        float rotation = switch (blockEntity.getBlockState().getValue(BlockStateProperties.HORIZONTAL_FACING)) {
-            case NORTH -> 180F;
-            case WEST -> 90F;
-            case EAST -> -90F;
-            default -> 0F;
+        float rotation = switch (facing) {
+            case NORTH -> 270F;
+            case EAST -> 180F;
+            case WEST -> 0F;
+            default -> 90F;
         };
 
+        poseStack.pushPose();
+
+        double x = 0.5 - 0.3 * facing.getStepX();
+        double z = 0.5 - 0.3 * facing.getStepZ();
+
+        poseStack.translate(x, 1.75, z);
+
         poseStack.mulPose(Axis.YP.rotationDegrees(rotation));
-        poseStack.scale(0.7F, 0.7F, 0.7F);
+        poseStack.mulPose(Axis.ZP.rotationDegrees(180F));
+
+        poseStack.translate(0.0, 0.0, -0.1875F);
 
         VertexConsumer consumer;
 
         if (blockEntity.getFishType() == FishPlaqueBlockEntity.FishType.COD) {
-            consumer = buffer.getBuffer(RenderType.entityCutout(ResourceLocation.withDefaultNamespace("textures/entity/fish/cod.png")));
+            consumer = buffer.getBuffer(RenderType.entityCutout(RunicLib.customid("minecraft", "textures/entity/fish/cod.png")));
+            poseStack.translate(0.0, -0.1, 0.0);
             codModel.renderToBuffer(poseStack, consumer, light, overlay);
         }
         if (blockEntity.getFishType() == FishPlaqueBlockEntity.FishType.SALMON) {
-            poseStack.translate(0.0, -0.2, 0.0);
-            consumer = buffer.getBuffer(RenderType.entityCutout(ResourceLocation.withDefaultNamespace("textures/entity/fish/salmon.png")));
+            consumer = buffer.getBuffer(RenderType.entityCutout(RunicLib.customid("minecraft", "textures/entity/fish/salmon.png")));
             salmonModel.renderToBuffer(poseStack, consumer, light, overlay);
         }
         poseStack.popPose();
