@@ -81,7 +81,9 @@ public class FishPlaqueBlock extends HorizontalDirectionalBlock implements Simpl
             if (!blockEntity.isEmpty()) {
                 ItemStack stackResend = blockEntity.getTheItem();
                 blockEntity.setTheItem(ItemStack.EMPTY);
-                popResource(level, pos, stackResend);
+                if (!player.isCreative()) {
+                    popResource(level, pos, stackResend);
+                }
                 change = true;
                 level.playSound(player, player.getX(), player.getY(), player.getZ(), SoundEvents.ITEM_FRAME_REMOVE_ITEM, SoundSource.BLOCKS, 1.0F, 1.0F);
             } else if (!stack.isEmpty() && ITEM_LIST.contains(stack.getItem())) {
