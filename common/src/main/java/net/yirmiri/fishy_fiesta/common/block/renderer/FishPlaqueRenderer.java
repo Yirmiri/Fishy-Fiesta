@@ -70,7 +70,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
 
     private Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> initMap(BlockEntityRendererProvider.Context context) {
         Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> map = Maps.newLinkedHashMap();
-        //Cod
+        //COD
         map.put(Items.COD, new FishRenderAction<Cod, CodModel<Cod>>(
             List.of(new CodModel<>(context.bakeLayer(ModelLayers.COD))),
             (models, layers, plaque, poseStack, buffer, light, overlay) -> {
@@ -79,7 +79,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                 models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
-        //Salmon
+        //SALMON
         map.put(Items.SALMON, new FishRenderAction<Salmon, SalmonModel<Salmon>>(
             List.of(new SalmonModel<>(context.bakeLayer(ModelLayers.SALMON))),
             (models, layers, plaque, poseStack, buffer, light, overlay) -> {
@@ -88,7 +88,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                 models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
-        //Pufferfish
+        //PUFFERFISH
         map.put(Items.PUFFERFISH, new FishRenderAction<Pufferfish, PufferfishBigModel<Pufferfish>>(
             List.of(new PufferfishBigModel<>(context.bakeLayer(ModelLayers.PUFFERFISH_BIG))),
             (models, layers, plaque, poseStack, buffer, light, overlay) -> {
@@ -98,7 +98,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                 models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
-        //Tropical Fish (NEVER MIND GUESS WE'LL FIGURE THIS OUT LATER LMAO)
+        //TROPICAL FISH (NEVER MIND GUESS WE'LL FIGURE THIS OUT LATER LMAO)
         //FishRenderAction<TropicalFish, TropicalFishModelA<TropicalFish>> trop = new FishRenderAction<>(List.of(new TropicalFishModelA<>(context.bakeLayer(ModelLayers.TROPICAL_FISH_LARGE))),
         //        (models, layers, plaque, poseStack, buffer, light, overlay) -> {
         //            VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(ResourceLocation.DEFAULT_NAMESPACE, "textures/entity/fish/tropical_a.png")));

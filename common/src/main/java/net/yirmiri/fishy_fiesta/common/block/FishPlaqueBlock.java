@@ -4,6 +4,8 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.ItemInteractionResult;
@@ -81,11 +83,13 @@ public class FishPlaqueBlock extends HorizontalDirectionalBlock implements Simpl
                 blockEntity.setTheItem(ItemStack.EMPTY);
                 popResource(level, pos, stackResend);
                 change = true;
+                level.playSound(player, player.getX(), player.getY(), player.getZ(), SoundEvents.ITEM_FRAME_REMOVE_ITEM, SoundSource.BLOCKS, 1.0F, 1.0F);
             } else if (!stack.isEmpty() && ITEM_LIST.contains(stack.getItem())) {
                 blockEntity.setTheItem(stack.copyWithCount(1));
                 if (!player.isCreative()) stack.shrink(1);
-                if (player instanceof ServerPlayer server) ((FishPlaqueAdvancement)FFAdvancements.FISH_PLAQUE.get()).trigger(server);
+                if (player instanceof ServerPlayer server) ((FishPlaqueAdvancement) FFAdvancements.FISH_PLAQUE.get()).trigger(server);
                 change = true;
+                level.playSound(player, player.getX(), player.getY(), player.getZ(), SoundEvents.SALMON_FLOP, SoundSource.BLOCKS, 1.0F, 1.0F);
             }
 
             if (change) {
