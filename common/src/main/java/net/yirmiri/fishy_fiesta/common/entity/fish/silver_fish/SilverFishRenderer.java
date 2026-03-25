@@ -25,7 +25,7 @@ public class SilverFishRenderer extends MobRenderer<SilverFishEntity, SilverFish
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
         poseStack.translate(0, 0.38f, 0);
 
-        if (entity.isInWater()) {
+        if (entity.isInWater() || !entity.onGround()) {
             float pitch = entity.getPitch(partialTicks);
             poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
         }

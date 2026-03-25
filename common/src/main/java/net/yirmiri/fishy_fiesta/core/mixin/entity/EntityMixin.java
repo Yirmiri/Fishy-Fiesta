@@ -1,22 +1,25 @@
-package net.yirmiri.fishy_fiesta.core.mixin;
+package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.FishingHook;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Entity.class)
-public class EntityMixin {
-    @Final
-    Entity entity = (Entity) (Object) this;
+public abstract class EntityMixin {
+    @Final Entity entity = (Entity) (Object) this;
+
+    @Shadow public abstract Vec3 getDeltaMovement();
 
     @Inject(method = "isOnFire", at = @At("HEAD"), cancellable = true)
     private void fishyFiesta$noFireWhileLavaFishing(CallbackInfoReturnable<Boolean> cir) {
