@@ -63,18 +63,7 @@ public class FishPlaqueBlock extends HorizontalDirectionalBlock implements Simpl
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
         if (!level.isClientSide) {
             if (level.getBlockEntity(pos) instanceof FishPlaqueBlockEntity blockEntity && !(blockEntity.getFishType() == FishPlaqueBlockEntity.FishType.NONE)) {
-                if (stack.isEmpty()) {
-                    popResource(level, pos, blockEntity.getStack());
-                    blockEntity.setFishType(FishPlaqueBlockEntity.FishType.NONE);
-                }
-                if (stack.getItem() == Items.COD) {
-                    blockEntity.setStack(blockEntity.setStack(stack));
-                    blockEntity.setFishType(FishPlaqueBlockEntity.FishType.COD);
-                }
-                if (stack.getItem() == Items.SALMON) {
-                    blockEntity.setStack(blockEntity.setStack(stack));
-                    blockEntity.setFishType(FishPlaqueBlockEntity.FishType.SALMON);
-                }
+                //pop resource to remove and add here
 
                 blockEntity.setChanged();
                 level.sendBlockUpdated(pos, state, state, 3);
