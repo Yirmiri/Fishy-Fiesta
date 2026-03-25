@@ -568,6 +568,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_ARROW.get())));
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.ILMENITE_ARROW.get(), 2)
+                .define('#', Items.ARROW).define('X', FFItems.ILMENITE_INGOT.get())
+                .pattern(" X ")
+                .pattern("X#X")
+                .pattern(" X ")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_ARROW.get())));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.FISH_PLAQUE.get(), 1)
                 .define('#', ItemTags.PLANKS).define('X', FFItems.ILMENITE_NUGGET.get())
                 .pattern("#X#")

@@ -191,6 +191,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MOON_DIAL.get());
 
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
+                        entry.accept(FFItems.ILMENITE_ARROW.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());
                         ItemStack ilmeniteWaterBucket = new ItemStack(FFItems.ILMENITE_WATER_BUCKET.get()); ilmeniteWaterBucket.set(FFComponents.USES_LEFT.get(), 8); entry.accept(ilmeniteWaterBucket);

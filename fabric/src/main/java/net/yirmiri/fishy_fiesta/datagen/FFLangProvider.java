@@ -371,6 +371,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.NOVAJELLY_SPAWN_EGG.get(), "Novajelly Spawn Egg");
         build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
         build.add(FFItems.NOVAJELLY_ARROW.get(), "Vendetta Arrow");
+        build.add(FFItems.ILMENITE_ARROW.get(), "Ilmenite Arrow");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -646,6 +647,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.SILVER_FISH_ROE.get(), "Small soft eggs that will grow into silver fish");
         //todo prismarine additions
         addYT(build, FFBlocks.FISH_PLAQUE.get(), "Can be used to display various different fishes, however not all");
+        //todo new arrows
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");
