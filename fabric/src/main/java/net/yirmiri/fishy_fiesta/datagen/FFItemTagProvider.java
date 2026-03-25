@@ -208,6 +208,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendArrows() {
         getOrCreateTagBuilder(ItemTags.ARROWS)
                 .add(FFItems.NOVAJELLY_ARROW.get())
+                .add(FFItems.ILMENITE_ARROW.get())
         ;
     }
 }

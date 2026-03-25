@@ -16,6 +16,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEn
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly_arrow.NovajellyArrowEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
@@ -42,6 +43,10 @@ public class FFEntities {
     public static final Supplier<EntityType<NovajellyArrowEntity>> NOVAJELLY_ARROW = register("novajelly_arrow", () ->
             EntityType.Builder.<NovajellyArrowEntity>of(NovajellyArrowEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F).clientTrackingRange(4).updateInterval(20).build(FishyFiesta.MOD_ID + ":" + "novajelly_arrow"));
+
+    public static final Supplier<EntityType<IlmeniteArrowEntity>> ILMENITE_ARROW = register("ilmenite_arrow", () ->
+            EntityType.Builder.<IlmeniteArrowEntity>of(IlmeniteArrowEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F).clientTrackingRange(4).updateInterval(20).build(FishyFiesta.MOD_ID + ":" + "ilmenite_arrow"));
 
     //FISH
     public static final Supplier<EntityType<MackerelEntity>> MACKEREL = register("mackerel", () -> EntityType.Builder.of(MackerelEntity::new,

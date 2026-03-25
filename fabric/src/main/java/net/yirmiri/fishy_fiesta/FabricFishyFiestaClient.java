@@ -37,6 +37,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowEntity;
+import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly_arrow.NovajellyArrowRenderer;
@@ -138,6 +140,7 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
         EntityRendererRegistry.register(FFEntities.PINEAPPLE.get(), RendererForThatStupidJoke::new);
 
         EntityRendererRegistry.register(FFEntities.NOVAJELLY_ARROW.get(), NovajellyArrowRenderer::new);
+        EntityRendererRegistry.register(FFEntities.ILMENITE_ARROW.get(), IlmeniteArrowRenderer::new);
 
         EntityRendererRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);

@@ -50,6 +50,7 @@ public class FFItems {
     //TOOLS
     public static final Supplier<Item> STEELTIDE_PICKAXE = register("steeltide_pickaxe", () -> new SteeltidePickaxeItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
     public static final Supplier<Item> MOON_DIAL = register("moon_dial", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> ILMENITE_ARROW = register("ilmenite_arrow", () -> new IlmeniteArrowItem(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> NOVAJELLY_ARROW = register("novajelly_arrow", () -> new NovajellyArrowItem(FFProperties.ItemP.GENERIC));
 
     //HOOKS
