@@ -26,10 +26,8 @@ public class TetraRenderer extends MobRenderer<TetraEntity, TetraModel<TetraEnti
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
         poseStack.translate(0, 0.38f, 0);
 
-        if (entity.isInWater()) {
-            float pitch = entity.getPitch(partialTicks);
-            poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
-        }
+        float pitch = entity.getPitch(partialTicks);
+        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
 
         if (!entity.isInWater()) {
             poseStack.translate(0.1F, -0.1f, -0.1F);

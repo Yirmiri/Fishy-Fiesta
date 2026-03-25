@@ -1,12 +1,10 @@
-package net.yirmiri.fishy_fiesta.core.mixin;
+package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
-import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.item.KnifeItem;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -19,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LivingEntity.class)
-public abstract class LivingEntityMixin {
+public abstract class LivingEntityMixin extends EntityMixin {
     @Final LivingEntity living = (LivingEntity) (Object) this;
 
     @Inject(at = @At("TAIL"), method = "hurt")

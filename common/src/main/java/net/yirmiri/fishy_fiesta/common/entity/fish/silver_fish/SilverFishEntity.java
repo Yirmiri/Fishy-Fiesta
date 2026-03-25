@@ -35,6 +35,12 @@ public class SilverFishEntity extends AbstractCoolerFish {
     }
 
     @Override
+    public void aiStep() {
+        verticalCollision = false;
+        super.aiStep();
+    }
+
+    @Override
     public int getMaxSchoolSize() {
         return 1;
     }

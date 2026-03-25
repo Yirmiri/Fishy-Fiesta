@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.core.mixin;
+package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
