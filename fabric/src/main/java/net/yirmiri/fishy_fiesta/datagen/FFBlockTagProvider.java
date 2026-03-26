@@ -43,6 +43,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.ILMENITE_CHAIN.get())
                 .add(FFBlocks.GHOSTWEAVE.get())
 
                 .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
