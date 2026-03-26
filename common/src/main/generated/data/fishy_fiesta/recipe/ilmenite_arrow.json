@@ -1,21 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
+  "category": "equipment",
   "key": {
+    "!": {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    },
     "#": {
-      "item": "minecraft:arrow"
+      "item": "minecraft:feather"
     },
     "X": {
       "item": "fishy_fiesta:ilmenite_ingot"
     }
   },
   "pattern": [
-    " X ",
-    "X#X",
-    " X "
+    "X",
+    "!",
+    "#"
   ],
   "result": {
-    "count": 2,
+    "count": 3,
     "id": "fishy_fiesta:ilmenite_arrow"
   }
 }

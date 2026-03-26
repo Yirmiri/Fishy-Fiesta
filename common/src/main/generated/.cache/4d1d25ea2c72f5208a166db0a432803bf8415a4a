@@ -1,9 +1,10 @@
-// 1.21.1	2026-03-25T20:21:23.3342682	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-03-26T03:22:29.8869203	Fishy Fiesta/Tags for minecraft:item
 9bc08c57ef28ef0cdfb3e2f63ccc361b64b90d4e data\minecraft\tags\item\walls.json
 627880c0dc8b6bf6d69bb333563a127b958a439d data\fishy_fiesta\tags\item\moldable.json
 c77ce5b6db1fd96848635a56ae0406b38151c6cd data\minecraft\tags\item\arrows.json
 5ad16c371f800aab73f7604f80b671b12a7047d7 data\fishy_fiesta\tags\item\wooden_crate_keys.json
 b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilmenite_buckets.json
+3b35788f843ab6854979316c348b16010007dbba data\minecraft\tags\item\rails.json
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\trimmable_armor.json
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\enchantable\armor.json
 4e4e315370c895ee3ca2505ddd601397fbcba245 data\minecraft\tags\item\trim_materials.json

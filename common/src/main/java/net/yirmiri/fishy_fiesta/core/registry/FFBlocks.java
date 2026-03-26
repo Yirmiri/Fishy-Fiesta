@@ -35,6 +35,7 @@ public class FFBlocks {
     public static final Supplier<Block> PINEAPPLE_CROWN = register("pineapple_crown", () -> new PineappleCrownBlock(FFProperties.BlockP.SHORT_GRASS), true);
     public static final Supplier<Block> ANGLING_TABLE = register("angling_table", () -> new AnglingTableBlock(FFProperties.BlockP.TABLE), true);
     public static final Supplier<Block> FISH_PLAQUE = register("fish_plaque", () -> new FishPlaqueBlock(FFProperties.BlockP.PLAQUE), true);
+    public static final Supplier<Block> DISTURBANCE_RAIL = register("disturbance_rail", () -> new DisturbanceRailBlock(FFProperties.BlockP.RAIL), true);
 
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);
@@ -93,6 +94,9 @@ public class FFBlocks {
     public static final Supplier<Block> WALL_NOVAJELLY_TORCH = register("wall_novajelly_torch", () -> new NovajellyWallTorchBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WALL_TORCH).dropsLike(NOVAJELLY_TORCH.get()).lightLevel(s -> 12)), false);
     public static final Supplier<Block> NOVAJELLY_CANDLE = register("novajelly_candle", () -> new NovajellyCandleBlock(FFProperties.BlockP.NOVAJELLY_CANDLE), true);
     public static final Supplier<Block> SHOCKER = register("shocker", () -> new ShockerBlock(FFProperties.BlockP.SHOCKER), true);
+
+    //GHOST REEF
+    public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

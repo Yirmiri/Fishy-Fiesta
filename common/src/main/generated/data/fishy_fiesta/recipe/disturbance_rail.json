@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "!": {
+      "item": "minecraft:redstone"
+    },
+    "#": {
+      "item": "fishy_fiesta:ilmenite_ingot"
+    },
+    "X": {
+      "item": "fishy_fiesta:novajelly"
+    }
+  },
+  "pattern": [
+    "#!#",
+    "#X#",
+    "#!#"
+  ],
+  "result": {
+    "count": 6,
+    "id": "fishy_fiesta:disturbance_rail"
+  }
+}

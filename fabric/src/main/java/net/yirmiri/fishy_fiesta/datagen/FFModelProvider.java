@@ -148,6 +148,8 @@ public class FFModelProvider extends FabricModelProvider {
         BlockModelGenerators.BlockFamilyProvider darkPrismarineBricks = generator.family(FFBlocks.DARK_PRISMARINE_BRICKS.get());
         darkPrismarineBricks.stairs(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
         darkPrismarineBricks.slab(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get());
+
+        generator.createActiveRail(FFBlocks.DISTURBANCE_RAIL.get());
     }
 
     @Override

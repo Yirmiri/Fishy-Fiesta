@@ -9,6 +9,7 @@ import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.MultifaceBlock;
 import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
@@ -152,6 +153,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         add(FFBlocks.ILMENITE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.ILMENITE_BRICK_SLAB.get()));
         dropSelf(FFBlocks.CHISELED_ILMENITE.get());
 
+        dropSelf(FFBlocks.DISTURBANCE_RAIL.get());
+
         dropSelf(FFBlocks.SILVER_ENAMELED_GLASS.get());
         dropSelf(FFBlocks.MURKY_ENAMELED_GLASS.get());
         dropSelf(FFBlocks.ROSE_ENAMELED_GLASS.get());
@@ -225,6 +228,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.DARK_PRISMARINE_BRICKS.get());
         dropSelf(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
         add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get()));
+
+        add(FFBlocks.GHOSTWEAVE.get(), block -> createSingleItemTableWithSilkTouch(block, FFBlocks.COLD_THERMOSLATE.get()));
     }
 
     private void addDyedRiverRocks() {

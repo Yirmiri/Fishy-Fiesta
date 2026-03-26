@@ -27,9 +27,9 @@ public abstract class AdvancementTabMixin {
     @Shadow @Final private DisplayInfo display;
     @Shadow @Final private AdvancementWidget root;
 
-    private static final ResourceLocation BACKGROUND = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/background.png");
-    private static final ResourceLocation BACK = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/back.png");
-    private static final ResourceLocation FRONT = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/front.png");
+    private static final ResourceLocation BACKGROUND = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/parallax_background.png");
+    private static final ResourceLocation FAR = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/parallax_far.png");
+    private static final ResourceLocation CLOSE = RunicLib.customid(FishyFiesta.MOD_ID, "textures/gui/advancements/parallax_close.png");
 
     int textureSize = 128;
 
@@ -54,8 +54,8 @@ public abstract class AdvancementTabMixin {
 
         guiGraphics.blit(BACKGROUND, 0, 0, 0, 0, 234, 113, 234, 113);
 
-        drawLayer(guiGraphics, BACK, baseX, baseY, 0.5F);
-        drawLayer(guiGraphics, FRONT, baseX, baseY, 1.0F);
+        drawLayer(guiGraphics, FAR, baseX, baseY, 0.5F);
+        drawLayer(guiGraphics, CLOSE, baseX, baseY, 1.0F);
 
         this.root.drawConnectivity(guiGraphics, baseX, baseY, true);
         this.root.drawConnectivity(guiGraphics, baseX, baseY, false);

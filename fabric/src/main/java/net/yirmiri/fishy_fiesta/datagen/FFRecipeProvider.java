@@ -560,7 +560,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), FFBlocks.DARK_PRISMARINE_BRICKS.get(), 2);
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.NOVAJELLY_ARROW.get(), 6)
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_ARROW.get(), 3)
+                .define('#', Items.FEATHER).define('X', FFItems.ILMENITE_INGOT.get()).define('!', FFItems.ILMENITE_NUGGET.get())
+                .pattern("X")
+                .pattern("!")
+                .pattern("#")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_ARROW.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.NOVAJELLY_ARROW.get(), 6)
                 .define('#', Items.ARROW).define('X', FFItems.NOVAJELLY.get())
                 .pattern(" # ")
                 .pattern("#X#")
@@ -568,19 +576,19 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_ARROW.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.ILMENITE_ARROW.get(), 2)
-                .define('#', Items.ARROW).define('X', FFItems.ILMENITE_INGOT.get())
-                .pattern(" X ")
-                .pattern("X#X")
-                .pattern(" X ")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_ARROW.get())));
-
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.FISH_PLAQUE.get(), 1)
                 .define('#', ItemTags.PLANKS).define('X', FFItems.ILMENITE_NUGGET.get())
-                .pattern("#X#")
+                .pattern("X#X")
                 .unlockedBy(getHasName(FFItems.ILMENITE_NUGGET.get()), has(FFItems.ILMENITE_NUGGET.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.FISH_PLAQUE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, FFBlocks.DISTURBANCE_RAIL.get(), 6)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('X', FFItems.NOVAJELLY.get()).define('!', Items.REDSTONE)
+                .pattern("#!#")
+                .pattern("#X#")
+                .pattern("#!#")
+                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.DISTURBANCE_RAIL.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

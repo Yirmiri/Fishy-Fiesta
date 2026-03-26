@@ -241,6 +241,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.NOVAJELLY_ARROW.get());
 
                         entry.accept(FFBlocks.SHOCKER.get());
+                        entry.accept(FFBlocks.DISTURBANCE_RAIL.get());
+
+                        //GHOST REEF
+                        //entry.accept(FFBlocks.GHOSTWEAVE.get()); todo
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());

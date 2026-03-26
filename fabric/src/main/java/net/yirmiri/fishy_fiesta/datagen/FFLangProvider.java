@@ -270,6 +270,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), "Dark Prismarine Brick Slab");
         build.add(FFBlocks.FISH_PLAQUE.get(), "Fish Plaque");
         build.add(FFBlocks.TILAPIA_ROE.get(), "Tilapia Roe");
+        build.add(FFBlocks.DISTURBANCE_RAIL.get(), "Disturbance Rail");
+        build.add(FFBlocks.GHOSTWEAVE.get(), "Ghostweave");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -488,14 +490,14 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.shock_5_different_entities", "Death at 20,000 Volts");
         build.add("advancement.fishy_fiesta.shock_5_different_entities.desc", "Shock five different entities to death with a shocker");
 
-        build.add("advancement.fishy_fiesta.scarlet_sea", "wip name"); //todo
+        build.add("advancement.fishy_fiesta.scarlet_sea", "[under construction name]"); //todo
         build.add("advancement.fishy_fiesta.scarlet_sea.desc", "Locate and enter a Scarlet Sea");
 
         build.add("advancement.fishy_fiesta.feed_otter", "Otterly Adorable");
         build.add("advancement.fishy_fiesta.feed_otter.desc", "Give a sea otter shellfish so it can crack open it and leave a reward");
 
         build.add("advancement.fishy_fiesta.novajelly_arrow", "It Creeps Ever Closer");
-        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Craft a vendetta arrow, when shot it will seek out targets");
+        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Shoot a vendetta arrow and have it follow a target");
 
         build.add("advancement.fishy_fiesta.follow_false_fish", "Guiding Light");
         build.add("advancement.fishy_fiesta.follow_false_fish.desc", "Follow the sparkling light, it's too dark to stay alone for long");
@@ -505,6 +507,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.fish_plaque", "Today is a Good Morning");
         build.add("advancement.fishy_fiesta.fish_plaque.desc", "Display a catch on a fish plaque");
+
+        build.add("advancement.fishy_fiesta.disturbance_rail", "Locked In");
+        build.add("advancement.fishy_fiesta.disturbance_rail.desc", "Ride over a powered disturbance rail to shock your minecart in place");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -657,6 +662,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo new arrows
         //todo tilapia stuff
         addYT(build, FFBlocks.TILAPIA_ROE.get(), "Small soft eggs that will grow into tilapia");
+        //todo new rail
+        //todo ghost weave and flora
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

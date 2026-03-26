@@ -1,0 +1,26 @@
+{
+  "parent": "fishy_fiesta:novajelly",
+  "criteria": {
+    "disturbance_rail": {
+      "trigger": "fishy_fiesta:disturbance_rail"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.disturbance_rail.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:disturbance_rail"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.disturbance_rail"
+    }
+  },
+  "requirements": [
+    [
+      "disturbance_rail"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -64,6 +64,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties TABLE = BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE);
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(2.0F, 50.0F);
         public static final BlockBehaviour.Properties PLAQUE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).strength(0.5F, 0.5F);
+        public static final BlockBehaviour.Properties RAIL = BlockBehaviour.Properties.ofFullCopy(Blocks.RAIL);
 
         //ILMENITE
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
@@ -86,13 +87,14 @@ public class FFProperties {
 
         //STONES
         public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
-        public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
-        public static final BlockBehaviour.Properties THERMOSLATE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
+        public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE);
+        public static final BlockBehaviour.Properties THERMOSLATE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE);
         public static final BlockBehaviour.Properties TETRITE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
         public static final BlockBehaviour.Properties BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE);
         public static final BlockBehaviour.Properties POLISHED_BLUEPETRA = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.POLISHED_DEEPSLATE);
         public static final BlockBehaviour.Properties BLUEPETRA_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE_BRICKS);
         public static final BlockBehaviour.Properties PRISMARINE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE);
+        public static final BlockBehaviour.Properties GHOSTWEAVE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
     }
 
     public static class ItemP {

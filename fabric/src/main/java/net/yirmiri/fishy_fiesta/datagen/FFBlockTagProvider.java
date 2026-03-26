@@ -38,10 +38,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendTrapdoors();
         appendInsideStepSoundBlocks();
         appendCandles();
+        appendRails();
     }
 
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(FFBlocks.GHOSTWEAVE.get())
+
                 .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
                 .add(FFBlocks.MURKY_ENAMELED_GLASS.get())
                 .add(FFBlocks.ROSE_ENAMELED_GLASS.get())
@@ -377,6 +380,12 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendSand() {
         getOrCreateTagBuilder(BlockTags.SAND)
                 .add(FFBlocks.DUNE_SAND.get())
+        ;
+    }
+
+    private void appendRails() {
+        getOrCreateTagBuilder(BlockTags.RAILS)
+                .add(FFBlocks.DISTURBANCE_RAIL.get())
         ;
     }
 

@@ -39,6 +39,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendArmorEnchantable();
         appendCandles();
         appendArrows();
+        appendRails();
     }
 
     private void appendFishes() {
@@ -210,6 +211,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.ARROWS)
                 .add(FFItems.NOVAJELLY_ARROW.get())
                 .add(FFItems.ILMENITE_ARROW.get())
+        ;
+    }
+
+    private void appendRails() {
+        getOrCreateTagBuilder(ItemTags.RAILS)
+                .add(FFBlocks.DISTURBANCE_RAIL.get().asItem())
         ;
     }
 }

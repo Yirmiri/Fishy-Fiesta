@@ -52,8 +52,6 @@ public class OpenableCrateBlock extends Block {
     @Override
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult result) {
         if (player.getItemInHand(hand).is(itemTag)) {
-
-
             if (!level.isClientSide && level.getServer() != null) {
                 LootParams lootParams = new LootParams.Builder((ServerLevel) level)
                         .withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(pos))

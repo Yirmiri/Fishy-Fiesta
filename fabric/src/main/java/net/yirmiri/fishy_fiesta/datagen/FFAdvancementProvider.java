@@ -246,7 +246,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":feed_otter");
 
         AdvancementHolder ghost_reef = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(Items.FILLED_MAP),
+                .display(new DisplayInfo(new ItemStack(FFBlocks.GHOSTWEAVE.get()),
                         Component.translatable("advancement.fishy_fiesta.ghost_reef"),
                         Component.translatable("advancement.fishy_fiesta.ghost_reef.desc"),
                         Optional.empty(), AdvancementType.TASK,
@@ -272,7 +272,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
                 .parent(novajelly)
-                .addCriterion("novajelly_arrow", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.NOVAJELLY_ARROW.get()))
+                .addCriterion("novajelly_arrow", NovajellyArrowAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":novajelly_arrow");
 
         AdvancementHolder shocker_block = Advancement.Builder.advancement()
@@ -296,7 +296,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":shock_5_different_entities");
 
         AdvancementHolder follow_false_fish = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.ICON_ITEM.get()),
+                .display(new DisplayInfo(new ItemStack(FFBlocks.GHOSTWEAVE.get()),
                         Component.translatable("advancement.fishy_fiesta.follow_false_fish"),
                         Component.translatable("advancement.fishy_fiesta.follow_false_fish.desc"),
                         Optional.empty(), AdvancementType.TASK,
@@ -306,7 +306,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":follow_false_fish");
 
         AdvancementHolder encounter_leviathan = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.ICON_ITEM.get()),
+                .display(new DisplayInfo(new ItemStack(FFBlocks.GHOSTWEAVE.get()),
                         Component.translatable("advancement.fishy_fiesta.encounter_leviathan"),
                         Component.translatable("advancement.fishy_fiesta.encounter_leviathan.desc"),
                         Optional.empty(), AdvancementType.TASK,
@@ -344,5 +344,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(obtain_ilmenite)
                 .addCriterion("fish_plaque", FishPlaqueAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":fish_plaque");
+
+        AdvancementHolder disturbance_rail = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFBlocks.DISTURBANCE_RAIL.get()),
+                        Component.translatable("advancement.fishy_fiesta.disturbance_rail"),
+                        Component.translatable("advancement.fishy_fiesta.disturbance_rail.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(novajelly)
+                .addCriterion("disturbance_rail", DisturbanceRailAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":disturbance_rail");
     }
 }

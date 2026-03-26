@@ -50,16 +50,6 @@ public class IlmeniteArrowEntity extends AbstractArrow {
     }
 
     @Override
-    protected void onHitEntity(EntityHitResult result) {
-        double damage = getDeltaMovement().length() * 2.0;
-
-        damage = Math.min(damage, 12.0);
-
-        result.getEntity().hurt(damageSources().arrow(this, getOwner()), (float) damage);
-        discard();
-    }
-
-    @Override
     protected double getDefaultGravity() {
         return 0.1;
     }

@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.entity.misc.novajelly_arrow;
 
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EntityType;
@@ -12,6 +13,10 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.Vec3;
+import net.yirmiri.fishy_fiesta.common.advancement.NovajellyArrowAdvancement;
+import net.yirmiri.fishy_fiesta.common.advancement.OpenRustyCrateAdvancement;
+import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -108,6 +113,11 @@ public class NovajellyArrowEntity extends AbstractArrow {
     @Override
     protected void onHitEntity(EntityHitResult hitResult) {
         this.playSound(SoundEvents.FIRE_EXTINGUISH, 1.0F, 1.2F / (this.random.nextFloat() * 0.2F + 0.9F));
+
+        if (getOwner() instanceof ServerPlayer serverPlayer) {
+            ((NovajellyArrowAdvancement) FFAdvancements.NOVAJELLY_ARROW.get()).trigger(serverPlayer);
+        }
+
         super.onHitEntity(hitResult);
     }
 }

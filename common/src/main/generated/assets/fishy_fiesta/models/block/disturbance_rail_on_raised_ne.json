@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_rail_raised_ne",
+  "textures": {
+    "rail": "fishy_fiesta:block/disturbance_rail_on"
+  }
+}

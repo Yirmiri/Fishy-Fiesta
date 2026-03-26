@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/rail_flat",
+  "textures": {
+    "rail": "fishy_fiesta:block/disturbance_rail_on"
+  }
+}

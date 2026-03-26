@@ -11,6 +11,7 @@
     "NaturalSpawnerMixin",
     "OceanMonumentStructureMixin",
     "client.ItemStackMixin",
+    "entity.AbstractMinecartMixin",
     "entity.EntityMixin",
     "entity.FishingHookMixin",
     "entity.ItemEntityMixin",

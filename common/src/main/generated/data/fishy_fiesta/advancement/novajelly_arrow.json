@@ -2,14 +2,7 @@
   "parent": "fishy_fiesta:novajelly",
   "criteria": {
     "novajelly_arrow": {
-      "conditions": {
-        "items": [
-          {
-            "items": "fishy_fiesta:novajelly_arrow"
-          }
-        ]
-      },
-      "trigger": "minecraft:inventory_changed"
+      "trigger": "fishy_fiesta:novajelly_arrow"
     }
   },
   "display": {
