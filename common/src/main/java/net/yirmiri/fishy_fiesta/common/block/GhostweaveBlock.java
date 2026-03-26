@@ -23,10 +23,10 @@ public class GhostweaveBlock extends DirectionalBlock {
         return CODEC;
     }
 
-    @Override
-    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-        return super.getStateForPlacement(ctx).setValue(FACING, ctx.getNearestLookingDirection().getOpposite());
-    }
+//    @Override //todo add rotation
+//    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+//        return super.getStateForPlacement(ctx).setValue(FACING, ctx.getNearestLookingDirection().getOpposite());
+//    }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
