@@ -5,6 +5,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.BaseRailBlock;
 import net.minecraft.world.level.block.Block;
@@ -33,7 +34,6 @@ public class DisturbanceRailBlock extends BaseRailBlock {
     protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity) {
         if (!entity.isSteppingCarefully() && entity instanceof LivingEntity living && living.onGround() && !living.isInvulnerable()) {
             living.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.SHOCK), 2.0F);
-            living.playSound(SoundEvents.FIRE_EXTINGUISH, 1.0F, 1.0F);
         }
         super.stepOn(level, pos, state, entity);
     }
