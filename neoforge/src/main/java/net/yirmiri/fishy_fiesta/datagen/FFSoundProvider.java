@@ -10,6 +10,7 @@ import net.neoforged.neoforge.common.data.SoundDefinition;
 import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
+import net.yirmiri.fishy_fiesta.core.registry.FFMusics;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 import java.util.ArrayList;
@@ -95,8 +96,6 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
         add(FFSounds.ILMENITE_CHAIN_STEP, "block/ilmenite_chain", "step1", "step2", "step3", "step4");
         add(FFSounds.ILMENITE_CHAIN_HIT, "block/ilmenite_chain", "step1", "step2", "step3", "step4");
         add(FFSounds.ILMENITE_CHAIN_FALL, "block/ilmenite_chain", "break1", "break2", "break3", "break4");
-
-        add(FFSounds.SCARLET_SEA, "music/biome", "siren");
 
         registerAllDiscoverables();
     }
