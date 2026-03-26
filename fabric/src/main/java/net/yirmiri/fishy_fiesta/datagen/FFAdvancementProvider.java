@@ -225,15 +225,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("map_in_a_bottle", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
                 .save(consumer, FishyFiesta.MOD_ID + ":map_in_a_bottle");
 
-        AdvancementHolder scarlet_shallows = Advancement.Builder.advancement()
+        AdvancementHolder scarlet_sea = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(Items.FILLED_MAP),
-                        Component.translatable("advancement.fishy_fiesta.scarlet_shallows"),
-                        Component.translatable("advancement.fishy_fiesta.scarlet_shallows.desc"),
+                        Component.translatable("advancement.fishy_fiesta.scarlet_sea"),
+                        Component.translatable("advancement.fishy_fiesta.scarlet_sea.desc"),
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
                 .parent(map_in_a_bottle)
-                .addCriterion("scarlet_shallows", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
-                .save(consumer, FishyFiesta.MOD_ID + ":scarlet_shallows");
+                .addCriterion("scarlet_sea", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
+                .save(consumer, FishyFiesta.MOD_ID + ":scarlet_sea");
 
         AdvancementHolder feed_otter = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFItems.SEA_URCHIN_BUCKET.get()),
@@ -241,7 +241,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                         Component.translatable("advancement.fishy_fiesta.feed_otter.desc"),
                         Optional.empty(), AdvancementType.TASK,
                         true, true, false))
-                .parent(scarlet_shallows)
+                .parent(scarlet_sea)
                 .addCriterion("feed_otter", CriteriaTriggers.IMPOSSIBLE.createCriterion(new ImpossibleTrigger.TriggerInstance())) //todo
                 .save(consumer, FishyFiesta.MOD_ID + ":feed_otter");
 

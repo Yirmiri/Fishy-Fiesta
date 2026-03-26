@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:scarlet_shallows",
+  "parent": "fishy_fiesta:scarlet_sea",
   "criteria": {
     "feed_otter": {
       "trigger": "minecraft:impossible"
