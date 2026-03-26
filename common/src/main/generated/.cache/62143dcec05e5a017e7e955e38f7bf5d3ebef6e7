@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-24T21:59:02.150234	Fishy Fiesta/Advancements
+// 1.21.1	2026-03-25T20:05:22.7917801	Fishy Fiesta/Advancements
 490ea9ce02de42ff8345c70e497151d139850bd5 data\fishy_fiesta\advancement\obtain_ilmenite.json
 53707ed0a11f67aeb7fefd1028a466c09fce9cd4 data\fishy_fiesta\advancement\obtain_steeltide_pickaxe.json
 06c8d7d65905f7157090a022cf5d3a12dc36c3cf data\fishy_fiesta\advancement\double_fish.json
@@ -12,7 +12,7 @@ e87a4762a94c27ccb0a3fb1eb3f27c1dd301d414 data\fishy_fiesta\advancement\novajelly
 4d74511a8308317a82a76e5f14063237ef11db9a data\fishy_fiesta\advancement\ghost_reef.json
 81b63b338940da2fabde3ff909a4454a1aedf729 data\fishy_fiesta\advancement\scarlet_shallows.json
 85b0934b0071991a9596224b2917f72d110703aa data\fishy_fiesta\advancement\apply_hook.json
-d9d2b9d862804b16cf070002c6ae5c34f640f1c3 data\fishy_fiesta\advancement\obtain_all_fish.json
+1e8a41b20e551774b478d7e224ebd227daadebb3 data\fishy_fiesta\advancement\obtain_all_fish.json
 fd2bf78279217ccc6f194ea0fd83250778ddc5a0 data\fishy_fiesta\advancement\obtain_ilmenite_boots.json
 c88f626c2ffd46df70e9054eafa51bba2bd6c9e0 data\fishy_fiesta\advancement\lava_fishing.json
 b5edc9a90687479f4d0c4a46109c97974227de44 data\fishy_fiesta\advancement\shock_5_different_entities.json

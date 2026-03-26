@@ -33,6 +33,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyRenderer;
@@ -115,6 +117,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.ILMENITE_ARROW.get(), IlmeniteArrowRenderer::new);
         event.registerEntityRenderer(FFEntities.NOVAJELLY.get(), NovajellyRenderer::new);
         event.registerEntityRenderer(FFEntities.SILVER_FISH.get(), SilverFishRenderer::new);
+        event.registerEntityRenderer(FFEntities.TILAPIA.get(), TilapiaRenderer::new);
     }
 
     @SubscribeEvent
@@ -133,6 +136,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SEA_URCHIN, SeaUrchinModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.NOVAJELLY, NovajellyModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.TILAPIA, TilapiaModel::createBodyLayer);
     }
 
 

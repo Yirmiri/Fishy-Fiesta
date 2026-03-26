@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-24T21:59:02.163428	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-03-25T20:05:22.8077897	Fishy Fiesta/Block Loot Tables
 3ba208bf074375642226f6f833ea40b3a40ce589 data\fishy_fiesta\loot_table\blocks\pineapple.json
 a93cc84896111ea48e0c0a55276f5fbf6f1b11a1 data\fishy_fiesta\loot_table\blocks\ilmenite_bars.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
@@ -120,6 +120,7 @@ e294e48aeb8956d0c8bf8d37df3f4f6b54e3b375 data\fishy_fiesta\loot_table\blocks\gol
 ab76920b441905ba28c0b0d6765d026b90e8751a data\fishy_fiesta\loot_table\blocks\smooth_algid_tetrite.json
 52fb1dfce2b5f5f7c86d8d9766abd6f4b8c1f9c0 data\fishy_fiesta\loot_table\blocks\murky_pearl_block.json
 3a2a5b06e748825c65d44455d077a83e09c171b6 data\fishy_fiesta\loot_table\blocks\puffer_block.json
+c69374cba590681fc885b273ae185af414f5797f data\fishy_fiesta\loot_table\blocks\tilapia_roe.json
 d71347459ec35a16abfc520fea6ef97a7608ae48 data\fishy_fiesta\loot_table\blocks\smooth_algid_tetrite_slab.json
 280590e06eee8be7afa454432a4a47049e82cf75 data\fishy_fiesta\loot_table\blocks\mossy_chiseled_sandstone.json
 eafc72a1f8d5ed7693666f29d3935887323ee82a data\fishy_fiesta\loot_table\blocks\warm_thermoslate_bricks.json

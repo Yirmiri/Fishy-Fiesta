@@ -269,6 +269,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), "Dark Prismarine Brick Stairs");
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), "Dark Prismarine Brick Slab");
         build.add(FFBlocks.FISH_PLAQUE.get(), "Fish Plaque");
+        build.add(FFBlocks.TILAPIA_ROE.get(), "Tilapia Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -372,6 +373,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
         build.add(FFItems.NOVAJELLY_ARROW.get(), "Vendetta Arrow");
         build.add(FFItems.ILMENITE_ARROW.get(), "Ilmenite Arrow");
+        build.add(FFItems.TILAPIA.get(), "Raw Tilapia");
+        build.add(FFItems.COOKED_TILAPIA.get(), "Cooked Tilapia");
+        build.add(FFItems.TILAPIA_BUCKET.get(), "Bucket of Tilapia");
+        build.add(FFItems.TILAPIA_SPAWN_EGG.get(), "Tilapia Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -390,6 +395,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.silver_fish", "Silver Fish");
         build.add("entity.fishy_fiesta.pineapple", "Heat-Seeking Pineapple");
         build.add("entity.fishy_fiesta.novajelly_arrow", "Vendetta Arrow");
+        build.add("entity.fishy_fiesta.ilmenite_arrow", "Ilmenite Arrow");
+        build.add("entity.fishy_fiesta.tilapia", "Tilapia");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -469,16 +476,16 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.map_in_a_bottle", "'X' Marks the Spot");
         build.add("advancement.fishy_fiesta.map_in_a_bottle.desc", "Break open a map in a bottle and discover it's mystery");
 
-        build.add("advancement.fishy_fiesta.ghost_reef", "Shocking Discovery");
+        build.add("advancement.fishy_fiesta.ghost_reef", "The Sound of Silence");
         build.add("advancement.fishy_fiesta.ghost_reef.desc", "Locate and enter a ghost reef");
 
         build.add("advancement.fishy_fiesta.novajelly", "1.1 Volts");
         build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a novajelly and obtain its shocking, glowing essence");
 
-        build.add("advancement.fishy_fiesta.shocker_block", "Death at 20,000 Volts");
+        build.add("advancement.fishy_fiesta.shocker_block", "Shocking Discovery");
         build.add("advancement.fishy_fiesta.shocker_block.desc", "Activate a shocker block and zap something into a fine paste");
 
-        build.add("advancement.fishy_fiesta.shock_5_different_entities", "Reach For the Sun and Burn, Burn, Burn!");
+        build.add("advancement.fishy_fiesta.shock_5_different_entities", "Death at 20,000 Volts");
         build.add("advancement.fishy_fiesta.shock_5_different_entities.desc", "Shock five different entities to death with a shocker");
 
         build.add("advancement.fishy_fiesta.scarlet_shallows", "wip name"); //todo
@@ -648,6 +655,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo prismarine additions
         addYT(build, FFBlocks.FISH_PLAQUE.get(), "Can be used to display various different fishes, however not all");
         //todo new arrows
+        //todo tilapia stuff
+        addYT(build, FFBlocks.TILAPIA_ROE.get(), "Small soft eggs that will grow into tilapia");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

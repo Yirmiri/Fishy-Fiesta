@@ -12,11 +12,8 @@ public class FishyFiestaClient {
             || (Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1);
 
     public static void init() {
-        //ENTITY
-//        RLServices.loadClient().registerEntityRenderer(FFEntities.BASS.get(), BassRenderer::new);
-//        RLServices.loadClient().registerLayerDefinition(FFModelLayers.BASS, BassModel::getTexturedMeshDefinition);
-
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.TILAPIA_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SILVER_FISH_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_LADDER.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_DOOR.get(), RenderType.cutout());

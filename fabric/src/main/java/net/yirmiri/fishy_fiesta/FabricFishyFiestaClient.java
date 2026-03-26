@@ -37,6 +37,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyModel;
@@ -144,6 +146,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.TILAPIA.get(), TilapiaRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.TILAPIA, TilapiaModel::createBodyLayer);
 
         //CLIENT NETWORKING
         ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->

@@ -90,6 +90,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.CARP_ROE.get());
         createRoe(generator, FFBlocks.SANDFISH_ROE.get());
         createRoe(generator, FFBlocks.SILVER_FISH_ROE.get());
+        createRoe(generator, FFBlocks.TILAPIA_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -231,6 +232,12 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.BASS_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.BASS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.TILAPIA.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_TILAPIA.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.TILAPIA_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.TILAPIA_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.TILAPIA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RED_SNAPPER.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_RED_SNAPPER.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RED_SNAPPER_BUCKET.get(), ModelTemplates.FLAT_ITEM);
@@ -245,8 +252,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SILVER_FISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_FISH_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
-        generator.generateFlatItem(FFBlocks.CARBONFIN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.SILVER_FISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.CARBONFIN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMEFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMEFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMEFISH_SPAWN_EGG.get(),

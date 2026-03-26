@@ -103,6 +103,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.RED_SNAPPER_BUCKET.get());
                         entry.accept(FFItems.RED_SNAPPER_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.TILAPIA.get());
+                        entry.accept(FFItems.COOKED_TILAPIA.get());
+                        entry.accept(FFItems.TILAPIA_BUCKET.get());
+                        entry.accept(FFItems.TILAPIA_SPAWN_EGG.get());
+
                         entry.accept(FFItems.TETRA.get());
                         entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
@@ -148,6 +153,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.BASS_ROE.get());
                         entry.accept(FFBlocks.CARP_ROE.get());
                         entry.accept(FFBlocks.RED_SNAPPER_ROE.get());
+                        entry.accept(FFBlocks.TILAPIA_ROE.get());
                         entry.accept(FFBlocks.TETRA_ROE.get());
                         entry.accept(FFBlocks.SANDFISH_ROE.get());
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());

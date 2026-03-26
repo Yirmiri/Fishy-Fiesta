@@ -191,6 +191,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_tilapia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tilapia"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_tropical_fish": {
       "conditions": {
         "items": [
@@ -275,6 +285,9 @@
     ],
     [
       "obtain_silver_fish"
+    ],
+    [
+      "obtain_tilapia"
     ]
   ],
   "sends_telemetry_event": true

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_tilapia_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tilapia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:tilapia"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tilapia"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_tilapia_from_smoking"
+    ]
+  }
+}

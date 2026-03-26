@@ -21,6 +21,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEn
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
@@ -70,6 +71,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.SEA_URCHIN.get(), SeaUrchinEntity.createAttributes().build());
         event.put(FFEntities.NOVAJELLY.get(), NovajellyEntity.createAttributes().build());
         event.put(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes().build());
+        event.put(FFEntities.TILAPIA.get(), TilapiaEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -106,5 +108,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.SILVER_FISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SilverFishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.TILAPIA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                TilapiaEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

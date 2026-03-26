@@ -184,8 +184,14 @@ public class FFItems {
     public static final Supplier<Item> COOKED_SANDFISH = register("cooked_sandfish", () -> new Item(FFProperties.ItemP.COOKED_SANDFISH));
     public static final Supplier<Item> SANDFISH_BUCKET = register("sandfish_bucket", () -> new MobBucketItem(FFEntities.SANDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //BASS
+    public static final Supplier<Item> TILAPIA_SPAWN_EGG = register("tilapia_spawn_egg", () -> new SpawnEggItem(FFEntities.TILAPIA.get(), 0x869a8c, 0xcfd2bc, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> TILAPIA = register("tilapia", () -> new Item(FFProperties.ItemP.TILAPIA));
+    public static final Supplier<Item> COOKED_TILAPIA = register("cooked_tilapia", () -> new Item(FFProperties.ItemP.COOKED_TILAPIA));
+    public static final Supplier<Item> TILAPIA_BUCKET = register("tilapia_bucket", () -> new MobBucketItem(FFEntities.TILAPIA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     //DR ZEUS FISH!!
-    public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), new Color(227, 164, 246).getRGB(), new Color(219, 38, 232).getRGB(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), 0xa96580, 0xd7b667, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
     public static final Supplier<Item> DRZEUS_BUCKET = register("drzeus_bucket", () -> new MobBucketItem(FFEntities.DRZEUS.get(), Fluids.WATER, SoundEvents.LIGHTNING_BOLT_THUNDER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 

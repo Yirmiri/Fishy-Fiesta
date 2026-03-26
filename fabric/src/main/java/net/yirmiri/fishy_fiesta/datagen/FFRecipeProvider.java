@@ -590,6 +590,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.CARP.get(), FFItems.COOKED_CARP.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.SANDFISH.get(), FFItems.COOKED_SANDFISH.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.TETRA.get(), FFItems.COOKED_TETRA.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.TILAPIA.get(), FFItems.COOKED_TILAPIA.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
@@ -606,6 +607,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SILVER_FISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.CARBONFIN_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.AMEFISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.TILAPIA_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
     }
 
     public void smelting(RecipeOutput exporter) {

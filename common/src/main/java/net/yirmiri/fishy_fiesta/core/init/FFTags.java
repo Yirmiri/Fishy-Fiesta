@@ -80,6 +80,7 @@ public class FFTags {
         public static final TagKey<Biome> RED_SNAPPER_SPAWNS_IN = create("red_snapper_spawns_in");
         public static final TagKey<Biome> CARP_SPAWNS_IN = create("carp_spawns_in");
         public static final TagKey<Biome> SANDFISH_SPAWNS_IN = create("sandfish_spawns_in");
+        public static final TagKey<Biome> TILAPIA_SPAWNS_IN = create("tilapia_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

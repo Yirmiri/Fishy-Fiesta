@@ -19,4 +19,5 @@ public class FFModelLayers {
     public static final ModelLayerLocation SEA_URCHIN = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "sea_urchin"), "main");
     public static final ModelLayerLocation NOVAJELLY = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "novajelly"), "main");
     public static final ModelLayerLocation SILVER_FISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "silver_fish"), "main");
+    public static final ModelLayerLocation TILAPIA = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "tilapia"), "main");
 }
