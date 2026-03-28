@@ -32,7 +32,7 @@ public class DisturbanceRailBlock extends BaseRailBlock {
 
     @Override
     protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity) {
-        if (!entity.isSteppingCarefully() && entity instanceof LivingEntity living && living.onGround() && !living.isInvulnerable()) {
+        if (!entity.isSteppingCarefully() && state.getValue(POWERED) && entity instanceof LivingEntity living && living.onGround() && !living.isInvulnerable()) {
             living.hurt(FFDamageTypes.getDamageSource(level, FFDamageTypes.SHOCK), 2.0F);
         }
         super.stepOn(level, pos, state, entity);

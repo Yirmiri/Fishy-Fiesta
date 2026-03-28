@@ -85,7 +85,7 @@ public class OpenableCrateBlock extends Block {
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
         } else {
             RandomSource random = level.getRandom();
-            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM_FAIL, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
+            //level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.VAULT_INSERT_ITEM_FAIL, SoundSource.BLOCKS, 0.8F, 0.8F + random.nextFloat() * 0.2F);
         }
         return super.useItemOn(stack, state, level, pos, player, hand, result);
     }
