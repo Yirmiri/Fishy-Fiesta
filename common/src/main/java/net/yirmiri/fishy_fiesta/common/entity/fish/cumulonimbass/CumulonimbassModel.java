@@ -57,9 +57,6 @@ public class CumulonimbassModel<T extends CumulonimbassEntity> extends EntityMod
 
         this.right_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.1F * ageInTicks) - 0.7854F;
         this.left_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.1F * ageInTicks) + 0.7854F;
-
-        this.right_fin.xRot = -speedFactor * 0.2F * -Mth.sin(0.1F * ageInTicks) - 0.7854F;
-        this.left_fin.xRot = -speedFactor * 0.2F * Mth.sin(0.1F * ageInTicks) + 0.7854F;
     }
 
     @Override

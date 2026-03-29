@@ -79,7 +79,7 @@ public class FFEntities {
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.55F, 0.35F).build(FishyFiesta.MOD_ID + ":" + "amefish"));
 
     public static final Supplier<EntityType<CarpEntity>> CARP = register("carp", () -> EntityType.Builder.of(CarpEntity::new,
-            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.7F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "carp"));
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.7F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "carp"));
 
     public static final Supplier<EntityType<SandfishEntity>> SANDFISH = register("sandfish", () -> EntityType.Builder.of(SandfishEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "sandfish"));

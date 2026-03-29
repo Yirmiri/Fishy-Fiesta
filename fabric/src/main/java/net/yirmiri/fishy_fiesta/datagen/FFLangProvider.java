@@ -498,7 +498,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.map_in_a_bottle.desc", "Break open a map in a bottle and discover it's mystery");
 
         build.add("advancement.fishy_fiesta.ghost_reef", "The Sound of Silence");
-        build.add("advancement.fishy_fiesta.ghost_reef.desc", "Locate and enter a Ghost Reef");
+        build.add("advancement.fishy_fiesta.ghost_reef.desc", "Locate and enter The Deep End");
 
         build.add("advancement.fishy_fiesta.novajelly", "1.1 Volts");
         build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a novajelly and obtain its shocking, glowing essence");
