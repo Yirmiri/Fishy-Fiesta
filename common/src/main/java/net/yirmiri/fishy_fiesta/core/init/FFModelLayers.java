@@ -21,4 +21,7 @@ public class FFModelLayers {
     public static final ModelLayerLocation SILVER_FISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "silver_fish"), "main");
     public static final ModelLayerLocation TILAPIA = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "tilapia"), "main");
     public static final ModelLayerLocation MAGMAFIN = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "magmafin"), "main");
+    public static final ModelLayerLocation SLIMEFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "slimefish"), "main");
+    public static final ModelLayerLocation STRATUSPAWN = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "stratuspawn"), "main");
+    public static final ModelLayerLocation CUMULONIMBASS = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "cumulonimbass"), "main");
 }

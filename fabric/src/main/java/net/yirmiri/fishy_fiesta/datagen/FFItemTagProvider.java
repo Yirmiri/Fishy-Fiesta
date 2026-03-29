@@ -61,6 +61,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_FISH.get())
                 .add(FFItems.TILAPIA.get())
                 .add(FFItems.MAGMAFIN.get())
+                .add(FFItems.SLIMEFISH.get())
+                .add(FFItems.CUMULONIMBASS.get())
+                .add(FFItems.STRATUSPAWN.get())
         ;
     }
 

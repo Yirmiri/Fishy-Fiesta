@@ -71,6 +71,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_cumulonimbass": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:cumulonimbass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_goldfish": {
       "conditions": {
         "items": [
@@ -176,6 +186,26 @@
         "items": [
           {
             "items": "fishy_fiesta:silver_fish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_slimefish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:slimefish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_stratuspawn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:stratuspawn"
           }
         ]
       },
@@ -288,6 +318,15 @@
     ],
     [
       "obtain_tilapia"
+    ],
+    [
+      "obtain_slimefish"
+    ],
+    [
+      "obtain_cumulonimbass"
+    ],
+    [
+      "obtain_stratuspawn"
     ]
   ],
   "sends_telemetry_event": true

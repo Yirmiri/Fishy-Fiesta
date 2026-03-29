@@ -3,7 +3,18 @@
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "entries": [],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:stratuspawn",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:cumulonimbass",
+          "weight": 45
+        }
+      ],
       "rolls": 1.0
     }
   ]

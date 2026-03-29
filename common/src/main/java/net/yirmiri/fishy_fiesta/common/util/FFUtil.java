@@ -50,15 +50,11 @@ public class FFUtil {
         } else {
             if (level.dimension() == Level.OVERWORLD) { //make tag maybe?
                 if (skyLayer) {
-                    return FFLootTables.CAVERN_FISHING; //TODO change when i add sky fishing
+                    return FFLootTables.SKY_FISHING;
                 }
 
-                if (cavernLayer) {
+                if (cavernLayer || deepslateLayer) {
                     return FFLootTables.CAVERN_FISHING;
-                }
-
-                if (deepslateLayer) {
-                    return FFLootTables.CAVERN_FISHING; //TODO change when i add deepslate fishing,,, actually maybe not idk, if i do i have to update moon dial
                 }
             }
         }

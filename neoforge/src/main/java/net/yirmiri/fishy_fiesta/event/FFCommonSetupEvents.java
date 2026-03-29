@@ -14,6 +14,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
@@ -21,6 +22,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
@@ -74,10 +77,16 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes().build());
         event.put(FFEntities.TILAPIA.get(), TilapiaEntity.createAttributes().build());
         event.put(FFEntities.MAGMAFIN.get(), MagmafinEntity.createAttributes().build());
+        event.put(FFEntities.SLIMEFISH.get(), SlimefishEntity.createAttributes().build());
+        event.put(FFEntities.CUMULONIMBASS.get(), CumulonimbassEntity.createAttributes().build());
+        event.put(FFEntities.STRATUSPAWN.get(), StratuspawnEntity.createAttributes().build());
     }
 
     @SubscribeEvent
     public static void onRegisterSpawnPlacementsEvent(RegisterSpawnPlacementsEvent event) {
+        event.register(FFEntities.SLIMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                SlimefishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
         event.register(FFEntities.NOVAJELLY.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 NovajellyEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
 
@@ -116,5 +125,11 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.MAGMAFIN.get(), SpawnPlacementTypes.IN_LAVA, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 MagmafinEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.CUMULONIMBASS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                CumulonimbassEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.STRATUSPAWN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                StratuspawnEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

@@ -11,8 +11,8 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 24.0,
-                "min": 12.0
+                "max": 32.0,
+                "min": 22.0
               },
               "function": "minecraft:set_count"
             }
@@ -28,8 +28,8 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 24.0,
-                "min": 12.0
+                "max": 26.0,
+                "min": 16.0
               },
               "function": "minecraft:set_count"
             }
@@ -45,8 +45,8 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 24.0,
-                "min": 12.0
+                "max": 26.0,
+                "min": 16.0
               },
               "function": "minecraft:set_count"
             }
@@ -103,7 +103,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:name_tag",
-          "weight": 20
+          "weight": 9
         },
         {
           "type": "minecraft:item",
@@ -115,7 +115,7 @@
           ],
           "name": "minecraft:book",
           "quality": 1,
-          "weight": 16
+          "weight": 14
         },
         {
           "type": "minecraft:item",
@@ -140,7 +140,7 @@
             }
           ],
           "name": "minecraft:fishing_rod",
-          "weight": 16
+          "weight": 14
         },
         {
           "type": "minecraft:item",
@@ -165,7 +165,7 @@
             }
           ],
           "name": "minecraft:bow",
-          "weight": 16
+          "weight": 14
         }
       ],
       "rolls": 1.0

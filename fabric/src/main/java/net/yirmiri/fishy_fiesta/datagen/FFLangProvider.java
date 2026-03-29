@@ -273,6 +273,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DISTURBANCE_RAIL.get(), "Disturbance Rail");
         build.add(FFBlocks.GHOSTWEAVE.get(), "Ghostweave");
         build.add(FFBlocks.MAGMAFIN_ROE.get(), "Magmafin Roe");
+        build.add(FFBlocks.SLIMEFISH_ROE.get(), "Slimefish Roe");
+        build.add(FFBlocks.CUMULONIMBASS_ROE.get(), "Cumulonimbass Roe");
+        build.add(FFBlocks.STRATUSPAWN_ROE.get(), "Stratuspawn Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -382,6 +385,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.TILAPIA_SPAWN_EGG.get(), "Tilapia Spawn Egg");
         build.add(FFItems.MAGMAFIN_BUCKET.get(), "Bucket of Magmafin");
         build.add(FFItems.MAGMAFIN_SPAWN_EGG.get(), "Magmafin Spawn Egg");
+        build.add(FFItems.SLIMEFISH.get(), "Slimefish");
+        build.add(FFItems.SLIMEFISH_BUCKET.get(), "Bucket of Slimefish");
+        build.add(FFItems.SLIMEFISH_SPAWN_EGG.get(), "Slimefish Spawn Egg");
+        build.add(FFItems.STRATUSPAWN.get(), "Stratuspawn");
+        build.add(FFItems.STRATUSPAWN_BUCKET.get(), "Bucket of Stratuspawn");
+        build.add(FFItems.STRATUSPAWN_SPAWN_EGG.get(), "Stratuspawn Spawn Egg");
+        build.add(FFItems.CUMULONIMBASS.get(), "Cumulonimbass");
+        build.add(FFItems.CUMULONIMBASS_BUCKET.get(), "Bucket of Cumulonimbass");
+        build.add(FFItems.CUMULONIMBASS_SPAWN_EGG.get(), "Cumulonimbass Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -403,6 +415,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.ilmenite_arrow", "Ilmenite Arrow");
         build.add("entity.fishy_fiesta.tilapia", "Tilapia");
         build.add("entity.fishy_fiesta.magmafin", "Magmafin");
+        build.add("entity.fishy_fiesta.slimefish", "Slimefish");
+        build.add("entity.fishy_fiesta.stratuspawn", "Stratuspawn");
+        build.add("entity.fishy_fiesta.cumulonimbass", "Cumulonimbass");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -670,6 +685,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo ghost weave and flora
         //todo magmafin
         addYT(build, FFBlocks.MAGMAFIN_ROE.get(), "Small soft eggs that will grow into magmafin");
+        //todo slimefish
+        addYT(build, FFBlocks.SLIMEFISH_ROE.get(), "Small soft eggs that will grow into slimefish");
+        //todo cumulonimbass
+        addYT(build, FFBlocks.CUMULONIMBASS_ROE.get(), "Small soft eggs that will grow into cumulonimbass");
+        //todo stratuspawn
+        addYT(build, FFBlocks.STRATUSPAWN_ROE.get(), "Small soft eggs that will grow into stratuspawn");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

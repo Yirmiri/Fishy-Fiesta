@@ -8,6 +8,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
@@ -16,6 +17,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowEntity;
@@ -92,6 +95,15 @@ public class FFEntities {
 
     public static final Supplier<EntityType<MagmafinEntity>> MAGMAFIN = register("magmafin", () -> EntityType.Builder.of(MagmafinEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.75F, 0.45F).build(FishyFiesta.MOD_ID + ":" + "magmafin"));
+
+    public static final Supplier<EntityType<SlimefishEntity>> SLIMEFISH = register("slimefish", () -> EntityType.Builder.of(SlimefishEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "slimefish"));
+
+    public static final Supplier<EntityType<CumulonimbassEntity>> CUMULONIMBASS = register("cumulonimbass", () -> EntityType.Builder.of(CumulonimbassEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.7F, 0.6F).build(FishyFiesta.MOD_ID + ":" + "cumulonimbass"));
+
+    public static final Supplier<EntityType<StratuspawnEntity>> STRATUSPAWN = register("stratuspawn", () -> EntityType.Builder.of(StratuspawnEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.45F, 0.2F).build(FishyFiesta.MOD_ID + ":" + "stratuspawn"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

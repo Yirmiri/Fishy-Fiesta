@@ -5,12 +5,10 @@ import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.particle.FlameParticle;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
-import net.minecraft.client.renderer.blockentity.ChestRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.yirmiri.fishy_fiesta.common.block.renderer.FishPlaqueRenderer;
@@ -23,6 +21,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -35,13 +35,17 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisMo
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
-import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.*;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaRenderer;
-import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow.IlmeniteArrowRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyRenderer;
@@ -154,6 +158,15 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.MAGMAFIN.get(), MagmafinRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.MAGMAFIN, MagmafinModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.SLIMEFISH.get(), SlimefishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.SLIMEFISH, SlimefishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.STRATUSPAWN.get(), StratuspawnRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.STRATUSPAWN, StratuspawnModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.CUMULONIMBASS.get(), CumulonimbassRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CUMULONIMBASS, CumulonimbassModel::createBodyLayer);
 
         //CLIENT NETWORKING
         ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->

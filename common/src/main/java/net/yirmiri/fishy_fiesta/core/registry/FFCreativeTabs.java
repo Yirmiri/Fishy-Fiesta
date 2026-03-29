@@ -135,6 +135,19 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.AMEFISH_BUCKET.get());
                         entry.accept(FFItems.AMEFISH_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.SLIMEFISH.get());
+                        entry.accept(FFItems.SLIMEFISH_BUCKET.get());
+                        entry.accept(FFItems.SLIMEFISH_SPAWN_EGG.get());
+
+                        //SKY FISH
+                        entry.accept(FFItems.STRATUSPAWN.get());
+                        entry.accept(FFItems.STRATUSPAWN_BUCKET.get());
+                        entry.accept(FFItems.STRATUSPAWN_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.CUMULONIMBASS.get());
+                        entry.accept(FFItems.CUMULONIMBASS_BUCKET.get());
+                        entry.accept(FFItems.CUMULONIMBASS_SPAWN_EGG.get());
+
                         //NETHER FISH
                         entry.accept(FFItems.BONE_FISH.get());
                         entry.accept(FFItems.KINDLEFIN.get());
@@ -165,6 +178,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SILVER_FISH_ROE.get());
                         entry.accept(FFBlocks.CARBONFIN_ROE.get());
                         entry.accept(FFBlocks.AMEFISH_ROE.get());
+                        entry.accept(FFBlocks.SLIMEFISH_ROE.get());
+
+                        entry.accept(FFBlocks.STRATUSPAWN_ROE.get());
+                        entry.accept(FFBlocks.CUMULONIMBASS_ROE.get());
 
                         entry.accept(FFBlocks.MAGMAFIN_ROE.get());
 

@@ -253,6 +253,15 @@ public class FFBlocks {
     public static final Supplier<Block> MAGMAFIN_ROE = register("magmafin_roe", () -> new LavaRoeBlock(FFEntities.MAGMAFIN::get,
             1, 2, 9600, FFProperties.BlockP.ROE), true);
 
+    public static final Supplier<Block> SLIMEFISH_ROE = register("slimefish_roe", () -> new RoeBlock(FFEntities.SLIMEFISH::get,
+            1, 2, 9600, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> CUMULONIMBASS_ROE = register("cumulonimbass_roe", () -> new RoeBlock(FFEntities.CUMULONIMBASS::get,
+            2, 3, 7200, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> STRATUSPAWN_ROE = register("stratuspawn_roe", () -> new RoeBlock(FFEntities.STRATUSPAWN::get,
+            3, 5, 7200, FFProperties.BlockP.ROE), true);
+
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
     public static final Supplier<Block> DEAD_SUN_CORAL_FAN = register("dead_sun_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);

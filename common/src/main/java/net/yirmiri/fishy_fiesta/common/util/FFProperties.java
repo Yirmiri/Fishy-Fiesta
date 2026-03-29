@@ -4,6 +4,7 @@ import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -153,6 +154,9 @@ public class FFProperties {
         public static final Item.Properties SILVER_FISH = new Item.Properties().food(FoodP.SILVER_FISH);
         public static final Item.Properties TILAPIA = new Item.Properties().food(FoodP.TILAPIA);
         public static final Item.Properties COOKED_TILAPIA = new Item.Properties().food(FoodP.COOKED_TILAPIA);
+        public static final Item.Properties SLIMEFISH = new Item.Properties().food(FoodP.SLIMEFISH);
+        public static final Item.Properties CUMULONIMBASS = new Item.Properties().food(FoodP.CUMULONIMBASS);
+        public static final Item.Properties STRATUSPAWN = new Item.Properties().food(FoodP.STRATUSPAWN);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
@@ -240,8 +244,17 @@ public class FFProperties {
         public static final FoodProperties SILVER_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
         public static final FoodProperties COOKED_TILAPIA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties TILAPIA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
+        public static final FoodProperties SLIMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).build();
 
         //SPECIAL FISH
+        public static final FoodProperties CUMULONIMBASS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).alwaysEdible()
+                .effect(new MobEffectInstance(MobEffects.SLOW_FALLING, TINY_DUR, NO_AMP), 1.0F)
+                .build();
+
+        public static final FoodProperties STRATUSPAWN = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).fast().alwaysEdible()
+                .effect(new MobEffectInstance(MobEffects.SLOW_FALLING, TINY_DUR, NO_AMP), 1.0F)
+                .build();
+
         public static final FoodProperties MAGMAFIN = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
                 .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, TINY_DUR, NO_AMP), 1.0F)
                 .build();

@@ -19,6 +19,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
@@ -27,6 +28,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
@@ -63,6 +66,8 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.TILAPIA.get(), TilapiaEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.MAGMAFIN.get(), MagmafinEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SLIMEFISH.get(), MagmafinEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CUMULONIMBASS.get(), CumulonimbassEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -116,6 +121,18 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MAGMAFIN_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.MAGMAFIN.get(), 3, 1, 3);
         SpawnPlacements.register(FFEntities.MAGMAFIN.get(), SpawnPlacementTypes.IN_LAVA, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MagmafinEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.SLIMEFISH.get(), 2, 1, 3);
+        SpawnPlacements.register(FFEntities.SLIMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SlimefishEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.CUMULONIMBASS.get(), 2, 2, 3);
+        SpawnPlacements.register(FFEntities.CUMULONIMBASS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, CumulonimbassEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.STRATUSPAWN.get(), 4, 3, 5);
+        SpawnPlacements.register(FFEntities.STRATUSPAWN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, StratuspawnEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

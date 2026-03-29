@@ -31,6 +31,7 @@ import java.util.function.BiConsumer;
 
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -60,7 +61,35 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                 )
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(Items.MAGMA_CREAM))
-                        .when(LootItemRandomChanceCondition.randomChance(0.05F)))
+                        .when(LootItemRandomChanceCondition.randomChance(0.15F)))
+        );
+
+        //SLIMEFISH
+        builder.accept(FFEntities.SLIMEFISH.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.SLIMEFISH.get()).when(killedByFrog().invert()))
+                )
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(Items.SLIME_BALL))
+                        .when(LootItemRandomChanceCondition.randomChance(0.15F)))
+        );
+
+        //STRATUSPAWN
+        builder.accept(FFEntities.STRATUSPAWN.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.STRATUSPAWN.get()))
+                )
+                .withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 2.0F))
+                        .add(LootItem.lootTableItem(FFBlocks.CLOUD_BLOCK.get())))
+        );
+
+        //CUMULONIMBASS
+        builder.accept(FFEntities.CUMULONIMBASS.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.CUMULONIMBASS.get()))
+                )
+                .withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 2.0F))
+                        .add(LootItem.lootTableItem(FFBlocks.RAINY_CLOUD_BLOCK.get())))
         );
 
         //TILAPIA

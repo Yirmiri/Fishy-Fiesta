@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": {
+    "type": "fishy_fiesta:cumulonimbass",
+    "minCount": 2,
+    "maxCount": 3,
+    "weight": 8
+  }
+}

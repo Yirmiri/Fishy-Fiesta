@@ -18,6 +18,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:silver_fish",
           "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:slimefish",
+          "weight": 35
         }
       ],
       "rolls": 1.0

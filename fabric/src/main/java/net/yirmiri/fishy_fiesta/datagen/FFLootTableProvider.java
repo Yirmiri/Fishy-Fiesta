@@ -135,6 +135,9 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropWhenSilkTouch(FFBlocks.SILVER_FISH_ROE.get());
         dropWhenSilkTouch(FFBlocks.TILAPIA_ROE.get());
         dropWhenSilkTouch(FFBlocks.MAGMAFIN_ROE.get());
+        dropWhenSilkTouch(FFBlocks.SLIMEFISH_ROE.get());
+        dropWhenSilkTouch(FFBlocks.STRATUSPAWN_ROE.get());
+        dropWhenSilkTouch(FFBlocks.CUMULONIMBASS_ROE.get());
 
         dropSelf(FFBlocks.RAW_ILMENITE_BLOCK.get());
         dropSelf(FFBlocks.ILMENITE_BLOCK.get());

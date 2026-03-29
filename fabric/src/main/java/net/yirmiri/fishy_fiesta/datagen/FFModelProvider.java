@@ -92,6 +92,9 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.SILVER_FISH_ROE.get());
         createRoe(generator, FFBlocks.TILAPIA_ROE.get());
         createRoe(generator, FFBlocks.MAGMAFIN_ROE.get());
+        createRoe(generator, FFBlocks.SLIMEFISH_ROE.get());
+        createRoe(generator, FFBlocks.STRATUSPAWN_ROE.get());
+        createRoe(generator, FFBlocks.CUMULONIMBASS_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -299,6 +302,21 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MAGMAFIN_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.MAGMAFIN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SLIMEFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SLIMEFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SLIMEFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.SLIMEFISH_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CUMULONIMBASS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CUMULONIMBASS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CUMULONIMBASS_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.CUMULONIMBASS_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.STRATUSPAWN.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.STRATUSPAWN_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.STRATUSPAWN_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.STRATUSPAWN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

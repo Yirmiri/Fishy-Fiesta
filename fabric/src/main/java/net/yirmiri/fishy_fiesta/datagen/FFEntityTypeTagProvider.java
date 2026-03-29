@@ -41,6 +41,9 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.SANDFISH.get())
                 .add(FFEntities.SILVER_FISH.get())
                 .add(FFEntities.MAGMAFIN.get())
+                .add(FFEntities.SLIMEFISH.get())
+                .add(FFEntities.CUMULONIMBASS.get())
+                .add(FFEntities.STRATUSPAWN.get())
         ;
     }
 
@@ -50,7 +53,6 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.SEA_OTTER.get())
                 .add(FFEntities.SEA_URCHIN.get())
                 .add(FFEntities.NOVAJELLY.get())
-                .add(FFEntities.MAGMAFIN.get())
         ;
     }
 
@@ -76,6 +78,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
     private void appendFrogFood() {
         getOrCreateTagBuilder(EntityTypeTags.FROG_FOOD)
                 .add(FFEntities.MAGMAFIN.get())
+                .add(FFEntities.SLIMEFISH.get())
         ;
     }
 }

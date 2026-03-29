@@ -19,6 +19,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -33,6 +35,10 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
@@ -121,6 +127,9 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.SILVER_FISH.get(), SilverFishRenderer::new);
         event.registerEntityRenderer(FFEntities.TILAPIA.get(), TilapiaRenderer::new);
         event.registerEntityRenderer(FFEntities.MAGMAFIN.get(), MagmafinRenderer::new);
+        event.registerEntityRenderer(FFEntities.SLIMEFISH.get(), SlimefishRenderer::new);
+        event.registerEntityRenderer(FFEntities.CUMULONIMBASS.get(), CumulonimbassRenderer::new);
+        event.registerEntityRenderer(FFEntities.STRATUSPAWN.get(), StratuspawnRenderer::new);
     }
 
     @SubscribeEvent
@@ -141,8 +150,10 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SILVER_FISH, SilverFishModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.TILAPIA, TilapiaModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.MAGMAFIN, MagmafinModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.SLIMEFISH, SlimefishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.CUMULONIMBASS, CumulonimbassModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.STRATUSPAWN, StratuspawnModel::createBodyLayer);
     }
-
 
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {

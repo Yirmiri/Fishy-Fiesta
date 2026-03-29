@@ -178,6 +178,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.CARBONFIN.get(), 55, 0))
                 .add(item(FFItems.AMEFISH.get(), 40, 0))
                 .add(item(FFItems.SILVER_FISH.get(), 40, 0))
+                .add(item(FFItems.SLIMEFISH.get(), 35, 0))
         ));
 
         builder.accept(FFLootTables.CAVERN_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -215,21 +216,22 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 FFLootTables.SKY_TREASURE, FFLootTables.SKY_CRATES, builder);
 
         builder.accept(FFLootTables.SKY_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
-
+                .add(item(FFItems.STRATUSPAWN.get(), 55, 0))
+                .add(item(FFItems.CUMULONIMBASS.get(), 45, 0))
         ));
 
         builder.accept(FFLootTables.SKY_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
-                .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
-                .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 24F))))
+                .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(22F, 32F))))
+                .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(16F, 26F))))
+                .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(16F, 26F))))
                 .add(item(FFItems.ROSE_PEARL.get(), 8, 1))
                 .add(item(FFItems.MURKY_PEARL.get(), 8, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
                 .add(item(FFItems.SILVER_PEARL.get(), 16, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
                 .add(item(Items.NAUTILUS_SHELL, 12, 0))
-                .add(item(Items.NAME_TAG, 20, 0))
-                .add(item(Items.BOOK, 16, 1).apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
-                .add(item(Items.FISHING_ROD, 16, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
-                .add(item(Items.BOW, 16, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
+                .add(item(Items.NAME_TAG, 9, 0))
+                .add(item(Items.BOOK, 14, 1).apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
+                .add(item(Items.FISHING_ROD, 14, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
+                .add(item(Items.BOW, 14, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
         ));
     }
 
