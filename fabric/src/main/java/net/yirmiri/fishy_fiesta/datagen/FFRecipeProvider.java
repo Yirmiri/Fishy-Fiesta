@@ -616,6 +616,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.CARBONFIN_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.AMEFISH_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.TILAPIA_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
+        roeCookingRecipe(exporter, m, s, f, time, FFBlocks.MAGMAFIN_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
     }
 
     public void smelting(RecipeOutput exporter) {

@@ -115,7 +115,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.KINDLEFIN.get(), 50, 0))
                 .add(item(FFItems.BONE_FISH.get(), 40, 0))
                 .add(item(FFItems.QUARTZFIN.get(), 45, 0))
-                .add(item(FFItems.MAGMAFISH.get(), 38, 0))
+                .add(item(FFItems.MAGMAFIN.get(), 38, 0))
                 .add(item(FFItems.ANIMA_SOLA.get(), 16, 0)) //todo make soul sand valley
         ));
 

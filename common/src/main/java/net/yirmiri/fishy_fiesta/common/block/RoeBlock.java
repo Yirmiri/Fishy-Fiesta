@@ -131,4 +131,3 @@ public class RoeBlock extends Block {
         return Mth.clamp(random.nextDouble(), 0.2F, 0.8);
     }
 }
-

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "fishy_fiesta:item/magmafish"
+    "layer0": "fishy_fiesta:item/magmafin_bucket"
   }
 }

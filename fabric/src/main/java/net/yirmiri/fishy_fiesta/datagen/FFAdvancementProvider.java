@@ -131,7 +131,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_sandfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SANDFISH.get()))
                 .addCriterion("obtain_kindlefin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.KINDLEFIN.get()))
                 .addCriterion("obtain_anima_sola", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ANIMA_SOLA.get()))
-                .addCriterion("obtain_magmafish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MAGMAFISH.get()))
+                .addCriterion("obtain_magmafin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.MAGMAFIN.get()))
                 .addCriterion("obtain_quartzfin", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.QUARTZFIN.get()))
                 .addCriterion("obtain_bone_fish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.BONE_FISH.get()))
                 .addCriterion("obtain_silver_fish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SILVER_FISH.get()))

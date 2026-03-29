@@ -9,6 +9,7 @@ public class FFRegistryAliases {
         itemAlias("prismatic_pickaxe", "steeltide_pickaxe");
         itemAlias("prismatic_hook", "steeltide_hook");
         itemAlias("amethyst_hook", "copper_hook");
+        itemAlias("magmafish", "magmafin");
     }
 
     private static void blockAlias(String originalId, String newId) {

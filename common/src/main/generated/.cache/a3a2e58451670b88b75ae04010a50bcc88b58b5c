@@ -1,4 +1,4 @@
-// 1.21.1	2026-03-26T04:07:16.3120998	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-03-29T02:48:02.5073667	Fishy Fiesta/Tags for minecraft:worldgen/biome
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 e4de679595e6a1f3a72fc2f15c7b1404dff38f0f data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\sacabambaspis_spawns_in.json
@@ -25,6 +25,7 @@ e37ebcc6790139d0267b5ca434789daa965be54d data\fishy_fiesta\tags\worldgen\biome\a
 ea95cfc3d8a165e6398d66908fd8b2a2123575e5 data\fishy_fiesta\tags\worldgen\biome\carp_spawns_in.json
 bfc49de4956f7e9c99852c604dbbaad9160770b3 data\fishy_fiesta\tags\worldgen\biome\fishing_in_ocean.json
 a0289acfc28df885de2d7b9d296de795038215a2 data\fishy_fiesta\tags\worldgen\biome\fishing_in_snow.json
+847a5e35f7f369860961413f5a49df2a83b4aea4 data\fishy_fiesta\tags\worldgen\biome\magmafin_spawns_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\extra_bluepetra_boulder_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\produces_corals_from_bonemeal.json
 c4d6a40ffc3ffe572e12bc913c9427c7a540e3df data\fishy_fiesta\tags\worldgen\biome\fishing_in_warm_ocean.json

@@ -4,26 +4,24 @@ import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
-import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
-import net.yirmiri.fishy_fiesta.common.item.KnifeItem;
 import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
@@ -32,6 +30,8 @@ import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
 
 public class FFProperties {
+    public static final BooleanProperty LAVALOGGED = BooleanProperty.create("lavalogged");
+
     public static class BlockP {
         //MISC
         public static final BlockBehaviour.Properties CLAM = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(6F, 12F).sound(SoundType.DRIPSTONE_BLOCK);
@@ -148,7 +148,7 @@ public class FFProperties {
         public static final Item.Properties KINDLEFIN = new Item.Properties().food(FoodP.KINDLEFIN).fireResistant();
         public static final Item.Properties ANIMA_SOLA = new Item.Properties().food(FoodP.ANIMA_SOLA).fireResistant();
         public static final Item.Properties QUARTZFIN = new Item.Properties().food(FoodP.QUARTZFIN).fireResistant();
-        public static final Item.Properties MAGMAFISH = new Item.Properties().food(FoodP.MAGMAFISH).fireResistant();
+        public static final Item.Properties MAGMAFIN = new Item.Properties().food(FoodP.MAGMAFIN).fireResistant();
         public static final Item.Properties BONE_FISH = new Item.Properties().food(FoodP.BONE_FISH).fireResistant();
         public static final Item.Properties SILVER_FISH = new Item.Properties().food(FoodP.SILVER_FISH);
         public static final Item.Properties TILAPIA = new Item.Properties().food(FoodP.TILAPIA);
@@ -242,7 +242,7 @@ public class FFProperties {
         public static final FoodProperties TILAPIA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
 
         //SPECIAL FISH
-        public static final FoodProperties MAGMAFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
+        public static final FoodProperties MAGMAFIN = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
                 .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, TINY_DUR, NO_AMP), 1.0F)
                 .build();
 

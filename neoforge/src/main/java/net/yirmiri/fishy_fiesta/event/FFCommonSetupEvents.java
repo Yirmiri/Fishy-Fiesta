@@ -16,6 +16,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
@@ -72,6 +73,7 @@ public class FFCommonSetupEvents {
         event.put(FFEntities.NOVAJELLY.get(), NovajellyEntity.createAttributes().build());
         event.put(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes().build());
         event.put(FFEntities.TILAPIA.get(), TilapiaEntity.createAttributes().build());
+        event.put(FFEntities.MAGMAFIN.get(), MagmafinEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -111,5 +113,8 @@ public class FFCommonSetupEvents {
 
         event.register(FFEntities.TILAPIA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 TilapiaEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.MAGMAFIN.get(), SpawnPlacementTypes.IN_LAVA, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                MagmafinEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

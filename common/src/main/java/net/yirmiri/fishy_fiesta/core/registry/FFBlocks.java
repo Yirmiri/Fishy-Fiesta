@@ -95,7 +95,7 @@ public class FFBlocks {
     public static final Supplier<Block> NOVAJELLY_CANDLE = register("novajelly_candle", () -> new NovajellyCandleBlock(FFProperties.BlockP.NOVAJELLY_CANDLE), true);
     public static final Supplier<Block> SHOCKER = register("shocker", () -> new ShockerBlock(FFProperties.BlockP.SHOCKER), true);
 
-    //GHOST REEF
+    //DEEP END
     public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);
 
     //THERMOSLATE
@@ -249,6 +249,9 @@ public class FFBlocks {
 
     public static final Supplier<Block> TILAPIA_ROE = register("tilapia_roe", () -> new RoeBlock(FFEntities.TILAPIA::get,
             2, 3, 6000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> MAGMAFIN_ROE = register("magmafin_roe", () -> new LavaRoeBlock(FFEntities.MAGMAFIN::get,
+            1, 2, 9600, FFProperties.BlockP.ROE), true);
 
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);

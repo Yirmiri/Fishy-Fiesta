@@ -139,7 +139,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.BONE_FISH.get());
                         entry.accept(FFItems.KINDLEFIN.get());
                         entry.accept(FFItems.QUARTZFIN.get());
-                        entry.accept(FFItems.MAGMAFISH.get());
+
+                        entry.accept(FFItems.MAGMAFIN.get());
+                        entry.accept(FFItems.MAGMAFIN_BUCKET.get());
+                        entry.accept(FFItems.MAGMAFIN_SPAWN_EGG.get());
+
                         entry.accept(FFItems.ANIMA_SOLA.get());
 
                         //ROE
@@ -161,6 +165,8 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SILVER_FISH_ROE.get());
                         entry.accept(FFBlocks.CARBONFIN_ROE.get());
                         entry.accept(FFBlocks.AMEFISH_ROE.get());
+
+                        entry.accept(FFBlocks.MAGMAFIN_ROE.get());
 
                         //ILMENITE
                         entry.accept(FFBlocks.ILMENITE_ORE.get());

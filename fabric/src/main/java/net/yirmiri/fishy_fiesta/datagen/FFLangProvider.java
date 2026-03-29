@@ -272,6 +272,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.TILAPIA_ROE.get(), "Tilapia Roe");
         build.add(FFBlocks.DISTURBANCE_RAIL.get(), "Disturbance Rail");
         build.add(FFBlocks.GHOSTWEAVE.get(), "Ghostweave");
+        build.add(FFBlocks.MAGMAFIN_ROE.get(), "Magmafin Roe");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -362,7 +363,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.MOON_DIAL.get(), "Moon Dial");
         build.add(FFItems.ICON_ITEM.get(), "Icon Item");
         build.add(FFItems.EMERALD_HOOK.get(), "Emerald Hook");
-        build.add(FFItems.MAGMAFISH.get(), "Magmafish");
+        build.add(FFItems.MAGMAFIN.get(), "Magmafin");
         build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
@@ -379,6 +380,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_TILAPIA.get(), "Cooked Tilapia");
         build.add(FFItems.TILAPIA_BUCKET.get(), "Bucket of Tilapia");
         build.add(FFItems.TILAPIA_SPAWN_EGG.get(), "Tilapia Spawn Egg");
+        build.add(FFItems.MAGMAFIN_BUCKET.get(), "Bucket of Magmafin");
+        build.add(FFItems.MAGMAFIN_SPAWN_EGG.get(), "Magmafin Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -399,6 +402,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.novajelly_arrow", "Vendetta Arrow");
         build.add("entity.fishy_fiesta.ilmenite_arrow", "Ilmenite Arrow");
         build.add("entity.fishy_fiesta.tilapia", "Tilapia");
+        build.add("entity.fishy_fiesta.magmafin", "Magmafin");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -664,6 +668,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.TILAPIA_ROE.get(), "Small soft eggs that will grow into tilapia");
         //todo new rail
         //todo ghost weave and flora
+        //todo magmafin
+        addYT(build, FFBlocks.MAGMAFIN_ROE.get(), "Small soft eggs that will grow into magmafin");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

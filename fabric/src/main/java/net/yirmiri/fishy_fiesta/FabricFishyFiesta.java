@@ -22,6 +22,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
@@ -61,6 +62,7 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.NOVAJELLY.get(), NovajellyEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SILVER_FISH.get(), SilverFishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.TILAPIA.get(), TilapiaEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.MAGMAFIN.get(), MagmafinEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -110,6 +112,10 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.TILAPIA_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.TILAPIA.get(), 3, 2, 4);
         SpawnPlacements.register(FFEntities.TILAPIA.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, TilapiaEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MAGMAFIN_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.MAGMAFIN.get(), 3, 1, 3);
+        SpawnPlacements.register(FFEntities.MAGMAFIN.get(), SpawnPlacementTypes.IN_LAVA, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MagmafinEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

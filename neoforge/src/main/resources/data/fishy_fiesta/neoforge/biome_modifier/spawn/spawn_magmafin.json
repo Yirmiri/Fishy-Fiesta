@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:magmafin_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:magmafin",
+    "minCount": 1,
+    "maxCount": 3,
+    "weight": 7
+  }
+}

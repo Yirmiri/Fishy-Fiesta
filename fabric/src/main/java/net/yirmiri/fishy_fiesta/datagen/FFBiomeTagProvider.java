@@ -50,6 +50,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendFishingInSnow();
         appendFishingInDesert();
         appendTilapiaSpawnsIn();
+        appendMagmafinSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -136,6 +137,13 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     }
 
     //=====================SPAWNS=====================
+    private void appendMagmafinSpawnsIn() {
+        tag(FFTags.BiomeT.MAGMAFIN_SPAWNS_IN)
+                .add(Biomes.NETHER_WASTES)
+                .add(Biomes.BASALT_DELTAS)
+        ;
+    }
+
     private void appendSandfishSpawnsIn() {
         tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())

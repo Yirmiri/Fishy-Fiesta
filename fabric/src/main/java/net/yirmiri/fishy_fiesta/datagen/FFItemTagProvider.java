@@ -55,11 +55,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SANDFISH.get())
                 .add(FFItems.KINDLEFIN.get())
                 .add(FFItems.ANIMA_SOLA.get())
-                .add(FFItems.MAGMAFISH.get())
+                .add(FFItems.MAGMAFIN.get())
                 .add(FFItems.QUARTZFIN.get())
                 .add(FFItems.BONE_FISH.get())
                 .add(FFItems.SILVER_FISH.get())
                 .add(FFItems.TILAPIA.get())
+                .add(FFItems.MAGMAFIN.get())
         ;
     }
 

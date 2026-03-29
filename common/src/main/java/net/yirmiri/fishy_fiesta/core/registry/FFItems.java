@@ -1,7 +1,6 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.RLServices;
-import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
@@ -17,7 +16,6 @@ import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.init.FFTrimPatterns;
 
-import java.awt.*;
 import java.util.List;
 import java.util.function.Supplier;
 
@@ -118,7 +116,11 @@ public class FFItems {
     public static final Supplier<Item> KINDLEFIN = register("kindlefin", () -> new FireFoodItem(FFProperties.ItemP.KINDLEFIN));
     public static final Supplier<Item> ANIMA_SOLA = register("anima_sola", () -> new Item(FFProperties.ItemP.ANIMA_SOLA));
     public static final Supplier<Item> QUARTZFIN = register("quartzfin", () -> new Item(FFProperties.ItemP.QUARTZFIN));
-    public static final Supplier<Item> MAGMAFISH = register("magmafish", () -> new Item(FFProperties.ItemP.MAGMAFISH));
+
+    //MAGMAFIN
+    public static final Supplier<Item> MAGMAFIN_SPAWN_EGG = register("magmafin_spawn_egg", () -> new SpawnEggItem(FFEntities.MAGMAFIN.get(), 0x442727, 0x713413, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> MAGMAFIN = register("magmafin", () -> new Item(FFProperties.ItemP.MAGMAFIN));
+    public static final Supplier<Item> MAGMAFIN_BUCKET = register("magmafin_bucket", () -> new MobBucketItem(FFEntities.MAGMAFIN.get(), Fluids.LAVA, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //BONE FISH
     public static final Supplier<Item> BONE_FISH = register("bone_fish", () -> new Item(FFProperties.ItemP.BONE_FISH));

@@ -101,11 +101,11 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
-    "obtain_magmafish": {
+    "obtain_magmafin": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:magmafish"
+            "items": "fishy_fiesta:magmafin"
           }
         ]
       },
@@ -275,7 +275,7 @@
       "obtain_anima_sola"
     ],
     [
-      "obtain_magmafish"
+      "obtain_magmafin"
     ],
     [
       "obtain_quartzfin"
