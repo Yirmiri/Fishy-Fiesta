@@ -56,6 +56,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
+import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -175,9 +176,24 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
     public static void registerEvilFish() {
         ResourceLocation EVIL_ID = ResourceLocation.parse("evil");
-        float isEvil = FishyFiestaClient.EVILbool ? 1.0F : 0.0F;
-        ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
-        ItemProperties.register(FFItems.SACABAMBASPIS_BUCKET.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
-        ItemProperties.register(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), EVIL_ID, (itemStack, clientWorld, livingEntity, seed) -> isEvil);
+        ResourceLocation APRIL_FOOLS_ID = ResourceLocation.parse("april_fools");
+
+        ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFItems.SACABAMBASPIS_BUCKET.get(), EVIL_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), EVIL_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFItems.MACKEREL.get(), APRIL_FOOLS_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FFSeasonalEvents.isAprilFools() ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFItems.COOKED_MACKEREL.get(), APRIL_FOOLS_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FFSeasonalEvents.isAprilFools() ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFItems.MACKEREL_BUCKET.get(), APRIL_FOOLS_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FFSeasonalEvents.isAprilFools() ? 1.0F : 0.0F);
     }
 }

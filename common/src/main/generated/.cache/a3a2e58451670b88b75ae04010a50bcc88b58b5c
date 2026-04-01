@@ -1,4 +1,4 @@
-// 1.21.1	2026-04-01T09:01:45.2299151	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-04-01T09:46:25.9741203	Fishy Fiesta/Tags for minecraft:worldgen/biome
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 e4de679595e6a1f3a72fc2f15c7b1404dff38f0f data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\is_ocean.json
@@ -29,8 +29,8 @@ a0289acfc28df885de2d7b9d296de795038215a2 data\fishy_fiesta\tags\worldgen\biome\f
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\extra_bluepetra_boulder_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\produces_corals_from_bonemeal.json
 c4d6a40ffc3ffe572e12bc913c9427c7a540e3df data\fishy_fiesta\tags\worldgen\biome\fishing_in_warm_ocean.json
-2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\fishing_in_desert.json
 e45e94a55a2ed5f012123d0a4f60b79410a2d967 data\fishy_fiesta\tags\worldgen\biome\tepid_tetrite_generates_in.json
+2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\fishing_in_desert.json
 2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\tilapia_spawns_in.json
 5dd033920ca505b5a5fda5983f915b56187a10b7 data\fishy_fiesta\tags\worldgen\biome\fishing_in_forest.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\disables_ocean_monuments.json

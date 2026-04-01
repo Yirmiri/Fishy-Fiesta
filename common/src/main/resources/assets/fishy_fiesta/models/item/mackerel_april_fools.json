@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "fishy_fiesta:item/mackerel_bucket"
+    "layer0": "fishy_fiesta:item/mackerel_april_fools"
   }
 }

@@ -8,6 +8,8 @@ import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.FishyFiestaClient;
+import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 public class MackerelRenderer extends MobRenderer<MackerelEntity, MackerelModel<MackerelEntity>> {
@@ -17,6 +19,9 @@ public class MackerelRenderer extends MobRenderer<MackerelEntity, MackerelModel<
 
     @Override
     public ResourceLocation getTextureLocation(MackerelEntity entity) {
+        if (FFSeasonalEvents.isAprilFools()) {
+            return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/mackerel_april_fools.png");
+        }
         return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/mackerel.png");
     }
 
