@@ -23,6 +23,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.loot_condition.HookMaterialLootCondition;
+import net.yirmiri.fishy_fiesta.common.loot_condition.IsAprilFoolsLootCondition;
 import net.yirmiri.fishy_fiesta.common.loot_condition.IsNightLootCondition;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -72,6 +73,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.BOWL, 20, -1))
                 .add(item(Items.BONE, 20, -1))
                 .add(item(Items.ROTTEN_FLESH, 14, -1))
+                .add(item(FFItems.BAIT.get(), 14, 1).when(IsAprilFoolsLootCondition.isAprilFools(true)))
                 .add(item(Items.LILY_PAD, 25, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(4F, 12F))))
                 .add(item(Items.SADDLE, 12, 1))
                 .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
@@ -147,6 +149,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.BOWL, 20, -1))
                 .add(item(Items.BONE, 20, -1))
                 .add(item(Items.ROTTEN_FLESH, 14, -1))
+                .add(item(FFItems.BAIT.get(), 14, 1).when(IsAprilFoolsLootCondition.isAprilFools(true)))
                 .add(item(Items.LILY_PAD, 18, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(4F, 12F))))
                 .add(item(Items.SADDLE, 12, 1))
                 .add(item(FFItems.CORRODED_HOOK.get(), 12, 0))
@@ -188,6 +191,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.BONE, 20, -1))
                 .add(item(Items.GUNPOWDER, 4, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
                 .add(item(Items.ROTTEN_FLESH, 14, -1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 3F))))
+                .add(item(FFItems.BAIT.get(), 14, 1).when(IsAprilFoolsLootCondition.isAprilFools(true)))
                 .add(item(Items.AMETHYST_SHARD, 12, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
                 .add(item(Items.POINTED_DRIPSTONE, 12, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 5F))))
                 .add(item(Items.SADDLE, 12, 1))

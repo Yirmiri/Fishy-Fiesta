@@ -47,6 +47,18 @@
         },
         {
           "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "fishy_fiesta:is_april_fools",
+              "isAprilFools": true
+            }
+          ],
+          "name": "fishy_fiesta:bait",
+          "quality": 1,
+          "weight": 14
+        },
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "add": false,

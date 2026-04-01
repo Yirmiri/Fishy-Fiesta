@@ -7,7 +7,7 @@ import net.minecraft.client.gui.Gui;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.world.item.ItemDisplayContext;
-import net.yirmiri.fishy_fiesta.common.util.AprilFoolsUtil;
+import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -26,7 +26,7 @@ public abstract class GuiMixin {
 
         long now = System.currentTimeMillis();
 
-        if (now > AprilFoolsUtil.time || AprilFoolsUtil.stack.isEmpty()) {
+        if (now > FFUtil.time || FFUtil.stack.isEmpty()) {
             fishyFiesta$startTime = -1L;
             return;
         }
@@ -40,7 +40,7 @@ public abstract class GuiMixin {
 
         float animDuration = 200F;
 
-        float life = (AprilFoolsUtil.time - now);
+        float life = (FFUtil.time - now);
         float existed = (float) (now - fishyFiesta$startTime);
         float scaleAnim;
 
@@ -61,7 +61,7 @@ public abstract class GuiMixin {
         float scale = 120.0F * scaleAnim;
         graphics.pose().scale(scale, -scale, scale);
 
-        minecraft.getItemRenderer().renderStatic(AprilFoolsUtil.stack, ItemDisplayContext.GUI, 15728880,
+        minecraft.getItemRenderer().renderStatic(FFUtil.stack, ItemDisplayContext.GUI, 15728880,
                 OverlayTexture.NO_OVERLAY, graphics.pose(), graphics.bufferSource(), minecraft.level, 0);
 
         graphics.flush();

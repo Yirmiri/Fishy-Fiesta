@@ -13,7 +13,7 @@
             },
             {
               "condition": "fishy_fiesta:is_night",
-              "isNight": true
+              "isAprilFools": true
             }
           ],
           "value": "fishy_fiesta:gameplay/fishing/biome/generic_lava_fish",
@@ -28,7 +28,7 @@
             },
             {
               "condition": "fishy_fiesta:is_night",
-              "isNight": true
+              "isAprilFools": true
             }
           ],
           "quality": -1,
@@ -54,7 +54,7 @@
             },
             {
               "condition": "fishy_fiesta:is_night",
-              "isNight": true
+              "isAprilFools": true
             }
           ],
           "quality": 1,
@@ -80,7 +80,7 @@
             },
             {
               "condition": "fishy_fiesta:is_night",
-              "isNight": true
+              "isAprilFools": true
             }
           ],
           "quality": 2,

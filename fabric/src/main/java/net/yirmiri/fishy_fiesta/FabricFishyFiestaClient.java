@@ -39,7 +39,6 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishRendere
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
-import net.yirmiri.fishy_fiesta.common.entity.fish.*;
 import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
@@ -56,7 +55,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
-import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -88,11 +87,11 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
                     if (entity == null || level == null) return 2.0F;
                     double y = entity.getY();
 
-                    if (y <= FFUtil.CAVERN_START) {
+                    if (y <= BiomeFishing.CAVERN_START) {
                         return 1.0F;
                     }
 
-                    if (y >= FFUtil.SKY_START) {
+                    if (y >= BiomeFishing.SKY_START) {
                         return 3.0F;
                     }
                     return 2.0F;

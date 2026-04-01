@@ -8,6 +8,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 
 import java.util.function.Supplier;
 
@@ -65,6 +66,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MEANDER_BANNER_PATTERN.get());
                         entry.accept(FFItems.UNIVERSE_BANNER_PATTERN.get());
                         entry.accept(FFItems.LUNARY_BANNER_PATTERN.get());
+
+                        if (FFSeasonalEvents.isAprilFools()) {
+                            entry.accept(FFItems.BAIT.get());
+                        }
 
                         entry.accept(FFBlocks.PINEAPPLE.get());
                         entry.accept(FFBlocks.PINEAPPLE_CROWN.get());

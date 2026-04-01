@@ -1,4 +1,4 @@
-// 1.21.1	2026-04-01T06:27:02.5159345	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-04-01T09:01:45.2573843	Fishy Fiesta/Tags for minecraft:item
 9bc08c57ef28ef0cdfb3e2f63ccc361b64b90d4e data\minecraft\tags\item\walls.json
 627880c0dc8b6bf6d69bb333563a127b958a439d data\fishy_fiesta\tags\item\moldable.json
 c77ce5b6db1fd96848635a56ae0406b38151c6cd data\minecraft\tags\item\arrows.json
@@ -14,8 +14,8 @@ f4c9d89792c50d395c23141294867301fe794c37 data\fishy_fiesta\tags\item\rusty_crate
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\enchantable\foot_armor.json
 5f76f0e2d8eab30c0ac9f7a1282aaca283d94965 data\fishy_fiesta\tags\item\fishing_hooks.json
 8ec6dbcf858da008f2a20f33abc1ea52af8b0418 data\minecraft\tags\item\fishes.json
-7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\foot_armor.json
 2bc2bc683f6a2c74abd37990dbacb179e1a475fc data\minecraft\tags\item\pickaxes.json
+7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\foot_armor.json
 0f0801749996319aac1ae2bf46591fa48b8efcfa data\minecraft\tags\item\trim_templates.json
 627880c0dc8b6bf6d69bb333563a127b958a439d data\fishy_fiesta\tags\item\hookable.json
 9762540bd78b27cd3e96340997eb0cd37b197464 data\fishy_fiesta\tags\item\has_weight.json

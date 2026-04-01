@@ -52,7 +52,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
-import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
@@ -83,11 +83,11 @@ public class NeoForgeFishyFiestaClient {
                         if (entity == null || level == null) return 2.0F;
                         double y = entity.getY();
 
-                        if (y <= FFUtil.CAVERN_START) {
+                        if (y <= BiomeFishing.CAVERN_START) {
                             return 1.0F;
                         }
 
-                        if (y >= FFUtil.SKY_START) {
+                        if (y >= BiomeFishing.SKY_START) {
                             return 3.0F;
                         }
                         return 2.0F;

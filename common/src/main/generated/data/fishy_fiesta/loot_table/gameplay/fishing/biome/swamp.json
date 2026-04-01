@@ -60,7 +60,7 @@
             },
             {
               "condition": "fishy_fiesta:is_night",
-              "isNight": true
+              "isAprilFools": true
             },
             {
               "condition": "minecraft:entity_properties",

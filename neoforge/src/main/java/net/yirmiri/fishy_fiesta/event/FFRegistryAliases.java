@@ -6,16 +6,16 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 
 public class FFRegistryAliases {
     public static void load() {
-        itemAlias("prismatic_pickaxe", "steeltide_pickaxe");
-        itemAlias("prismatic_hook", "steeltide_hook");
-        itemAlias("amethyst_hook", "copper_hook");
+        itemAlias(FishyFiesta.MOD_ID, "prismatic_pickaxe", FishyFiesta.MOD_ID, "steeltide_pickaxe");
+        itemAlias(FishyFiesta.MOD_ID, "prismatic_hook", FishyFiesta.MOD_ID, "steeltide_hook");
+        itemAlias(FishyFiesta.MOD_ID, "amethyst_hook", FishyFiesta.MOD_ID, "copper_hook");
     }
 
-    private static void blockAlias(String originalId, String newId) {
-        BuiltInRegistries.BLOCK.addAlias(RunicLib.customid(FishyFiesta.MOD_ID, originalId), RunicLib.customid(FishyFiesta.MOD_ID, newId));
+    private static void blockAlias(String originalModId, String originalId, String newModId, String newId) {
+        BuiltInRegistries.BLOCK.addAlias(RunicLib.customid(originalModId, originalId), RunicLib.customid(newModId, newId));
     }
 
-    private static void itemAlias(String originalId, String newId) {
-        BuiltInRegistries.ITEM.addAlias(RunicLib.customid(FishyFiesta.MOD_ID, originalId), RunicLib.customid(FishyFiesta.MOD_ID, newId));
+    private static void itemAlias(String originalModId, String originalId, String newModId, String newId) {
+        BuiltInRegistries.ITEM.addAlias(RunicLib.customid(originalModId, originalId), RunicLib.customid(newModId, newId));
     }
 }

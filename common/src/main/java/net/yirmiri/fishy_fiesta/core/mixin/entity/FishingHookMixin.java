@@ -24,7 +24,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.yirmiri.fishy_fiesta.common.advancement.DoubleFishAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
-import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
@@ -100,7 +100,7 @@ public abstract class FishingHookMixin {
         if (component != null) {
             if (component.getMaterial().canLavaFish()) {
                 if (level.getBiome(pos).is(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)) {
-                    ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
+                    ResourceKey<LootTable> key = BiomeFishing.getModdedFishingLoot(level, pos);
                     if (key != null) {
                         return server.getServer().reloadableRegistries().getLootTable(key);
                     }
@@ -114,7 +114,7 @@ public abstract class FishingHookMixin {
                 return original;
             } else {
                 if (level.getBiome(pos).is(FFTags.BiomeT.HAS_MODDED_FISHING_TABLES)) {
-                    ResourceKey<LootTable> key = FFUtil.getModdedFishingLoot(level, pos);
+                    ResourceKey<LootTable> key = BiomeFishing.getModdedFishingLoot(level, pos);
                     if (key != null) {
                         return server.getServer().reloadableRegistries().getLootTable(key);
                     }
@@ -191,7 +191,7 @@ public abstract class FishingHookMixin {
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
             return lure + 5;
         }
-        if (material == HookTypeComponent.HookMaterial.DIAMOND && hook.getY() <= FFUtil.CAVERN_START) {
+        if (material == HookTypeComponent.HookMaterial.DIAMOND && hook.getY() <= BiomeFishing.CAVERN_START) {
             return lure + 1;
         }
         return lure;
@@ -229,7 +229,7 @@ public abstract class FishingHookMixin {
         if (getHookMaterial() == HookTypeComponent.HookMaterial.STEELTIDE && player.getRandom().nextFloat() < 0.22F + (player.getLuck() / 100F)) {
             ServerLevel serverLevel = (ServerLevel) hook.level();
 
-            List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(FFUtil.getModdedFishingLoot(serverLevel, hook.blockPosition())).getRandomItems(
+            List<ItemStack> extraStack = serverLevel.getServer().reloadableRegistries().getLootTable(BiomeFishing.getModdedFishingLoot(serverLevel, hook.blockPosition())).getRandomItems(
                     new LootParams.Builder(serverLevel)
                             .withParameter(LootContextParams.ORIGIN, hook.position())
                             .withParameter(LootContextParams.TOOL, player.getMainHandItem())

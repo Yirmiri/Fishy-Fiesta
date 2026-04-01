@@ -1,11 +1,9 @@
 package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.world.damagesource.DamageSource;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.yirmiri.fishy_fiesta.common.item.KnifeItem;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.spongepowered.asm.mixin.Final;
@@ -14,22 +12,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin extends EntityMixin {
     @Final LivingEntity living = (LivingEntity) (Object) this;
-
-    @Inject(at = @At("TAIL"), method = "hurt")
-    private void fishyFiesta$hurt(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
-        Entity attacker = source.getEntity();
-
-        if (attacker instanceof Player playerAttacker) {
-            if (playerAttacker.getMainHandItem().getItem() instanceof KnifeItem) {
-                living.invulnerableTime /= 2;
-            }
-        }
-    }
 
     @Inject(at = @At("TAIL"), method = "dropFromLootTable")
     private void fishyFiesta$dropFromLootTable(DamageSource damageSource, boolean hitByPlayer, CallbackInfo ci) {

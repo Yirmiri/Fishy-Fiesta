@@ -44,7 +44,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
         build.add("tooltip.fishy_fiesta.add_swim_speed", "+ Swimming Speed");
-        build.add("fishy_fiesta.april_fools.catch", "Caught a [SIZE 1]: %s");
+        build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
+        build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 
         //WEIGHTS
         build.add("item.minecraft.cod.ff_weight", "16lbs");
@@ -420,6 +421,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CUMULONIMBASS.get(), "Cumulonimbass");
         build.add(FFItems.CUMULONIMBASS_BUCKET.get(), "Bucket of Cumulonimbass");
         build.add(FFItems.CUMULONIMBASS_SPAWN_EGG.get(), "Cumulonimbass Spawn Egg");
+        build.add(FFItems.BAIT.get(), "Bait");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

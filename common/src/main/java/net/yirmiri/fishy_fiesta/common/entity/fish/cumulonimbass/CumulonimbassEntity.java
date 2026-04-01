@@ -19,9 +19,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
-import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
-import net.yirmiri.fishy_fiesta.common.util.FFUtil;
-import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -31,7 +29,7 @@ public class CumulonimbassEntity extends AbstractCoolerFish {
     }
 
     public static AttributeSupplier.Builder createAttributes() {
-        return AbstractFish.createMobAttributes()
+        return AbstractFish.createAttributes()
                 .add(Attributes.GRAVITY, 0.03)
                 .add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.5)
                 .add(Attributes.MOVEMENT_SPEED, 0.5)
@@ -42,7 +40,7 @@ public class CumulonimbassEntity extends AbstractCoolerFish {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
         boolean biomeCondition = biome.is(BiomeTags.IS_OVERWORLD);
-        boolean yCondition = pos.getY() >= FFUtil.SKY_START;
+        boolean yCondition = pos.getY() >= BiomeFishing.SKY_START;
 
         return basicCondition && biomeCondition && yCondition && !level.canSeeSky(pos);
     }

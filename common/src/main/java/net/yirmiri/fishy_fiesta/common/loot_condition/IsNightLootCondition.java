@@ -9,10 +9,9 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemConditionType;
 import net.yirmiri.fishy_fiesta.core.registry.FFLootConditions;
 
 public record IsNightLootCondition(boolean isNight) implements LootItemCondition {
-
     public static final MapCodec<IsNightLootCondition> CODEC =
             RecordCodecBuilder.mapCodec(instance -> instance.group(
-                    Codec.BOOL.fieldOf("isNight")
+                    Codec.BOOL.fieldOf("isAprilFools")
                             .forGetter(condition -> condition.isNight)
             ).apply(instance, IsNightLootCondition::new));
 

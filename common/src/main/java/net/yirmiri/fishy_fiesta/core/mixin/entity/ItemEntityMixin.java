@@ -5,7 +5,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
-import net.yirmiri.fishy_fiesta.common.util.AprilFoolsUtil;
+import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -46,8 +46,8 @@ public abstract class ItemEntityMixin {
 
         if (!(isAprilFools && isWhitelisted && hasDelay)) return;
 
-        AprilFoolsUtil.stack = getItem().copy();
-        AprilFoolsUtil.time = System.currentTimeMillis() + 4000;
+        FFUtil.stack = getItem().copy();
+        FFUtil.time = System.currentTimeMillis() + 4000;
 
         player.displayClientMessage(Component.translatable("fishy_fiesta.april_fools.catch", getItem().getHoverName())
                 .withStyle(ChatFormatting.BOLD), true);

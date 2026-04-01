@@ -8,7 +8,6 @@ import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -19,7 +18,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
-import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -33,13 +32,13 @@ public class TetraEntity extends AbstractCoolerFish {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
         boolean biomeCondition = biome.is(FFTags.BiomeT.TETRA_SPAWNS_IN);
-        boolean yCondition = pos.getY() >= FFUtil.CAVERN_START && pos.getY() <= FFUtil.SKY_START;
+        boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
 
         return basicCondition && biomeCondition && yCondition;
     }
 
     public static AttributeSupplier.Builder createAttributes() {
-        return AbstractFish.createMobAttributes()
+        return AbstractFish.createAttributes()
                 .add(Attributes.MAX_HEALTH, 2.0)
                 .add(Attributes.MOVEMENT_SPEED, 1.0)
                 ;
