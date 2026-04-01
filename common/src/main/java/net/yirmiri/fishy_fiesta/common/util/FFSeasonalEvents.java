@@ -9,3 +9,4 @@ public class FFSeasonalEvents {
         return localDate.getMonth() == Month.APRIL && localDate.getDayOfMonth() == 1;
     }
 }
+//(Calendar.getInstance().get(Calendar.MONTH) == Calendar.APRIL && Calendar.getInstance().get(Calendar.DAY_OF_MONTH) == 1)
