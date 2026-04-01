@@ -1,8 +1,10 @@
 package net.yirmiri.fishy_fiesta.core.mixin;
 
 import net.minecraft.ChatFormatting;
+import net.minecraft.client.resources.language.ClientLanguage;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.SlotAccess;
 import net.minecraft.world.entity.player.Player;
@@ -12,8 +14,10 @@ import net.minecraft.world.item.FishingRodItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
+import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -56,6 +60,11 @@ public abstract class ItemMixin {
 
         if (stack.is(FFItems.ILMENITE_BOOTS.get())) {
             tooltip.add(Component.translatable("tooltip.fishy_fiesta.add_swim_speed").withStyle(ChatFormatting.GOLD));
+        }
+
+        if (FFSeasonalEvents.isAprilFools() && stack.is(FFTags.ItemT.HAS_WEIGHT)) {
+            tooltip.add(Component.translatable(stack.getDescriptionId() + ".ff_weight")
+                    .withStyle(ChatFormatting.GRAY).withStyle(ChatFormatting.ITALIC));
         }
     }
 

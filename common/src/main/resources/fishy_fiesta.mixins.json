@@ -24,6 +24,7 @@
   "client": [
     "client.AdvancementTabMixin",
     "client.GameRendererMixin",
+    "client.GuiMixin",
     "client.ItemRendererMixin",
     "client.ModelBakeryMixin",
     "client.renderers.CodRendererMixin",

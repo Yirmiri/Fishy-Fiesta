@@ -31,6 +31,8 @@ public class FFTags {
         public static final TagKey<Item> WOODEN_CRATE_KEYS = create("wooden_crate_keys");
         public static final TagKey<Item> METAL_CRATE_KEYS = create("metal_crate_keys");
         public static final TagKey<Item> RUSTY_CRATE_KEYS = create("rusty_crate_keys");
+        public static final TagKey<Item> APRIL_FOOLS_TOOLTIP_WHITELISTED = create("april_fools_tooltip_whitelisted");
+        public static final TagKey<Item> HAS_WEIGHT = create("has_weight");
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));

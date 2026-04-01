@@ -44,6 +44,32 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
         build.add("tooltip.fishy_fiesta.add_swim_speed", "+ Swimming Speed");
+        build.add("fishy_fiesta.april_fools.catch", "Caught a [SIZE 1]: %s");
+
+        //WEIGHTS
+        build.add("item.minecraft.cod.ff_weight", "16lbs");
+        build.add("item.minecraft.salmon.ff_weight", "12lbs");
+        build.add("item.minecraft.tropical_fish.ff_weight", "0.1lbs");
+        build.add("item.minecraft.pufferfish.ff_weight", "8lbs");
+        build.add("item.fishy_fiesta.mackerel.ff_weight", "3lbs");
+        build.add("item.fishy_fiesta.goldfish.ff_weight", "60lbs");
+        build.add("item.fishy_fiesta.bass.ff_weight", "5lbs");
+        build.add("item.fishy_fiesta.carp.ff_weight", "15lbs");
+        build.add("item.fishy_fiesta.tetra.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.tilapia.ff_weight", "3lbs");
+        build.add("item.fishy_fiesta.sandfish.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.sacabambaspis.ff_weight", "1lbs");
+        build.add("item.fishy_fiesta.silver_fish.ff_weight", "0.6lbs");
+        build.add("item.fishy_fiesta.carbonfin.ff_weight", "20lbs");
+        build.add("item.fishy_fiesta.amefish.ff_weight", "9lbs");
+        build.add("item.fishy_fiesta.slimefish.ff_weight", "2lbs");
+        build.add("item.fishy_fiesta.stratuspawn.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.cumulonimbass.ff_weight", "0.5lbs");
+        build.add("item.fishy_fiesta.bone_fish.ff_weight", "6lbs");
+        build.add("item.fishy_fiesta.kindlefin.ff_weight", "12lbs");
+        build.add("item.fishy_fiesta.quartzfin.ff_weight", "9lbs");
+        build.add("item.fishy_fiesta.magmafin.ff_weight", "7lbs");
+        build.add("item.fishy_fiesta.anima_sola.ff_weight", "9lbs");
 
         //HOOKS
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
@@ -443,7 +469,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
         build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
 
-        build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "10,000 Leagues Under the Sea");
+        build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "Walk Like an Egyptian");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
 
         build.add("advancement.fishy_fiesta.use_anchor", "10,000 Leagues Under the Sea");

@@ -92,7 +92,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.BOW, 14, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(17F, 20F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.44F, 0.72F))))
         ));
 
-        biomeLoot(FFLootTables.GENERIC_LAVA_FISHING, FFLootTables.GENERIC_LAVA_FISH, FFLootTables.GENERIC_LAVA_JUNK,
+        lavaBiomeLoot(FFLootTables.GENERIC_LAVA_FISHING, FFLootTables.GENERIC_LAVA_FISH, FFLootTables.GENERIC_LAVA_JUNK,
                 FFLootTables.GENERIC_LAVA_TREASURE, FFLootTables.UNDERGROUND_CRATES, builder);
 
         builder.accept(FFLootTables.GENERIC_LAVA_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -108,7 +108,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.BONE_FISH.get(), 20, 0)) //todo
         ));
 
-        biomeLoot(FFLootTables.GENERIC_NETHER_FISHING, FFLootTables.GENERIC_NETHER_FISH, FFLootTables.GENERIC_LAVA_JUNK,
+        lavaBiomeLoot(FFLootTables.GENERIC_NETHER_FISHING, FFLootTables.GENERIC_NETHER_FISH, FFLootTables.GENERIC_LAVA_JUNK,
                 FFLootTables.GENERIC_LAVA_TREASURE, FFLootTables.NETHER_CRATES, builder);
 
         builder.accept(FFLootTables.GENERIC_NETHER_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -259,6 +259,28 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                     .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.PEARL)).when(IsNightLootCondition.isNight(true))
                         .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
                                 .subPredicate(FishingHookPredicate.inOpenWater(true)))))
+        ));
+    }
+
+    private void lavaBiomeLoot(ResourceKey<LootTable> biomeLoot, ResourceKey<LootTable> fishLoot, ResourceKey<LootTable> junkLoot,
+                           ResourceKey<LootTable> treasureLoot, ResourceKey<LootTable> crateLoot, BiConsumer<ResourceKey<LootTable>, LootTable.Builder> builder) {
+
+        builder.accept(biomeLoot, LootTable.lootTable().withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                .add(NestedLootTable.lootTableReference(fishLoot).setWeight(84).setQuality(0)
+                .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.OBSIDIAN)).when(IsNightLootCondition.isNight(true)))
+
+                .add(NestedLootTable.lootTableReference(junkLoot).setWeight(9).setQuality(-1)
+                .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.OBSIDIAN)).when(IsNightLootCondition.isNight(true)))
+
+                .add(NestedLootTable.lootTableReference(treasureLoot).setWeight(5).setQuality(1)
+                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                                .subPredicate(FishingHookPredicate.inOpenWater(true))))
+                .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.OBSIDIAN)).when(IsNightLootCondition.isNight(true)))
+
+                .add(NestedLootTable.lootTableReference(crateLoot).setWeight(2).setQuality(2)
+                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                                .subPredicate(FishingHookPredicate.inOpenWater(true))))
+                .when(HookMaterialLootCondition.hasMaterial(HookTypeComponent.HookMaterial.OBSIDIAN)).when(IsNightLootCondition.isNight(true)))
         ));
     }
 }

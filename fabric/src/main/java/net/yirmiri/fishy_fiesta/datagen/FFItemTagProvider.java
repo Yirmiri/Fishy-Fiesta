@@ -40,10 +40,16 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendCandles();
         appendArrows();
         appendRails();
+        appendAprilFoolsTooltipWhitelisted();
+        appendHasWeight();
     }
 
-    private void appendFishes() {
-        getOrCreateTagBuilder(ItemTags.FISHES)
+    private void appendHasWeight() {
+        getOrCreateTagBuilder(FFTags.ItemT.HAS_WEIGHT)
+                .add(Items.COD)
+                .add(Items.SALMON)
+                .add(Items.TROPICAL_FISH)
+                .add(Items.PUFFERFISH)
                 .add(FFItems.MACKEREL.get())
                 .add(FFItems.SACABAMBASPIS.get())
                 .add(FFItems.GOLDFISH.get())
@@ -60,6 +66,37 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.BONE_FISH.get())
                 .add(FFItems.SILVER_FISH.get())
                 .add(FFItems.TILAPIA.get())
+                .add(FFItems.MAGMAFIN.get())
+                .add(FFItems.SLIMEFISH.get())
+                .add(FFItems.CUMULONIMBASS.get())
+                .add(FFItems.STRATUSPAWN.get())
+        ;
+    }
+
+    private void appendFishes() {
+        getOrCreateTagBuilder(ItemTags.FISHES)
+                .add(FFItems.MACKEREL.get())
+                .add(FFItems.COOKED_MACKEREL.get())
+                .add(FFItems.SACABAMBASPIS.get())
+                .add(FFItems.GOLDFISH.get())
+                .add(FFItems.TETRA.get())
+                .add(FFItems.COOKED_TETRA.get())
+                .add(FFItems.BASS.get())
+                .add(FFItems.COOKED_BASS.get())
+                .add(FFItems.CARBONFIN.get())
+                .add(FFItems.AMEFISH.get())
+                .add(FFItems.CARP.get())
+                .add(FFItems.COOKED_CARP.get())
+                .add(FFItems.SANDFISH.get())
+                .add(FFItems.COOKED_SANDFISH.get())
+                .add(FFItems.KINDLEFIN.get())
+                .add(FFItems.ANIMA_SOLA.get())
+                .add(FFItems.MAGMAFIN.get())
+                .add(FFItems.QUARTZFIN.get())
+                .add(FFItems.BONE_FISH.get())
+                .add(FFItems.SILVER_FISH.get())
+                .add(FFItems.TILAPIA.get())
+                .add(FFItems.COOKED_TILAPIA.get())
                 .add(FFItems.MAGMAFIN.get())
                 .add(FFItems.SLIMEFISH.get())
                 .add(FFItems.CUMULONIMBASS.get())
@@ -221,6 +258,18 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendRails() {
         getOrCreateTagBuilder(ItemTags.RAILS)
                 .add(FFBlocks.DISTURBANCE_RAIL.get().asItem())
+        ;
+    }
+
+    private void appendAprilFoolsTooltipWhitelisted() {
+        getOrCreateTagBuilder(FFTags.ItemT.APRIL_FOOLS_TOOLTIP_WHITELISTED)
+                .addTag(ItemTags.FISHES)
+                .add(FFBlocks.MOSSY_CRATE.get().asItem())
+                .add(FFBlocks.CHAINED_CRATE.get().asItem())
+                .add(FFBlocks.MOSSY_METAL_CRATE.get().asItem())
+                .add(FFBlocks.CHAINED_METAL_CRATE.get().asItem())
+                .add(FFBlocks.MOSSY_RUSTY_CRATE.get().asItem())
+                .add(FFBlocks.CHAINED_RUSTY_CRATE.get().asItem())
         ;
     }
 }

@@ -140,7 +140,7 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
                 LAVAPROOF
         );
         private static final List<Component> IRON = List.of(
-                plusRate(8)
+                plusRate(7)
         );
         private static final List<Component> GOLDEN = List.of(
                 REGEN,
@@ -168,7 +168,7 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         );
         private static final List<Component> EMERALD = List.of(
                 plusLuck(2),
-                minusRate(8)
+                minusRate(6)
         );
         private static final List<Component> DIAMOND = List.of(
                 plusLuck(1),

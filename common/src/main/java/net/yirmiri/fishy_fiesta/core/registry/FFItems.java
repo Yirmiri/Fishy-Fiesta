@@ -197,12 +197,12 @@ public class FFItems {
     public static final Supplier<Item> SLIMEFISH = register("slimefish", () -> new Item(FFProperties.ItemP.SLIMEFISH));
     public static final Supplier<Item> SLIMEFISH_BUCKET = register("slimefish_bucket", () -> new MobBucketItem(FFEntities.SLIMEFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    //SLIMEFISH
+    //CUMULONIMBASS
     public static final Supplier<Item> CUMULONIMBASS_SPAWN_EGG = register("cumulonimbass_spawn_egg", () -> new SpawnEggItem(FFEntities.CUMULONIMBASS.get(), 0x929896, 0x4f666b, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> CUMULONIMBASS = register("cumulonimbass", () -> new Item(FFProperties.ItemP.CUMULONIMBASS));
     public static final Supplier<Item> CUMULONIMBASS_BUCKET = register("cumulonimbass_bucket", () -> new MobBucketItem(FFEntities.CUMULONIMBASS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    //SLIMEFISH
+    //STRATUSPAWN
     public static final Supplier<Item> STRATUSPAWN_SPAWN_EGG = register("stratuspawn_spawn_egg", () -> new SpawnEggItem(FFEntities.STRATUSPAWN.get(), 0xebefed, 0xacbfcf, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> STRATUSPAWN = register("stratuspawn", () -> new Item(FFProperties.ItemP.STRATUSPAWN));
     public static final Supplier<Item> STRATUSPAWN_BUCKET = register("stratuspawn_bucket", () -> new MobBucketItem(FFEntities.STRATUSPAWN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));

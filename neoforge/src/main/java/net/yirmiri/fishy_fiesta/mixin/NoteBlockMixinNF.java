@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.ArrayList;
 import java.util.Arrays;
 
-/** NEOFORGE SIDE NOTE: These will be replaced in the {@link net.yirmiri.fishy_fiesta.mixin.NoteBlockMixinFabric Fabric package}! */
+//** NEOFORGE SIDE NOTE: These will be replaced in the {@link net.yirmiri.fishy_fiesta.mixin.NoteBlockMixinFabric Fabric package}! */
 @Mixin(NoteBlockInstrument.class)
 public class NoteBlockMixinNF {
     @SuppressWarnings("InvokerTarget")
