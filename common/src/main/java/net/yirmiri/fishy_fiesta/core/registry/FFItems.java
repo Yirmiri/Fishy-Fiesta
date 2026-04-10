@@ -32,7 +32,9 @@ public class FFItems {
     public static final Supplier<Item> SILVER_KEY = register("silver_key", () -> new Item(FFProperties.ItemP.UNCOMMON));
     public static final Supplier<Item> MURKY_KEY = register("murky_key", () -> new Item(FFProperties.ItemP.RARE));
     public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
-    public static final Supplier<Item> BAIT = register("bait", () -> new AprilFoolsItem(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> BAIT = register("bait", () -> new AprilFoolsItem(FFProperties.ItemP.GENERIC)); //joke item
+    public static final Supplier<Item> SOLESTITE_SHARD = register("solestite_shard", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SOLESTITE_CRYSTALS = register("solestite_crystals", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //ILMENITE
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));

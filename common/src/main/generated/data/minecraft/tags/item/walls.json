@@ -12,6 +12,9 @@
     "fishy_fiesta:algid_tetrite_wall",
     "fishy_fiesta:tepid_tetrite_wall",
     "fishy_fiesta:prismarine_tile_wall",
-    "fishy_fiesta:dark_prismarine_tile_wall"
+    "fishy_fiesta:dark_prismarine_tile_wall",
+    "fishy_fiesta:solestite_wall",
+    "fishy_fiesta:solestite_tile_wall",
+    "fishy_fiesta:dark_solestite_tile_wall"
   ]
 }

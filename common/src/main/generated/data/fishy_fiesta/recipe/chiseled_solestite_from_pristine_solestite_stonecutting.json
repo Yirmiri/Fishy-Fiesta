@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:pristine_solestite"
+  },
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:chiseled_solestite"
+  }
+}

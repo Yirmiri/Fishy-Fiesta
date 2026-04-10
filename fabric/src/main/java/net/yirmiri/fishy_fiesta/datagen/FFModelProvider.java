@@ -153,11 +153,64 @@ public class FFModelProvider extends FabricModelProvider {
         darkPrismarineBricks.stairs(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
         darkPrismarineBricks.slab(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get());
 
+        generator.createAxisAlignedPillarBlock(FFBlocks.PRISMARINE_PILLAR.get(), TexturedModel.COLUMN);
+        generator.createTrivialCube(FFBlocks.CHISELED_PRISMARINE.get());
+
+        generator.createAxisAlignedPillarBlock(FFBlocks.DARK_PRISMARINE_PILLAR.get(), TexturedModel.COLUMN);
+        generator.createTrivialCube(FFBlocks.CHISELED_DARK_PRISMARINE.get());
+        generator.createTrivialCube(FFBlocks.DEEP_SEA_LANTERN.get());
+
         generator.createActiveRail(FFBlocks.DISTURBANCE_RAIL.get());
+
+        BlockModelGenerators.BlockFamilyProvider solestite = generator.family(FFBlocks.SOLESTITE.get());
+        solestite.stairs(FFBlocks.SOLESTITE_STAIRS.get());
+        solestite.slab(FFBlocks.SOLESTITE_SLAB.get());
+        solestite.wall(FFBlocks.SOLESTITE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider solestiteBricks = generator.family(FFBlocks.SOLESTITE_BRICKS.get());
+        solestiteBricks.stairs(FFBlocks.SOLESTITE_BRICK_STAIRS.get());
+        solestiteBricks.slab(FFBlocks.SOLESTITE_BRICK_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider darkSolestite = generator.family(FFBlocks.DARK_SOLESTITE.get());
+        darkSolestite.stairs(FFBlocks.DARK_SOLESTITE_STAIRS.get());
+        darkSolestite.slab(FFBlocks.DARK_SOLESTITE_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider polishedSolestite = generator.family(FFBlocks.PRISTINE_SOLESTITE.get());
+        polishedSolestite.stairs(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get());
+        polishedSolestite.slab(FFBlocks.PRISTINE_SOLESTITE_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider solestiteTiles = generator.family(FFBlocks.SOLESTITE_TILES.get());
+        solestiteTiles.stairs(FFBlocks.SOLESTITE_TILE_STAIRS.get());
+        solestiteTiles.slab(FFBlocks.SOLESTITE_TILE_SLAB.get());
+        solestiteTiles.wall(FFBlocks.SOLESTITE_TILE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider polishedDarkSolestite = generator.family(FFBlocks.PRISTINE_DARK_SOLESTITE.get());
+        polishedDarkSolestite.stairs(FFBlocks.PRISTINE_DARK_SOLESTITE_STAIRS.get());
+        polishedDarkSolestite.slab(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get());
+
+        BlockModelGenerators.BlockFamilyProvider darkSolestiteTiles = generator.family(FFBlocks.DARK_SOLESTITE_TILES.get());
+        darkSolestiteTiles.stairs(FFBlocks.DARK_SOLESTITE_TILE_STAIRS.get());
+        darkSolestiteTiles.slab(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get());
+        darkSolestiteTiles.wall(FFBlocks.DARK_SOLESTITE_TILE_WALL.get());
+
+        BlockModelGenerators.BlockFamilyProvider darkSolestiteBricks = generator.family(FFBlocks.DARK_SOLESTITE_BRICKS.get());
+        darkSolestiteBricks.stairs(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get());
+        darkSolestiteBricks.slab(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get());
+
+        generator.createAxisAlignedPillarBlock(FFBlocks.SOLESTITE_PILLAR.get(), TexturedModel.COLUMN);
+        generator.createTrivialCube(FFBlocks.CHISELED_SOLESTITE.get());
+
+        generator.createAxisAlignedPillarBlock(FFBlocks.DARK_SOLESTITE_PILLAR.get(), TexturedModel.COLUMN);
+        generator.createTrivialCube(FFBlocks.CHISELED_DARK_SOLESTITE.get());
+
+        generator.createTrivialCube(FFBlocks.SOL_LANTERN.get());
+        generator.createTrivialCube(FFBlocks.LUA_LANTERN.get());
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
+        generator.generateFlatItem(FFItems.SOLESTITE_SHARD.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SOLESTITE_CRYSTALS.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_ARROW.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY_ARROW.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_KEY.get(), ModelTemplates.FLAT_ITEM);

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "fishy_fiesta:block/solestite",
+    "side": "fishy_fiesta:block/solestite",
+    "top": "fishy_fiesta:block/solestite"
+  }
+}

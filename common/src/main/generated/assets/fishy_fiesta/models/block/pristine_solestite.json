@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fishy_fiesta:block/pristine_solestite"
+  }
+}

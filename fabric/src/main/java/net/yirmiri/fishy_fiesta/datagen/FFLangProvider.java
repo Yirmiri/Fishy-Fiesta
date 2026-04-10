@@ -295,6 +295,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DARK_PRISMARINE_BRICKS.get(), "Dark Prismarine Bricks");
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get(), "Dark Prismarine Brick Stairs");
         build.add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), "Dark Prismarine Brick Slab");
+        build.add(FFBlocks.CHISELED_PRISMARINE.get(), "Chiseled Prismarine");
+        build.add(FFBlocks.PRISMARINE_PILLAR.get(), "Prismarine Pillar");
+        build.add(FFBlocks.CHISELED_DARK_PRISMARINE.get(), "Chiseled Prismarine");
+        build.add(FFBlocks.DARK_PRISMARINE_PILLAR.get(), "Prismarine Pillar");
+        build.add(FFBlocks.DEEP_SEA_LANTERN.get(), "Deep Sea Lantern");
         build.add(FFBlocks.FISH_PLAQUE.get(), "Fish Plaque");
         build.add(FFBlocks.TILAPIA_ROE.get(), "Tilapia Roe");
         build.add(FFBlocks.DISTURBANCE_RAIL.get(), "Disturbance Rail");
@@ -303,6 +308,39 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SLIMEFISH_ROE.get(), "Slimefish Roe");
         build.add(FFBlocks.CUMULONIMBASS_ROE.get(), "Cumulonimbass Roe");
         build.add(FFBlocks.STRATUSPAWN_ROE.get(), "Stratuspawn Roe");
+        build.add(FFBlocks.SOLESTITE.get(), "Solestite");
+        build.add(FFBlocks.SOLESTITE_STAIRS.get(), "Solestite Stairs");
+        build.add(FFBlocks.SOLESTITE_SLAB.get(), "Solestite Slab");
+        build.add(FFBlocks.SOLESTITE_WALL.get(), "Solestite Wall");
+        build.add(FFBlocks.SOLESTITE_BRICKS.get(), "Solestite Bricks");
+        build.add(FFBlocks.SOLESTITE_BRICK_STAIRS.get(), "Solestite Brick Stairs");
+        build.add(FFBlocks.SOLESTITE_BRICK_SLAB.get(), "Solestite Brick Slab");
+        build.add(FFBlocks.DARK_SOLESTITE.get(), "Dark Solestite");
+        build.add(FFBlocks.DARK_SOLESTITE_STAIRS.get(), "Dark Solestite Stairs");
+        build.add(FFBlocks.DARK_SOLESTITE_SLAB.get(), "Dark Solestite Slab");
+        build.add(FFBlocks.SOL_LANTERN.get(), "Sol Lantern");
+        build.add(FFBlocks.LUA_LANTERN.get(), "Lua Lantern");
+        build.add(FFBlocks.PRISTINE_SOLESTITE.get(), "Pristine Solestite");
+        build.add(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get(), "Pristine Solestite Stairs");
+        build.add(FFBlocks.PRISTINE_SOLESTITE_SLAB.get(), "Pristine Solestite Slab");
+        build.add(FFBlocks.SOLESTITE_TILES.get(), "Solestite Tiles");
+        build.add(FFBlocks.SOLESTITE_TILE_STAIRS.get(), "Solestite Tile Stairs");
+        build.add(FFBlocks.SOLESTITE_TILE_SLAB.get(), "Solestite Tile Slab");
+        build.add(FFBlocks.SOLESTITE_TILE_WALL.get(), "Solestite Tile Wall");
+        build.add(FFBlocks.PRISTINE_DARK_SOLESTITE.get(), "Pristine Dark Solestite");
+        build.add(FFBlocks.PRISTINE_DARK_SOLESTITE_STAIRS.get(), "Pristine Dark Solestite Stairs");
+        build.add(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get(), "Pristine Dark Solestite Slab");
+        build.add(FFBlocks.DARK_SOLESTITE_TILES.get(), "Dark Solestite Tiles");
+        build.add(FFBlocks.DARK_SOLESTITE_TILE_STAIRS.get(), "Dark Solestite Tile Stairs");
+        build.add(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get(), "Dark Solestite Tile Slab");
+        build.add(FFBlocks.DARK_SOLESTITE_TILE_WALL.get(), "Dark Solestite Tile Wall");
+        build.add(FFBlocks.DARK_SOLESTITE_BRICKS.get(), "Dark Solestite Bricks");
+        build.add(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get(), "Dark Solestite Brick Stairs");
+        build.add(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get(), "Dark Solestite Brick Slab");
+        build.add(FFBlocks.CHISELED_SOLESTITE.get(), "Chiseled Solestite");
+        build.add(FFBlocks.SOLESTITE_PILLAR.get(), "Solestite Pillar");
+        build.add(FFBlocks.CHISELED_DARK_SOLESTITE.get(), "Chiseled Solestite");
+        build.add(FFBlocks.DARK_SOLESTITE_PILLAR.get(), "Solestite Pillar");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -335,7 +373,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
         build.add(FFItems.STEELTIDE_PICKAXE.get(), "Steeltide Pickaxe");
-        build.add(FFItems.TETRA.get(), "Tetra");
+        build.add(FFItems.TETRA.get(), "Raw Tetra");
         build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
         build.add(FFItems.TETRA_BUCKET.get(), "Bucket of Tetra");
         build.add(FFItems.TETRA_SPAWN_EGG.get(), "Tetra Spawn Egg");
@@ -422,6 +460,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CUMULONIMBASS_BUCKET.get(), "Bucket of Cumulonimbass");
         build.add(FFItems.CUMULONIMBASS_SPAWN_EGG.get(), "Cumulonimbass Spawn Egg");
         build.add(FFItems.BAIT.get(), "Bait");
+        build.add(FFItems.SOLESTITE_SHARD.get(), "Solestite Shard");
+        build.add(FFItems.SOLESTITE_CRYSTALS.get(), "Solestite Crystals");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -719,6 +759,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.CUMULONIMBASS_ROE.get(), "Small soft eggs that will grow into cumulonimbass");
         //todo stratuspawn
         addYT(build, FFBlocks.STRATUSPAWN_ROE.get(), "Small soft eggs that will grow into stratuspawn");
+        //todo both solestites
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

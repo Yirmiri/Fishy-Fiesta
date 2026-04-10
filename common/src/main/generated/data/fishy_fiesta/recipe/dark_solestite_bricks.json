@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "!": {
+      "item": "minecraft:black_dye"
+    },
+    "#": {
+      "item": "fishy_fiesta:solestite_bricks"
+    }
+  },
+  "pattern": [
+    "###",
+    "#!#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "fishy_fiesta:dark_solestite_bricks"
+  }
+}

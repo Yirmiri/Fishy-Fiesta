@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "fishy_fiesta:block/dark_prismarine_pillar_top",
+    "side": "fishy_fiesta:block/dark_prismarine_pillar_side"
+  }
+}

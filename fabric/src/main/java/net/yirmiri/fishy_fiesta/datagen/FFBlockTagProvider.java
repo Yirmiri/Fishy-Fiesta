@@ -205,6 +205,54 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
                 .add(FFBlocks.PRISMARINE_TILE_WALL.get())
                 .add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get())
+
+                .add(FFBlocks.SOLESTITE.get())
+                .add(FFBlocks.SOLESTITE_STAIRS.get())
+                .add(FFBlocks.SOLESTITE_SLAB.get())
+                .add(FFBlocks.SOLESTITE_WALL.get())
+
+                .add(FFBlocks.SOLESTITE_BRICKS.get())
+                .add(FFBlocks.SOLESTITE_BRICK_STAIRS.get())
+                .add(FFBlocks.SOLESTITE_BRICK_SLAB.get())
+
+                .add(FFBlocks.DARK_SOLESTITE.get())
+                .add(FFBlocks.DARK_SOLESTITE_STAIRS.get())
+                .add(FFBlocks.DARK_SOLESTITE_SLAB.get())
+
+                .add(FFBlocks.CHISELED_SOLESTITE.get())
+                .add(FFBlocks.SOLESTITE_PILLAR.get())
+
+                .add(FFBlocks.CHISELED_DARK_SOLESTITE.get())
+                .add(FFBlocks.DARK_SOLESTITE_PILLAR.get())
+
+                .add(FFBlocks.CHISELED_PRISMARINE.get())
+                .add(FFBlocks.PRISMARINE_PILLAR.get())
+
+                .add(FFBlocks.CHISELED_DARK_PRISMARINE.get())
+                .add(FFBlocks.DARK_PRISMARINE_PILLAR.get())
+
+                .add(FFBlocks.PRISTINE_SOLESTITE.get())
+                .add(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get())
+                .add(FFBlocks.PRISTINE_SOLESTITE_SLAB.get())
+
+                .add(FFBlocks.SOLESTITE_TILES.get())
+                .add(FFBlocks.SOLESTITE_TILE_STAIRS.get())
+                .add(FFBlocks.SOLESTITE_TILE_SLAB.get())
+
+                .add(FFBlocks.PRISTINE_DARK_SOLESTITE.get())
+                .add(FFBlocks.PRISTINE_DARK_SOLESTITE_STAIRS.get())
+                .add(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get())
+
+                .add(FFBlocks.DARK_SOLESTITE_BRICKS.get())
+                .add(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get())
+                .add(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get())
+
+                .add(FFBlocks.DARK_SOLESTITE_TILES.get())
+                .add(FFBlocks.DARK_SOLESTITE_TILE_STAIRS.get())
+                .add(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get())
+
+                .add(FFBlocks.SOLESTITE_TILE_WALL.get())
+                .add(FFBlocks.DARK_SOLESTITE_TILE_WALL.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
@@ -252,6 +300,9 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.TEPID_TETRITE_WALL.get())
                 .add(FFBlocks.PRISMARINE_TILE_WALL.get())
                 .add(FFBlocks.DARK_PRISMARINE_TILE_WALL.get())
+                .add(FFBlocks.SOLESTITE_WALL.get())
+                .add(FFBlocks.SOLESTITE_TILE_WALL.get())
+                .add(FFBlocks.DARK_SOLESTITE_TILE_WALL.get())
         ;
     }
 

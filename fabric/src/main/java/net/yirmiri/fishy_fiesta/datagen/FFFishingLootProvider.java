@@ -225,6 +225,8 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
         ));
 
         builder.accept(FFLootTables.SKY_TREASURE, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(FFItems.SOLESTITE_SHARD.get(), 12, 0)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(45F, 64F))))
                 .add(item(FFBlocks.CLOUD_BLOCK.get(), 15, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(22F, 32F))))
                 .add(item(FFBlocks.RAINY_CLOUD_BLOCK.get(), 12, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(16F, 26F))))
                 .add(item(FFBlocks.STORMY_CLOUD_BLOCK.get(), 10, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(16F, 26F))))

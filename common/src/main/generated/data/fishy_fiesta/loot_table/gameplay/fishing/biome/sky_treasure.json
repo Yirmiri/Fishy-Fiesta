@@ -11,6 +11,22 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
+                "max": 64.0,
+                "min": 45.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:solestite_shard",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
                 "max": 32.0,
                 "min": 22.0
               },

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "fishy_fiesta:block/dark_prismarine_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "fishy_fiesta:block/dark_prismarine_pillar"
+    },
+    "axis=z": {
+      "model": "fishy_fiesta:block/dark_prismarine_pillar",
+      "x": 90
+    }
+  }
+}

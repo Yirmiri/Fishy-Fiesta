@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "fishy_fiesta:block/pristine_solestite_slab"
+    },
+    "type=double": {
+      "model": "fishy_fiesta:block/pristine_solestite"
+    },
+    "type=top": {
+      "model": "fishy_fiesta:block/pristine_solestite_slab_top"
+    }
+  }
+}

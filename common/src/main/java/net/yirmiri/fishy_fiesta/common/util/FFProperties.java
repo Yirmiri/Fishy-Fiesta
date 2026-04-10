@@ -96,6 +96,8 @@ public class FFProperties {
         public static final BlockBehaviour.Properties BLUEPETRA_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).sound(SoundType.DEEPSLATE_BRICKS);
         public static final BlockBehaviour.Properties PRISMARINE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE);
         public static final BlockBehaviour.Properties GHOSTWEAVE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
+        public static final BlockBehaviour.Properties SOLESTITE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE).mapColor(MapColor.COLOR_ORANGE);
+        public static final BlockBehaviour.Properties LANTERN = BlockBehaviour.Properties.ofFullCopy(Blocks.SEA_LANTERN);
     }
 
     public static class ItemP {

@@ -7,6 +7,7 @@ import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 
@@ -366,15 +367,87 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_STAIRS.get());
                         entry.accept(FFBlocks.SMOOTH_MURKY_TETRITE_SLAB.get());
 
+                        //SOLESTITE
+                        entry.accept(FFItems.SOLESTITE_SHARD.get());
+                        entry.accept(FFItems.SOLESTITE_CRYSTALS.get());
+
+                        entry.accept(FFBlocks.SOLESTITE.get());
+                        entry.accept(FFBlocks.SOLESTITE_STAIRS.get());
+                        entry.accept(FFBlocks.SOLESTITE_SLAB.get());
+                        entry.accept(FFBlocks.SOLESTITE_WALL.get());
+
+                        entry.accept(FFBlocks.PRISTINE_SOLESTITE.get());
+                        entry.accept(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get());
+                        entry.accept(FFBlocks.PRISTINE_SOLESTITE_SLAB.get());
+
+                        entry.accept(FFBlocks.SOLESTITE_BRICKS.get());
+                        entry.accept(FFBlocks.SOLESTITE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.SOLESTITE_BRICK_SLAB.get());
+
+                        entry.accept(FFBlocks.SOLESTITE_TILES.get());
+                        entry.accept(FFBlocks.SOLESTITE_TILE_STAIRS.get());
+                        entry.accept(FFBlocks.SOLESTITE_TILE_SLAB.get());
+                        entry.accept(FFBlocks.SOLESTITE_TILE_WALL.get());
+
+                        entry.accept(FFBlocks.CHISELED_SOLESTITE.get());
+                        entry.accept(FFBlocks.SOLESTITE_PILLAR.get());
+
+                        entry.accept(FFBlocks.SOL_LANTERN.get());
+
+                        //DARK SOLESTITE
+                        entry.accept(FFBlocks.DARK_SOLESTITE.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_STAIRS.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_SLAB.get());
+
+                        entry.accept(FFBlocks.PRISTINE_DARK_SOLESTITE.get());
+                        entry.accept(FFBlocks.PRISTINE_DARK_SOLESTITE_STAIRS.get());
+                        entry.accept(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get());
+
+                        entry.accept(FFBlocks.DARK_SOLESTITE_BRICKS.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get());
+
+                        entry.accept(FFBlocks.DARK_SOLESTITE_TILES.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_TILE_STAIRS.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_TILE_WALL.get());
+
+                        entry.accept(FFBlocks.CHISELED_DARK_SOLESTITE.get());
+                        entry.accept(FFBlocks.DARK_SOLESTITE_PILLAR.get());
+
+                        entry.accept(FFBlocks.LUA_LANTERN.get());
+                        
                         //PRISMARINE
+                        entry.accept(Items.PRISMARINE_SHARD);
+                        entry.accept(Items.PRISMARINE_CRYSTALS);
+                        
+                        entry.accept(Blocks.PRISMARINE);
+                        entry.accept(Blocks.PRISMARINE_STAIRS);
+                        entry.accept(Blocks.PRISMARINE_SLAB);
+                        entry.accept(Blocks.PRISMARINE_WALL);
+                        
                         entry.accept(FFBlocks.PRISTINE_PRISMARINE.get());
                         entry.accept(FFBlocks.PRISTINE_PRISMARINE_STAIRS.get());
                         entry.accept(FFBlocks.PRISTINE_PRISMARINE_SLAB.get());
+
+                        entry.accept(Blocks.PRISMARINE_BRICKS);
+                        entry.accept(Blocks.PRISMARINE_BRICK_STAIRS);
+                        entry.accept(Blocks.PRISMARINE_BRICK_SLAB);
 
                         entry.accept(FFBlocks.PRISMARINE_TILES.get());
                         entry.accept(FFBlocks.PRISMARINE_TILE_STAIRS.get());
                         entry.accept(FFBlocks.PRISMARINE_TILE_SLAB.get());
                         entry.accept(FFBlocks.PRISMARINE_TILE_WALL.get());
+
+                        entry.accept(FFBlocks.CHISELED_PRISMARINE.get());
+                        entry.accept(FFBlocks.PRISMARINE_PILLAR.get());
+
+                        entry.accept(Blocks.SEA_LANTERN);
+
+                        //DARK PRISMARINE
+                        entry.accept(Blocks.DARK_PRISMARINE);
+                        entry.accept(Blocks.DARK_PRISMARINE_STAIRS);
+                        entry.accept(Blocks.DARK_PRISMARINE_SLAB);
 
                         entry.accept(FFBlocks.PRISTINE_DARK_PRISMARINE.get());
                         entry.accept(FFBlocks.PRISTINE_DARK_PRISMARINE_STAIRS.get());
@@ -388,6 +461,11 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.DARK_PRISMARINE_TILE_STAIRS.get());
                         entry.accept(FFBlocks.DARK_PRISMARINE_TILE_SLAB.get());
                         entry.accept(FFBlocks.DARK_PRISMARINE_TILE_WALL.get());
+
+                        entry.accept(FFBlocks.CHISELED_DARK_PRISMARINE.get());
+                        entry.accept(FFBlocks.DARK_PRISMARINE_PILLAR.get());
+
+                        entry.accept(FFBlocks.DEEP_SEA_LANTERN.get());
 
                         //CORAL
                         entry.accept(FFBlocks.FLOWER_CORAL_BLOCK.get());

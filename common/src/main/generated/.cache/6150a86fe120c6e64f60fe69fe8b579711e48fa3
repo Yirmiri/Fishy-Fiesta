@@ -1,4 +1,4 @@
-// 1.21.1	2026-04-01T09:46:25.9766234	Fishy Fiesta/minecraft:fishing Loot Table
+// 1.21.1	2026-04-09T21:19:16.0390895	Fishy Fiesta/minecraft:fishing Loot Table
 3713cf5d22535d47b812491440b211880cabcaaf data\fishy_fiesta\loot_table\gameplay\fishing\biome\swamp.json
 70482a3f80d86e4368798f515df70c584eca53b2 data\fishy_fiesta\loot_table\gameplay\fishing\biome\forest.json
 5d60141a72b414852680ff7da2c6f64512b5d01f data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_nether.json
@@ -18,7 +18,7 @@ d91675e8f24dadff5c2e05224eeacd2d3fbe2d56 data\fishy_fiesta\loot_table\gameplay\f
 abaa25f1b69b3e1f5de3911e97960dd6ac9c54db data\fishy_fiesta\loot_table\gameplay\fishing\generic_treasure.json
 d979eae724355b6e4fddffab39932964e28949d6 data\fishy_fiesta\loot_table\gameplay\fishing\biome\cavern_fish.json
 775beb8594b543053fab40bf2bf1af8090ecbe54 data\fishy_fiesta\loot_table\gameplay\fishing\biome\swamp_junk.json
-61ee999cc6aa9dda806f4f8bf2e2577fb749f930 data\fishy_fiesta\loot_table\gameplay\fishing\biome\sky_treasure.json
+5d6894b54322491a9c0fa96990114a4f3bbfbfd1 data\fishy_fiesta\loot_table\gameplay\fishing\biome\sky_treasure.json
 d3e1abc2f22d84fc09f20ce1d95bac08df80ae36 data\fishy_fiesta\loot_table\gameplay\fishing\sky_crates.json
 900536fa8041b704763b084dd321919f256a2af0 data\fishy_fiesta\loot_table\gameplay\fishing\biome\generic_lava.json
 69d790c9df9fbfc4a242006afd1dd6403e6d338b data\fishy_fiesta\loot_table\gameplay\fishing\biome\cavern_treasure.json

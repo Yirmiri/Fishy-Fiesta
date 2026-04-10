@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "fishy_fiesta:block/dark_solestite_tiles",
+    "side": "fishy_fiesta:block/dark_solestite_tiles",
+    "top": "fishy_fiesta:block/dark_solestite_tiles"
+  }
+}

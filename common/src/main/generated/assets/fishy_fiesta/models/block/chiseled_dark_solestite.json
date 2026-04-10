@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fishy_fiesta:block/chiseled_dark_solestite"
+  }
+}

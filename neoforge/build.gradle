@@ -54,8 +54,9 @@ dependencies {
     implementation files("indev-neoforge-runiclib-1.21.1.jar")
     //implementation "curse.maven:biolith-852512:${neoforge_biolith}"
 
-    //testing
-    //runtimeOnly("curse.maven:better-advancements-272515:5850587")
+    //JEI COMPAT
+    compileOnly "curse.maven:jei-238222:${jei_version}"
+    runtimeOnly "curse.maven:jei-238222:${jei_version}"
 }
 
 processResources {

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pristine_solestite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:pristine_solestite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:solestite_pillar_from_pristine_solestite_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pristine_solestite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:solestite_pillar_from_pristine_solestite_stonecutting"
+    ]
+  }
+}

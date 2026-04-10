@@ -6,10 +6,10 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.MultifaceBlock;
 import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
@@ -233,7 +233,67 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
         add(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get()));
 
+        dropSelf(FFBlocks.CHISELED_PRISMARINE.get());
+        dropSelf(FFBlocks.PRISMARINE_PILLAR.get());
+        dropSelf(FFBlocks.CHISELED_DARK_PRISMARINE.get());
+        dropSelf(FFBlocks.DARK_PRISMARINE_PILLAR.get());
+
+        add(FFBlocks.DEEP_SEA_LANTERN.get(), (block) -> createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem
+                .lootTableItem(Items.PRISMARINE_CRYSTALS).apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 3.0F)))
+                .apply(ApplyBonusCount.addUniformBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))
+                .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
+        
         add(FFBlocks.GHOSTWEAVE.get(), block -> createSingleItemTableWithSilkTouch(block, FFBlocks.COLD_THERMOSLATE.get()));
+
+        dropSelf(FFBlocks.SOLESTITE.get());
+        dropSelf(FFBlocks.SOLESTITE_STAIRS.get());
+        add(FFBlocks.SOLESTITE_SLAB.get(), createSlabItemTable(FFBlocks.SOLESTITE_SLAB.get()));
+        dropSelf(FFBlocks.SOLESTITE_WALL.get());
+
+        dropSelf(FFBlocks.SOLESTITE_BRICKS.get());
+        dropSelf(FFBlocks.SOLESTITE_BRICK_STAIRS.get());
+        add(FFBlocks.SOLESTITE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.SOLESTITE_BRICK_SLAB.get()));
+
+        dropSelf(FFBlocks.DARK_SOLESTITE.get());
+        dropSelf(FFBlocks.DARK_SOLESTITE_STAIRS.get());
+        add(FFBlocks.DARK_SOLESTITE_SLAB.get(), createSlabItemTable(FFBlocks.DARK_SOLESTITE_SLAB.get()));
+
+        dropSelf(FFBlocks.PRISTINE_SOLESTITE.get());
+        dropSelf(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get());
+        add(FFBlocks.PRISTINE_SOLESTITE_SLAB.get(), createSlabItemTable(FFBlocks.PRISTINE_SOLESTITE_SLAB.get()));
+
+        dropSelf(FFBlocks.SOLESTITE_TILES.get());
+        dropSelf(FFBlocks.SOLESTITE_TILE_STAIRS.get());
+        add(FFBlocks.SOLESTITE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.SOLESTITE_TILE_SLAB.get()));
+        dropSelf(FFBlocks.SOLESTITE_TILE_WALL.get());
+
+        dropSelf(FFBlocks.PRISTINE_DARK_SOLESTITE.get());
+        dropSelf(FFBlocks.PRISTINE_DARK_SOLESTITE_STAIRS.get());
+        add(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get(), createSlabItemTable(FFBlocks.PRISTINE_DARK_SOLESTITE_SLAB.get()));
+
+        dropSelf(FFBlocks.DARK_SOLESTITE_TILES.get());
+        dropSelf(FFBlocks.DARK_SOLESTITE_TILE_STAIRS.get());
+        add(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get(), createSlabItemTable(FFBlocks.DARK_SOLESTITE_TILE_SLAB.get()));
+        dropSelf(FFBlocks.DARK_SOLESTITE_TILE_WALL.get());
+
+        dropSelf(FFBlocks.DARK_SOLESTITE_BRICKS.get());
+        dropSelf(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get());
+        add(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get()));
+
+        dropSelf(FFBlocks.CHISELED_SOLESTITE.get());
+        dropSelf(FFBlocks.SOLESTITE_PILLAR.get());
+        dropSelf(FFBlocks.CHISELED_DARK_SOLESTITE.get());
+        dropSelf(FFBlocks.DARK_SOLESTITE_PILLAR.get());
+
+        add(FFBlocks.SOL_LANTERN.get(), (block) -> createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem
+                .lootTableItem(FFItems.SOLESTITE_CRYSTALS.get()).apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 3.0F)))
+                .apply(ApplyBonusCount.addUniformBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))
+                .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
+
+        add(FFBlocks.LUA_LANTERN.get(), (block) -> createSilkTouchDispatchTable(block, applyExplosionDecay(block, LootItem
+                .lootTableItem(FFItems.SOLESTITE_CRYSTALS.get()).apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 3.0F)))
+                .apply(ApplyBonusCount.addUniformBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))
+                .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
     }
 
     private void addDyedRiverRocks() {

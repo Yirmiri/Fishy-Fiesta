@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:dark_solestite_tiles"
+  },
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:dark_solestite_tile_wall"
+  }
+}

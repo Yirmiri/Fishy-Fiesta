@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "fishy_fiesta:pristine_dark_solestite"
+  },
+  "result": {
+    "count": 2,
+    "id": "fishy_fiesta:pristine_dark_solestite_slab"
+  }
+}
