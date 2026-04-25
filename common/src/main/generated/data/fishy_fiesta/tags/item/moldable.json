@@ -4,6 +4,31 @@
     {
       "id": "frontiers:cobalt_fishing_rod",
       "required": false
+    },
+    "minecraft:bow",
+    {
+      "id": "frontiers:copper_bow",
+      "required": false
+    },
+    {
+      "id": "frontiers:iron_bow",
+      "required": false
+    },
+    {
+      "id": "frontiers:diamond_bow",
+      "required": false
+    },
+    {
+      "id": "frontiers:echo_bow",
+      "required": false
+    },
+    {
+      "id": "frontiers:netherite_bow",
+      "required": false
+    },
+    {
+      "id": "frontiers:verdinite_bow",
+      "required": false
     }
   ]
 }

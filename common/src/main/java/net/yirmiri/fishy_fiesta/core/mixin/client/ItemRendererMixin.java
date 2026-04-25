@@ -9,6 +9,7 @@ import net.minecraft.client.renderer.entity.ItemRenderer;
 import net.minecraft.client.resources.model.BakedModel;
 import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -39,6 +40,7 @@ public class ItemRendererMixin {
 
         if (moldTypeComponent != null && stack.is(FFTags.ItemT.MOLDABLE)) {
             Player player = Minecraft.getInstance().player;
+
             boolean isCasting = false;
 
             if (player != null) {
@@ -48,10 +50,36 @@ public class ItemRendererMixin {
             if (isCasting) {
                 return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(
                         RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_cast_molded_" + moldTypeComponent.getMaterial().getTooltip())));
-            } else {
-                return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(
-                        RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_" + moldTypeComponent.getMaterial().getTooltip())));
             }
+
+            if (stack.getItem() instanceof BowItem && player != null) {
+                if (player.isUsingItem() && player.getUseItem() == stack) {
+                    int useTime = stack.getUseDuration(player) - player.getUseItemRemainingTicks();
+                    float pull = (float) useTime / 20.0F;
+
+                    String suffix;
+                    if (pull >= 1.0F) {
+                        suffix = "_pulling_2";
+                    } else if (pull > 0.65F) {
+                        suffix = "_pulling_1";
+                    } else if (pull > 0.1F) {
+                        suffix = "_pulling_0";
+                    } else {
+                        suffix = "";
+                    }
+
+                    return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(
+                            RunicLib.customid(FishyFiesta.MOD_ID, "bow" + suffix + "_molded_" + moldTypeComponent.getMaterial().getTooltip())));
+                }
+            }
+
+            if (stack.getItem() instanceof BowItem) {
+                return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(
+                        RunicLib.customid(FishyFiesta.MOD_ID, "bow_molded_" + moldTypeComponent.getMaterial().getTooltip())));
+            }
+
+            return itemModelShaper.getModelManager().getModel(ModelResourceLocation.inventory(
+                    RunicLib.customid(FishyFiesta.MOD_ID, "fishing_rod_molded_" + moldTypeComponent.getMaterial().getTooltip())));
         }
         return value;
     }

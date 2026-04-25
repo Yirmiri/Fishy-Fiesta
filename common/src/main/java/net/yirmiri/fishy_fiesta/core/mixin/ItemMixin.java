@@ -10,10 +10,7 @@ import net.minecraft.world.entity.SlotAccess;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ClickAction;
 import net.minecraft.world.inventory.Slot;
-import net.minecraft.world.item.FishingRodItem;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.*;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
@@ -69,16 +66,16 @@ public abstract class ItemMixin {
     }
 
     @Inject(method = "overrideOtherStackedOnMe", at = @At("HEAD"), cancellable = true)
-    private void fishyFiesta$removeHook(ItemStack fishingRod, ItemStack cursorStack, Slot slot, ClickAction action, Player player, SlotAccess access, CallbackInfoReturnable<Boolean> cir) {
-        HookTypeComponent hookTypeComponent = fishingRod.get(FFComponents.HOOK_TYPE.get());
-        MoldTypeComponent moldTypeComponent = fishingRod.get(FFComponents.MOLD_TYPE.get());
+    private void fishyFiesta$removeHook(ItemStack heldItem, ItemStack cursorStack, Slot slot, ClickAction action, Player player, SlotAccess access, CallbackInfoReturnable<Boolean> cir) {
+        HookTypeComponent hookTypeComponent = heldItem.get(FFComponents.HOOK_TYPE.get());
+        MoldTypeComponent moldTypeComponent = heldItem.get(FFComponents.MOLD_TYPE.get());
 
-        if (item instanceof FishingRodItem && moldTypeComponent != null && hookTypeComponent == null) { //todo remove when angler table
+        if ((item instanceof FishingRodItem || item instanceof BowItem) && moldTypeComponent != null && hookTypeComponent == null) { //todo remove when angler table
             if (action != ClickAction.SECONDARY) return;
             if (!cursorStack.isEmpty()) return;
-            if (!fishingRod.has(FFComponents.MOLD_TYPE.get())) return;
+            if (!heldItem.has(FFComponents.MOLD_TYPE.get())) return;
 
-            fishingRod.remove(FFComponents.MOLD_TYPE.get());
+            heldItem.remove(FFComponents.MOLD_TYPE.get());
             access.set(moldTypeComponent.getMaterial().getMoldTemplate().get());
             player.playSound(SoundEvents.VILLAGER_WORK_CARTOGRAPHER, 0.8F, 1.5F);
 
@@ -88,9 +85,9 @@ public abstract class ItemMixin {
             if (item instanceof FishingRodItem && hookTypeComponent != null) {
                 if (action != ClickAction.SECONDARY) return;
                 if (!cursorStack.isEmpty()) return;
-                if (!fishingRod.has(FFComponents.HOOK_TYPE.get())) return;
+                if (!heldItem.has(FFComponents.HOOK_TYPE.get())) return;
 
-                fishingRod.remove(FFComponents.HOOK_TYPE.get());
+                heldItem.remove(FFComponents.HOOK_TYPE.get());
                 if (player.fishing != null) {
                     player.fishing.remove(Entity.RemovalReason.DISCARDED);
                 }

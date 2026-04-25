@@ -140,6 +140,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(FFTags.ItemT.MOLDABLE)
                 .add(Items.FISHING_ROD)
                 .addOptional(RunicLib.customid("frontiers", "cobalt_fishing_rod"))
+                .add(Items.BOW)
+                .addOptional(RunicLib.customid("frontiers", "copper_bow"))
+                .addOptional(RunicLib.customid("frontiers", "iron_bow"))
+                .addOptional(RunicLib.customid("frontiers", "diamond_bow"))
+                .addOptional(RunicLib.customid("frontiers", "echo_bow"))
+                .addOptional(RunicLib.customid("frontiers", "netherite_bow"))
+                .addOptional(RunicLib.customid("frontiers", "verdinite_bow"))
         ;
     }
 

@@ -5,6 +5,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ClickAction;
 import net.minecraft.world.inventory.Slot;
+import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.FishingRodItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -24,17 +25,18 @@ public class MoldingTemplateItem extends Item {
         MoldTypeComponent.MoldMaterial material = stack.get(FFComponents.MOLD_TYPE.get()).material();
 
         if (action != ClickAction.SECONDARY) return false;
-        if (!(slotStack.getItem() instanceof FishingRodItem)) return false;
-        if (slotStack.has(FFComponents.MOLD_TYPE.get())) return false;
+        if (slotStack.getItem() instanceof FishingRodItem || slotStack.getItem() instanceof BowItem) {
+            if (slotStack.has(FFComponents.MOLD_TYPE.get())) return false;
 
-        slotStack.set(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(material));
-        stack.shrink(1);
-        player.playSound(SoundEvents.VILLAGER_WORK_CARTOGRAPHER, 0.8F, 1.5F);
+            slotStack.set(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(material));
+            stack.shrink(1);
+            player.playSound(SoundEvents.VILLAGER_WORK_CARTOGRAPHER, 0.8F, 1.5F);
 
-        if (player instanceof ServerPlayer serverPlayer) {
-            ((ApplyMoldAdvancement) FFAdvancements.APPLY_MOLD.get()).trigger(serverPlayer);
+            if (player instanceof ServerPlayer serverPlayer) {
+                ((ApplyMoldAdvancement) FFAdvancements.APPLY_MOLD.get()).trigger(serverPlayer);
+            }
+            return true;
         }
-
-        return true;
+        else return false;
     }
 }
