@@ -10,7 +10,7 @@ import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 
 public class FFSounds {
     //BIOME MUSIC
-    public static final Holder<SoundEvent> SCARLET_SEA = register("music.biome.scarlet_sea");
+    public static final Holder<SoundEvent> MUSIC_BRINELANDS = register("music.biome.brinelands");
 
     //MISC
     public static final Holder<SoundEvent> CRATE_OPEN = register("block.crate.open");

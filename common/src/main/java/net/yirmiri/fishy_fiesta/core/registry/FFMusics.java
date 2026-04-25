@@ -5,7 +5,7 @@ import net.minecraft.sounds.Music;
 import net.minecraft.sounds.SoundEvent;
 
 public class FFMusics {
-    public static final Music MUSIC_SCARLET_SEA = createGameMusic(FFSounds.SCARLET_SEA);
+    public static final Music MUSIC_BRINELANDS = createGameMusic(FFSounds.MUSIC_BRINELANDS);
 
     public static Music createGameMusic(Holder<SoundEvent> event) {
         return new Music(event, 12000, 24000, true);

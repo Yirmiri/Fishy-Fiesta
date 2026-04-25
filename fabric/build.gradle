@@ -25,7 +25,7 @@ dependencies {
     modImplementation files("indev-fabric-runiclib-1.21.1.jar")
 
 
-    //modImplementation "curse.maven:biolith-852512:${fabric_biolith}"
+    modImplementation "curse.maven:biolith-852512:${fabric_biolith}"
 }
 
 loom {

@@ -4,6 +4,7 @@ import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
+import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import net.yirmiri.fishy_fiesta.datagen.*;
 
 public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
@@ -27,6 +28,6 @@ public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
 
     @Override
     public void buildRegistry(RegistrySetBuilder registryBuilder) {
-        //registryBuilder.add(Registries.BIOME, FFBiomes::bootstrap);
+        registryBuilder.add(Registries.BIOME, FFBiomes::bootstrap);
     }
 }

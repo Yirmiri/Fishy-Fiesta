@@ -33,6 +33,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
 
@@ -42,6 +43,8 @@ public class FabricFishyFiesta implements ModInitializer {
     public void onInitialize() {
         FishyFiesta.init();
         FFRegistries.loadRegistries();
+        FFBiomes.loadBiomePlacements();
+        FFBiomes.loadSurfaceRules();
 
         //DEFAULT ATTRIBUTES
         FabricDefaultAttributeRegistry.register(FFEntities.MACKEREL.get(), MackerelEntity.createAttributes());

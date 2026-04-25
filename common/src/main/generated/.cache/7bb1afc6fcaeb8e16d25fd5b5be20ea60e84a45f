@@ -1,4 +1,4 @@
-// 1.21.1	2026-04-25T02:39:58.461017	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-04-25T14:31:17.0460875	Fishy Fiesta/Block Loot Tables
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
 9dc54f3a753505f512bd325d4b95071336e4610b data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_slab.json
 6e9b127a6bac5d5f9238d3a4a8da203750e5143b data\fishy_fiesta\loot_table\blocks\ilmenite_pillar.json
@@ -90,8 +90,8 @@ c59c2bbe00dc871ad2a8bf169fb0bb9b220f9fc2 data\fishy_fiesta\loot_table\blocks\fis
 c2a44ad3d737eddffb73678c303819e024486bbd data\fishy_fiesta\loot_table\blocks\tropical_fish_roe.json
 6efc8d4d40aca9f7b5a82a236bab00117647b8ab data\fishy_fiesta\loot_table\blocks\solestite_brick_stairs.json
 45b80454b5923521b2cb47af5a798ad3b5a8aa93 data\fishy_fiesta\loot_table\blocks\cyan_river_rocks.json
-f160ec49c3cc96356d6dbe217690f702bd9f2a99 data\fishy_fiesta\loot_table\blocks\purple_mucktuff.json
 c6911ef42c0d892da394dcb847f4eeecf942d321 data\fishy_fiesta\loot_table\blocks\gray_river_rocks.json
+f160ec49c3cc96356d6dbe217690f702bd9f2a99 data\fishy_fiesta\loot_table\blocks\purple_mucktuff.json
 e9edbe27731a63f77a6039dadaba8806a9e23597 data\fishy_fiesta\loot_table\blocks\cold_thermoslate_bricks.json
 85b8f6e97cb1853f47a089f45006f5b6489b5043 data\fishy_fiesta\loot_table\blocks\polished_bluepetra_wall.json
 a4a43e7b17211f77ce027cf1cf4a7b7bc6dee5d3 data\fishy_fiesta\loot_table\blocks\bass_roe.json

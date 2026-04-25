@@ -6,6 +6,7 @@ import net.minecraft.data.tags.BiomeTagsProvider;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.biome.Biomes;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
+import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -225,6 +226,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendIsDeepOcean() {
         tag(BiomeTags.IS_DEEP_OCEAN)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -283,6 +285,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.DEEP_COLD_OCEAN)
                 .add(Biomes.FROZEN_OCEAN)
                 .add(Biomes.DEEP_FROZEN_OCEAN)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
