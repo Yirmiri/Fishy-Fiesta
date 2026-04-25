@@ -43,7 +43,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.VALVE.get());
 
         dropSelf(FFBlocks.RIVER_ROCKS.get());
-        addDyedRiverRocks();
+        addDyedBlocks();
 
         dropSelf(FFBlocks.BLUEPETRA.get());
         dropSelf(FFBlocks.BLUEPETRA_STAIRS.get());
@@ -296,9 +296,10 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
                 .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
     }
 
-    private void addDyedRiverRocks() {
+    private void addDyedBlocks() {
         for (DyeColor colors : DyeColor.values()) {
             dropSelf(FFBlocks.getDyedRiverRocks(colors.getId()).get());
+            dropSelf(FFBlocks.getDyedMucktuff(colors.getId()).get());
         }
     }
 

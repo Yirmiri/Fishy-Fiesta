@@ -43,7 +43,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SANDSTONE = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE);
         public static final BlockBehaviour.Properties PUFFER = BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).sound(FFSoundTypes.PUFFER_BLOCK).noOcclusion().strength(0.25F, 1.0F);
         public static final BlockBehaviour.Properties ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN);
-        public static final BlockBehaviour.Properties HARD_ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN).sound(FFSoundTypes.SOFT_ROCK);
+        public static final BlockBehaviour.Properties HARD_ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN).sound(FFSoundTypes.PEBBLES);
         public static final BlockBehaviour.Properties CRYSTAL_ROE = BlockBehaviour.Properties.ofFullCopy(Blocks.FROGSPAWN).sound(SoundType.AMETHYST);
         public static final BlockBehaviour.Properties CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.BRAIN_CORAL_BLOCK);
         public static final BlockBehaviour.Properties DEAD_CORAL_BLOCK = BlockBehaviour.Properties.ofFullCopy(Blocks.DEAD_BRAIN_CORAL_BLOCK);
@@ -87,7 +87,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SHOCKER = BlockBehaviour.Properties.ofFullCopy(Blocks.DISPENSER).sound(FFSoundTypes.ILMENITE);
 
         //STONES
-        public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.SOFT_ROCK);
+        public static final BlockBehaviour.Properties RIVER_ROCKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(0.4F).sound(FFSoundTypes.PEBBLES);
         public static final BlockBehaviour.Properties THERMOSLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE);
         public static final BlockBehaviour.Properties THERMOSLATE_BRICKS = BlockBehaviour.Properties.ofFullCopy(Blocks.STONE);
         public static final BlockBehaviour.Properties TETRITE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
@@ -98,6 +98,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties GHOSTWEAVE = BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE);
         public static final BlockBehaviour.Properties SOLESTITE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE).mapColor(MapColor.COLOR_ORANGE);
         public static final BlockBehaviour.Properties LANTERN = BlockBehaviour.Properties.ofFullCopy(Blocks.SEA_LANTERN);
+        public static final BlockBehaviour.Properties MUCKTUFF = BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF).sound(FFSoundTypes.SOFT_ROCK);
     }
 
     public static class ItemP {
@@ -190,8 +191,8 @@ public class FFProperties {
         public static final Item.Properties ILMENITE_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ILMENITE));
 
-        public static final Item.Properties CORRODED_HOOK = new Item.Properties().stacksTo(1)
-                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.CORRODED));
+        public static final Item.Properties ANTIQUE_HOOK = new Item.Properties().stacksTo(1)
+                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.ANTIQUE));
 
         public static final Item.Properties STEELTIDE_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.RARE)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.STEELTIDE));
@@ -204,9 +205,6 @@ public class FFProperties {
 
         public static final Item.Properties EMERALD_HOOK = new Item.Properties().stacksTo(1)
                 .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.EMERALD));
-
-        public static final Item.Properties DIAMOND_HOOK = new Item.Properties().stacksTo(1)
-                .component(FFComponents.HOOK_TYPE.get(), new HookTypeComponent(HookTypeComponent.HookMaterial.DIAMOND));
     }
 
     public static class FoodP {

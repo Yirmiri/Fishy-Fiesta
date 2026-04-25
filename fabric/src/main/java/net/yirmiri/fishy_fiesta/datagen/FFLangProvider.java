@@ -29,6 +29,7 @@ public class FFLangProvider extends FabricLanguageProvider {
                     "_", " "), "gray", "Gray"), "blue", "Blue"));
 
             build.add(FFBlocks.getDyedRiverRocks(colors.getId()).get(), dyeString + " River Rocks");
+            build.add(FFBlocks.getDyedMucktuff(colors.getId()).get(), dyeString + " Mucktuff");
         }
 
         //MISC
@@ -83,11 +84,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
         build.add("component.fishy_fiesta.hook_type.debug", "Debug Hook");
         build.add("component.fishy_fiesta.hook_type.emerald", "Emerald Hook");
-        build.add("component.fishy_fiesta.hook_type.diamond", "Diamond Hook");
 
         //HOOK ATTRIBUTES
         String hook_effect = "component.fishy_fiesta.hook_effect.";
         build.add("item.modifiers.fishy_fiesta.fishing_hook", "Hook Properties:");
+        build.add(hook_effect + "wip", "[under construction]");
+        build.add(hook_effect + "no_effect", "no effect");
         build.add(hook_effect + "plus_catch_rate", "+%s%% Catch Rate");
         build.add(hook_effect + "minus_catch_rate", "-%s%% Catch Rate");
         build.add(hook_effect + "plus_luck", "+%s Fishing Luck");
@@ -101,8 +103,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(hook_effect + "bonus_exp", "Bonus Experience");
         build.add(hook_effect + "regeneration", "Health Regeneration");
         build.add(hook_effect + "low_spawns", "Wards Monsters");
-        build.add(hook_effect + "bonus_underground_lure", "+%s Fishing Lure Underground");
-        build.add(hook_effect + "wip", "[under construction]");
+        build.add(hook_effect + "skill_bonus", "Random Skill Hits");
+        build.add(hook_effect + "skill_bonus2", "Successes Boosts Current Catch");
 
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
@@ -341,6 +343,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SOLESTITE_PILLAR.get(), "Solestite Pillar");
         build.add(FFBlocks.CHISELED_DARK_SOLESTITE.get(), "Chiseled Solestite");
         build.add(FFBlocks.DARK_SOLESTITE_PILLAR.get(), "Solestite Pillar");
+        build.add(FFBlocks.MUCKTUFF.get(), "Mucktuff");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -382,7 +385,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_HOOK.get(), "Ilmenite Hook");
         build.add(FFItems.OBSIDIAN_HOOK.get(), "Obsidian Hook");
         build.add(FFItems.STEELTIDE_HOOK.get(), "Steeltide Hook");
-        build.add(FFItems.CORRODED_HOOK.get(), "Rusty Hook");
+        build.add(FFItems.ANTIQUE_HOOK.get(), "Antique Hook");
         build.add(FFItems.SHARP_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.RADIANT_MOLDING_TEMPLATE.get(), "Molding Template");
@@ -435,7 +438,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
-        build.add(FFItems.DIAMOND_HOOK.get(), "Diamond Hook");
         build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
         build.add(FFItems.NOVAJELLY.get(), "Novajelly");
         build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
@@ -492,6 +494,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("effect.fishy_fiesta.warding.description", "Disables enemies from spawning in a radius around the player.");
         build.add(FFEffects.IRON_LUNG.value(), "Iron Lung");
         build.add("effect.fishy_fiesta.iron_lung.description", "Improves breathing and movement while underwater.");
+        build.add(FFEffects.CATCH_BOOST.value(), "Catch Boost");
+        build.add("effect.fishy_fiesta.catch_boost.description", "Increases luck and lure of the user.");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
@@ -760,6 +764,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo stratuspawn
         addYT(build, FFBlocks.STRATUSPAWN_ROE.get(), "Small soft eggs that will grow into stratuspawn");
         //todo both solestites
+        //todo muck tuff + dyed
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

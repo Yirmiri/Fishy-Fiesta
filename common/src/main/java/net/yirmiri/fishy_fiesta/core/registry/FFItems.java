@@ -61,11 +61,10 @@ public class FFItems {
     public static final Supplier<Item> COPPER_HOOK = register("copper_hook", () -> new HookItem(FFProperties.ItemP.COPPER_HOOK));
     public static final Supplier<Item> ILMENITE_HOOK = register("ilmenite_hook", () -> new HookItem(FFProperties.ItemP.ILMENITE_HOOK));
     public static final Supplier<Item> OBSIDIAN_HOOK = register("obsidian_hook", () -> new HookItem(FFProperties.ItemP.OBSIDIAN_HOOK));
-    public static final Supplier<Item> CORRODED_HOOK = register("corroded_hook", () -> new HookItem(FFProperties.ItemP.CORRODED_HOOK));
+    public static final Supplier<Item> ANTIQUE_HOOK = register("antique_hook", () -> new HookItem(FFProperties.ItemP.ANTIQUE_HOOK));
     public static final Supplier<Item> STEELTIDE_HOOK = register("steeltide_hook", () -> new HookItem(FFProperties.ItemP.STEELTIDE_HOOK));
     public static final Supplier<Item> PEARL_HOOK = register("pearl_hook", () -> new HookItem(FFProperties.ItemP.PEARL_HOOK));
     public static final Supplier<Item> EMERALD_HOOK = register("emerald_hook", () -> new HookItem(FFProperties.ItemP.EMERALD_HOOK));
-    public static final Supplier<Item> DIAMOND_HOOK = register("diamond_hook", () -> new HookItem(FFProperties.ItemP.DIAMOND_HOOK));
 
     //MOLDS
     public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));

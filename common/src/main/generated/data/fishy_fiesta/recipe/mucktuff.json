@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": [
+      {
+        "item": "minecraft:mud"
+      },
+      {
+        "item": "minecraft:clay"
+      }
+    ],
+    "@": {
+      "item": "minecraft:tuff"
+    }
+  },
+  "pattern": [
+    "#@",
+    "@#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "fishy_fiesta:mucktuff"
+  }
+}

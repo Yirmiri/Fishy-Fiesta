@@ -39,6 +39,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendInsideStepSoundBlocks();
         appendCandles();
         appendRails();
+        appendOceanOreReplaceable();
     }
 
     private void appendMineableWithPickaxe() {
@@ -253,10 +254,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
                 .add(FFBlocks.SOLESTITE_TILE_WALL.get())
                 .add(FFBlocks.DARK_SOLESTITE_TILE_WALL.get())
+
+                .add(FFBlocks.MUCKTUFF.get())
         ;
 
         for (DyeColor colors : DyeColor.values()) {
             getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedRiverRocks(colors.getId()).get());
+            getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedMucktuff(colors.getId()).get());
         }
     }
 
@@ -430,6 +434,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(FFTags.BlockT.ILMENITE_ORE_REPLACEABLE)
                 .add(Blocks.SAND)
                 .add(Blocks.SANDSTONE)
+        ;
+    }
+
+    private void appendOceanOreReplaceable() {
+        getOrCreateTagBuilder(FFTags.BlockT.OCEAN_ORE_REPLACEABLE)
+                .add(Blocks.GRAVEL)
+                .add(Blocks.STONE)
+                .add(Blocks.DEEPSLATE)
         ;
     }
 

@@ -28,9 +28,11 @@ public class FFModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators generator) {
         generator.family(FFBlocks.RIVER_ROCKS.get());
+        generator.family(FFBlocks.MUCKTUFF.get());
 
         for (DyeColor colors : DyeColor.values()) {
             generator.family(FFBlocks.getDyedRiverRocks(colors.getId()).get());
+            generator.family(FFBlocks.getDyedMucktuff(colors.getId()).get());
         }
 
         BlockModelGenerators.BlockFamilyProvider bluepetra = generator.family(FFBlocks.BLUEPETRA.get());
@@ -275,7 +277,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.STEELTIDE_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.EMERALD_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.OBSIDIAN_HOOK.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.CORRODED_HOOK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ANTIQUE_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SHARP_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.RADIANT_MOLDING_TEMPLATE.get(), ModelTemplates.FLAT_ITEM);
@@ -341,7 +343,6 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.ANIMA_SOLA.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MAGMAFIN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BONE_FISH.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DIAMOND_HOOK.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_BOOTS.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY_BUCKET.get(), ModelTemplates.FLAT_ITEM);

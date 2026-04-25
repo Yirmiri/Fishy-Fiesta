@@ -11,6 +11,7 @@ import net.yirmiri.fishy_fiesta.common.advancement.ApplyHookAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
 
 public class HookItem extends Item {
     public HookItem(Properties properties) {
@@ -34,6 +35,7 @@ public class HookItem extends Item {
             ((ApplyHookAdvancement) FFAdvancements.APPLY_HOOK.get()).trigger(serverPlayer);
         }
 
+        player.removeEffect(FFEffects.CATCH_BOOST);
         return true;
     }
 }

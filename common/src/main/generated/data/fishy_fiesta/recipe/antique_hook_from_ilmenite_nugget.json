@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "corroded_hook",
+  "key": {
+    "#": {
+      "item": "fishy_fiesta:ilmenite_nugget"
+    }
+  },
+  "pattern": [
+    "  #",
+    "# #",
+    "## "
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:antique_hook"
+  }
+}

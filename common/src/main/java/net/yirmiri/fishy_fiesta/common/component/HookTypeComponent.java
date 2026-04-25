@@ -47,12 +47,12 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         GOLDEN(() -> new ItemStack(FFItems.GOLDEN_HOOK.get()), "golden", ChatFormatting.GOLD, HookComponents.GOLDEN, SoundEvents.COPPER_PLACE, false),
         COPPER(() -> new ItemStack(FFItems.COPPER_HOOK.get()), "copper", ChatFormatting.GOLD, HookComponents.COPPER, SoundEvents.COPPER_PLACE, false),
         ILMENITE(() -> new ItemStack(FFItems.ILMENITE_HOOK.get()), "ilmenite", ChatFormatting.BLUE, HookComponents.ILMENITE, SoundEvents.NETHERITE_BLOCK_PLACE, false),
-        CORRODED(() -> new ItemStack(FFItems.CORRODED_HOOK.get()), "corroded", ChatFormatting.GRAY, HookComponents.CORRODED, SoundEvents.COPPER_TRAPDOOR_OPEN, false),
+        ANTIQUE(() -> new ItemStack(FFItems.ANTIQUE_HOOK.get()), "antique", ChatFormatting.GRAY, HookComponents.ANTIQUE, SoundEvents.COPPER_TRAPDOOR_OPEN, false),
         STEELTIDE(() -> new ItemStack(FFItems.STEELTIDE_HOOK.get()), "prismatic", ChatFormatting.AQUA, HookComponents.STEELTIDE, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         OBSIDIAN(() -> new ItemStack(FFItems.OBSIDIAN_HOOK.get()), "obsidian", ChatFormatting.DARK_PURPLE, HookComponents.OBSIDIAN, SoundEvents.STONE_PLACE, true),
         PEARL(() -> new ItemStack(FFItems.PEARL_HOOK.get()), "pearl", ChatFormatting.LIGHT_PURPLE, HookComponents.PEARL, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         EMERALD(() -> new ItemStack(FFItems.EMERALD_HOOK.get()), "emerald", ChatFormatting.DARK_GREEN, HookComponents.EMERALD, SoundEvents.COPPER_PLACE, false),
-        DIAMOND(() -> new ItemStack(FFItems.DIAMOND_HOOK.get()), "diamond", ChatFormatting.AQUA, HookComponents.DIAMOND, SoundEvents.AMETHYST_BLOCK_PLACE, false),
+        DIAMOND(() -> new ItemStack(ItemStack.EMPTY.getItem()), "diamond", ChatFormatting.AQUA, HookComponents.DIAMOND, SoundEvents.AMETHYST_BLOCK_PLACE, false),
         ;
 
         private final Supplier<ItemStack> hookType;
@@ -118,13 +118,11 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         private static Component minusLure(int value) {
             return Component.translatable("component.fishy_fiesta.hook_effect.minus_lure", String.valueOf(value)).withStyle(ChatFormatting.RED);
         }
-        private static Component plusUndergroundLure(int value) {
-            return Component.translatable("component.fishy_fiesta.hook_effect.bonus_underground_lure", String.valueOf(value)).withStyle(ChatFormatting.BLUE);
-        }
 
         private static final Component TITLE = Component.translatable("item.modifiers.fishy_fiesta.fishing_hook").withStyle(ChatFormatting.GRAY);
 
-        private static final Component WIP = Component.translatable("component.fishy_fiesta.hook_effect.wip").withStyle(ChatFormatting.GOLD);
+        private static final Component WIP = Component.translatable("component.fishy_fiesta.hook_effect.wip").withStyle(ChatFormatting.GRAY);
+        private static final Component NO_EFFECT = Component.translatable("component.fishy_fiesta.hook_effect.no_effect").withStyle(ChatFormatting.GRAY);
         private static final Component LAVAPROOF = Component.translatable("component.fishy_fiesta.hook_effect.lavaproof").withStyle(ChatFormatting.GOLD);
         private static final Component REGEN = Component.translatable("component.fishy_fiesta.hook_effect.regeneration").withStyle(ChatFormatting.GOLD);
         private static final Component WARDING = Component.translatable("component.fishy_fiesta.hook_effect.low_spawns").withStyle(ChatFormatting.GOLD);
@@ -132,6 +130,8 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
         private static final Component BONUS_EXP = Component.translatable("component.fishy_fiesta.hook_effect.bonus_exp").withStyle(ChatFormatting.GOLD);
         private static final Component BONUS_ITEM = Component.translatable("component.fishy_fiesta.hook_effect.bonus_item").withStyle(ChatFormatting.GOLD);
         private static final Component BONUS_NIGHT_CRATE = Component.translatable("component.fishy_fiesta.hook_effect.bonus_night_crates").withStyle(ChatFormatting.GOLD);
+        private static final Component SKILL_BONUS = Component.translatable("component.fishy_fiesta.hook_effect.skill_bonus").withStyle(ChatFormatting.GOLD);
+        private static final Component SKILL_BONUS2 = Component.literal(" ").append(Component.translatable("component.fishy_fiesta.hook_effect.skill_bonus2").withStyle(ChatFormatting.GRAY).withStyle(ChatFormatting.ITALIC));
 
         private static final List<Component> DEBUG = List.of(
                 plusRate(95),
@@ -152,9 +152,10 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
                 BONUS_EXP
         );
         private static final List<Component> ILMENITE = List.of(
-                WIP
+                SKILL_BONUS,
+                SKILL_BONUS2
         );
-        private static final List<Component> CORRODED = List.of(
+        private static final List<Component> ANTIQUE = List.of(
                 VANILLA
         );
         private static final List<Component> STEELTIDE = List.of(
@@ -171,8 +172,7 @@ public record HookTypeComponent(HookMaterial material) implements TooltipProvide
                 minusRate(6)
         );
         private static final List<Component> DIAMOND = List.of(
-                plusLuck(1),
-                plusUndergroundLure(1)
+                NO_EFFECT
         );
     }
 }

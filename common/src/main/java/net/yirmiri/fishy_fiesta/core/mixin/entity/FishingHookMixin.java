@@ -8,6 +8,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -44,6 +45,12 @@ import java.util.List;
 public abstract class FishingHookMixin {
     @Final FishingHook hook = (FishingHook) (Object) this;
     @Shadow public abstract Player getPlayerOwner();
+
+    private boolean fishyFiesta$bonusWindowActive = false;
+    private boolean fishyFiesta$bonusTriggeredThisCast = false;
+    private long fishyFiesta$bonusWindowEnd = 0;
+    private long fishyFiesta$bonusLastCheck = 0;
+    private long fishyFiesta$bonusCastTime = 0;
 
     private HookTypeComponent getHookComponent() {
         Player player = this.getPlayerOwner();
@@ -93,7 +100,7 @@ public abstract class FishingHookMixin {
 
         HookTypeComponent component = rodHand.get(FFComponents.HOOK_TYPE.get());
 
-        if (component != null && component.getMaterial() == HookTypeComponent.HookMaterial.CORRODED) {
+        if (component != null && component.getMaterial() == HookTypeComponent.HookMaterial.ANTIQUE) {
             return original;
         }
 
@@ -191,8 +198,13 @@ public abstract class FishingHookMixin {
         if (material == HookTypeComponent.HookMaterial.DEBUG) {
             return lure + 5;
         }
-        if (material == HookTypeComponent.HookMaterial.DIAMOND && hook.getY() <= BiomeFishing.CAVERN_START) {
-            return lure + 1;
+
+        Player player = this.getPlayerOwner();
+
+        if (player != null) {
+            if (player.hasEffect(FFEffects.CATCH_BOOST)) {
+                return lure + player.getEffect(FFEffects.CATCH_BOOST).getAmplifier() + 1;
+            }
         }
         return lure;
     }
@@ -206,16 +218,20 @@ public abstract class FishingHookMixin {
             return luck + 3;
         }
 
-        if (material == HookTypeComponent.HookMaterial.DIAMOND) {
-            return luck + 1;
-        }
-
         if (material == HookTypeComponent.HookMaterial.EMERALD) {
             return luck + 2;
         }
 
         if (material == HookTypeComponent.HookMaterial.COPPER) {
             return luck - 4;
+        }
+
+        Player player = this.getPlayerOwner();
+
+        if (player != null) {
+            if (player.hasEffect(FFEffects.CATCH_BOOST)) {
+                return luck + player.getEffect(FFEffects.CATCH_BOOST).getAmplifier() + 1;
+            }
         }
         return luck;
     }
@@ -253,6 +269,81 @@ public abstract class FishingHookMixin {
                     ((DoubleFishAdvancement) FFAdvancements.DOUBLE_FISH.get()).trigger(serverPlayer);
                 }
             }
+        }
+    }
+
+    @Inject(method = "<init>", at = @At("TAIL"))
+    private void fishyFiesta$init(CallbackInfo ci) {
+        fishyFiesta$bonusCastTime = hook.level().getGameTime();
+        fishyFiesta$bonusTriggeredThisCast = false;
+        fishyFiesta$bonusWindowActive = false;
+    }
+
+    @Inject(method = "tick", at = @At("TAIL"))
+    private void fishyFiesta$tickBonus(CallbackInfo ci) {
+        if (hook.level().isClientSide()) return;
+
+        if (getHookMaterial() != HookTypeComponent.HookMaterial.ILMENITE) return;
+
+        Player player = this.getPlayerOwner();
+        if (player == null) return;
+        if (!hook.isInWater() || fishyFiesta$bonusWindowActive || fishyFiesta$bonusTriggeredThisCast) return;
+
+        long time = hook.level().getGameTime();
+
+        if (fishyFiesta$bonusWindowActive && time > fishyFiesta$bonusWindowEnd) {
+            hook.level().playSound(null, hook.getX(), hook.getY(), hook.getZ(),
+                    SoundEvents.AMETHYST_BLOCK_BREAK, SoundSource.PLAYERS, 1.0F, 1.0F); //todo fail sound
+
+            fishyFiesta$bonusWindowActive = false;
+        }
+
+        if (time - fishyFiesta$bonusCastTime < 40) return;
+        if (time - fishyFiesta$bonusLastCheck < 100) return;
+        fishyFiesta$bonusLastCheck = time;
+
+        if (player.getRandom().nextFloat() < 0.30F) {
+            fishyFiesta$bonusWindowActive = true;
+            fishyFiesta$bonusTriggeredThisCast = true;
+            fishyFiesta$bonusWindowEnd = time + 20;
+
+            hook.level().playSound(null, hook.getX(), hook.getY(), hook.getZ(),
+                    SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.PLAYERS, 1.0F, 1.0F); //todo start sound
+        }
+    }
+
+    @Inject(method = "retrieve", at = @At("HEAD"), cancellable = true)
+    private void fishyFiesta$retrieveBonus(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
+        if (hook.level().isClientSide()) return;
+
+        if (getHookMaterial() != HookTypeComponent.HookMaterial.ILMENITE) return;
+
+        Player player = this.getPlayerOwner();
+        if (player == null) return;
+
+        long time = hook.level().getGameTime();
+
+        if (fishyFiesta$bonusWindowActive) {
+            if (time <= fishyFiesta$bonusWindowEnd) {
+                player.addEffect(new MobEffectInstance(FFEffects.CATCH_BOOST, 600, 0, false, true));
+
+                hook.level().playSound(null, hook.getX(), hook.getY(), hook.getZ(),
+                        SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1.0F, 1.0F); //todo win sound
+
+                fishyFiesta$bonusWindowActive = false;
+                cir.setReturnValue(0);
+            } else {
+                fishyFiesta$bonusWindowActive = false;
+            }
+        }
+    }
+
+    @Inject(method = "retrieve", at = @At("RETURN"))
+    private void fishyFiesta$removeBonus(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
+        Player player = this.getPlayerOwner();
+
+        if (player.hasEffect(FFEffects.CATCH_BOOST)) {
+            player.removeEffect(FFEffects.CATCH_BOOST);
         }
     }
 

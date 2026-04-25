@@ -348,9 +348,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(Items.COPPER_INGOT), has(Items.COPPER_INGOT))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.COPPER_HOOK.get())));
 
-        createGenericHook(FFItems.DIAMOND_HOOK.get(), Items.DIAMOND)
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.DIAMOND_HOOK.get())));
-
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.PEARL_HOOK.get(), 1)
                 .define('#', FFItems.SILVER_PEARL.get()).define('@', FFItems.MURKY_PEARL.get()).define('!', FFItems.ROSE_PEARL.get())
                 .pattern("  !")
@@ -359,14 +356,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ROSE_PEARL.get()), has(FFItems.ROSE_PEARL.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.PEARL_HOOK.get())));
 
-        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.IRON_NUGGET).group("corroded_hook")
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_iron_nugget"));
+        createGenericHook(FFItems.ANTIQUE_HOOK.get(), Items.IRON_NUGGET).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ANTIQUE_HOOK.get()) + "_from_iron_nugget"));
 
-        createGenericHook(FFItems.CORRODED_HOOK.get(), Items.GOLD_NUGGET).group("corroded_hook")
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_gold_nugget"));
+        createGenericHook(FFItems.ANTIQUE_HOOK.get(), Items.GOLD_NUGGET).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ANTIQUE_HOOK.get()) + "_from_gold_nugget"));
 
-        createGenericHook(FFItems.CORRODED_HOOK.get(), FFItems.ILMENITE_NUGGET.get()).group("corroded_hook")
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.CORRODED_HOOK.get()) + "_from_ilmenite_nugget"));
+        createGenericHook(FFItems.ANTIQUE_HOOK.get(), FFItems.ILMENITE_NUGGET.get()).group("corroded_hook")
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ANTIQUE_HOOK.get()) + "_from_ilmenite_nugget"));
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 4)
                 .requires(Blocks.TUFF)
@@ -475,15 +472,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.NOVAJELLY_TORCH.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, FFBlocks.SHOCKER.get(), 1)
-                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', ItemTags.STONE_CRAFTING_MATERIALS).define('!', Items.REDSTONE)
-                .define('$', FFItems.NOVAJELLY.get())
-                .pattern("@#@")
-                .pattern("$!$")
-                .pattern("@#@")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SHOCKER.get())));
+//        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, FFBlocks.SHOCKER.get(), 1)
+//                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', ItemTags.STONE_CRAFTING_MATERIALS).define('!', Items.REDSTONE)
+//                .define('$', FFItems.NOVAJELLY.get())
+//                .pattern("@#@")
+//                .pattern("$!$")
+//                .pattern("@#@")
+//                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+//                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get()))
+//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SHOCKER.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFBlocks.NOVAJELLY_CANDLE.get(), 3)
                 .define('X', Items.STRING).define('#', FFItems.ILMENITE_INGOT.get()).define('S', FFItems.NOVAJELLY.get())
@@ -788,6 +785,19 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_SOLESTITE_STAIRS.get(), FFBlocks.DARK_SOLESTITE.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_SOLESTITE_SLAB.get(), FFBlocks.DARK_SOLESTITE.get(), 2);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FFBlocks.MUCKTUFF.get(), 4)
+                .define('#', Ingredient.of(Items.MUD, Items.CLAY)).define('@', Items.TUFF)
+                .pattern("#@")
+                .pattern("@#")
+                .unlockedBy(getHasName(Items.TUFF), has(Items.TUFF))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.MUCKTUFF.get())));
+
+        for (DyeColor colors : DyeColor.values()) {
+            createEightDyeRecipe(FFBlocks.getDyedMucktuff(colors.getId()).get(), FFBlocks.MUCKTUFF.get(), DyeItem.byColor(colors).getDyeColor())
+                    .unlockedBy(getHasName(FFBlocks.MUCKTUFF.get()), has(FFBlocks.MUCKTUFF.get()))
+                    .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedMucktuff(colors.getId()).get()) + "_from_dye"));
+        }
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

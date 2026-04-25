@@ -110,13 +110,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.GOLDEN_HOOK.get())
                 .add(FFItems.ILMENITE_HOOK.get())
                 .add(FFItems.STEELTIDE_HOOK.get())
-                .add(FFItems.CORRODED_HOOK.get())
+                .add(FFItems.ANTIQUE_HOOK.get())
                 .add(FFItems.OBSIDIAN_HOOK.get())
                 .add(FFItems.COPPER_HOOK.get())
                 .add(FFItems.PEARL_HOOK.get())
                 .add(FFItems.DEBUG_HOOK.get())
                 .add(FFItems.EMERALD_HOOK.get())
-                .add(FFItems.DIAMOND_HOOK.get())
+
         ;
     }
 

@@ -199,7 +199,7 @@ public class FFBlocks {
     public static final Supplier<Block> WARM_THERMOSLATE_BRICK_STAIRS = register("warm_thermoslate_brick_stairs", () -> new PublicStairBlock(WARM_THERMOSLATE_BRICKS.get().defaultBlockState(), FFProperties.BlockP.THERMOSLATE_BRICKS), true);
     public static final Supplier<Block> WARM_THERMOSLATE_BRICK_SLAB = register("warm_thermoslate_brick_slab", () -> new SlabBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
     public static final Supplier<Block> WARM_THERMOSLATE_BRICK_WALL = register("warm_thermoslate_brick_wall", () -> new WallBlock(FFProperties.BlockP.THERMOSLATE_BRICKS), true);
-    
+
     //BLUEPETRA
     public static final Supplier<Block> BLUEPETRA = register("bluepetra", () -> new Block(FFProperties.BlockP.BLUEPETRA), true);
     public static final Supplier<Block> BLUEPETRA_STAIRS = register("bluepetra_stairs", () -> new PublicStairBlock(BLUEPETRA.get().defaultBlockState(), FFProperties.BlockP.BLUEPETRA), true);
@@ -367,12 +367,12 @@ public class FFBlocks {
     public static final Supplier<Block> DEAD_FLOWER_CORAL_FAN = register("dead_flower_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);
     public static final Supplier<Block> DEAD_FLOWER_CORAL_WALL_FAN = register("dead_flower_coral_wall_fan", () -> new PublicBaseCoralWallFanBlock(FFProperties.BlockP.DEAD_CORAL_WALL_FAN), false);
     public static final Supplier<Block> DEAD_FLOWER_CORAL = register("dead_flower_coral", () -> new PublicBaseCoralPlantBlock(FFProperties.BlockP.DEAD_CORAL), true);
-    
+
     public static final Supplier<Block> FLOWER_CORAL_BLOCK = register("flower_coral_block", () -> new CoralBlock(FFBlocks.DEAD_FLOWER_CORAL_BLOCK.get(), FFProperties.BlockP.CORAL_BLOCK), true);
     public static final Supplier<Block> FLOWER_CORAL_FAN = register("flower_coral_fan", () -> new PublicCoralFanBlock(FFBlocks.DEAD_FLOWER_CORAL_FAN.get(), FFProperties.BlockP.CORAL_FAN), false);
     public static final Supplier<Block> FLOWER_CORAL_WALL_FAN = register("flower_coral_wall_fan", () -> new PublicCoralWallFanBlock(FFBlocks.DEAD_FLOWER_CORAL_WALL_FAN.get(), FFProperties.BlockP.CORAL_WALL_FAN), false);
     public static final Supplier<Block> FLOWER_CORAL = register("flower_coral", () -> new PublicCoralPlantBlock(FFBlocks.DEAD_FLOWER_CORAL.get(), FFProperties.BlockP.CORAL), true);
-    
+
     //RIVER ROCKS
     public static final Supplier<Block> RIVER_ROCKS = register("river_rocks", () -> new Block(FFProperties.BlockP.RIVER_ROCKS), true);
     public static final HashMap<DyeColor, Supplier<Block>> DYED_RIVER_ROCKS = new HashMap<>();
@@ -385,6 +385,20 @@ public class FFBlocks {
 
     public static Supplier<Block> getDyedRiverRocks(int colors){
         return DYED_RIVER_ROCKS.get(DyeColor.byId(colors));
+    }
+
+    //MUCK TUFF
+    public static final Supplier<Block> MUCKTUFF = register("mucktuff", () -> new Block(FFProperties.BlockP.MUCKTUFF), true);
+    public static final HashMap<DyeColor, Supplier<Block>> DYED_MUCKTUFF = new HashMap<>();
+
+    static {
+        for (DyeColor colors : DyeColor.values()) {
+            DYED_MUCKTUFF.put(colors, register(colors + "_mucktuff", () -> new Block(FFProperties.BlockP.MUCKTUFF.mapColor(colors)), true));
+        }
+    }
+
+    public static Supplier<Block> getDyedMucktuff(int colors){
+        return DYED_MUCKTUFF.get(DyeColor.byId(colors));
     }
 
     public static Supplier<Block> register(String id, Supplier<Block> supplier, boolean hasItem) {

@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:ghost_reef",
+  "parent": "fishy_fiesta:root",
   "criteria": {
     "novajelly": {
       "conditions": {

@@ -18,6 +18,7 @@ public class FFEffects {
             .addAttributeModifier(Attributes.OXYGEN_BONUS, RunicLib.modid("iron_lung.oxygen_bonus"), 1.0, AttributeModifier.Operation.ADD_VALUE)
             .addAttributeModifier(Attributes.SUBMERGED_MINING_SPEED, RunicLib.modid("iron_lung.submerged_mining_speed"), 0.12, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
     );
+    public static final Holder<MobEffect> CATCH_BOOST = register("catch_boost", new PublicMobEffect(MobEffectCategory.BENEFICIAL, 0x1bd2a0));
 
     private static Holder<MobEffect> register(String id, MobEffect effect) {
         return RLServices.REGISTRY.registerForHolder(BuiltInRegistries.MOB_EFFECT, FishyFiesta.MOD_ID, id, effect);

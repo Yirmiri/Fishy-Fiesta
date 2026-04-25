@@ -76,7 +76,7 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
                 startColor = 0x734fbe;
                 endColor = 0x63e2d8;
             }
-            case CORRODED -> {
+            case ANTIQUE -> {
                 startColor = 0x62373B;
                 endColor = 0x62373B;
             }
@@ -91,10 +91,6 @@ public abstract class FishingHookRendererMixin { //todo consider dying instead o
             case EMERALD -> {
                 startColor = 0x00aa2c;
                 endColor = 0xaffdcd;
-            }
-            case DIAMOND -> {
-                startColor = 0x29ebdc;
-                endColor = 0xc5fef2;
             }
         }
 

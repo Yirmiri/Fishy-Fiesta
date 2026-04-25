@@ -4,7 +4,15 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 
 public class FFSoundTypes {
-    public static final SoundType SOFT_ROCK = new SoundType(0.9F, 1.4F,
+    public static final SoundType SOFT_ROCK = new SoundType(1.0F, 0.75F,
+            FFSounds.SOFT_ROCK_BREAK.value(),
+            FFSounds.SOFT_ROCK_STEP.value(),
+            FFSounds.SOFT_ROCK_PLACE.value(),
+            FFSounds.SOFT_ROCK_HIT.value(),
+            FFSounds.SOFT_ROCK_FALL.value()
+    );
+
+    public static final SoundType PEBBLES = new SoundType(0.8F, 1.4F,
             FFSounds.SOFT_ROCK_BREAK.value(),
             FFSounds.SOFT_ROCK_STEP.value(),
             FFSounds.SOFT_ROCK_PLACE.value(),

@@ -26,11 +26,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
                         entry.accept(FFItems.EMERALD_HOOK.get());
-                        entry.accept(FFItems.DIAMOND_HOOK.get());
                         entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.PEARL_HOOK.get());
                         entry.accept(FFItems.STEELTIDE_HOOK.get());
-                        entry.accept(FFItems.CORRODED_HOOK.get());
+                        entry.accept(FFItems.ANTIQUE_HOOK.get());
 
                         //IMPORTANT BLOCKS
                         entry.accept(FFBlocks.ANGLING_TABLE.get());
@@ -269,7 +268,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.NOVAJELLY_ARROW.get());
 
-                        entry.accept(FFBlocks.SHOCKER.get());
+                        //entry.accept(FFBlocks.SHOCKER.get());
                         entry.accept(FFBlocks.DISTURBANCE_RAIL.get());
 
                         //GHOST REEF
@@ -507,6 +506,25 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.DEAD_PILLAR_CORAL_BLOCK.get());
                         entry.accept(FFBlocks.DEAD_PILLAR_CORAL.get());
                         entry.accept(FFItems.DEAD_PILLAR_CORAL_FAN.get());
+
+                        //MUCK TUFF
+                        entry.accept(FFBlocks.MUCKTUFF.get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.WHITE.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.LIGHT_GRAY.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.GRAY.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.BLACK.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.BROWN.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.RED.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.ORANGE.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.YELLOW.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.LIME.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.GREEN.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.CYAN.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.LIGHT_BLUE.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.BLUE.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.PURPLE.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.MAGENTA.getId()).get());
+                        entry.accept(FFBlocks.getDyedMucktuff(DyeColor.PINK.getId()).get());
 
                         //RIVER ROCKS
                         entry.accept(FFBlocks.RIVER_ROCKS.get());

@@ -12,7 +12,7 @@ Thank you Artyrian for assisting in programming, creating the ilmenite sounds, a
 Thank you DRiSFsh for creating the banner & logo art for the mod
 Thank you Stellari for creating the "Tetrite" and "Selene Smithing Template" textures
 Thank you Betwixer for creating the "Dune Sand" and "Mossy Sandstone" textures
-Thank you SirPancakess for creating the "Sandfish" model and texture
+Thank you SirPancakess for creating the "Serenader" and the "Sandfish" model and texture
 Thank you Pearlision for letting us bring the "Novajelly" to life
 
 ...and thank you redeyevain for being there motivating me since the beginning
