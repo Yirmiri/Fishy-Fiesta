@@ -28,6 +28,7 @@
     "client.ItemRendererMixin",
     "client.ModelBakeryMixin",
     "client.renderers.CodRendererMixin",
+    "client.renderers.FishingHookRendererMixin",
     "client.renderers.PufferRendererMixin",
     "client.renderers.SalmonRendererMixin",
     "client.renderers.TropFishRendererMixin"

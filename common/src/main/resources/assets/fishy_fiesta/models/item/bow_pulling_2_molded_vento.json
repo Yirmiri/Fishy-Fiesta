@@ -1,0 +1,6 @@
+{
+    "parent": "item/bow",
+    "textures": {
+        "layer0": "fishy_fiesta:item/bow_pulling_2_molded_vento"
+    }
+}

@@ -51,6 +51,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.STEELTIDE_PICKAXE.get());
                         entry.accept(FFItems.CROWN.get());
 
+                        entry.accept(FFItems.VENTO_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.ANCHOR_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.SHARP_MOLDING_TEMPLATE.get());

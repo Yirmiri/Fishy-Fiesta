@@ -108,13 +108,15 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //MOLDS
         build.add("component.fishy_fiesta.mold_type.sharp", "Shimmer");
-        build.add("component.fishy_fiesta.mold_type.stage.sharp", "Shimmer Molding Template");
+        build.add("component.fishy_fiesta.mold_type.stage.sharp", "Shimmer Molding");
         build.add("component.fishy_fiesta.mold_type.clockwork", "Clockwork");
-        build.add("component.fishy_fiesta.mold_type.stage.clockwork", "Clockwork Molding Template");
+        build.add("component.fishy_fiesta.mold_type.stage.clockwork", "Clockwork Molding");
         build.add("component.fishy_fiesta.mold_type.radiant", "Radiant");
-        build.add("component.fishy_fiesta.mold_type.stage.radiant", "Radiant Molding Template");
+        build.add("component.fishy_fiesta.mold_type.stage.radiant", "Radiant Molding");
         build.add("component.fishy_fiesta.mold_type.anchor", "Anchor");
-        build.add("component.fishy_fiesta.mold_type.stage.anchor", "Anchor Molding Template");
+        build.add("component.fishy_fiesta.mold_type.stage.anchor", "Anchor Molding");
+        build.add("component.fishy_fiesta.mold_type.vento", "Vento");
+        build.add("component.fishy_fiesta.mold_type.stage.vento", "Vento Molding");
 
         //BLOCKS
         build.add(FFBlocks.RIVER_ROCKS.get(), "River Rocks");
@@ -390,6 +392,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.RADIANT_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.ANCHOR_MOLDING_TEMPLATE.get(), "Molding Template");
+        build.add(FFItems.VENTO_MOLDING_TEMPLATE.get(), "Molding Template");
         build.add(FFItems.COPPER_HOOK.get(), "Copper Hook");
         build.add(FFItems.PEARL_HOOK.get(), "Pearl Hook");
         build.add(FFItems.BASS.get(), "Raw Bass");

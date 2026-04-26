@@ -1,9 +1,8 @@
-package net.yirmiri.fishy_fiesta.common.block;
+package net.yirmiri.fishy_fiesta.common.block.angling_table;
 
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleMenuProvider;

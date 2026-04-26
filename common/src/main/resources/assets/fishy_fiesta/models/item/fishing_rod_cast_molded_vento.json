@@ -1,0 +1,6 @@
+{
+    "parent": "item/fishing_rod",
+    "textures": {
+        "layer0": "fishy_fiesta:item/fishing_rod_cast_molded_vento"
+    }
+}

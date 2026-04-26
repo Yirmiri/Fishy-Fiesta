@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
+import net.yirmiri.fishy_fiesta.common.block.angling_table.AnglingTableBlock;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFBlockSets;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;

@@ -67,10 +67,11 @@ public class FFItems {
     public static final Supplier<Item> EMERALD_HOOK = register("emerald_hook", () -> new HookItem(FFProperties.ItemP.EMERALD_HOOK));
 
     //MOLDS
-    public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLDING_TEMPLATE));
-    public static final Supplier<Item> CLOCKWORK_MOLDING_TEMPLATE = register("clockwork_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.CLOCKWORK_MOLDING_TEMPLATE));
-    public static final Supplier<Item> RADIANT_MOLDING_TEMPLATE = register("radiant_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.RADIANT_MOLDING_TEMPLATE));
-    public static final Supplier<Item> ANCHOR_MOLDING_TEMPLATE = register("anchor_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.ANCHOR_MOLDING_TEMPLATE));
+    public static final Supplier<Item> SHARP_MOLDING_TEMPLATE = register("sharp_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.SHARP_MOLD));
+    public static final Supplier<Item> CLOCKWORK_MOLDING_TEMPLATE = register("clockwork_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.CLOCKWORK_MOLD));
+    public static final Supplier<Item> RADIANT_MOLDING_TEMPLATE = register("radiant_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.RADIANT_MOLD));
+    public static final Supplier<Item> ANCHOR_MOLDING_TEMPLATE = register("anchor_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.ANCHOR_MOLD));
+    public static final Supplier<Item> VENTO_MOLDING_TEMPLATE = register("vento_molding_template", () -> new MoldingTemplateItem(FFProperties.ItemP.VENTO_MOLD));
 
     //INGREDIENTS
     public static final Supplier<Item> SILVER_PEARL = register("silver_pearl", () -> new Item(FFProperties.ItemP.UNCOMMON));

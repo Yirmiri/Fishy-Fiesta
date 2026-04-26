@@ -162,17 +162,20 @@ public class FFProperties {
         public static final Item.Properties STRATUSPAWN = new Item.Properties().food(FoodP.STRATUSPAWN);
 
         //MOLDS
-        public static final Item.Properties SHARP_MOLDING_TEMPLATE = new Item.Properties()
+        public static final Item.Properties SHARP_MOLD = new Item.Properties().stacksTo(1)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.SHARP));
 
-        public static final Item.Properties CLOCKWORK_MOLDING_TEMPLATE = new Item.Properties()
+        public static final Item.Properties CLOCKWORK_MOLD = new Item.Properties().stacksTo(1)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.CLOCKWORK));
 
-        public static final Item.Properties RADIANT_MOLDING_TEMPLATE = new Item.Properties().rarity(Rarity.RARE)
+        public static final Item.Properties RADIANT_MOLD = new Item.Properties().rarity(Rarity.RARE).stacksTo(1)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.RADIANT));
 
-        public static final Item.Properties ANCHOR_MOLDING_TEMPLATE = new Item.Properties()
+        public static final Item.Properties ANCHOR_MOLD = new Item.Properties().stacksTo(1)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.ANCHOR));
+
+        public static final Item.Properties VENTO_MOLD = new Item.Properties().stacksTo(1)
+                .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.VENTO));
 
         //HOOKS
         public static final Item.Properties DEBUG_HOOK = new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)

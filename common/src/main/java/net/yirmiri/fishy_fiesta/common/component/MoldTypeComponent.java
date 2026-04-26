@@ -27,30 +27,25 @@ public record MoldTypeComponent(MoldMaterial material) {
     }
 
     public enum MoldMaterial {
-        SHARP(() -> new ItemStack(FFItems.SHARP_MOLDING_TEMPLATE.get()), () -> new ItemStack(Items.AMETHYST_SHARD), "sharp", ChatFormatting.LIGHT_PURPLE),
-        CLOCKWORK(() -> new ItemStack(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get()), () -> new ItemStack(Items.COPPER_INGOT), "clockwork", ChatFormatting.GOLD),
-        RADIANT(() -> new ItemStack(FFItems.RADIANT_MOLDING_TEMPLATE.get()), () -> ItemStack.EMPTY, "radiant", ChatFormatting.AQUA),
-        ANCHOR(() -> new ItemStack(FFItems.ANCHOR_MOLDING_TEMPLATE.get()), () -> new ItemStack(FFItems.ILMENITE_INGOT.get()), "anchor", ChatFormatting.BLUE),
+        SHARP(() -> new ItemStack(FFItems.SHARP_MOLDING_TEMPLATE.get()), "sharp", ChatFormatting.LIGHT_PURPLE),
+        CLOCKWORK(() -> new ItemStack(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get()), "clockwork", ChatFormatting.GOLD),
+        RADIANT(() -> new ItemStack(FFItems.RADIANT_MOLDING_TEMPLATE.get()), "radiant", ChatFormatting.AQUA),
+        ANCHOR(() -> new ItemStack(FFItems.ANCHOR_MOLDING_TEMPLATE.get()), "anchor", ChatFormatting.BLUE),
+        VENTO(() -> new ItemStack(FFItems.VENTO_MOLDING_TEMPLATE.get()), "vento", ChatFormatting.GOLD),
         ;
 
         private final Supplier<ItemStack> moldTemplate;
-        private final Supplier<ItemStack> moldIngredient;
         private final String tooltip;
         private final ChatFormatting tooltipColor;
 
-        MoldMaterial(Supplier<ItemStack> moldTemplate, Supplier<ItemStack> moldIngredient, String tooltip, ChatFormatting tooltipColor) {
+        MoldMaterial(Supplier<ItemStack> moldTemplate, String tooltip, ChatFormatting tooltipColor) {
             this.moldTemplate = moldTemplate;
-            this.moldIngredient = moldIngredient;
             this.tooltip = tooltip;
             this.tooltipColor = tooltipColor;
         }
 
         public Supplier<ItemStack> getMoldTemplate() {
             return this.moldTemplate;
-        }
-
-        public Supplier<ItemStack> getMoldIngredient() {
-            return this.moldIngredient;
         }
 
         public String getTooltip() {

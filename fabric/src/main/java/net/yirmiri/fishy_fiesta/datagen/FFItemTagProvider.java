@@ -126,6 +126,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get())
                 .add(FFItems.RADIANT_MOLDING_TEMPLATE.get())
                 .add(FFItems.ANCHOR_MOLDING_TEMPLATE.get())
+                .add(FFItems.VENTO_MOLDING_TEMPLATE.get())
         ;
     }
 
