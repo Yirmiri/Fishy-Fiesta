@@ -130,7 +130,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(Items.TRIDENT, 9, 0)
                                 .apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(30F, 35F)))
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
-                        .add(item(FFItems.STEELTIDE_PICKAXE.get(), 8, 1)
+                        .add(item(FFItems.STEELTIDE_MATTOCK.get(), 8, 1)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
                         .add(item(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 10, 0))
                         .add(item(Items.BOOK, 13, 2)

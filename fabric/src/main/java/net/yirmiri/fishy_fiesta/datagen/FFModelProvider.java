@@ -224,7 +224,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.TETRA_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.TETRA_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.STEELTIDE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.STEELTIDE_MATTOCK.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.PILLAR_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SUN_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.HAMMER_CORAL_FAN.get(), ModelTemplates.FLAT_ITEM);
@@ -370,6 +370,10 @@ public class FFModelProvider extends FabricModelProvider {
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.STRATUSPAWN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BAIT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

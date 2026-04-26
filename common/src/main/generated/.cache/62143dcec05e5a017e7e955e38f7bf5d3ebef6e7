@@ -1,9 +1,8 @@
-// 1.21.1	2026-04-26T15:48:11.8458451	Fishy Fiesta/Advancements
+// 1.21.1	2026-04-26T17:59:38.64454	Fishy Fiesta/Advancements
 e4aba41ea6e71b5e2a15112fd92df5fb075f2023 data\fishy_fiesta\advancement\obtain_all_fish.json
 fd2bf78279217ccc6f194ea0fd83250778ddc5a0 data\fishy_fiesta\advancement\obtain_ilmenite_boots.json
 c88f626c2ffd46df70e9054eafa51bba2bd6c9e0 data\fishy_fiesta\advancement\lava_fishing.json
 490ea9ce02de42ff8345c70e497151d139850bd5 data\fishy_fiesta\advancement\obtain_ilmenite.json
-53707ed0a11f67aeb7fefd1028a466c09fce9cd4 data\fishy_fiesta\advancement\obtain_steeltide_pickaxe.json
 06c8d7d65905f7157090a022cf5d3a12dc36c3cf data\fishy_fiesta\advancement\double_fish.json
 100e3b34ea94dfea362af7a2a26d964b24068919 data\fishy_fiesta\advancement\interact_clam.json
 d8a4d028896f85b169793472102a05d9a2c3a750 data\fishy_fiesta\advancement\root.json
@@ -12,6 +11,7 @@ d8a4d028896f85b169793472102a05d9a2c3a750 data\fishy_fiesta\advancement\root.json
 ba1bc22a8ee17adf143689220d337be3949568bc data\fishy_fiesta\advancement\obtain_any_cloud.json
 d9f0ac9ec35646705a31174f7999520d1f75fc06 data\fishy_fiesta\advancement\apply_mold.json
 24eefbb5be7fade0b5ee5386b9ed4ade56611c1a data\fishy_fiesta\advancement\hatch_roe.json
+81c9dc8d5a16ed411251a102a268377f0086a9f7 data\fishy_fiesta\advancement\obtain_steeltide_mattock.json
 ec4177d5c38e7d92e099070455501dc98bfb676a data\fishy_fiesta\advancement\hatch_roe_sac.json
 3d29443c888426c0afd2691f4891da546330cc97 data\fishy_fiesta\advancement\disturbance_rail.json
 54b37410849c73879aec7c11140de27d2b0630f0 data\fishy_fiesta\advancement\open_rusty_crate.json

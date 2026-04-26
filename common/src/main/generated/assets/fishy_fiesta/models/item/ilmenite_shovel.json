@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "fishy_fiesta:item/steeltide_pickaxe"
+    "layer0": "fishy_fiesta:item/ilmenite_shovel"
   }
 }

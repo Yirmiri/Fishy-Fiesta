@@ -48,7 +48,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CHAINED_RUSTY_CRATE.get());
 
                         //TREASURE
-                        entry.accept(FFItems.STEELTIDE_PICKAXE.get());
+                        entry.accept(FFItems.STEELTIDE_MATTOCK.get());
                         entry.accept(FFItems.CROWN.get());
 
                         entry.accept(FFItems.VENTO_MOLDING_TEMPLATE.get());
@@ -226,6 +226,12 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MOON_DIAL.get());
 
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
+
+                        entry.accept(FFItems.ILMENITE_PICKAXE.get());
+                        entry.accept(FFItems.ILMENITE_AXE.get());
+                        entry.accept(FFItems.ILMENITE_SHOVEL.get());
+                        entry.accept(FFItems.ILMENITE_HOE.get());
+
                         entry.accept(FFItems.ILMENITE_ARROW.get());
 
                         entry.accept(FFItems.ILMENITE_BUCKET.get());

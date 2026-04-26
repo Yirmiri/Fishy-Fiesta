@@ -49,7 +49,11 @@ public class FFItems {
     public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));
 
     //TOOLS
-    public static final Supplier<Item> STEELTIDE_PICKAXE = register("steeltide_pickaxe", () -> new SteeltidePickaxeItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
+    public static final Supplier<Item> ILMENITE_PICKAXE = register("ilmenite_pickaxe", () -> new PickaxeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_PICKAXE));
+    public static final Supplier<Item> ILMENITE_AXE = register("ilmenite_axe", () -> new AxeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_AXE));
+    public static final Supplier<Item> ILMENITE_SHOVEL = register("ilmenite_shovel", () -> new ShovelItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_SHOVEL));
+    public static final Supplier<Item> ILMENITE_HOE = register("ilmenite_hoe", () -> new HoeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_HOE));
+    public static final Supplier<Item> STEELTIDE_MATTOCK = register("steeltide_mattock", () -> new SteeltideMattockItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
     public static final Supplier<Item> MOON_DIAL = register("moon_dial", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_ARROW = register("ilmenite_arrow", () -> new IlmeniteArrowItem(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> NOVAJELLY_ARROW = register("novajelly_arrow", () -> new NovajellyArrowItem(FFProperties.ItemP.GENERIC));

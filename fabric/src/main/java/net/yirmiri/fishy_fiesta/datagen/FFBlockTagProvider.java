@@ -40,6 +40,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendCandles();
         appendRails();
         appendOceanOreReplaceable();
+        appendMineableWithMattock();
     }
 
     private void appendMineableWithPickaxe() {
@@ -357,6 +358,15 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.PINEAPPLE.get())
                 .add(FFBlocks.ANGLING_TABLE.get())
                 .add(FFBlocks.FISH_PLAQUE.get())
+        ;
+    }
+
+    private void appendMineableWithMattock() {
+        getOrCreateTagBuilder(FFTags.BlockT.MATTOCK_MINEABLE)
+                .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .addTag(BlockTags.MINEABLE_WITH_AXE)
+                .addTag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .addTag(BlockTags.MINEABLE_WITH_HOE)
         ;
     }
 

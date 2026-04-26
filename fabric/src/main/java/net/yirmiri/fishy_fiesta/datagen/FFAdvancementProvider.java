@@ -3,7 +3,6 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
 import net.minecraft.advancements.*;
-import net.minecraft.advancements.critereon.ImpossibleTrigger;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.core.HolderLookup;
@@ -68,15 +67,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("open_crate", OpenCrateAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":open_crate");
 
-        AdvancementHolder obtain_steeltide_pickaxe = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.STEELTIDE_PICKAXE.get()),
+        AdvancementHolder obtain_steeltide_mattock = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.STEELTIDE_MATTOCK.get()),
                         Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe"),
                         Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc"),
                         Optional.empty(), AdvancementType.CHALLENGE,
                         true, true, false))
                 .parent(open_crate)
-                .addCriterion("obtain_steeltide_pickaxe", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.STEELTIDE_PICKAXE.get()))
-                .save(consumer, FishyFiesta.MOD_ID + ":obtain_steeltide_pickaxe");
+                .addCriterion("obtain_steeltide_mattock", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.STEELTIDE_MATTOCK.get()))
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_steeltide_mattock");
 
         AdvancementHolder hatch_roe = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.SALMON_ROE.get()),

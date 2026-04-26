@@ -16,6 +16,7 @@ public class FFTags {
         public static final TagKey<Block> ROE = create("roe");
         public static final TagKey<Block> ILMENITE_ORE_REPLACEABLE = create("ilmenite_ore_replaceable");
         public static final TagKey<Block> OCEAN_ORE_REPLACEABLE = create("ocean_ore_replaceable");
+        public static final TagKey<Block> MATTOCK_MINEABLE = create("mattock_mineable");
 
         private static TagKey<Block> create(String id) {
             return TagKey.create(Registries.BLOCK, RunicLib.customid(FishyFiesta.MOD_ID, id));

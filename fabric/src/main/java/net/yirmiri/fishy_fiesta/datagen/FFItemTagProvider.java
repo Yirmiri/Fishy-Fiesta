@@ -42,6 +42,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendRails();
         appendAprilFoolsTooltipWhitelisted();
         appendHasWeight();
+        appendHoes();
+        appendShovels();
+        appendAxes();
     }
 
     private void appendHasWeight() {
@@ -205,6 +208,34 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         ;
     }
 
+    private void appendHoes() {
+        getOrCreateTagBuilder(ItemTags.HOES)
+                .add(FFItems.ILMENITE_HOE.get())
+                .add(FFItems.STEELTIDE_MATTOCK.get())
+        ;
+    }
+
+    private void appendShovels() {
+        getOrCreateTagBuilder(ItemTags.SHOVELS)
+                .add(FFItems.ILMENITE_SHOVEL.get())
+                .add(FFItems.STEELTIDE_MATTOCK.get())
+        ;
+    }
+
+    private void appendPickaxes() {
+        getOrCreateTagBuilder(ItemTags.PICKAXES)
+                .add(FFItems.ILMENITE_PICKAXE.get())
+                .add(FFItems.STEELTIDE_MATTOCK.get())
+        ;
+    }
+
+    private void appendAxes() {
+        getOrCreateTagBuilder(ItemTags.AXES)
+                .add(FFItems.ILMENITE_AXE.get())
+                .add(FFItems.STEELTIDE_MATTOCK.get())
+        ;
+    }
+
     private void appendTrimmableArmor() {
         getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
                 .add(FFItems.ILMENITE_BOOTS.get())
@@ -226,12 +257,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendArmorEnchantable() {
         getOrCreateTagBuilder(ItemTags.ARMOR_ENCHANTABLE)
                 .add(FFItems.ILMENITE_BOOTS.get())
-        ;
-    }
-
-    private void appendPickaxes() {
-        getOrCreateTagBuilder(ItemTags.PICKAXES)
-                .add(FFItems.STEELTIDE_PICKAXE.get())
         ;
     }
 

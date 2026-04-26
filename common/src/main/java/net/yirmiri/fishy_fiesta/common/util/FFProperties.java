@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.common.util;
 import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.register.RLMobEffects;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlotGroup;
@@ -11,6 +12,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -23,7 +25,7 @@ import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
-import net.yirmiri.fishy_fiesta.common.item.SteeltidePickaxeItem;
+import net.yirmiri.fishy_fiesta.common.item.SteeltideMattockItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
@@ -71,15 +73,15 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
         public static final BlockBehaviour.Properties RAW_ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK).sound(SoundType.DRIPSTONE_BLOCK);
         public static final BlockBehaviour.Properties ILMENITE_ORE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).sound(SoundType.SUSPICIOUS_SAND).requiresCorrectToolForDrops();
-        public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(FFSoundTypes.ILMENITE_CHAIN).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
-        public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);;
+        public static final BlockBehaviour.Properties VALVE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(1.5F, 3.0F).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_GRATE = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_GRATE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_BARS = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_CHAIN = BlockBehaviour.Properties.ofFullCopy(Blocks.CHAIN).sound(FFSoundTypes.ILMENITE_CHAIN).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_PLATE = BlockBehaviour.Properties.ofFullCopy(Blocks.HEAVY_WEIGHTED_PRESSURE_PLATE).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_DOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_DOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
 
         //NOVAJELLY
         public static final BlockBehaviour.Properties NOVAJELLY_TORCH = BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH).lightLevel(s -> 13);
@@ -115,7 +117,20 @@ public class FFProperties {
 
         //TOOLS
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
-                .attributes(SteeltidePickaxeItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
+                .attributes(SteeltideMattockItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
+
+        //ilmenite has -0.2 atk speed
+        public static final Item.Properties ILMENITE_SHOVEL = new Item.Properties()
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.8F));
+
+        public static final Item.Properties ILMENITE_PICKAXE = new Item.Properties()
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.0F, -2.6F));
+
+        public static final Item.Properties ILMENITE_AXE = new Item.Properties()
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.0F, -2.9F));
+
+        public static final Item.Properties ILMENITE_HOE = new Item.Properties()
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, -2.0F, -0.5F));
 
         //ARMOR
         public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(
@@ -265,6 +280,14 @@ public class FFProperties {
         public static final FoodProperties ANIMA_SOLA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.6F).alwaysEdible()
                 .effect(new MobEffectInstance(FFEffects.WARDING, TINY_DUR, NO_AMP), 1.0F)
                 .effect(new MobEffectInstance(RLMobEffects.CONFUSION, TINY_DUR, NO_AMP), 1.0F)
+                .build();
+    }
+
+    public static ItemAttributeModifiers createIlmeniteAttributes(Tier tier, float attackDamage, float attackSpeed) {
+        return ItemAttributeModifiers.builder()
+                .add(Attributes.SUBMERGED_MINING_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("submerged_mining_speed"), 4.0F, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.MAINHAND)
+                .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_damage"), attackDamage + tier.getAttackDamageBonus(), AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
+                .add(Attributes.ATTACK_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_speed"), attackSpeed, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                 .build();
     }
 }

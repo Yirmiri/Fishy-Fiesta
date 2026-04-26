@@ -44,7 +44,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
-        build.add("tooltip.fishy_fiesta.add_swim_speed", "+ Swimming Speed");
+        build.add("tooltip.fishy_fiesta.add_swim_speed", "+Swimming Speed");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 
@@ -377,7 +377,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_LAVA_BUCKET.get(), "Ilmenite Lava Bucket");
         build.add(FFItems.ILMENITE_POWDER_SNOW_BUCKET.get(), "Ilmenite Powder Snow Bucket");
         build.add(FFItems.ILMENITE_MILK_BUCKET.get(), "Ilmenite Milk Bucket");
-        build.add(FFItems.STEELTIDE_PICKAXE.get(), "Steeltide Pickaxe");
+        build.add(FFItems.STEELTIDE_MATTOCK.get(), "Steeltide Mattock");
         build.add(FFItems.TETRA.get(), "Raw Tetra");
         build.add(FFItems.COOKED_TETRA.get(), "Cooked Tetra");
         build.add(FFItems.TETRA_BUCKET.get(), "Bucket of Tetra");
@@ -467,6 +467,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.BAIT.get(), "Bait");
         build.add(FFItems.SOLESTITE_SHARD.get(), "Solestite Shard");
         build.add(FFItems.SOLESTITE_CRYSTALS.get(), "Solestite Crystals");
+        build.add(FFItems.ILMENITE_PICKAXE.get(), "Ilmenite Pickaxe");
+        build.add(FFItems.ILMENITE_AXE.get(), "Ilmenite Axe");
+        build.add(FFItems.ILMENITE_SHOVEL.get(), "Ilmenite Shovel");
+        build.add(FFItems.ILMENITE_HOE.get(), "Ilmenite Hoe");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -530,8 +534,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.open_crate", "Handle with Care");
         build.add("advancement.fishy_fiesta.open_crate.desc", "Tear open a crate with an axe, a rare treasure fished from the ocean");
 
-        build.add("advancement.fishy_fiesta.obtain_steeltide_pickaxe", "Refracting Radiance");
-        build.add("advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc", "Reclaim a steeltide pickaxe from a crate, a tool with a blade so sharp it slices through water");
+        build.add("advancement.fishy_fiesta.obtain_steeltide_mattock", "Refracting Radiance");
+        build.add("advancement.fishy_fiesta.obtain_steeltide_mattock.desc", "Reclaim a steeltide mattock from a crate, a multitool with a blade so sharp it slices through water");
 
         build.add("advancement.fishy_fiesta.fill_ilmenite_bucket", "It's More Efficient That Way");
         build.add("advancement.fishy_fiesta.fill_ilmenite_bucket.desc", "Fill an ilmenite bucket all the way to the point it peeks just over the brim");
@@ -704,7 +708,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo make hammer coral plastic hammer reference
         addYT(build, FFBlocks.VALVE.get(), "NA"); //todo
         addYT(build, FFBlocks.ILMENITE_GRATE.get(), "NA"); //todo
-        addYT(build, FFItems.STEELTIDE_PICKAXE.get(), "NA"); //todo
+        addYT(build, FFItems.STEELTIDE_MATTOCK.get(), "NA"); //todo
         addYT(build, FFItems.TETRA.get(), "A small size 1 fish that swims in large groups through tropical waters");
         addYT(build, FFItems.TETRA_SPAWN_EGG.get(), "A size 1 fish that swims through tropical waters");
         addYT(build, FFBlocks.TETRA_ROE.get(), "Small soft eggs that will grow into tetra");
@@ -768,6 +772,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFBlocks.STRATUSPAWN_ROE.get(), "Small soft eggs that will grow into stratuspawn");
         //todo both solestites
         //todo muck tuff + dyed
+        //todo ilmenite tools
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

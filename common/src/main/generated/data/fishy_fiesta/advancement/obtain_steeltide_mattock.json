@@ -1,11 +1,11 @@
 {
   "parent": "fishy_fiesta:open_crate",
   "criteria": {
-    "obtain_steeltide_pickaxe": {
+    "obtain_steeltide_mattock": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:steeltide_pickaxe"
+            "items": "fishy_fiesta:steeltide_mattock"
           }
         ]
       },
@@ -19,7 +19,7 @@
     "frame": "challenge",
     "icon": {
       "count": 1,
-      "id": "fishy_fiesta:steeltide_pickaxe"
+      "id": "fishy_fiesta:steeltide_mattock"
     },
     "title": {
       "translate": "advancement.fishy_fiesta.obtain_steeltide_pickaxe"
@@ -27,7 +27,7 @@
   },
   "requirements": [
     [
-      "obtain_steeltide_pickaxe"
+      "obtain_steeltide_mattock"
     ]
   ],
   "sends_telemetry_event": true

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "fishy_fiesta:item/ilmenite_hoe"
+  }
+}

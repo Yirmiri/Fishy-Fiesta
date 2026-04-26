@@ -798,6 +798,38 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                     .unlockedBy(getHasName(FFBlocks.MUCKTUFF.get()), has(FFBlocks.MUCKTUFF.get()))
                     .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedMucktuff(colors.getId()).get()) + "_from_dye"));
         }
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_PICKAXE.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("###")
+                .pattern(" @ ")
+                .pattern(" @ ")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_PICKAXE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_HOE.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("##")
+                .pattern(" @")
+                .pattern(" @")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HOE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_AXE.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("##")
+                .pattern("#@")
+                .pattern(" @")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_AXE.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_SHOVEL.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("#")
+                .pattern("@")
+                .pattern("@")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_SHOVEL.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

@@ -1,16 +1,19 @@
 package net.yirmiri.fishy_fiesta.common.item;
 
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.DiggerItem;
 import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 
-public class SteeltidePickaxeItem extends PickaxeItem {
-    public SteeltidePickaxeItem(Tier tier, Properties properties) {
-        super(tier, properties);
+public class SteeltideMattockItem extends DiggerItem {
+    public SteeltideMattockItem(Tier tier, Properties properties) {
+        super(tier, FFTags.BlockT.MATTOCK_MINEABLE, properties);
     }
 
     public static ItemAttributeModifiers createAttributes(Tier tier, float attackDamage, float attackSpeed) {
