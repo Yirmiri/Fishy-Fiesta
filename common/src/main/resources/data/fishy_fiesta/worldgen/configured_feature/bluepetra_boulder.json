@@ -1,6 +1,10 @@
 {
-  "type": "fishy_fiesta:bluepetra_boulder",
+  "type": "fishy_fiesta:boulder",
   "config": {
+    "block": {
+      "Name": "fishy_fiesta:bluepetra",
+      "Properties": {}
+    },
     "size": 2
   }
 }

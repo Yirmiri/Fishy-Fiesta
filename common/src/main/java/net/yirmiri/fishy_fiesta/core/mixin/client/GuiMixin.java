@@ -10,14 +10,15 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Gui.class)
 public abstract class GuiMixin {
-    private static long fishyFiesta$startTime = -1L;
-    private static float fishyFiesta$rotation = 0F;
+    @Unique private static long fishyFiesta$startTime = -1L;
+    @Unique private static float fishyFiesta$rotation = 0F;
 
     @Inject(method = "render", at = @At("TAIL"))
     private void fishyFiesta$render(GuiGraphics graphics, DeltaTracker delta, CallbackInfo ci) {

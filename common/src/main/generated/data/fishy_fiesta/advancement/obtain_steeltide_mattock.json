@@ -14,7 +14,7 @@
   },
   "display": {
     "description": {
-      "translate": "advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc"
+      "translate": "advancement.fishy_fiesta.obtain_steeltide_mattock.desc"
     },
     "frame": "challenge",
     "icon": {
@@ -22,7 +22,7 @@
       "id": "fishy_fiesta:steeltide_mattock"
     },
     "title": {
-      "translate": "advancement.fishy_fiesta.obtain_steeltide_pickaxe"
+      "translate": "advancement.fishy_fiesta.obtain_steeltide_mattock"
     }
   },
   "requirements": [

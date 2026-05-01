@@ -69,8 +69,8 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
 
         AdvancementHolder obtain_steeltide_mattock = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFItems.STEELTIDE_MATTOCK.get()),
-                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe"),
-                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_pickaxe.desc"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_mattock"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_steeltide_mattock.desc"),
                         Optional.empty(), AdvancementType.CHALLENGE,
                         true, true, false))
                 .parent(open_crate)

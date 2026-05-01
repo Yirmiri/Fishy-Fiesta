@@ -213,12 +213,12 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.ILMENITE_PILLAR.get());
                         entry.accept(FFBlocks.ILMENITE_LAMP.get());
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
-
-                        entry.accept(FFBlocks.ILMENITE_DOOR.get());
-                        entry.accept(FFBlocks.ILMENITE_TRAPDOOR.get());
+                        entry.accept(FFBlocks.ILMENITE_SCAFFOLDING.get());
                         entry.accept(FFBlocks.ILMENITE_LADDER.get());
                         entry.accept(FFBlocks.ILMENITE_BARS.get());
                         entry.accept(FFBlocks.ILMENITE_CHAIN.get());
+                        entry.accept(FFBlocks.ILMENITE_DOOR.get());
+                        entry.accept(FFBlocks.ILMENITE_TRAPDOOR.get());
 
                         entry.accept(FFBlocks.PERCEPTIVE_PRESSURE_PLATE.get());
                         entry.accept(FFBlocks.VALVE.get());
@@ -277,9 +277,6 @@ public class FFCreativeTabs {
 
                         //entry.accept(FFBlocks.SHOCKER.get());
                         entry.accept(FFBlocks.DISTURBANCE_RAIL.get());
-
-                        //GHOST REEF
-                        //entry.accept(FFBlocks.GHOSTWEAVE.get()); todo
 
                         //MISC
                         entry.accept(FFBlocks.CLAM.get());

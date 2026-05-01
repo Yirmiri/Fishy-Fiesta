@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "bottom=true": {
+      "model": "fishy_fiesta:block/ilmenite_scaffolding_stable"
+    },
+    "bottom=false": {
+      "model": "fishy_fiesta:block/ilmenite_scaffolding"
+    }
+  }
+}

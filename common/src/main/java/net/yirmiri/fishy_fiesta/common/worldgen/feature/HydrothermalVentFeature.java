@@ -23,24 +23,24 @@ public class HydrothermalVentFeature extends Feature<HydrothermalVentFeatureConf
         WorldGenLevel level = ctx.level();
         pos = pos.below(random.nextInt(3));
 
-        createThermalVent(config.block(), config.ventBlock(), level, pos.below(), ctx.random());
+        createThermalVent(config.block(), config.ventBlock(), level, pos.below(), ctx.random(), config.height(), config.baseRadius());
 
         return true;
     }
 
-    private static void createThermalVent(BlockState block, BlockState ventBlock, WorldGenLevel level, BlockPos pos, RandomSource random) {
-        int height = 12 + random.nextInt(4);
-        float baseRadius = 3.5F + random.nextFloat();
+    private static void createThermalVent(BlockState block, BlockState ventBlock, WorldGenLevel level, BlockPos pos, RandomSource random, int height, float baseRadius) {
+        int newHeight = height + random.nextInt(4);
+        float newBaseRadius = baseRadius + random.nextFloat();
 
-        createSpire(block, ventBlock, level, pos, baseRadius, height, random, true);
+        createSpire(block, ventBlock, level, pos, newBaseRadius, newHeight, random, true);
 
-        if (random.nextFloat() < 0.4F) { //40% chance to add secondary vent
+        if (random.nextFloat() < 0.4F) { //chance for bonus vent
             int dx = (2 + random.nextInt(2)) * (random.nextBoolean() ? 1 : -1);
             int dz = (2 + random.nextInt(2)) * (random.nextBoolean() ? 1 : -1);
             BlockPos offsetPos = pos.offset(dx, 0, dz);
 
-            int secondaryHeight = Math.max(8, height - (2 + random.nextInt(2)));
-            float secondaryRadius = baseRadius - (1.0F + random.nextFloat());
+            int secondaryHeight = Math.max(8, newHeight - (2 + random.nextInt(2)));
+            float secondaryRadius = newBaseRadius - (1.0F + random.nextFloat());
 
             createSpire(block, ventBlock, level, offsetPos, secondaryRadius, secondaryHeight, random, true);
         }

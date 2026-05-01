@@ -75,6 +75,7 @@ public class FFBlocks {
     public static final Supplier<Block> ILMENITE_LAMP = register("ilmenite_lamp", () -> new Block(FFProperties.BlockP.ILMENITE_LAMP), true);
     public static final Supplier<Block> ILMENITE_PILLAR = register("ilmenite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> CHISELED_ILMENITE = register("chiseled_ilmenite", () -> new Block(FFProperties.BlockP.ILMENITE), true);
+    public static final Supplier<Block> ILMENITE_SCAFFOLDING = register("ilmenite_scaffolding", () -> new IlmeniteScaffoldingBlock(FFProperties.BlockP.ILMENITE_SCAFFOLDING), false);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);

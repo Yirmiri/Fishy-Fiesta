@@ -10,6 +10,8 @@
     "ItemMixin",
     "NaturalSpawnerMixin",
     "OceanMonumentStructureMixin",
+    "PointedDripstoneBlockInvoker",
+    "PointedDripstoneBlockMixin",
     "client.ItemStackMixin",
     "entity.AbstractMinecartMixin",
     "entity.EntityMixin",

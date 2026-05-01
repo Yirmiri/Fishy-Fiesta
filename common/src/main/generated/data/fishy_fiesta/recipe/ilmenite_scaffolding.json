@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:scaffolding"
+    },
+    "@": {
+      "item": "fishy_fiesta:ilmenite_ingot"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "fishy_fiesta:ilmenite_scaffolding"
+  }
+}

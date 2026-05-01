@@ -106,7 +106,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.SMOOTH_TEPID_TETRITE.get())
                 .add(FFBlocks.SMOOTH_TEPID_TETRITE_STAIRS.get())
                 .add(FFBlocks.SMOOTH_TEPID_TETRITE_SLAB.get())
-                
+
+                .add(FFBlocks.ILMENITE_SCAFFOLDING.get())
                 .add(FFBlocks.ILMENITE_BLOCK.get())
                 .add(FFBlocks.CUT_ILMENITE.get())
                 .add(FFBlocks.CUT_ILMENITE_STAIRS.get())
@@ -373,6 +374,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendClimbable() {
         getOrCreateTagBuilder(BlockTags.CLIMBABLE)
                 .add(FFBlocks.ILMENITE_LADDER.get())
+                .add(FFBlocks.ILMENITE_SCAFFOLDING.get())
         ;
     }
 

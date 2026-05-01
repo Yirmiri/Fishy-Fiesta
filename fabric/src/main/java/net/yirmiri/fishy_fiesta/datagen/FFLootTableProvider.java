@@ -294,6 +294,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
                 .lootTableItem(FFItems.SOLESTITE_CRYSTALS.get()).apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 3.0F)))
                 .apply(ApplyBonusCount.addUniformBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))
                 .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
+
+        dropSelf(FFBlocks.ILMENITE_SCAFFOLDING.get());
     }
 
     private void addDyedBlocks() {
