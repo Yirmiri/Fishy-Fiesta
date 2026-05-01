@@ -97,6 +97,7 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.SLIMEFISH_ROE.get());
         createRoe(generator, FFBlocks.STRATUSPAWN_ROE.get());
         createRoe(generator, FFBlocks.CUMULONIMBASS_ROE.get());
+        createRoe(generator, FFBlocks.FUR_BEARING_TROUT_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -374,6 +375,12 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.ILMENITE_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        generator.generateFlatItem(FFItems.FUR_BEARING_TROUT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_FUR_BEARING_TROUT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.FUR_BEARING_TROUT_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.FUR_BEARING_TROUT_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

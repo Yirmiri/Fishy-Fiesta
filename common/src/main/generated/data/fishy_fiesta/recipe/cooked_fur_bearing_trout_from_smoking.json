@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "fishy_fiesta:fur_bearing_trout"
+  },
+  "result": {
+    "id": "fishy_fiesta:cooked_fur_bearing_trout"
+  }
+}

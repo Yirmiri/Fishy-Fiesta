@@ -52,6 +52,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendFishingInDesert();
         appendTilapiaSpawnsIn();
         appendMagmafinSpawnsIn();
+        appendFurBearingTroutSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -205,6 +206,13 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.TETRA_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
                 .addOptionalTag(BiomeTags.IS_JUNGLE.location())
+        ;
+    }
+
+    private void appendFurBearingTroutSpawnsIn() {
+        tag(FFTags.BiomeT.FUR_BEARING_TROUT_SPAWNS_IN)
+                .add(Biomes.FROZEN_RIVER)
+                .addOptionalTag(BiomeTags.SPAWNS_SNOW_FOXES.location())
         ;
     }
 

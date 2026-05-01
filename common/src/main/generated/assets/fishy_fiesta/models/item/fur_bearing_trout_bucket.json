@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fishy_fiesta:item/fur_bearing_trout_bucket"
+  }
+}

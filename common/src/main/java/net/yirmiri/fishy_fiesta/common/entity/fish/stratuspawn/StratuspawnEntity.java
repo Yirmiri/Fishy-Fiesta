@@ -32,7 +32,7 @@ public class StratuspawnEntity extends AbstractCoolerFish {
         return AbstractFish.createAttributes()
                 .add(Attributes.MAX_HEALTH, 2.0)
                 .add(Attributes.GRAVITY, 0.03)
-                .add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.5)
+                .add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.25)
                 ;
     }
 

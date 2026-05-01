@@ -32,7 +32,7 @@ public class CumulonimbassEntity extends AbstractCoolerFish {
         return AbstractFish.createAttributes()
                 .add(Attributes.GRAVITY, 0.03)
                 .add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.5)
-                .add(Attributes.MOVEMENT_SPEED, 0.5)
+                .add(Attributes.MOVEMENT_SPEED, 0.25)
                 ;
     }
 

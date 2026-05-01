@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:frozen_river",
+    {
+      "id": "#minecraft:spawns_snow_foxes",
+      "required": false
+    }
+  ]
+}

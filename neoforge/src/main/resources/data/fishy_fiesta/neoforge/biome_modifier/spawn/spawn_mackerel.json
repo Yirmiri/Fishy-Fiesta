@@ -3,7 +3,7 @@
   "biomes": "#fishy_fiesta:mackerel_spawns_in",
   "spawners": {
     "type": "fishy_fiesta:mackerel",
-    "minCount": 3,
+    "minCount": 2,
     "maxCount": 6,
     "weight": 14
   }

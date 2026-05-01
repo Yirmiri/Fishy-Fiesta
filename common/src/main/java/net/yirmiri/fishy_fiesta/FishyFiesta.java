@@ -35,3 +35,4 @@ public class FishyFiesta {
     }
 }//fix boulders on icebergs in frozen ocean
 //fix lots of clams
+//balance spawn rates to match vanilla more

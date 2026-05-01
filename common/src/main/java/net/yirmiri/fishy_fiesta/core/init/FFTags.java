@@ -34,7 +34,7 @@ public class FFTags {
         public static final TagKey<Item> METAL_CRATE_KEYS = create("metal_crate_keys");
         public static final TagKey<Item> RUSTY_CRATE_KEYS = create("rusty_crate_keys");
         public static final TagKey<Item> APRIL_FOOLS_TOOLTIP_WHITELISTED = create("april_fools_tooltip_whitelisted");
-        public static final TagKey<Item> HAS_WEIGHT = create("has_weight");
+        public static final TagKey<Item> HAS_APRIL_FOOLS_WEIGHT = create("has_april_fools_weight");
 
         private static TagKey<Item> create(String id) {
             return TagKey.create(Registries.ITEM, RunicLib.customid(FishyFiesta.MOD_ID, id));
@@ -86,6 +86,7 @@ public class FFTags {
         public static final TagKey<Biome> SANDFISH_SPAWNS_IN = create("sandfish_spawns_in");
         public static final TagKey<Biome> TILAPIA_SPAWNS_IN = create("tilapia_spawns_in");
         public static final TagKey<Biome> MAGMAFIN_SPAWNS_IN = create("magmafin_spawns_in");
+        public static final TagKey<Biome> FUR_BEARING_TROUT_SPAWNS_IN = create("fur_bearing_trout_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

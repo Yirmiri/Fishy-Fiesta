@@ -48,31 +48,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 
-        //WEIGHTS
-        build.add("item.minecraft.cod.ff_weight", "16lbs");
-        build.add("item.minecraft.salmon.ff_weight", "12lbs");
-        build.add("item.minecraft.tropical_fish.ff_weight", "0.1lbs");
-        build.add("item.minecraft.pufferfish.ff_weight", "8lbs");
-        build.add("item.fishy_fiesta.mackerel.ff_weight", "3lbs");
-        build.add("item.fishy_fiesta.goldfish.ff_weight", "60lbs");
-        build.add("item.fishy_fiesta.bass.ff_weight", "5lbs");
-        build.add("item.fishy_fiesta.carp.ff_weight", "15lbs");
-        build.add("item.fishy_fiesta.tetra.ff_weight", "0.1lbs");
-        build.add("item.fishy_fiesta.tilapia.ff_weight", "3lbs");
-        build.add("item.fishy_fiesta.sandfish.ff_weight", "0.1lbs");
-        build.add("item.fishy_fiesta.sacabambaspis.ff_weight", "1lbs");
-        build.add("item.fishy_fiesta.silver_fish.ff_weight", "0.6lbs");
-        build.add("item.fishy_fiesta.carbonfin.ff_weight", "20lbs");
-        build.add("item.fishy_fiesta.amefish.ff_weight", "9lbs");
-        build.add("item.fishy_fiesta.slimefish.ff_weight", "2lbs");
-        build.add("item.fishy_fiesta.stratuspawn.ff_weight", "0.1lbs");
-        build.add("item.fishy_fiesta.cumulonimbass.ff_weight", "0.5lbs");
-        build.add("item.fishy_fiesta.bone_fish.ff_weight", "6lbs");
-        build.add("item.fishy_fiesta.kindlefin.ff_weight", "12lbs");
-        build.add("item.fishy_fiesta.quartzfin.ff_weight", "9lbs");
-        build.add("item.fishy_fiesta.magmafin.ff_weight", "7lbs");
-        build.add("item.fishy_fiesta.anima_sola.ff_weight", "9lbs");
-
         //HOOKS
         build.add("component.fishy_fiesta.hook_type.iron", "Iron Hook");
         build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
@@ -312,6 +287,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SLIMEFISH_ROE.get(), "Slimefish Roe");
         build.add(FFBlocks.CUMULONIMBASS_ROE.get(), "Cumulonimbass Roe");
         build.add(FFBlocks.STRATUSPAWN_ROE.get(), "Stratuspawn Roe");
+        build.add(FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Fur Bearing Trout Roe");
         build.add(FFBlocks.SOLESTITE.get(), "Solestite");
         build.add(FFBlocks.SOLESTITE_STAIRS.get(), "Solestite Stairs");
         build.add(FFBlocks.SOLESTITE_SLAB.get(), "Solestite Slab");
@@ -472,6 +448,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_AXE.get(), "Ilmenite Axe");
         build.add(FFItems.ILMENITE_SHOVEL.get(), "Ilmenite Shovel");
         build.add(FFItems.ILMENITE_HOE.get(), "Ilmenite Hoe");
+        build.add(FFItems.FUR_BEARING_TROUT.get(), "Raw Fur Bearing Trout");
+        build.add(FFItems.COOKED_FUR_BEARING_TROUT.get(), "Cooked Fur Bearing Trout");
+        build.add(FFItems.FUR_BEARING_TROUT_BUCKET.get(), "Bucket of Fur Bearing Trout");
+        build.add(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(), "Fur Bearing Trout Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -496,6 +476,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.slimefish", "Slimefish");
         build.add("entity.fishy_fiesta.stratuspawn", "Stratuspawn");
         build.add("entity.fishy_fiesta.cumulonimbass", "Cumulonimbass");
+        build.add("entity.fishy_fiesta.fur_bearing_trout", "Cumulonimbass");
+
+        //BIOMES
+        build.add("biome.fishy_fiesta.brinelands", "Brinelands");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -512,6 +496,32 @@ public class FFLangProvider extends FabricLanguageProvider {
                 "%1$s was made into a fruit salad just for %2$s");
         addDamage(build, FFDamageTypes.SHOCK, "%1$s was zapped into a smouldering pile of ash",
                 "%2$s watched as %1$s was zapped into a smouldering pile of ash");
+
+        //WEIGHTS
+        build.add("item.minecraft.cod.ff_weight", "16lbs");
+        build.add("item.minecraft.salmon.ff_weight", "12lbs");
+        build.add("item.minecraft.tropical_fish.ff_weight", "0.1lbs");
+        build.add("item.minecraft.pufferfish.ff_weight", "8lbs");
+        build.add("item.fishy_fiesta.mackerel.ff_weight", "3lbs");
+        build.add("item.fishy_fiesta.goldfish.ff_weight", "60lbs");
+        build.add("item.fishy_fiesta.bass.ff_weight", "5lbs");
+        build.add("item.fishy_fiesta.carp.ff_weight", "15lbs");
+        build.add("item.fishy_fiesta.tetra.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.tilapia.ff_weight", "3lbs");
+        build.add("item.fishy_fiesta.sandfish.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.sacabambaspis.ff_weight", "1lbs");
+        build.add("item.fishy_fiesta.silver_fish.ff_weight", "0.6lbs");
+        build.add("item.fishy_fiesta.carbonfin.ff_weight", "20lbs");
+        build.add("item.fishy_fiesta.amefish.ff_weight", "9lbs");
+        build.add("item.fishy_fiesta.slimefish.ff_weight", "2lbs");
+        build.add("item.fishy_fiesta.stratuspawn.ff_weight", "0.1lbs");
+        build.add("item.fishy_fiesta.cumulonimbass.ff_weight", "0.5lbs");
+        build.add("item.fishy_fiesta.bone_fish.ff_weight", "6lbs");
+        build.add("item.fishy_fiesta.kindlefin.ff_weight", "12lbs");
+        build.add("item.fishy_fiesta.quartzfin.ff_weight", "9lbs");
+        build.add("item.fishy_fiesta.magmafin.ff_weight", "7lbs");
+        build.add("item.fishy_fiesta.anima_sola.ff_weight", "9lbs");
+        build.add("item.fishy_fiesta.fur_bearing_trout.ff_weight", "17lbs");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
@@ -751,6 +761,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo muck tuff + dyed
         //todo ilmenite tools
         //todo ilmenite scaffolding
+        //todo fur bearing trout
+        addYT(build, FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Small soft eggs that will grow into fur bearing trout");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

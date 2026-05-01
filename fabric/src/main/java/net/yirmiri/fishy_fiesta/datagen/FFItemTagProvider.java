@@ -41,39 +41,10 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendArrows();
         appendRails();
         appendAprilFoolsTooltipWhitelisted();
-        appendHasWeight();
+        appendHasAprilFoolsWeight();
         appendHoes();
         appendShovels();
         appendAxes();
-    }
-
-    private void appendHasWeight() {
-        getOrCreateTagBuilder(FFTags.ItemT.HAS_WEIGHT)
-                .add(Items.COD)
-                .add(Items.SALMON)
-                .add(Items.TROPICAL_FISH)
-                .add(Items.PUFFERFISH)
-                .add(FFItems.MACKEREL.get())
-                .add(FFItems.SACABAMBASPIS.get())
-                .add(FFItems.GOLDFISH.get())
-                .add(FFItems.TETRA.get())
-                .add(FFItems.BASS.get())
-                .add(FFItems.CARBONFIN.get())
-                .add(FFItems.AMEFISH.get())
-                .add(FFItems.CARP.get())
-                .add(FFItems.SANDFISH.get())
-                .add(FFItems.KINDLEFIN.get())
-                .add(FFItems.ANIMA_SOLA.get())
-                .add(FFItems.MAGMAFIN.get())
-                .add(FFItems.QUARTZFIN.get())
-                .add(FFItems.BONE_FISH.get())
-                .add(FFItems.SILVER_FISH.get())
-                .add(FFItems.TILAPIA.get())
-                .add(FFItems.MAGMAFIN.get())
-                .add(FFItems.SLIMEFISH.get())
-                .add(FFItems.CUMULONIMBASS.get())
-                .add(FFItems.STRATUSPAWN.get())
-        ;
     }
 
     private void appendFishes() {
@@ -104,6 +75,38 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SLIMEFISH.get())
                 .add(FFItems.CUMULONIMBASS.get())
                 .add(FFItems.STRATUSPAWN.get())
+                .add(FFItems.FUR_BEARING_TROUT.get())
+                .add(FFItems.COOKED_FUR_BEARING_TROUT.get())
+        ;
+    }
+
+    private void appendHasAprilFoolsWeight() {
+        getOrCreateTagBuilder(FFTags.ItemT.HAS_APRIL_FOOLS_WEIGHT)
+                .add(Items.COD)
+                .add(Items.SALMON)
+                .add(Items.TROPICAL_FISH)
+                .add(Items.PUFFERFISH)
+                .add(FFItems.MACKEREL.get())
+                .add(FFItems.SACABAMBASPIS.get())
+                .add(FFItems.GOLDFISH.get())
+                .add(FFItems.TETRA.get())
+                .add(FFItems.BASS.get())
+                .add(FFItems.CARBONFIN.get())
+                .add(FFItems.AMEFISH.get())
+                .add(FFItems.CARP.get())
+                .add(FFItems.SANDFISH.get())
+                .add(FFItems.KINDLEFIN.get())
+                .add(FFItems.ANIMA_SOLA.get())
+                .add(FFItems.MAGMAFIN.get())
+                .add(FFItems.QUARTZFIN.get())
+                .add(FFItems.BONE_FISH.get())
+                .add(FFItems.SILVER_FISH.get())
+                .add(FFItems.TILAPIA.get())
+                .add(FFItems.MAGMAFIN.get())
+                .add(FFItems.SLIMEFISH.get())
+                .add(FFItems.CUMULONIMBASS.get())
+                .add(FFItems.STRATUSPAWN.get())
+                .add(FFItems.FUR_BEARING_TROUT.get())
         ;
     }
 
@@ -119,7 +122,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.PEARL_HOOK.get())
                 .add(FFItems.DEBUG_HOOK.get())
                 .add(FFItems.EMERALD_HOOK.get())
-
         ;
     }
 

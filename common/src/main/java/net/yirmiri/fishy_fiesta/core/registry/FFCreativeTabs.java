@@ -124,6 +124,12 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.SANDFISH_BUCKET.get());
                         entry.accept(FFItems.SANDFISH_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.FUR_BEARING_TROUT.get());
+                        entry.accept(FFItems.COOKED_FUR_BEARING_TROUT.get());
+                        entry.accept(FFItems.FUR_BEARING_TROUT_BUCKET.get());
+                        entry.accept(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get());
+
+                        //SACABAMBASPIS
                         entry.accept(FFItems.SACABAMBASPIS.get());
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());
@@ -179,6 +185,8 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.TILAPIA_ROE.get());
                         entry.accept(FFBlocks.TETRA_ROE.get());
                         entry.accept(FFBlocks.SANDFISH_ROE.get());
+                        entry.accept(FFBlocks.FUR_BEARING_TROUT_ROE.get());
+
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
                         entry.accept(FFBlocks.SILVER_FISH_ROE.get());

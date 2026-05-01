@@ -15,6 +15,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
@@ -82,6 +83,7 @@ public class FFEvents {
         event.put(FFEntities.SLIMEFISH.get(), SlimefishEntity.createAttributes().build());
         event.put(FFEntities.CUMULONIMBASS.get(), CumulonimbassEntity.createAttributes().build());
         event.put(FFEntities.STRATUSPAWN.get(), StratuspawnEntity.createAttributes().build());
+        event.put(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -133,5 +135,8 @@ public class FFEvents {
 
         event.register(FFEntities.STRATUSPAWN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 StratuspawnEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.FUR_BEARING_TROUT.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                FurBearingTroutEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

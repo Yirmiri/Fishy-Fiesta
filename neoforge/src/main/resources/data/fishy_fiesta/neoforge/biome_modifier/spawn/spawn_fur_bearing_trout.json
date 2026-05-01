@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:fur_bearing_trout_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:fur_bearing_trout",
+    "minCount": 2,
+    "maxCount": 4,
+    "weight": 14
+  }
+}

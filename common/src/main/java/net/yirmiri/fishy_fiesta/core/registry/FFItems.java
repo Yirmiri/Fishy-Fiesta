@@ -200,6 +200,12 @@ public class FFItems {
     public static final Supplier<Item> COOKED_TILAPIA = register("cooked_tilapia", () -> new Item(FFProperties.ItemP.COOKED_TILAPIA));
     public static final Supplier<Item> TILAPIA_BUCKET = register("tilapia_bucket", () -> new MobBucketItem(FFEntities.TILAPIA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //FUR_BEARING_TROUT
+    public static final Supplier<Item> FUR_BEARING_TROUT_SPAWN_EGG = register("fur_bearing_trout_spawn_egg", () -> new SpawnEggItem(FFEntities.FUR_BEARING_TROUT.get(), 0xe3e0cc, 0x738944, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> FUR_BEARING_TROUT = register("fur_bearing_trout", () -> new Item(FFProperties.ItemP.FUR_BEARING_TROUT));
+    public static final Supplier<Item> COOKED_FUR_BEARING_TROUT = register("cooked_fur_bearing_trout", () -> new Item(FFProperties.ItemP.COOKED_FUR_BEARING_TROUT));
+    public static final Supplier<Item> FUR_BEARING_TROUT_BUCKET = register("fur_bearing_trout_bucket", () -> new MobBucketItem(FFEntities.FUR_BEARING_TROUT.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     //SLIMEFISH
     public static final Supplier<Item> SLIMEFISH_SPAWN_EGG = register("slimefish_spawn_egg", () -> new SpawnEggItem(FFEntities.SLIMEFISH.get(), 0x44733f, 0x8cd782, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SLIMEFISH = register("slimefish", () -> new Item(FFProperties.ItemP.SLIMEFISH));

@@ -288,6 +288,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.SLIMEFISH_ROE.get())
                 .add(FFBlocks.STRATUSPAWN_ROE.get())
                 .add(FFBlocks.CUMULONIMBASS_ROE.get())
+                .add(FFBlocks.FUR_BEARING_TROUT_ROE.get())
         ;
     }
 

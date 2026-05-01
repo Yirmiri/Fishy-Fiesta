@@ -44,6 +44,7 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.SLIMEFISH.get())
                 .add(FFEntities.CUMULONIMBASS.get())
                 .add(FFEntities.STRATUSPAWN.get())
+                .add(FFEntities.FUR_BEARING_TROUT.get())
         ;
     }
 

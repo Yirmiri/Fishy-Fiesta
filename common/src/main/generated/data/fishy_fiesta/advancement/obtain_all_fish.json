@@ -81,6 +81,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_fur_bearing_trout": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:fur_bearing_trout"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_goldfish": {
       "conditions": {
         "items": [
@@ -327,6 +337,9 @@
     ],
     [
       "obtain_stratuspawn"
+    ],
+    [
+      "obtain_fur_bearing_trout"
     ]
   ],
   "sends_telemetry_event": true

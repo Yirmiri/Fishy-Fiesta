@@ -116,6 +116,18 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .when(LootItemRandomChanceCondition.randomChance(0.66F)))
         );
 
+        //FUR BEARING TROUT
+        builder.accept(FFEntities.FUR_BEARING_TROUT.get().getDefaultLootTable(), LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(FFItems.FUR_BEARING_TROUT.get())
+                                .apply(SmeltItemFunction.smelted()
+                                        .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
+                                                EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
+                .withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 1.0F))
+                        .add(LootItem.lootTableItem(Items.WHITE_WOOL))
+                        .when(LootItemRandomChanceCondition.randomChance(1.0F)))
+        );
+
         //CARP
         builder.accept(FFEntities.CARP.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))

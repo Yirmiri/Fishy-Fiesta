@@ -16,6 +16,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
@@ -65,6 +66,8 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.MAGMAFIN.get(), MagmafinEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.SLIMEFISH.get(), MagmafinEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.CUMULONIMBASS.get(), CumulonimbassEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.STRATUSPAWN.get(), StratuspawnEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -130,6 +133,10 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
                 FFEntities.STRATUSPAWN.get(), 4, 3, 5);
         SpawnPlacements.register(FFEntities.STRATUSPAWN.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, StratuspawnEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.FUR_BEARING_TROUT_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.FUR_BEARING_TROUT.get(), 4, 2, 4);
+        SpawnPlacements.register(FFEntities.FUR_BEARING_TROUT.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, FurBearingTroutEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

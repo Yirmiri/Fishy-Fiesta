@@ -176,6 +176,8 @@ public class FFProperties {
         public static final Item.Properties SLIMEFISH = new Item.Properties().food(FoodP.SLIMEFISH);
         public static final Item.Properties CUMULONIMBASS = new Item.Properties().food(FoodP.CUMULONIMBASS);
         public static final Item.Properties STRATUSPAWN = new Item.Properties().food(FoodP.STRATUSPAWN);
+        public static final Item.Properties FUR_BEARING_TROUT = new Item.Properties().food(FoodP.FUR_BEARING_TROUT);
+        public static final Item.Properties COOKED_FUR_BEARING_TROUT = new Item.Properties().food(FoodP.COOKED_FUR_BEARING_TROUT);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLD = new Item.Properties().stacksTo(1)
@@ -264,6 +266,8 @@ public class FFProperties {
         public static final FoodProperties COOKED_TILAPIA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties TILAPIA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
         public static final FoodProperties SLIMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).build();
+        public static final FoodProperties FUR_BEARING_TROUT = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
+        public static final FoodProperties COOKED_FUR_BEARING_TROUT = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
 
         //SPECIAL FISH
         public static final FoodProperties CUMULONIMBASS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).alwaysEdible()

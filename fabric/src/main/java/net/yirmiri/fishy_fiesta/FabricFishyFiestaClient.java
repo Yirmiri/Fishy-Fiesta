@@ -23,6 +23,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
@@ -167,6 +169,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.CUMULONIMBASS.get(), CumulonimbassRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CUMULONIMBASS, CumulonimbassModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.FUR_BEARING_TROUT, FurBearingTroutModel::createBodyLayer);
 
         //CLIENT NETWORKING
         ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->
