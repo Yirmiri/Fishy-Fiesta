@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class TetraModel<T extends TetraEntity> extends EntityModel<T> {
+public class TetraModel<T extends TetraEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart body;
     private final ModelPart fins;
@@ -51,6 +52,11 @@ public class TetraModel<T extends TetraEntity> extends EntityModel<T> {
         float speedFactor = entity.isInWater() ? 1.0F : 1.5F;
 
         this.tail.yRot = -speedFactor * 0.45F * Mth.sin(0.4F * ageInTicks - 0.4f);
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+
     }
 
     @Override

@@ -18,10 +18,8 @@ public class SacabambaspisRenderer extends MobRenderer<SacabambaspisEntity, Saca
 
     @Override
     public ResourceLocation getTextureLocation(SacabambaspisEntity entity) {
-        if (FishyFiestaClient.EVILbool) {
-            return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/sacabambaspis_layer0.png");
-        }
-        return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/sacabambaspis.png");
+        String evilString = "textures/entity/fish/sacabambaspis" + ((FishyFiestaClient.EVILbool) ? "_layer0.png" : ".png");
+        return RunicLib.customid(FishyFiesta.MOD_ID, evilString);
     }
 
     @Override

@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> {
+public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart head;
     private final ModelPart left_fin;
@@ -69,6 +70,11 @@ public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> {
 
         this.right_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.2F * ageInTicks - 1.2f) - 0.8727F;
         this.left_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.2F * ageInTicks - 1.2f) + 0.8727F;
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        // TODO: FILL THIS IN IDIOT
     }
 
     @Override

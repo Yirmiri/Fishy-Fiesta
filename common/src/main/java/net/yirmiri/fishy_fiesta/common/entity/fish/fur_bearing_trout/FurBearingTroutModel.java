@@ -7,8 +7,10 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class FurBearingTroutModel<T extends FurBearingTroutEntity> extends EntityModel<T> {
+public class FurBearingTroutModel<T extends FurBearingTroutEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart body;
     private final ModelPart back;
     private final ModelPart tail;
@@ -63,6 +65,24 @@ public class FurBearingTroutModel<T extends FurBearingTroutEntity> extends Entit
     public void setupAnim(T entity, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch) {
         float speedFactor = entity.isInWater() ? 1.0F : 1.5F;
         this.tail_fin.yRot = -speedFactor * 0.45F * Mth.sin(0.6F * ageInTicks);
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            this.back.yRot = 1.2F * 0.25F * Mth.sin(0.4F * ageInTicks);
+            if (this.back.yRot >= 0.0F)
+            {
+                this.body.yRot = this.back.yRot;
+                this.body.x = 0.5F + -this.back.yRot;
+                this.back.yRot = -this.body.yRot;
+            }
+        }
+        else {
+            this.back.yRot = 0;
+            this.body.x = 0.5F;
+            this.body.yRot = 0;
+        }
     }
 
     @Override

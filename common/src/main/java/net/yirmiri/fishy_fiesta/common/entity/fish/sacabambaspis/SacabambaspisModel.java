@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class SacabambaspisModel<T extends SacabambaspisEntity> extends EntityModel<T> {
+public class SacabambaspisModel<T extends SacabambaspisEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart tail;
     private final ModelPart tailFin;
@@ -43,6 +44,11 @@ public class SacabambaspisModel<T extends SacabambaspisEntity> extends EntityMod
 
         this.tail.yRot = -f * 0.45F * Mth.sin(0.4F * ageInTicks - 0.4f);
         this.tailFin.yRot = -f * 0.45F * Mth.sin(0.4F * ageInTicks - 1.2f);
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+
     }
 
     @Override

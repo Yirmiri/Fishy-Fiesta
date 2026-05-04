@@ -13,24 +13,59 @@ import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
-import net.minecraft.client.renderer.entity.layers.TropicalFishPatternLayer;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.animal.Cod;
 import net.minecraft.world.entity.animal.Pufferfish;
 import net.minecraft.world.entity.animal.Salmon;
-import net.minecraft.world.entity.animal.TropicalFish;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.FishyFiestaClient;
+import net.yirmiri.fishy_fiesta.common.block.FishPlaqueBlock;
 import net.yirmiri.fishy_fiesta.common.block.entity.FishPlaqueBlockEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
+import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 import java.util.List;
 import java.util.Map;
 
 public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity> {
-    private final Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> renderActionMap;
+    private final Map<String, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> renderActionMap;
 
     public FishPlaqueRenderer(BlockEntityRendererProvider.Context ctx) {
         this.renderActionMap = initMap(ctx);
@@ -38,7 +73,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
 
     @Override
     public void render(FishPlaqueBlockEntity plaque, float partialTicks, PoseStack poseStack, MultiBufferSource buffer, int light, int overlay) {
-        if (!this.renderActionMap.containsKey(plaque.getItem())) return;
+        if (!this.renderActionMap.containsKey(plaque.getItemString())) return;
         Direction facing = plaque.getBlockState().getValue(BlockStateProperties.HORIZONTAL_FACING);
 
         float rotation = switch (facing) {
@@ -60,44 +95,272 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
 
         poseStack.translate(0.0, 0.0, -0.1875F);
 
-        FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>> renderAction = this.renderActionMap.get(plaque.getItem());
-        renderAction.render(plaque, poseStack, buffer, light, overlay);
+        FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>> renderAction = this.renderActionMap.get(plaque.getItemString());
+        renderAction.render(plaque, poseStack, buffer, partialTicks, light, overlay);
 
         poseStack.popPose();
     }
 
     //////////////////////////////////////////////////////////////////////////////////////////////////////
 
-    private Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> initMap(BlockEntityRendererProvider.Context context) {
-        Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> map = Maps.newLinkedHashMap();
+    private Map<String, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> initMap(BlockEntityRendererProvider.Context context) {
+        Map<String, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> map = Maps.newLinkedHashMap();
         //COD
-        map.put(Items.COD, new FishRenderAction<Cod, CodModel<Cod>>(
+        map.put(FishPlaqueRenderable.basicNames[0], new FishRenderAction<Cod, CodModel<Cod>>(
             List.of(new CodModel<>(context.bakeLayer(ModelLayers.COD))),
-            (models, layers, plaque, poseStack, buffer, light, overlay) -> {
+            (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                 VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(ResourceLocation.DEFAULT_NAMESPACE, "textures/entity/fish/cod.png")));
-                poseStack.translate(0.0, -0.1, 0.0);
-                models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
+                poseStack.translate(0.0, -0.1, 0.025);
+
+                CodModel<Cod> model = models.getFirst();
+                if (model instanceof FishPlaqueRenderable plaquer) plaquer.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                model.renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
         //SALMON
-        map.put(Items.SALMON, new FishRenderAction<Salmon, SalmonModel<Salmon>>(
+        map.put(FishPlaqueRenderable.basicNames[1], new FishRenderAction<Salmon, SalmonModel<Salmon>>(
             List.of(new SalmonModel<>(context.bakeLayer(ModelLayers.SALMON))),
-            (models, layers, plaque, poseStack, buffer, light, overlay) -> {
+            (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                 VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(ResourceLocation.DEFAULT_NAMESPACE, "textures/entity/fish/salmon.png")));
                 poseStack.translate(0.0, 0.0, -0.3175);
-                models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
+
+                SalmonModel<Salmon> model = models.getFirst();
+                if (model instanceof FishPlaqueRenderable plaquer) plaquer.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                model.renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
         //PUFFERFISH
-        map.put(Items.PUFFERFISH, new FishRenderAction<Pufferfish, PufferfishBigModel<Pufferfish>>(
+        map.put(FishPlaqueRenderable.basicNames[3], new FishRenderAction<Pufferfish, PufferfishBigModel<Pufferfish>>(
             List.of(new PufferfishBigModel<>(context.bakeLayer(ModelLayers.PUFFERFISH_BIG))),
-            (models, layers, plaque, poseStack, buffer, light, overlay) -> {
+            (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                 VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(ResourceLocation.DEFAULT_NAMESPACE, "textures/entity/fish/pufferfish.png")));
                 poseStack.mulPose(Axis.YN.rotationDegrees(90F));
                 poseStack.translate(0.18, 0.125, 0.0);
-                models.getFirst().renderToBuffer(poseStack, consumer, light, overlay);
+
+                PufferfishBigModel<Pufferfish> model = models.getFirst();
+                if (model instanceof FishPlaqueRenderable plaquer) plaquer.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                model.renderToBuffer(poseStack, consumer, light, overlay);
             }
         ));
+        //FF BASS
+        map.put(FishPlaqueRenderable.basicNames[4], new FishRenderAction<>(
+                List.of(new BassModel<>(context.bakeLayer(FFModelLayers.BASS))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/bass.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    BassModel<BassEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF MAGMAFIN
+        map.put(FishPlaqueRenderable.basicNames[5], new FishRenderAction<>(
+                List.of(new MagmafinModel<>(context.bakeLayer(FFModelLayers.MAGMAFIN))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/magmafin.png")));
+                    poseStack.mulPose(Axis.YN.rotationDegrees(90F));
+                    poseStack.translate(0.18, 0.0, 0.0);
+
+                    MagmafinModel<MagmafinEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF MACKEREL
+        map.put(FishPlaqueRenderable.basicNames[6], new FishRenderAction<>(
+                List.of(new MackerelModel<>(context.bakeLayer(FFModelLayers.MACKEREL))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/mackerel.png")));
+                    poseStack.translate(0.0, -0.1, 0.15);
+
+                    MackerelModel<MackerelEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF SACABAMBASPIS
+        map.put(FishPlaqueRenderable.basicNames[7], new FishRenderAction<>(
+                List.of(new SacabambaspisModel<>(context.bakeLayer(FFModelLayers.SACABAMBASPIS))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    String evilString = "textures/entity/fish/sacabambaspis" + ((FishyFiestaClient.EVILbool) ? "_layer0.png" : ".png");
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, evilString)));
+                    poseStack.translate(0.14, -0.13, 0.25);
+
+                    SacabambaspisModel<SacabambaspisEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF GOLDFISH
+        map.put(FishPlaqueRenderable.basicNames[8], new FishRenderAction<>(
+                List.of(new GoldfishModel<>(context.bakeLayer(FFModelLayers.GOLDFISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/goldfish.png")));
+                    poseStack.translate(0.16, -0.19, 0);
+
+                    GoldfishModel<GoldfishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF TETRA
+        map.put(FishPlaqueRenderable.basicNames[9], new FishRenderAction<>(
+                List.of(new TetraModel<>(context.bakeLayer(FFModelLayers.TETRA))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/tetra.png")));
+                    poseStack.translate(-0.05, -0.15, 0.23);
+
+                    TetraModel<TetraEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF RED SNAPPER
+        map.put(FishPlaqueRenderable.basicNames[10], new FishRenderAction<>(
+                List.of(new RedSnapperModel<>(context.bakeLayer(FFModelLayers.RED_SNAPPER))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/red_snapper.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    RedSnapperModel<RedSnapperEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF SILVER FISH
+        map.put(FishPlaqueRenderable.basicNames[11], new FishRenderAction<>(
+                List.of(new SilverFishModel<>(context.bakeLayer(FFModelLayers.SILVER_FISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/silver_fish.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    SilverFishModel<SilverFishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF CARBONFIN
+        map.put(FishPlaqueRenderable.basicNames[12], new FishRenderAction<>(
+                List.of(new CarbonfinModel<>(context.bakeLayer(FFModelLayers.CARBONFIN))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/carbonfin.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    CarbonfinModel<CarbonfinEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF AMEFISH
+        map.put(FishPlaqueRenderable.basicNames[13], new FishRenderAction<>(
+                List.of(new AmefishModel<>(context.bakeLayer(FFModelLayers.AMEFISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/amefish.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    AmefishModel<AmefishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF CARP
+        map.put(FishPlaqueRenderable.basicNames[14], new FishRenderAction<>(
+                List.of(new CarpModel<>(context.bakeLayer(FFModelLayers.CARP))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/carp.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    CarpModel<CarpEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF SANDFISH
+        map.put(FishPlaqueRenderable.basicNames[15], new FishRenderAction<>(
+                List.of(new SandfishModel<>(context.bakeLayer(FFModelLayers.SANDFISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/sandfish.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    SandfishModel<SandfishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF TILAPIA
+        map.put(FishPlaqueRenderable.basicNames[16], new FishRenderAction<>(
+                List.of(new TilapiaModel<>(context.bakeLayer(FFModelLayers.TILAPIA))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/tilapia.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    TilapiaModel<TilapiaEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF FUR BEARING TROUT
+        map.put(FishPlaqueRenderable.basicNames[17], new FishRenderAction<>(
+                List.of(new FurBearingTroutModel<>(context.bakeLayer(FFModelLayers.FUR_BEARING_TROUT))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/fur_bearing_trout.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    FurBearingTroutModel<FurBearingTroutEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF SLIMEFISH
+        map.put(FishPlaqueRenderable.basicNames[18], new FishRenderAction<>(
+                List.of(new SlimefishModel<>(context.bakeLayer(FFModelLayers.SLIMEFISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/slimefish.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    SlimefishModel<SlimefishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF CUMULONIMBASS
+        map.put(FishPlaqueRenderable.basicNames[19], new FishRenderAction<>(
+                List.of(new CumulonimbassModel<>(context.bakeLayer(FFModelLayers.CUMULONIMBASS))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/cumulonimbass.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    CumulonimbassModel<CumulonimbassEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //FF STRATUSPAWN
+        map.put(FishPlaqueRenderable.basicNames[20], new FishRenderAction<>(
+                List.of(new StratuspawnModel<>(context.bakeLayer(FFModelLayers.STRATUSPAWN))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/stratuspawn.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    StratuspawnModel<StratuspawnEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+        //ZEUS FOR SOME REASON IDK
+        //map.put(FishPlaqueRenderable.basicNames[21], new FishRenderAction<>(
+        //        List.of(new StratuspawnModel<>(context.bakeLayer(FFModelLayers.SLIMEFISH))), // TODO: CHANGE RENDERLAYER
+        //        (models, layers, plaque, poseStack, buffer, light, overlay) -> {
+        //            VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/drzeus.png")));
+        //            poseStack.translate(0.05, 0.0F, 0.25);
+
+        //            StratuspawnModel<StratuspawnEntity> model = models.getFirst();
+        //            model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+        //            model.renderToBuffer(poseStack, consumer, light, overlay);
+        //        }
+        //));
+
         //TROPICAL FISH (NEVER MIND GUESS WE'LL FIGURE THIS OUT LATER LMAO)
         //FishRenderAction<TropicalFish, TropicalFishModelA<TropicalFish>> trop = new FishRenderAction<>(List.of(new TropicalFishModelA<>(context.bakeLayer(ModelLayers.TROPICAL_FISH_LARGE))),
         //        (models, layers, plaque, poseStack, buffer, light, overlay) -> {
@@ -114,13 +377,18 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         //        }
         //);
         //trop.addLayer(new TropicalFishPatternLayer(this, context.getModelSet()));
-        //map.put(Items.TROPICAL_FISH, trop);
+        //map.put(FishPlaqueRenderable.basicNames[2], trop);
+
         modRecipes(context, map);
         return map;
     }
 
-    /** Here for mod integration and making things easier - the best place to use mixins if you so choose! */
-    private static void modRecipes(BlockEntityRendererProvider.Context context, Map<Item, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> map) {
+    /**
+     * Here for mod integration and making things easier - the best place to use mixins if you so choose!
+     * <p>
+     * Please see {@link FishPlaqueBlock#integrationEntryPoint(Map) this method here as well} - you'll need to register your item-string mappings here; MAKE SURE THEY MATCH!
+     */
+    private static void modRecipes(BlockEntityRendererProvider.Context context, Map<String, FishRenderAction<? extends Entity, ? extends EntityModel<? extends Entity>>> map) {
 
     }
 
@@ -138,13 +406,13 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
 
         public void addLayer(RenderLayer<E, T> layer) { this.layers.add(layer); }
 
-        public void render(FishPlaqueBlockEntity plaque, PoseStack poseStack, MultiBufferSource buffer, int light, int overlay) {
-            this.renderable.render(this.model, this.layers, plaque, poseStack, buffer, light, overlay);
+        public void render(FishPlaqueBlockEntity plaque, PoseStack poseStack, MultiBufferSource buffer, float partialTicks, int light, int overlay) {
+            this.renderable.render(this.model, this.layers, plaque, poseStack, buffer, partialTicks, light, overlay);
         }
 
         @FunctionalInterface
         public interface Renderable<E extends Entity, T extends EntityModel<E>> {
-            void render(List<T> model, List<RenderLayer<E, T>> layers, FishPlaqueBlockEntity plaque, PoseStack poseStack, MultiBufferSource buffer, int packedLight, int packedOverlay);
+            void render(List<T> model, List<RenderLayer<E, T>> layers, FishPlaqueBlockEntity plaque, PoseStack poseStack, MultiBufferSource buffer, float partialTicks, int packedLight, int packedOverlay);
         }
     }
 }

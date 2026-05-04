@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> {
+public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart tail;
     private final ModelPart tail_fin;
@@ -92,6 +93,11 @@ public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> 
         this.left_front_fin.xRot = -f * 0.2F * Mth.cos(0.1F * animationProgress + 1.2f) - 0.7854F;
         this.left_back_fin.zRot = -f * 0.3F * -Mth.sin(0.1F * animationProgress) + 0.6109F;
         this.left_back_fin.xRot = -f * 0.2F * Mth.cos(0.1F * animationProgress + 0.2f) - 0.3491F;
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+
     }
 
     @Override

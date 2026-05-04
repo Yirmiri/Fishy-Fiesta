@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> {
+public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart body;
     private final ModelPart left_bottom_fin;
@@ -79,6 +80,11 @@ public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> 
 
         this.right_bottom_fin.zRot = -speedFactor * 0.3F * Mth.sin(0.2F * ageInTicks - 1.2f) - 0.19F;
         this.left_bottom_fin.zRot = -speedFactor * 0.3F * -Mth.sin(0.2F * ageInTicks - 1.2f) + 0.19F;
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+
     }
 
     @Override

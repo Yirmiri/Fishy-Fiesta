@@ -7,8 +7,9 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
-public class MagmafinModel<T extends MagmafinEntity> extends EntityModel<T> {
+public class MagmafinModel<T extends MagmafinEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart body;
     private final ModelPart tail;
     private final ModelPart tail_fin;
@@ -61,5 +62,10 @@ public class MagmafinModel<T extends MagmafinEntity> extends EntityModel<T> {
     @Override
     public void renderToBuffer(PoseStack poseStack, VertexConsumer vertexConsumer, int i, int i1, int i2) {
         this.root().render(poseStack, vertexConsumer, i, i1, i2);
+    }
+
+    @Override
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+
     }
 }

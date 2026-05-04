@@ -28,12 +28,16 @@
     "client.GameRendererMixin",
     "client.GuiMixin",
     "client.ItemRendererMixin",
+    "client.LevelRendererMixin",
     "client.ModelBakeryMixin",
     "client.renderers.CodRendererMixin",
     "client.renderers.FishingHookRendererMixin",
     "client.renderers.PufferRendererMixin",
     "client.renderers.SalmonRendererMixin",
-    "client.renderers.TropFishRendererMixin"
+    "client.renderers.TropFishRendererMixin",
+    "entity.fish.CodModelMixin",
+    "entity.fish.PuffBigModelMixin",
+    "entity.fish.SalmonModelMixin"
   ],
   "server": [],
   "injectors": {
