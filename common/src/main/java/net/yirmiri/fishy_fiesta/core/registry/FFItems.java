@@ -43,6 +43,11 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_LAVA_BUCKET = register("ilmenite_lava_bucket", () -> new IlmeniteBucketItem(0xf0903c, Fluids.LAVA, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_MILK_BUCKET = register("ilmenite_milk_bucket", () -> new IlmeniteMilkBucketItem(0xffffff, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //ARMORS
+    public static final Supplier<Item> ILMENITE_HELMET = register("ilmenite_helmet", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.HELMET, FFProperties.ItemP.ILMENITE_HELMET));
+    public static final Supplier<Item> ILMENITE_CHESTPLATE = register("ilmenite_chestplate", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.CHESTPLATE, FFProperties.ItemP.ILMENITE_CHESTPLATE));
+    public static final Supplier<Item> ILMENITE_LEGGINGS = register("ilmenite_leggings", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.LEGGINGS, FFProperties.ItemP.ILMENITE_LEGGINGS));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
 
     //TOOLS

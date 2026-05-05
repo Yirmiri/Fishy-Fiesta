@@ -52,8 +52,20 @@ public abstract class ItemMixin {
             tooltip.add(Component.translatable("component.fishy_fiesta.mold_type.stage." + moldTypeComponent.getMaterial().getTooltip()).withStyle(ChatFormatting.GRAY));
         }
 
+        if (stack.is(FFItems.ILMENITE_HELMET.get())) {
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.ilmenite_helmet").withStyle(ChatFormatting.GOLD));
+        }
+
+        if (stack.is(FFItems.ILMENITE_CHESTPLATE.get())) {
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.ilmenite_chestplate").withStyle(ChatFormatting.GOLD));
+        }
+
+        if (stack.is(FFItems.ILMENITE_LEGGINGS.get())) {
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.ilmenite_leggings").withStyle(ChatFormatting.GOLD));
+        }
+
         if (stack.is(FFItems.ILMENITE_BOOTS.get())) {
-            tooltip.add(Component.translatable("tooltip.fishy_fiesta.add_swim_speed").withStyle(ChatFormatting.GOLD));
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.ilmenite_boots").withStyle(ChatFormatting.GOLD));
         }
 
         if (stack.is(FFItems.ILMENITE_SWORD.get())) {

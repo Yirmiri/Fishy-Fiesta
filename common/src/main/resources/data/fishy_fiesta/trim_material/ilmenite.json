@@ -5,5 +5,8 @@
     "translate": "trim_material.fishy_fiesta.ilmenite"
   },
   "ingredient": "fishy_fiesta:ilmenite_ingot",
-  "item_model_index": 0.104
+  "item_model_index": 0.104,
+  "override_armor_materials": {
+    "fishy_fiesta:ilmenite": "ilmenite_darker"
+  }
 }

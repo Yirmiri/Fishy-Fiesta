@@ -346,6 +346,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MAGMAFIN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BONE_FISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_BOOTS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_LEGGINGS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_CHESTPLATE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_HELMET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY_SPAWN_EGG.get(),

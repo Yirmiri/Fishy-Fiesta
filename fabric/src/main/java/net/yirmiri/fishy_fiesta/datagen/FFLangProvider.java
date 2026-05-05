@@ -44,7 +44,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
-        build.add("tooltip.fishy_fiesta.add_swim_speed", "+Swimming Speed");
+        build.add("tooltip.fishy_fiesta.ilmenite_helmet", "+wip");
+        build.add("tooltip.fishy_fiesta.ilmenite_chestplate", "+wip");
+        build.add("tooltip.fishy_fiesta.ilmenite_leggings", "+wip");
+        build.add("tooltip.fishy_fiesta.ilmenite_boots", "+Swimming Speed");
         build.add("tooltip.fishy_fiesta.remove_iframes", "+Halves Target's Immunity");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
@@ -419,7 +422,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
         build.add(FFItems.QUARTZFIN.get(), "Quartzfin");
         build.add(FFItems.BONE_FISH.get(), "Bone Fish");
-        build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Treads");
         build.add(FFItems.NOVAJELLY.get(), "Novajelly");
         build.add(FFItems.NOVAJELLY_TORCH.get(), "Novajelly Torch");
         build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
@@ -450,6 +452,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ILMENITE_AXE.get(), "Ilmenite Axe");
         build.add(FFItems.ILMENITE_SHOVEL.get(), "Ilmenite Shovel");
         build.add(FFItems.ILMENITE_HOE.get(), "Ilmenite Hoe");
+        build.add(FFItems.ILMENITE_BOOTS.get(), "Ilmenite Boots");
+        build.add(FFItems.ILMENITE_LEGGINGS.get(), "Ilmenite Leggings");
+        build.add(FFItems.ILMENITE_CHESTPLATE.get(), "Ilmenite Chestplate");
+        build.add(FFItems.ILMENITE_HELMET.get(), "Ilmenite Helmet");
         build.add(FFItems.FUR_BEARING_TROUT.get(), "Raw Fur Bearing Trout");
         build.add(FFItems.COOKED_FUR_BEARING_TROUT.get(), "Cooked Fur Bearing Trout");
         build.add(FFItems.FUR_BEARING_TROUT_BUCKET.get(), "Bucket of Fur Bearing Trout");

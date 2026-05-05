@@ -1,4 +1,4 @@
-// 1.21.1	2026-05-05T14:41:15.3255224	Fishy Fiesta/Advancements
+// 1.21.1	2026-05-05T16:57:56.2687373	Fishy Fiesta/Advancements
 d9f0ac9ec35646705a31174f7999520d1f75fc06 data\fishy_fiesta\advancement\apply_mold.json
 d8a4d028896f85b169793472102a05d9a2c3a750 data\fishy_fiesta\advancement\root.json
 24eefbb5be7fade0b5ee5386b9ed4ade56611c1a data\fishy_fiesta\advancement\hatch_roe.json
@@ -11,7 +11,6 @@ ba1bc22a8ee17adf143689220d337be3949568bc data\fishy_fiesta\advancement\obtain_an
 68c98c270b6c7d3f5cc8eb80df6af1d988382189 data\fishy_fiesta\advancement\obtain_all_pearls.json
 c88f626c2ffd46df70e9054eafa51bba2bd6c9e0 data\fishy_fiesta\advancement\lava_fishing.json
 3d29443c888426c0afd2691f4891da546330cc97 data\fishy_fiesta\advancement\disturbance_rail.json
-fd2bf78279217ccc6f194ea0fd83250778ddc5a0 data\fishy_fiesta\advancement\obtain_ilmenite_boots.json
 1990c335fe811fe7ed400664e91e8bd64260efb8 data\fishy_fiesta\advancement\novajelly.json
 884334a9a0bb938a8574d829c79083b8ea46672d data\fishy_fiesta\advancement\obtain_all_fish.json
 9099cf4a3e047e0c89a8d60c3238041d0533f838 data\fishy_fiesta\advancement\fish_plaque.json

@@ -122,28 +122,52 @@ public class FFProperties {
 
         //ilmenite has +0.6 atk speed
         public static final Item.Properties ILMENITE_SWORD = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 2.0F, -1.8F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 2.5F, -1.8F));
 
         public static final Item.Properties ILMENITE_SHOVEL = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.4F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 1.0F, -2.4F));
 
         public static final Item.Properties ILMENITE_PICKAXE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.0F, -2.2F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.2F));
 
         public static final Item.Properties ILMENITE_AXE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.0F, -2.5F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.5F, -2.5F));
 
         public static final Item.Properties ILMENITE_HOE = new Item.Properties()
                 .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, -1.0F, -0.5F));
 
         //ARMOR
+        public static final Item.Properties ILMENITE_HELMET = new Item.Properties().stacksTo(1).attributes(
+                ItemAttributeModifiers.builder()
+                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_head_armor"), 1.5F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.HEAD)
+                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_head_armor_toughness"), 1.0F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.HEAD)
+                        .build());
+
+        public static final Item.Properties ILMENITE_CHESTPLATE = new Item.Properties().stacksTo(1).attributes(
+                ItemAttributeModifiers.builder()
+                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_chest_armor"), 5.5F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.CHEST)
+                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_chest_armor_toughness"), 1.0F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.CHEST)
+                        .build());
+
+        public static final Item.Properties ILMENITE_LEGGINGS = new Item.Properties().stacksTo(1).attributes(
+                ItemAttributeModifiers.builder()
+                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_leg_armor"), 4.5F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.LEGS)
+                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_leg_armor_toughness"), 1.0F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.LEGS)
+                        .build());
+
         public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(
                 ItemAttributeModifiers.builder()
-                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_armor"), 2.0F,
+                        .add(Attributes.ARMOR, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_armor"), 1.5F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
-                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_armor_toughness"), 0.5F,
+                        .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_armor_toughness"), 1.0F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
-                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_speed"), 0.01F,
+                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_speed"), 0.01F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .build());
 
@@ -293,7 +317,7 @@ public class FFProperties {
 
     public static ItemAttributeModifiers createIlmeniteAttributes(Tier tier, float attackDamage, float attackSpeed) {
         return ItemAttributeModifiers.builder()
-                .add(Attributes.SUBMERGED_MINING_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("submerged_mining_speed"), 4.0F, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.MAINHAND)
+                .add(Attributes.SUBMERGED_MINING_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("submerged_mining_speed"), 3.0F, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.MAINHAND)
                 .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_damage"), attackDamage + tier.getAttackDamageBonus(), AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                 .add(Attributes.ATTACK_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_speed"), attackSpeed, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                 .build();

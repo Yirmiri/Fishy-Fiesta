@@ -25,7 +25,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendIsDeepOcean();
         appendBluepetraBoulderGeneratesIn();
         appendLargeBluepetraBoulderGeneratesIn();
-        appendHasRuinedPortalNether();
+        appendHasRuinedPortalOcean();
         appendGoldfishSpawnsIn();
         appendColdThermalVentGeneratesIn();
         appendExtraBluepetraBoulderGeneratesIn();
@@ -55,6 +55,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendFurBearingTroutSpawnsIn();
         appendSwordfishSpawnsIn();
         appendCopperOreNodeGeneratesIn();
+        appendHasOceanRuinCold();
     }
 
     //=====================FISHING=====================
@@ -99,6 +100,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.DEEP_COLD_OCEAN)
                 .add(Biomes.FROZEN_OCEAN)
                 .add(Biomes.DEEP_FROZEN_OCEAN)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -248,16 +250,19 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendHasShipwreck() {
         tag(BiomeTags.HAS_SHIPWRECK)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
-    private void appendHasRuinedPortalNether() {
-        tag(BiomeTags.HAS_RUINED_PORTAL_NETHER)
+    private void appendHasRuinedPortalOcean() {
+        tag(BiomeTags.HAS_RUINED_PORTAL_OCEAN)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
     private void appendProducesCoralsFromBonemeal() {
         tag(BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -266,8 +271,14 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         ;
     }
 
+    private void appendHasOceanRuinCold() {
+        tag(BiomeTags.HAS_OCEAN_RUIN_COLD)
+        ;
+    }
+
     private void appendPlaysUnderwaterMusic() {
         tag(BiomeTags.PLAYS_UNDERWATER_MUSIC)
+                .add(FFBiomes.BRINELANDS)
         ;
     }
 

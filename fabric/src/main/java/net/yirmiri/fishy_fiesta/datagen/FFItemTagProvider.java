@@ -47,6 +47,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendAxes();
         appendSwords();
         appendPearls();
+        appendLegArmor();
+        appendLegArmorEnchantable();
+        appendChestArmor();
+        appendChestArmorEnchantable();
+        appendHeadArmor();
+        appendHeadArmorEnchantable();
     }
 
     private void appendFishes() {
@@ -251,6 +257,18 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendTrimmableArmor() {
         getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
                 .add(FFItems.ILMENITE_BOOTS.get())
+                .add(FFItems.ILMENITE_LEGGINGS.get())
+                .add(FFItems.ILMENITE_CHESTPLATE.get())
+                .add(FFItems.ILMENITE_HELMET.get())
+        ;
+    }
+
+    private void appendArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_BOOTS.get())
+                .add(FFItems.ILMENITE_LEGGINGS.get())
+                .add(FFItems.ILMENITE_CHESTPLATE.get())
+                .add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 
@@ -266,9 +284,39 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         ;
     }
 
-    private void appendArmorEnchantable() {
-        getOrCreateTagBuilder(ItemTags.ARMOR_ENCHANTABLE)
-                .add(FFItems.ILMENITE_BOOTS.get())
+    private void appendLegArmor() {
+        getOrCreateTagBuilder(ItemTags.LEG_ARMOR)
+                .add(FFItems.ILMENITE_LEGGINGS.get())
+        ;
+    }
+
+    private void appendLegArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.LEG_ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_LEGGINGS.get())
+        ;
+    }
+
+    private void appendChestArmor() {
+        getOrCreateTagBuilder(ItemTags.CHEST_ARMOR)
+                .add(FFItems.ILMENITE_CHESTPLATE.get())
+        ;
+    }
+
+    private void appendChestArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.CHEST_ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_CHESTPLATE.get())
+        ;
+    }
+
+    private void appendHeadArmor() {
+        getOrCreateTagBuilder(ItemTags.HEAD_ARMOR)
+                .add(FFItems.ILMENITE_HELMET.get())
+        ;
+    }
+
+    private void appendHeadArmorEnchantable() {
+        getOrCreateTagBuilder(ItemTags.HEAD_ARMOR_ENCHANTABLE)
+                .add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 

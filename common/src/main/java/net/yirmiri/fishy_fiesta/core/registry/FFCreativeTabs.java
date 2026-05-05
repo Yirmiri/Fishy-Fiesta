@@ -237,13 +237,16 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.MOON_DIAL.get());
 
-                        entry.accept(FFItems.ILMENITE_BOOTS.get());
-
                         entry.accept(FFItems.ILMENITE_SWORD.get());
                         entry.accept(FFItems.ILMENITE_PICKAXE.get());
                         entry.accept(FFItems.ILMENITE_AXE.get());
                         entry.accept(FFItems.ILMENITE_SHOVEL.get());
                         entry.accept(FFItems.ILMENITE_HOE.get());
+
+                        entry.accept(FFItems.ILMENITE_HELMET.get());
+                        entry.accept(FFItems.ILMENITE_CHESTPLATE.get());
+                        entry.accept(FFItems.ILMENITE_LEGGINGS.get());
+                        entry.accept(FFItems.ILMENITE_BOOTS.get());
 
                         entry.accept(FFItems.ILMENITE_ARROW.get());
 

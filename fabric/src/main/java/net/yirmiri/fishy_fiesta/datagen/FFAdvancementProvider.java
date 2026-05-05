@@ -47,16 +47,6 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_ilmenite", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ILMENITE_INGOT.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_ilmenite");
 
-        AdvancementHolder obtain_ilmenite_boots = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.ILMENITE_BOOTS.get()),
-                        Component.translatable("advancement.fishy_fiesta.obtain_ilmenite_boots"),
-                        Component.translatable("advancement.fishy_fiesta.obtain_ilmenite_boots.desc"),
-                        Optional.empty(), AdvancementType.TASK,
-                        true, true, false))
-                .parent(obtain_ilmenite)
-                .addCriterion("obtain_ilmenite_boots", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ILMENITE_BOOTS.get()))
-                .save(consumer, FishyFiesta.MOD_ID + ":obtain_ilmenite_boots");
-
         AdvancementHolder open_crate = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.CRATE.get()),
                         Component.translatable("advancement.fishy_fiesta.open_crate"),
