@@ -424,7 +424,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
         build.add(FFItems.NOVAJELLY_SPAWN_EGG.get(), "Novajelly Spawn Egg");
         build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
-        build.add(FFItems.NOVAJELLY_ARROW.get(), "Vendetta Arrow");
+        build.add(FFItems.NOVAJELLY_ARROW.get(), "Zapping Arrow");
         build.add(FFItems.ILMENITE_ARROW.get(), "Ilmenite Arrow");
         build.add(FFItems.TILAPIA.get(), "Raw Tilapia");
         build.add(FFItems.COOKED_TILAPIA.get(), "Cooked Tilapia");
@@ -441,7 +441,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CUMULONIMBASS.get(), "Cumulonimbass");
         build.add(FFItems.CUMULONIMBASS_BUCKET.get(), "Bucket of Cumulonimbass");
         build.add(FFItems.CUMULONIMBASS_SPAWN_EGG.get(), "Cumulonimbass Spawn Egg");
-        build.add(FFItems.BAIT.get(), "Bait");
+        build.add(FFItems.BAIT.get(), "Bait(ed You)");
         build.add(FFItems.SOLESTITE_SHARD.get(), "Solestite Shard");
         build.add(FFItems.SOLESTITE_CRYSTALS.get(), "Solestite Crystals");
         build.add(FFItems.ILMENITE_PICKAXE.get(), "Ilmenite Pickaxe");
@@ -452,6 +452,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_FUR_BEARING_TROUT.get(), "Cooked Fur Bearing Trout");
         build.add(FFItems.FUR_BEARING_TROUT_BUCKET.get(), "Bucket of Fur Bearing Trout");
         build.add(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(), "Fur Bearing Trout Spawn Egg");
+        build.add(FFItems.SWORDFISH.get(), "Swordfish");
+        build.add(FFItems.SWORDFISH_BUCKET.get(), "Bucket of Swordfish");
+        build.add(FFItems.SWORDFISH_SPAWN_EGG.get(), "Swordfish Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -469,14 +472,15 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.novajelly", "Novajelly");
         build.add("entity.fishy_fiesta.silver_fish", "Silver Fish");
         build.add("entity.fishy_fiesta.pineapple", "Heat-Seeking Pineapple");
-        build.add("entity.fishy_fiesta.novajelly_arrow", "Vendetta Arrow");
+        build.add("entity.fishy_fiesta.novajelly_arrow", "Zapping Arrow");
         build.add("entity.fishy_fiesta.ilmenite_arrow", "Ilmenite Arrow");
         build.add("entity.fishy_fiesta.tilapia", "Tilapia");
         build.add("entity.fishy_fiesta.magmafin", "Magmafin");
         build.add("entity.fishy_fiesta.slimefish", "Slimefish");
         build.add("entity.fishy_fiesta.stratuspawn", "Stratuspawn");
         build.add("entity.fishy_fiesta.cumulonimbass", "Cumulonimbass");
-        build.add("entity.fishy_fiesta.fur_bearing_trout", "Cumulonimbass");
+        build.add("entity.fishy_fiesta.fur_bearing_trout", "Fur Bearing Trout");
+        build.add("entity.fishy_fiesta.swordfish", "Swordfish");
 
         //BIOMES
         build.add("biome.fishy_fiesta.brinelands", "Brinelands");
@@ -488,6 +492,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("effect.fishy_fiesta.iron_lung.description", "Improves breathing and movement while underwater.");
         build.add(FFEffects.CATCH_BOOST.value(), "Catch Boost");
         build.add("effect.fishy_fiesta.catch_boost.description", "Increases luck and lure of the user.");
+        build.add(FFEffects.SHUDDERING.value(), "Shuddering");
+        build.add("effect.fishy_fiesta.shuddering.description", "Immobilizes and disables usage of items from the user.");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",
@@ -522,16 +528,17 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.fishy_fiesta.magmafin.ff_weight", "7lbs");
         build.add("item.fishy_fiesta.anima_sola.ff_weight", "9lbs");
         build.add("item.fishy_fiesta.fur_bearing_trout.ff_weight", "17lbs");
+        build.add("item.fishy_fiesta.swordfish.ff_weight", "97lbs");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
 
         //ADVANCEMENTS (selftodo uppercase some words)
         build.add("advancement.fishy_fiesta.root", "Fishy Fiesta");
-        build.add("advancement.fishy_fiesta.root.desc", "Teach someone to fish and you feed them for a lifetime");
+        build.add("advancement.fishy_fiesta.root.desc", "Teach a fisher to fish and you feed them for a lifetime");
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
-        build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a resistant metal used for sea applications");
+        build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a lightweight and resistant metal used for sea applications");
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "Walk Like an Egyptian");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
@@ -540,7 +547,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.use_anchor.desc", "Use an anchor, a heavy tool that is used to walk amongst the sea floor");
 
         build.add("advancement.fishy_fiesta.obtain_all_pearls", "A Glimmer in the Dark");
-        build.add("advancement.fishy_fiesta.obtain_all_pearls.desc", "Attain each of the pearls, a precious gemstone with a deep connection to the moon");
+        build.add("advancement.fishy_fiesta.obtain_all_pearls.desc", "Attain each of the pearls, precious gemstones with a deep connection to the moon");
 
         build.add("advancement.fishy_fiesta.open_crate", "Handle with Care");
         build.add("advancement.fishy_fiesta.open_crate.desc", "Tear open a crate with an axe, a rare treasure fished from the ocean");
@@ -569,7 +576,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.apply_mold", "I Will Trust the Artist Molding Me");
         build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
 
-        build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Angler's Treasure");
+        build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Fisher's Treasure");
         build.add("advancement.fishy_fiesta.open_rusty_crate.desc", "Tear open a rusty crate with a pickaxe, a rare treasure fished from the Nether's lava sea");
 
         build.add("advancement.fishy_fiesta.interact_clam", "Don't Be Shellfish");
@@ -587,8 +594,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.novajelly", "Bioshock");
         build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a novajelly and obtain its shocking, glowing essence");
 
-        build.add("advancement.fishy_fiesta.novajelly_arrow", "It Creeps Ever Closer");
-        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Shoot a vendetta arrow and have it follow a target");
+        build.add("advancement.fishy_fiesta.novajelly_arrow", "Conductive Corpse");
+        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Shoot a zapping arrow and have it zap onto a target");
 
         build.add("advancement.fishy_fiesta.fish_plaque", "Today is a Good Morning");
         build.add("advancement.fishy_fiesta.fish_plaque.desc", "Display a catch on a fish plaque");

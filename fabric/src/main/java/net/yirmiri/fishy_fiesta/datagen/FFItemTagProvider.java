@@ -77,6 +77,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.STRATUSPAWN.get())
                 .add(FFItems.FUR_BEARING_TROUT.get())
                 .add(FFItems.COOKED_FUR_BEARING_TROUT.get())
+                .add(FFItems.SWORDFISH.get())
         ;
     }
 
@@ -107,6 +108,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.CUMULONIMBASS.get())
                 .add(FFItems.STRATUSPAWN.get())
                 .add(FFItems.FUR_BEARING_TROUT.get())
+                .add(FFItems.SWORDFISH.get())
         ;
     }
 

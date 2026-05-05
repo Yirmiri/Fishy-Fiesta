@@ -55,6 +55,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.swordfish.SwordfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.swordfish.SwordfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
@@ -360,6 +362,19 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         //            model.renderToBuffer(poseStack, consumer, light, overlay);
         //        }
         //));
+
+        //FF SWORDFISH
+        map.put(FishPlaqueRenderable.basicNames[22], new FishRenderAction<>(
+                List.of(new SwordfishModel<>(context.bakeLayer(FFModelLayers.SWORDFISH))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/swordfish.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    SwordfishModel<SwordfishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
 
         //TROPICAL FISH (NEVER MIND GUESS WE'LL FIGURE THIS OUT LATER LMAO)
         //FishRenderAction<TropicalFish, TropicalFishModelA<TropicalFish>> trop = new FishRenderAction<>(List.of(new TropicalFishModelA<>(context.bakeLayer(ModelLayers.TROPICAL_FISH_LARGE))),

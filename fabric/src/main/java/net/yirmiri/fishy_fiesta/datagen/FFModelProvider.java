@@ -381,6 +381,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.FUR_BEARING_TROUT_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SWORDFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SWORDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.SWORDFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

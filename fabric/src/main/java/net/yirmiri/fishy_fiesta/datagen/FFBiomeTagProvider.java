@@ -53,6 +53,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendTilapiaSpawnsIn();
         appendMagmafinSpawnsIn();
         appendFurBearingTroutSpawnsIn();
+        appendSwordfishSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -218,6 +219,12 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendSacabambaspisSpawnsIn() {
         tag(FFTags.BiomeT.SACABAMBASPIS_SPAWNS_IN)
+        ;
+    }
+
+    private void appendSwordfishSpawnsIn() {
+        tag(FFTags.BiomeT.SWORDFISH_SPAWNS_IN)
+                .add(Biomes.WARM_OCEAN)
         ;
     }
 

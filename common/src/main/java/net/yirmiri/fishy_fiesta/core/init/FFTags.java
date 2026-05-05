@@ -75,7 +75,7 @@ public class FFTags {
         public static final TagKey<Biome> TEPID_TETRITE_GENERATES_IN = create("tepid_tetrite_generates_in");
         public static final TagKey<Biome> CLEMENT_TETRITE_GENERATES_IN = create("clement_tetrite_generates_in");
 
-        //FISH SPAWNS
+        //SPAWNS IN
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");
         public static final TagKey<Biome> SACABAMBASPIS_SPAWNS_IN = create("sacabambaspis_spawns_in");
         public static final TagKey<Biome> GOLDFISH_SPAWNS_IN = create("goldfish_spawns_in");
@@ -87,6 +87,7 @@ public class FFTags {
         public static final TagKey<Biome> TILAPIA_SPAWNS_IN = create("tilapia_spawns_in");
         public static final TagKey<Biome> MAGMAFIN_SPAWNS_IN = create("magmafin_spawns_in");
         public static final TagKey<Biome> FUR_BEARING_TROUT_SPAWNS_IN = create("fur_bearing_trout_spawns_in");
+        public static final TagKey<Biome> SWORDFISH_SPAWNS_IN = create("swordfish_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

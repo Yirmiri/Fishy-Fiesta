@@ -24,7 +24,8 @@ public interface FishPlaqueRenderable {
         "ff_slimefish",
         "ff_cumulonimbass",
         "ff_stratuspawn",
-        "ff_that_one_fish_that_combos_you_straight_into_enemy_walker"
+        "ff_that_one_fish_that_combos_you_straight_into_enemy_walker",
+        "ff_swordfish",
     };
 
     abstract void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks);

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:swordfish_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:swordfish",
+    "minCount": 1,
+    "maxCount": 5,
+    "weight": 12
+  }
+}

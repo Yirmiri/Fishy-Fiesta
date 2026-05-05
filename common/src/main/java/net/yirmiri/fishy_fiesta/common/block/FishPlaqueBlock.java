@@ -33,15 +33,12 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.yirmiri.fishy_fiesta.common.advancement.FishPlaqueAdvancement;
 import net.yirmiri.fishy_fiesta.common.block.entity.FishPlaqueBlockEntity;
-import net.yirmiri.fishy_fiesta.common.block.entity.ValveBlockEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.jetbrains.annotations.NotNull;
 
-import javax.annotation.Nullable;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -206,7 +203,8 @@ public class FishPlaqueBlock extends HorizontalDirectionalBlock implements Simpl
                     Map.entry(FFItems.SLIMEFISH.get(), FishPlaqueRenderable.basicNames[18]),
                     Map.entry(FFItems.CUMULONIMBASS.get(), FishPlaqueRenderable.basicNames[19]),
                     Map.entry(FFItems.STRATUSPAWN.get(), FishPlaqueRenderable.basicNames[20]),
-                    Map.entry(FFItems.DRZEUS.get(), FishPlaqueRenderable.basicNames[21])
+                    Map.entry(FFItems.DRZEUS.get(), FishPlaqueRenderable.basicNames[21]),
+                    Map.entry(FFItems.SWORDFISH.get(), FishPlaqueRenderable.basicNames[22])
             ));
             integrationEntryPoint(modifiable);
             ITEM_MAP = Map.copyOf(modifiable);

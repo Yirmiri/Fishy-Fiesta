@@ -26,6 +26,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.silver_fish.SilverFishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.swordfish.SwordfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
@@ -68,8 +69,13 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.CUMULONIMBASS.get(), CumulonimbassEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.STRATUSPAWN.get(), StratuspawnEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.SWORDFISH.get(), SwordfishEntity.createAttributes());
 
         //ENTITY SPAWNS
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SWORDFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.SWORDFISH.get(), 4, 1, 5);
+        SpawnPlacements.register(FFEntities.SWORDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SwordfishEntity::canSpawn);
+
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.MACKEREL.get(), 4, 2, 6);
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
@@ -87,7 +93,7 @@ public class FabricFishyFiesta implements ModInitializer {
         SpawnPlacements.register(FFEntities.BASS.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, BassEntity::canSpawn);
 
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN), MobCategory.WATER_AMBIENT,
-                FFEntities.RED_SNAPPER.get(), 3, 2, 4);
+                FFEntities.RED_SNAPPER.get(), 4, 2, 4);
         SpawnPlacements.register(FFEntities.RED_SNAPPER.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, RedSnapperEntity::canSpawn);
 
         BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,

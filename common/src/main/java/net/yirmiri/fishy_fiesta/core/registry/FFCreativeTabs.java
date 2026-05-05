@@ -114,6 +114,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.TILAPIA_BUCKET.get());
                         entry.accept(FFItems.TILAPIA_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.SWORDFISH.get());
+                        entry.accept(FFItems.SWORDFISH_BUCKET.get());
+                        entry.accept(FFItems.SWORDFISH_SPAWN_EGG.get());
+
                         entry.accept(FFItems.TETRA.get());
                         entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());

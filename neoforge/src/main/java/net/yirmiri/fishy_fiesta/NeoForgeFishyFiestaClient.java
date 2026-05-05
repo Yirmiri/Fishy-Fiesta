@@ -41,6 +41,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.slimefish.SlimefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.stratuspawn.StratuspawnRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.swordfish.SwordfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.swordfish.SwordfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
@@ -144,6 +146,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.CUMULONIMBASS.get(), CumulonimbassRenderer::new);
         event.registerEntityRenderer(FFEntities.STRATUSPAWN.get(), StratuspawnRenderer::new);
         event.registerEntityRenderer(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutRenderer::new);
+        event.registerEntityRenderer(FFEntities.SWORDFISH.get(), SwordfishRenderer::new);
     }
 
     @SubscribeEvent
@@ -168,6 +171,7 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.CUMULONIMBASS, CumulonimbassModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.STRATUSPAWN, StratuspawnModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.FUR_BEARING_TROUT, FurBearingTroutModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.SWORDFISH, SwordfishModel::createBodyLayer);
     }
 
     @SubscribeEvent

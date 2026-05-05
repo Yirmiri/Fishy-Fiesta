@@ -221,6 +221,11 @@ public class FFItems {
     public static final Supplier<Item> STRATUSPAWN = register("stratuspawn", () -> new Item(FFProperties.ItemP.STRATUSPAWN));
     public static final Supplier<Item> STRATUSPAWN_BUCKET = register("stratuspawn_bucket", () -> new MobBucketItem(FFEntities.STRATUSPAWN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //SWORDFISH
+    public static final Supplier<Item> SWORDFISH_SPAWN_EGG = register("swordfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SWORDFISH.get(), 0x374495, 0xb3c5b5, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SWORDFISH = register("swordfish", () -> new Item(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> SWORDFISH_BUCKET = register("swordfish_bucket", () -> new MobBucketItem(FFEntities.SWORDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
     //DR ZEUS FISH!!
     public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), 0xa96580, 0xd7b667, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
