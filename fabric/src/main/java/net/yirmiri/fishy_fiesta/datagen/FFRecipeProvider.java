@@ -16,6 +16,7 @@ import net.minecraft.world.level.ItemLike;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 
@@ -379,7 +380,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.MOON_DIAL.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get()).define('@', Items.REDSTONE)
-                .define('1', FFItems.SILVER_PEARL.get())
+                .define('1', FFTags.ItemT.PEARLS)
                 .pattern(" # ")
                 .pattern("#@#")
                 .pattern(" 1 ")
@@ -798,6 +799,14 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                     .unlockedBy(getHasName(FFBlocks.MUCKTUFF.get()), has(FFBlocks.MUCKTUFF.get()))
                     .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedMucktuff(colors.getId()).get()) + "_from_dye"));
         }
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_SWORD.get(), 1)
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())
+                .pattern("#")
+                .pattern("#")
+                .pattern("@")
+                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_SWORD.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFItems.ILMENITE_PICKAXE.get(), 1)
                 .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFItems.ILMENITE_NUGGET.get())

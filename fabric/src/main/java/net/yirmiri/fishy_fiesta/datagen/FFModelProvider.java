@@ -371,6 +371,7 @@ public class FFModelProvider extends FabricModelProvider {
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.STRATUSPAWN_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.BAIT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.ILMENITE_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);

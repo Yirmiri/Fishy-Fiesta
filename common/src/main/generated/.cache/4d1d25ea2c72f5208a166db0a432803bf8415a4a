@@ -1,4 +1,4 @@
-// 1.21.1	2026-05-04T18:31:14.3817326	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-05-05T02:11:07.6664765	Fishy Fiesta/Tags for minecraft:item
 46efc9a3c1b63db2cea2b127fb5fc2567efa692e data\fishy_fiesta\tags\item\metal_crate_keys.json
 0f0801749996319aac1ae2bf46591fa48b8efcfa data\minecraft\tags\item\trim_templates.json
 c77ce5b6db1fd96848635a56ae0406b38151c6cd data\minecraft\tags\item\arrows.json
@@ -15,6 +15,7 @@ de3b44c7ce608875d1258b45a7c5de5f8f3dcb10 data\minecraft\tags\item\decorated_pot_
 f4c9d89792c50d395c23141294867301fe794c37 data\fishy_fiesta\tags\item\rusty_crate_keys.json
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\foot_armor.json
 4e4e315370c895ee3ca2505ddd601397fbcba245 data\minecraft\tags\item\trim_materials.json
+d98b5768afd366703b68967a7360797b993770fb data\fishy_fiesta\tags\item\pearls.json
 c2a710c854d3fd96c395993a25e91dbda2a60c10 data\fishy_fiesta\tags\item\molding_templates.json
 dc7a8d9005a76fef7c02beeece0c15d5cbddb201 data\minecraft\tags\item\pickaxes.json
 b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilmenite_buckets.json
@@ -22,6 +23,7 @@ b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilme
 264c9b224d9ccdbf6d7a74e34feee683a45c9281 data\minecraft\tags\item\hoes.json
 5ad16c371f800aab73f7604f80b671b12a7047d7 data\fishy_fiesta\tags\item\wooden_crate_keys.json
 3b35788f843ab6854979316c348b16010007dbba data\minecraft\tags\item\rails.json
+a31313e4990999c85adfbac72e1d2f8edd5444f0 data\minecraft\tags\item\swords.json
 5929c6b68c2cad44ef6595d438964c53d08bb2b1 data\fishy_fiesta\tags\item\fishing_hooks.json
 9f8bedc631988cd2abd5b593e10cf952cdd82cda data\fishy_fiesta\tags\item\april_fools_tooltip_whitelisted.json
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\trimmable_armor.json

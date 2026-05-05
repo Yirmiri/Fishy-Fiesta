@@ -45,6 +45,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendHoes();
         appendShovels();
         appendAxes();
+        appendSwords();
+        appendPearls();
     }
 
     private void appendFishes() {
@@ -226,6 +228,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         ;
     }
 
+    private void appendSwords() {
+        getOrCreateTagBuilder(ItemTags.SWORDS)
+                .add(FFItems.ILMENITE_SWORD.get())
+        ;
+    }
+
     private void appendPickaxes() {
         getOrCreateTagBuilder(ItemTags.PICKAXES)
                 .add(FFItems.ILMENITE_PICKAXE.get())
@@ -312,4 +320,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFBlocks.CHAINED_RUSTY_CRATE.get().asItem())
         ;
     }
+
+    private void appendPearls() {
+        getOrCreateTagBuilder(FFTags.ItemT.PEARLS)
+                .add(FFItems.SILVER_PEARL.get())
+                .add(FFItems.MURKY_PEARL.get())
+                .add(FFItems.ROSE_PEARL.get())
+        ;
+    }
+
 }

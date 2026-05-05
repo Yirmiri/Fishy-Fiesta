@@ -6,7 +6,7 @@
       "item": "fishy_fiesta:ilmenite_ingot"
     },
     "1": {
-      "item": "fishy_fiesta:silver_pearl"
+      "tag": "fishy_fiesta:pearls"
     },
     "@": {
       "item": "minecraft:redstone"

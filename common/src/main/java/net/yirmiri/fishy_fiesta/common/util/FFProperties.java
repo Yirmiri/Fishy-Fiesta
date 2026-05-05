@@ -120,18 +120,21 @@ public class FFProperties {
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
                 .attributes(SteeltideMattockItem.createAttributes(FFTiers.STEELTIDE, 1.0F, -2.8F));
 
-        //ilmenite has -0.2 atk speed
+        //ilmenite has +0.6 atk speed
+        public static final Item.Properties ILMENITE_SWORD = new Item.Properties()
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 2.0F, -1.8F));
+
         public static final Item.Properties ILMENITE_SHOVEL = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.8F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.4F));
 
         public static final Item.Properties ILMENITE_PICKAXE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.0F, -2.6F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.0F, -2.2F));
 
         public static final Item.Properties ILMENITE_AXE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.0F, -2.9F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.0F, -2.5F));
 
         public static final Item.Properties ILMENITE_HOE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, -2.0F, -0.5F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, -1.0F, -0.5F));
 
         //ARMOR
         public static final Item.Properties ILMENITE_BOOTS = new Item.Properties().stacksTo(1).attributes(

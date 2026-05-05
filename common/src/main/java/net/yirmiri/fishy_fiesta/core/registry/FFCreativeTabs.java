@@ -239,6 +239,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
 
+                        entry.accept(FFItems.ILMENITE_SWORD.get());
                         entry.accept(FFItems.ILMENITE_PICKAXE.get());
                         entry.accept(FFItems.ILMENITE_AXE.get());
                         entry.accept(FFItems.ILMENITE_SHOVEL.get());

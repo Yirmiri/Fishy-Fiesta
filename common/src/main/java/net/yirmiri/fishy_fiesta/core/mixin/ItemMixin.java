@@ -56,6 +56,10 @@ public abstract class ItemMixin {
             tooltip.add(Component.translatable("tooltip.fishy_fiesta.add_swim_speed").withStyle(ChatFormatting.GOLD));
         }
 
+        if (stack.is(FFItems.ILMENITE_SWORD.get())) {
+            tooltip.add(Component.translatable("tooltip.fishy_fiesta.remove_iframes").withStyle(ChatFormatting.GOLD));
+        }
+
         if (FFSeasonalEvents.isAprilFools() && stack.is(FFTags.ItemT.HAS_APRIL_FOOLS_WEIGHT)) {
             tooltip.add(Component.translatable(stack.getDescriptionId() + ".ff_weight")
                     .withStyle(ChatFormatting.GRAY).withStyle(ChatFormatting.ITALIC));

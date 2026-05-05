@@ -45,19 +45,17 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
 
-    //FOODS
-    public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
-    public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));
-
     //TOOLS
+    public static final Supplier<Item> ILMENITE_SWORD = register("ilmenite_sword", () -> new SwordItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_SWORD));
     public static final Supplier<Item> ILMENITE_PICKAXE = register("ilmenite_pickaxe", () -> new PickaxeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_PICKAXE));
     public static final Supplier<Item> ILMENITE_AXE = register("ilmenite_axe", () -> new AxeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_AXE));
     public static final Supplier<Item> ILMENITE_SHOVEL = register("ilmenite_shovel", () -> new ShovelItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_SHOVEL));
     public static final Supplier<Item> ILMENITE_HOE = register("ilmenite_hoe", () -> new HoeItem(FFTiers.ILMENITE, FFProperties.ItemP.ILMENITE_HOE));
-    public static final Supplier<Item> STEELTIDE_MATTOCK = register("steeltide_mattock", () -> new SteeltideMattockItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
+
     public static final Supplier<Item> MOON_DIAL = register("moon_dial", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> ILMENITE_ARROW = register("ilmenite_arrow", () -> new IlmeniteArrowItem(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> NOVAJELLY_ARROW = register("novajelly_arrow", () -> new NovajellyArrowItem(FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> STEELTIDE_MATTOCK = register("steeltide_mattock", () -> new SteeltideMattockItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
 
     //HOOKS
     public static final Supplier<Item> DEBUG_HOOK = register("debug_hook", () -> new HookItem(FFProperties.ItemP.DEBUG_HOOK));
@@ -98,6 +96,10 @@ public class FFItems {
 
     public static final Supplier<Item> WAVETIDE_POTTERY_SHERD = register("wavetide_pottery_sherd", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> CELESTIAL_POTTERY_SHERD = register("celestial_pottery_sherd", () -> new Item(FFProperties.ItemP.GENERIC));
+
+    //FOODS
+    public static final Supplier<Item> COOKED_ROE = register("cooked_roe", () -> new Item(FFProperties.ItemP.COOKED_ROE));
+    public static final Supplier<Item> PINEAPPLE_SLICE = register("pineapple_slice", () -> new EffectItem(List.of(new MobEffectInstance(FFEffects.IRON_LUNG, FFProperties.FoodP.SHORT_DUR, FFProperties.FoodP.NO_AMP)), FFProperties.ItemP.PINEAPPLE_SLICE));
 
     //CORAL
     public static final Supplier<Item> SUN_CORAL_FAN = register("sun_coral_fan", () -> new StandingAndWallBlockItem(FFBlocks.SUN_CORAL_FAN.get(), FFBlocks.SUN_CORAL_WALL_FAN.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
@@ -200,7 +202,7 @@ public class FFItems {
     public static final Supplier<Item> COOKED_TILAPIA = register("cooked_tilapia", () -> new Item(FFProperties.ItemP.COOKED_TILAPIA));
     public static final Supplier<Item> TILAPIA_BUCKET = register("tilapia_bucket", () -> new MobBucketItem(FFEntities.TILAPIA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    //FUR_BEARING_TROUT
+    //FUR BEARING TROUT
     public static final Supplier<Item> FUR_BEARING_TROUT_SPAWN_EGG = register("fur_bearing_trout_spawn_egg", () -> new SpawnEggItem(FFEntities.FUR_BEARING_TROUT.get(), 0xe3e0cc, 0x738944, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> FUR_BEARING_TROUT = register("fur_bearing_trout", () -> new Item(FFProperties.ItemP.FUR_BEARING_TROUT));
     public static final Supplier<Item> COOKED_FUR_BEARING_TROUT = register("cooked_fur_bearing_trout", () -> new Item(FFProperties.ItemP.COOKED_FUR_BEARING_TROUT));

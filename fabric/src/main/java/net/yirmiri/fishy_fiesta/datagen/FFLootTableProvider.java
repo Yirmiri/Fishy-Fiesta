@@ -297,6 +297,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
                 .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
 
         dropSelf(FFBlocks.ILMENITE_SCAFFOLDING.get());
+
+        dropSelf(FFBlocks.MUCKTUFF.get());
     }
 
     private void addDyedBlocks() {

@@ -1,4 +1,4 @@
-// 1.21.1	2026-05-04T18:31:14.3827331	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-05-05T02:11:07.6664765	Fishy Fiesta/Block Loot Tables
 cd2eab26e170f2e7e99d553503b509d602447dee data\fishy_fiesta\loot_table\blocks\mossy_rusty_crate.json
 907b526fe3702e3ad4beee9d26e60450a7815920 data\fishy_fiesta\loot_table\blocks\smooth_algid_tetrite_stairs.json
 c2a44ad3d737eddffb73678c303819e024486bbd data\fishy_fiesta\loot_table\blocks\tropical_fish_roe.json
@@ -33,6 +33,7 @@ fb6e4839553e9460c5262b4667ecc1475857703f data\fishy_fiesta\loot_table\blocks\str
 6e2ea063ef22edf473bb5592a34f939749855476 data\fishy_fiesta\loot_table\blocks\smooth_tepid_tetrite.json
 3498c911f08deda9c035e6d738f095cfb76f9bd4 data\fishy_fiesta\loot_table\blocks\cut_ilmenite_slab.json
 b3ee67fc4b947c94a046058c32bafdfd967e9613 data\fishy_fiesta\loot_table\blocks\solestite_stairs.json
+daa00b450d522fa36adcadfdf837262faf405410 data\fishy_fiesta\loot_table\blocks\mucktuff.json
 c6d8738478272458b641dc4c744143bf074d4672 data\fishy_fiesta\loot_table\blocks\light_gray_mucktuff.json
 ce63c1956cd680f167924c9253b37598a4ac3669 data\fishy_fiesta\loot_table\blocks\pristine_solestite.json
 06823fa62b6e2d54fbb5a1ddc1f2993768c491f2 data\fishy_fiesta\loot_table\blocks\gray_mucktuff.json

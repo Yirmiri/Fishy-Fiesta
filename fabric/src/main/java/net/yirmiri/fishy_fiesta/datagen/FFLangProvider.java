@@ -45,6 +45,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
         build.add("tooltip.fishy_fiesta.add_swim_speed", "+Swimming Speed");
+        build.add("tooltip.fishy_fiesta.remove_iframes", "+Halves Target's Immunity");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 
@@ -444,6 +445,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.BAIT.get(), "Bait(ed You)");
         build.add(FFItems.SOLESTITE_SHARD.get(), "Solestite Shard");
         build.add(FFItems.SOLESTITE_CRYSTALS.get(), "Solestite Crystals");
+        build.add(FFItems.ILMENITE_SWORD.get(), "Ilmenite Sword");
         build.add(FFItems.ILMENITE_PICKAXE.get(), "Ilmenite Pickaxe");
         build.add(FFItems.ILMENITE_AXE.get(), "Ilmenite Axe");
         build.add(FFItems.ILMENITE_SHOVEL.get(), "Ilmenite Shovel");
