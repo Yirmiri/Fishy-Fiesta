@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:copper_ore_node_generates_in",
+  "features": "fishy_fiesta:ore_node_copper",
+  "step": "underground_ores"
+}

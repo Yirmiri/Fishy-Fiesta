@@ -1,7 +1,8 @@
-// 1.21.1	2026-05-05T02:11:07.6504734	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-05-05T14:41:15.3215192	Fishy Fiesta/Tags for minecraft:worldgen/biome
 2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\tilapia_spawns_in.json
 f33c17a4ae4e3019eadd08f2db2ca109589dbcb9 data\fishy_fiesta\tags\worldgen\biome\algid_tetrite_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\has_lava_fishing_tables.json
+e66ed7df0c34b1d63fbc86cde42c8c6d5112e769 data\fishy_fiesta\tags\worldgen\biome\copper_ore_node_generates_in.json
 a0289acfc28df885de2d7b9d296de795038215a2 data\fishy_fiesta\tags\worldgen\biome\fishing_in_snow.json
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 0cd5986d23a20eeaff2a07343920ed85359e1bef data\fishy_fiesta\tags\worldgen\biome\bluepetra_boulder_generates_in.json
@@ -22,8 +23,8 @@ ea95cfc3d8a165e6398d66908fd8b2a2123575e5 data\fishy_fiesta\tags\worldgen\biome\c
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\shipwreck.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ruined_portal_nether.json
 f3c201e369f6a0e56383145338df5f6e096b4890 data\fishy_fiesta\tags\worldgen\biome\large_bluepetra_boulder_generates_in.json
-7a30c40aaee9ad6fc734292e4cf7f0a8a99c248e data\fishy_fiesta\tags\worldgen\biome\cold_thermal_vent_generates_in.json
 2b6895d12597091e50a64baba2a02bb98d967c8d data\fishy_fiesta\tags\worldgen\biome\goldfish_spawns_in.json
+7a30c40aaee9ad6fc734292e4cf7f0a8a99c248e data\fishy_fiesta\tags\worldgen\biome\cold_thermal_vent_generates_in.json
 4fbbb43ca94b656124782b804ffb62092b886737 data\fishy_fiesta\tags\worldgen\biome\bass_spawns_in.json
 bfc49de4956f7e9c99852c604dbbaad9160770b3 data\fishy_fiesta\tags\worldgen\biome\fishing_in_ocean.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\produces_corals_from_bonemeal.json

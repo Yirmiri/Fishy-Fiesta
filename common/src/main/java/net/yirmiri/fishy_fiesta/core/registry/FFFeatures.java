@@ -4,10 +4,7 @@ import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.worldgen.feature.BoulderFeature;
-import net.yirmiri.fishy_fiesta.common.worldgen.feature.DuneSlopeFeature;
-import net.yirmiri.fishy_fiesta.common.worldgen.feature.HydrothermalVentFeature;
-import net.yirmiri.fishy_fiesta.common.worldgen.feature.SingleClamFeature;
+import net.yirmiri.fishy_fiesta.common.worldgen.feature.*;
 
 import java.util.function.Supplier;
 
@@ -19,6 +16,7 @@ public class FFFeatures {
 
     //BOULDER
     public static final Supplier<Feature<?>> BOULDER = register("boulder", BoulderFeature::new);
+    public static final Supplier<Feature<?>> ORE_NODE = register("ore_node", OreNodeFeature::new);
 
     public static Supplier<Feature<?>> register(String id, Supplier<Feature<?>> supplier) {
         return RLServices.REGISTRY.register(BuiltInRegistries.FEATURE, FishyFiesta.MOD_ID, id, supplier);

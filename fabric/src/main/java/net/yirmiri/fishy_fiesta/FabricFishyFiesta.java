@@ -184,7 +184,10 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.SINGLE_CLAM);
 
-        // NETWORKING
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COPPER_ORE_NODE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_NODE_COPPER);
+
+        //NETWORKING
         PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);
     }
 }

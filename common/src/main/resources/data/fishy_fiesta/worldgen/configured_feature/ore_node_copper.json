@@ -1,0 +1,25 @@
+{
+  "type": "fishy_fiesta:ore_node",
+  "config": {
+    "block": {
+      "Name": "minecraft:stone",
+      "Properties": {}
+    },
+    "misc_block": {
+      "Name": "minecraft:granite",
+      "Properties": {}
+    },
+    "ore": {
+      "Name": "minecraft:copper_ore",
+      "Properties": {}
+    },
+    "raw_block": {
+      "Name": "minecraft:raw_copper_block",
+      "Properties": {}
+    },
+    "size": 2.5,
+    "misc_chance": 0.5,
+    "ore_chance": 0.2,
+    "raw_chance": 0.02
+  }
+}

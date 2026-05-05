@@ -54,6 +54,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendMagmafinSpawnsIn();
         appendFurBearingTroutSpawnsIn();
         appendSwordfishSpawnsIn();
+        appendCopperOreNodeGeneratesIn();
     }
 
     //=====================FISHING=====================
@@ -316,6 +317,12 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.WARM_OCEAN)
                 .add(Biomes.DEEP_LUKEWARM_OCEAN)
                 .add(Biomes.LUKEWARM_OCEAN)
+        ;
+    }
+
+    private void appendCopperOreNodeGeneratesIn() {
+        tag(FFTags.BiomeT.COPPER_ORE_NODE_GENERATES_IN)
+                .addTag(BiomeTags.IS_DEEP_OCEAN)
         ;
     }
 }

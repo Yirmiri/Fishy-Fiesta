@@ -21,7 +21,7 @@ public class BoulderFeature extends Feature<BoulderFeatureConfig> {
         BlockState block = config.block();
 
         pos = pos.below(random.nextInt(3));
-        float size = config.size() + (random.nextFloat() - 0.5f);
+        float size = config.size() + (random.nextFloat() - 0.5F);
 
         createSphere(level, pos, size, block);
         createSphere(level, pos.offset(random.nextInt(2), -random.nextInt(2), random.nextInt(2)), size - random.nextFloat(), block);
@@ -35,7 +35,7 @@ public class BoulderFeature extends Feature<BoulderFeatureConfig> {
         for (float i = -radius; i <= radius; i++) {
             for (float j = -radius; j <= radius; j++) {
                 for (float k = -radius; k <= radius; k++) {
-                    if (Math.sqrt(i * i + j * j + k * k) <= radius + 0.5f) {
+                    if (Math.sqrt(i * i + j * j + k * k) <= radius + 0.5F) {
                         world.setBlock(pos.offset((int) i, (int) j, (int) k), block.getBlock().defaultBlockState(), 3);
                     }
                 }

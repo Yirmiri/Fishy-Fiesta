@@ -35,6 +35,7 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> BLUEPETRA_BOULDER = createKey("bluepetra_boulder");
         public static final ResourceKey<PlacedFeature> LARGE_BLUEPETRA_BOULDER = createKey("large_bluepetra_boulder");
         public static final ResourceKey<PlacedFeature> EXTRA_BLUEPETRA_BOULDER = createKey("extra_bluepetra_boulder");
+        public static final ResourceKey<PlacedFeature> ORE_NODE_COPPER = createKey("ore_node_copper");
 
         public static ResourceKey<PlacedFeature> createKey(String id) {
             return ResourceKey.create(Registries.PLACED_FEATURE, RunicLib.customid(FishyFiesta.MOD_ID, id));
