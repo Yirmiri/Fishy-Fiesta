@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.datagen;
 
+import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
@@ -41,6 +42,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendRails();
         appendOceanOreReplaceable();
         appendMineableWithMattock();
+        appendWaterOverlayBlacklisted();
     }
 
     private void appendMineableWithPickaxe() {
@@ -310,6 +312,52 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.SOLESTITE_WALL.get())
                 .add(FFBlocks.SOLESTITE_TILE_WALL.get())
                 .add(FFBlocks.DARK_SOLESTITE_TILE_WALL.get())
+        ;
+    }
+
+    private void appendWaterOverlayBlacklisted() {
+        getOrCreateTagBuilder(FFTags.BlockT.WATER_OVERLAY_BLACKLISTED)
+                .add(Blocks.GLASS)
+                .add(Blocks.TINTED_GLASS)
+                .add(Blocks.RED_STAINED_GLASS)
+                .add(Blocks.ORANGE_STAINED_GLASS)
+                .add(Blocks.YELLOW_STAINED_GLASS)
+                .add(Blocks.LIME_STAINED_GLASS)
+                .add(Blocks.GREEN_STAINED_GLASS)
+                .add(Blocks.CYAN_STAINED_GLASS)
+                .add(Blocks.LIGHT_BLUE_STAINED_GLASS)
+                .add(Blocks.BLUE_STAINED_GLASS)
+                .add(Blocks.PURPLE_STAINED_GLASS)
+                .add(Blocks.MAGENTA_STAINED_GLASS)
+                .add(Blocks.PINK_STAINED_GLASS)
+                .add(Blocks.WHITE_STAINED_GLASS)
+                .add(Blocks.LIGHT_GRAY_STAINED_GLASS)
+                .add(Blocks.GRAY_STAINED_GLASS)
+                .add(Blocks.BLACK_STAINED_GLASS)
+                .add(Blocks.BROWN_STAINED_GLASS)
+                .add(FFBlocks.MURKY_ENAMELED_GLASS.get())
+                .add(FFBlocks.ROSE_ENAMELED_GLASS.get())
+                .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
+
+                .addOptional(RunicLib.customid("delicate_dyes", "coral_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "umber_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "canary_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "wasabi_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "sacramento_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "sky_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "blurple_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "lavender_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "sangria_stained_glass"))
+                .addOptional(RunicLib.customid("delicate_dyes", "rose_stained_glass"))
+
+                .addOptional(RunicLib.customid("excessive_building", "amethyst_framed_glass"))
+                .addOptional(RunicLib.customid("excessive_building", "lapis_framed_glass"))
+                .addOptional(RunicLib.customid("excessive_building", "emerald_framed_glass"))
+                .addOptional(RunicLib.customid("excessive_building", "diamond_framed_glass"))
+
+                .addOptional(RunicLib.customid("bountiful_fares", "tinged_glass"))
+
+                .addOptional(RunicLib.customid("subterrous", "lucent_glass"))
         ;
     }
 

@@ -68,9 +68,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.UNIVERSE_BANNER_PATTERN.get());
                         entry.accept(FFItems.LUNARY_BANNER_PATTERN.get());
 
-                        if (FFSeasonalEvents.isAprilFools()) {
-                            entry.accept(FFItems.BAIT.get());
-                        }
+                        if (FFSeasonalEvents.isAprilFools()) { entry.accept(FFItems.BAIT.get()); }
 
                         entry.accept(FFBlocks.PINEAPPLE.get());
                         entry.accept(FFBlocks.PINEAPPLE_CROWN.get());
@@ -109,6 +107,12 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.COOKED_HERRING.get());
                         entry.accept(FFItems.HERRING_BUCKET.get());
                         entry.accept(FFItems.HERRING_SPAWN_EGG.get());
+
+                        if (FFSeasonalEvents.isAprilFools()) {
+                            entry.accept(FFItems.RED_HERRING.get());
+                            entry.accept(FFItems.RED_HERRING_BUCKET.get());
+                            entry.accept(FFItems.RED_HERRING_SPAWN_EGG.get());
+                        }
 
                         entry.accept(FFItems.RED_SNAPPER.get());
                         entry.accept(FFItems.COOKED_RED_SNAPPER.get());

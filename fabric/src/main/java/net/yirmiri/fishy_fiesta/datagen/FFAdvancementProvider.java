@@ -97,7 +97,32 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("hatch_roe_sac", InventoryChangeTrigger.TriggerInstance.hasItems(FFBlocks.SACABAMBASPIS_ROE.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":hatch_roe_sac");
 
-        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement() //TODO add fish here
+        AdvancementHolder apply_mold = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.ANCHOR_MOLDING_TEMPLATE.get()),
+                        Component.translatable("advancement.fishy_fiesta.apply_mold"),
+                        Component.translatable("advancement.fishy_fiesta.apply_mold.desc"),
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
+                .parent(open_crate)
+                .addCriterion("apply_mold", ApplyMoldAdvancement.TriggerInstance.trigger())
+                .save(consumer, FishyFiesta.MOD_ID + ":apply_mold");
+
+        AdvancementHolder obtain_all_molds = Advancement.Builder.advancement()
+                .display(new DisplayInfo(new ItemStack(FFItems.VENTO_MOLDING_TEMPLATE.get()),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_molds"),
+                        Component.translatable("advancement.fishy_fiesta.obtain_all_molds.desc"),
+                        Optional.empty(), AdvancementType.CHALLENGE,
+                        true, true, false))
+                .parent(apply_mold)
+                .addCriterion("obtain_clockwork_mold", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get()))
+                .addCriterion("obtain_sharp_mold", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.SHARP_MOLDING_TEMPLATE.get()))
+                .addCriterion("obtain_anchor_mold", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.ANCHOR_MOLDING_TEMPLATE.get()))
+                .addCriterion("obtain_radiant_mold", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.RADIANT_MOLDING_TEMPLATE.get()))
+                .addCriterion("obtain_vento_mold", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.VENTO_MOLDING_TEMPLATE.get()))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_molds");
+
+        AdvancementHolder obtain_all_fish = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFItems.GOLDFISH.get()),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish"),
                         Component.translatable("advancement.fishy_fiesta.obtain_all_fish.desc"),
@@ -152,16 +177,6 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(apply_hook)
                 .addCriterion("double_fish", DoubleFishAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":double_fish");
-
-        AdvancementHolder apply_mold = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.ANCHOR_MOLDING_TEMPLATE.get()),
-                        Component.translatable("advancement.fishy_fiesta.apply_mold"),
-                        Component.translatable("advancement.fishy_fiesta.apply_mold.desc"),
-                        Optional.empty(), AdvancementType.TASK,
-                        true, true, false))
-                .parent(open_crate)
-                .addCriterion("apply_mold", ApplyMoldAdvancement.TriggerInstance.trigger())
-                .save(consumer, FishyFiesta.MOD_ID + ":apply_mold");
 
         AdvancementHolder interact_clam = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.CLAM.get()),
@@ -228,16 +243,6 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(novajelly)
                 .addCriterion("novajelly_arrow", NovajellyArrowAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":novajelly_arrow");
-
-        AdvancementHolder ilmenite_golem = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFBlocks.ILMENITE_BLOCK.get()),
-                        Component.translatable("advancement.fishy_fiesta.ilmenite_golem"),
-                        Component.translatable("advancement.fishy_fiesta.ilmenite_golem.desc"),
-                        Optional.empty(), AdvancementType.TASK,
-                        true, true, false))
-                .parent(obtain_ilmenite)
-                .addCriterion("ilmenite_golem", IlmeniteGolemAdvancement.TriggerInstance.trigger()) //todo
-                .save(consumer, FishyFiesta.MOD_ID + ":ilmenite_golem");
 
         AdvancementHolder open_rusty_crate = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.RUSTY_CRATE.get()),

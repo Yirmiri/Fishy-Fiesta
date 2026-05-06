@@ -297,7 +297,7 @@ public class FFProperties {
         public static final FoodProperties QUARTZFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(0).saturationModifier(0.2F).build();
         public static final FoodProperties SILVER_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
-        public static final FoodProperties COOKED_SILVER_FISH = new FoodProperties.Builder().nutrition(-1).saturationModifier(-0.2F).build();
+        public static final FoodProperties COOKED_SILVER_FISH = new FoodProperties.Builder().nutrition(0).saturationModifier(-0.2F).alwaysEdible().build();
         public static final FoodProperties COOKED_TILAPIA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties TILAPIA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
         public static final FoodProperties SLIMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).build();

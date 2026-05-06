@@ -1,4 +1,4 @@
-// 1.21.1	2026-05-05T20:51:01.2411227	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-05-06T08:54:21.5717914	Fishy Fiesta/Tags for minecraft:worldgen/biome
 2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\tilapia_spawns_in.json
 f33c17a4ae4e3019eadd08f2db2ca109589dbcb9 data\fishy_fiesta\tags\worldgen\biome\algid_tetrite_generates_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\has_lava_fishing_tables.json
@@ -37,5 +37,5 @@ e45e94a55a2ed5f012123d0a4f60b79410a2d967 data\fishy_fiesta\tags\worldgen\biome\t
 45f9327535d79c2ccaf702ca53bc0ac9028012d7 data\minecraft\tags\worldgen\biome\plays_underwater_music.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ocean_ruin_warm.json
 f33c17a4ae4e3019eadd08f2db2ca109589dbcb9 data\fishy_fiesta\tags\worldgen\biome\fishing_in_cold_ocean.json
-35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\disables_ocean_monuments.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\extra_bluepetra_boulder_generates_in.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\disables_ocean_monuments.json

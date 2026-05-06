@@ -1,0 +1,86 @@
+{
+  "parent": "fishy_fiesta:apply_mold",
+  "criteria": {
+    "obtain_anchor_mold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:anchor_molding_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_clockwork_mold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:clockwork_molding_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_radiant_mold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:radiant_molding_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_sharp_mold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:sharp_molding_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_vento_mold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:vento_molding_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.obtain_all_molds.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:vento_molding_template"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.obtain_all_molds"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_clockwork_mold"
+    ],
+    [
+      "obtain_sharp_mold"
+    ],
+    [
+      "obtain_anchor_mold"
+    ],
+    [
+      "obtain_radiant_mold"
+    ],
+    [
+      "obtain_vento_mold"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

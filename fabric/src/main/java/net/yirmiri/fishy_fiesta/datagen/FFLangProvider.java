@@ -595,8 +595,11 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.double_fish", "One Fish Two Fish");
         build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a steeltide hook");
 
-        build.add("advancement.fishy_fiesta.apply_mold", "I Will Trust the Artist Molding Me");
-        build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a fishing rod by applying any mold to it");
+        build.add("advancement.fishy_fiesta.apply_mold", "Plastic Hammer");
+        build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a stick held tool by applying any mold to it");
+
+        build.add("advancement.fishy_fiesta.obtain_all_molds", "I Will Trust the Artist Molding Me");
+        build.add("advancement.fishy_fiesta.obtain_all_molds.desc", "Obtain all molding templates");
 
         build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Fisher's Treasure");
         build.add("advancement.fishy_fiesta.open_rusty_crate.desc", "Tear open a rusty crate with a pickaxe, a rare treasure fished from the Nether's lava sea");

@@ -20,7 +20,8 @@
     "entity.LivingEntityMixin",
     "entity.fish.CodMixin",
     "entity.fish.PufferfishMixin",
-    "entity.fish.TropFishMixin",
+    "entity.fish.TadpoleMixin",
+    "entity.fish.TropicalFishMixin",
     "entity.fish.WaterAnimalMixin"
   ],
   "client": [
@@ -29,6 +30,7 @@
     "client.GuiMixin",
     "client.ItemRendererMixin",
     "client.LevelRendererMixin",
+    "client.LiquidBlockRendererMixin",
     "client.ModelBakeryMixin",
     "client.renderers.CodRendererMixin",
     "client.renderers.FishingHookRendererMixin",
