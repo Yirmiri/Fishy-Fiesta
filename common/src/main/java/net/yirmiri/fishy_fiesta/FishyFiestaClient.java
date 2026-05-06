@@ -13,6 +13,8 @@ public class FishyFiestaClient {
 
     public static void init() {
         //CUTOUT
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.HERRING_ROE.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.RED_HERRING_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.FUR_BEARING_TROUT_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_SCAFFOLDING.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.STRATUSPAWN_ROE.get(), RenderType.cutout());

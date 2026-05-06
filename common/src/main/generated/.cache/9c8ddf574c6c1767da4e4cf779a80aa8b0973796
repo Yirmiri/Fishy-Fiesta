@@ -1,12 +1,14 @@
-// 1.21.1	2026-05-05T16:57:56.2687373	Fishy Fiesta/minecraft:entity Loot Table
+// 1.21.1	2026-05-05T20:51:01.2441231	Fishy Fiesta/minecraft:entity Loot Table
 cf625c74254d6990b6831f3737d02f56f84ddad8 data\fishy_fiesta\loot_table\entities\carbonfin.json
 4115a5f16259b6887e1636d03a91bcf46802e303 data\fishy_fiesta\loot_table\entities\fur_bearing_trout.json
 116ed567a484b55f2565463922081dacb7844a8b data\fishy_fiesta\loot_table\entities\amefish.json
 4d4776da5e2eb52746b4ca9c415d8aa9d91cc1d7 data\fishy_fiesta\loot_table\entities\sacabambaspis.json
 823615b07e0e08f6337aec409a0d7e7071a5d11c data\fishy_fiesta\loot_table\entities\magmafin.json
+7b19f1ec8474c1315a8a31ed1c80e5de84fbf17f data\fishy_fiesta\loot_table\entities\red_herring.json
 b8e67b8ffae43cbc8132e2394dcff0a0c7eb523f data\fishy_fiesta\loot_table\entities\swordfish.json
 8b09d0516808ede42af8998121a38847698228ff data\fishy_fiesta\loot_table\entities\sandfish.json
 75fff5cd1da3dc6cea01de98b16634a26accab15 data\fishy_fiesta\loot_table\entities\cumulonimbass.json
+818b40845193738345eb95eb3052395634fa1c9a data\fishy_fiesta\loot_table\entities\herring.json
 b87fd49b436657434a40a1dc36664060d1fa0223 data\fishy_fiesta\loot_table\entities\silver_fish.json
 2e21eb152f414dc9f48b1346c89fc9d134ba8e99 data\fishy_fiesta\loot_table\entities\novajelly.json
 86384f722c5ba41094196877374bd07318572fc2 data\fishy_fiesta\loot_table\entities\stratuspawn.json

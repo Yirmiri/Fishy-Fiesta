@@ -22,12 +22,17 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:goldfish",
-          "weight": 35
+          "weight": 36
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:salmon",
-          "weight": 50
+          "weight": 48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:herring",
+          "weight": 48
         }
       ],
       "rolls": 1.0

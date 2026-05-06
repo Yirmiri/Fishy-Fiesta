@@ -101,6 +101,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_herring": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:herring"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_kindlefin": {
       "conditions": {
         "items": [
@@ -340,6 +350,9 @@
     ],
     [
       "obtain_fur_bearing_trout"
+    ],
+    [
+      "obtain_herring"
     ]
   ],
   "sends_telemetry_event": true

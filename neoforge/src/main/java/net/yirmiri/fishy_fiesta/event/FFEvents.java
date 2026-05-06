@@ -17,8 +17,10 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
@@ -86,6 +88,8 @@ public class FFEvents {
         event.put(FFEntities.STRATUSPAWN.get(), StratuspawnEntity.createAttributes().build());
         event.put(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutEntity.createAttributes().build());
         event.put(FFEntities.SWORDFISH.get(), SwordfishEntity.createAttributes().build());
+        event.put(FFEntities.HERRING.get(), HerringEntity.createAttributes().build());
+        event.put(FFEntities.RED_HERRING.get(), RedHerringEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -143,5 +147,8 @@ public class FFEvents {
 
         event.register(FFEntities.SWORDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SwordfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.HERRING.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                HerringEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

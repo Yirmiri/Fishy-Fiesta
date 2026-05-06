@@ -98,6 +98,8 @@ public class FFModelProvider extends FabricModelProvider {
         createRoe(generator, FFBlocks.STRATUSPAWN_ROE.get());
         createRoe(generator, FFBlocks.CUMULONIMBASS_ROE.get());
         createRoe(generator, FFBlocks.FUR_BEARING_TROUT_ROE.get());
+        createRoe(generator, FFBlocks.HERRING_ROE.get());
+        createRoe(generator, FFBlocks.RED_HERRING_ROE.get());
 
         generator.createTrivialCube(FFBlocks.ILMENITE_BLOCK.get());
         generator.createTrivialCube(FFBlocks.RAW_ILMENITE_BLOCK.get());
@@ -251,7 +253,12 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SILVER_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MURKY_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ROSE_PEARL.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DRZEUS.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DRZEUS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.DRZEUS_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
@@ -308,6 +315,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.CARBONFIN_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.CARBONFIN_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.COOKED_SILVER_FISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_FISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_FISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_FISH_SPAWN_EGG.get(),
@@ -389,6 +397,17 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SWORDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SWORDFISH_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.HERRING.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_HERRING.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.HERRING_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.HERRING_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.HERRING_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RED_HERRING.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RED_HERRING_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RED_HERRING_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFBlocks.RED_HERRING_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

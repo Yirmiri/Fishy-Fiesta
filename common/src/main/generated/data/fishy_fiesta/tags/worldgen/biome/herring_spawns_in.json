@@ -1,0 +1,13 @@
+{
+  "values": [
+    {
+      "id": "#minecraft:is_river",
+      "required": false
+    },
+    "minecraft:plains",
+    {
+      "id": "#minecraft:is_forest",
+      "required": false
+    }
+  ]
+}

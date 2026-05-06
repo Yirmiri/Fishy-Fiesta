@@ -129,6 +129,7 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_cumulonimbass", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.CUMULONIMBASS.get()))
                 .addCriterion("obtain_stratuspawn", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.STRATUSPAWN.get()))
                 .addCriterion("obtain_fur_bearing_trout", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.FUR_BEARING_TROUT.get()))
+                .addCriterion("obtain_herring", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.HERRING.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
 

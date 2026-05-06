@@ -12,6 +12,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEn
 import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
@@ -111,7 +112,13 @@ public class FFEntities {
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.6F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "fur_bearing_trout"));
 
     public static final Supplier<EntityType<SwordfishEntity>> SWORDFISH = register("swordfish", () -> EntityType.Builder.of(SwordfishEntity::new,
-            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.8F, 0.6F).build(FishyFiesta.MOD_ID + ":" + "swordfish"));
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(1.0F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "swordfish"));
+
+    public static final Supplier<EntityType<HerringEntity>> HERRING = register("herring", () -> EntityType.Builder.of(HerringEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "herring"));
+
+    public static final Supplier<EntityType<net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity>> RED_HERRING = register("red_herring", () -> EntityType.Builder.of(net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "red_herring"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {
         return RLServices.REGISTRY.registerEntityType(FishyFiesta.MOD_ID, id, supplier);

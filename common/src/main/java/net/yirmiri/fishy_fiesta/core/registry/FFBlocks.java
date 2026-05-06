@@ -323,6 +323,12 @@ public class FFBlocks {
     public static final Supplier<Block> FUR_BEARING_TROUT_ROE = register("fur_bearing_trout_roe", () -> new RoeBlock(FFEntities.FUR_BEARING_TROUT::get,
             2, 4, 6000, FFProperties.BlockP.ROE), true);
 
+    public static final Supplier<Block> HERRING_ROE = register("herring_roe", () -> new RoeBlock(FFEntities.HERRING::get,
+            2, 4, 6000, FFProperties.BlockP.ROE), true);
+
+    public static final Supplier<Block> RED_HERRING_ROE = register("red_herring_roe", () -> new RoeBlock(FFEntities.RED_HERRING::get,
+            2, 4, 6000, FFProperties.BlockP.ROE), true);
+
     //SUN CORAL
     public static final Supplier<Block> DEAD_SUN_CORAL_BLOCK = register("dead_sun_coral_block", () -> new Block(FFProperties.BlockP.DEAD_CORAL_BLOCK), true);
     public static final Supplier<Block> DEAD_SUN_CORAL_FAN = register("dead_sun_coral_fan", () -> new PublicBaseCoralFanBlock(FFProperties.BlockP.DEAD_CORAL_FAN), false);

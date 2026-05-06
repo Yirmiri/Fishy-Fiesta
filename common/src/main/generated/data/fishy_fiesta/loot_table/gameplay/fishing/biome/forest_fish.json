@@ -18,6 +18,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:bass",
           "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:herring",
+          "weight": 47
         }
       ],
       "rolls": 1.0

@@ -129,6 +129,7 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.MACKEREL.get(), 52, 0))
                 .add(item(FFItems.CARP.get(), 45, 0))
                 .add(item(FFItems.BASS.get(), 45, 0))
+                .add(item(FFItems.HERRING.get(), 47, 0))
         ));
 
         //=====================SWAMP=====================
@@ -169,8 +170,9 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.MACKEREL.get(), 45, 0))
                 .add(item(FFItems.CARP.get(), 45, 0))
                 .add(item(FFItems.BASS.get(), 45, 0))
-                .add(item(FFItems.GOLDFISH.get(), 35, 0))
-                .add(item(Items.SALMON, 50, 0))
+                .add(item(FFItems.GOLDFISH.get(), 36, 0))
+                .add(item(Items.SALMON, 48, 0))
+                .add(item(FFItems.HERRING.get(), 48, 0))
         ));
 
         //=====================CAVERN=====================

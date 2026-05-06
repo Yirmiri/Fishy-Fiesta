@@ -149,11 +149,13 @@ public class FFItems {
     //SACABAMBASPIS
     public static final Supplier<Item> SACABAMBASPIS_SPAWN_EGG = register("sacabambaspis_spawn_egg", () -> new SpawnEggItem(FFEntities.SACABAMBASPIS.get(), 0x68564b, 0xb9a78b, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SACABAMBASPIS = register("sacabambaspis", () -> new Item(FFProperties.ItemP.SACABAMBASPIS));
+    public static final Supplier<Item> COOKED_SACABAMBASPIS = register("cooked_sacabambaspis", () -> new Item(FFProperties.ItemP.COOKED_SACABAMBASPIS));
     public static final Supplier<Item> SACABAMBASPIS_BUCKET = register("sacabambaspis_bucket", () -> new MobBucketItem(FFEntities.SACABAMBASPIS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //GOLDFISH
     public static final Supplier<Item> GOLDFISH_SPAWN_EGG = register("goldfish_spawn_egg", () -> new SpawnEggItem(FFEntities.GOLDFISH.get(), 0xf6721e, 0xffaa21, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> GOLDFISH = register("goldfish", () -> new UseTimeItem(48, FFProperties.ItemP.GOLDFISH));
+    public static final Supplier<Item> COOKED_GOLDFISH = register("cooked_goldfish", () -> new UseTimeItem(16, FFProperties.ItemP.COOKED_GOLDFISH));
     public static final Supplier<Item> GOLDFISH_BUCKET = register("goldfish_bucket", () -> new MobBucketItem(FFEntities.GOLDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //TETRA
@@ -177,6 +179,7 @@ public class FFItems {
     //SILVER FISH
     public static final Supplier<Item> SILVER_FISH_SPAWN_EGG = register("silver_fish_spawn_egg", () -> new SpawnEggItem(FFEntities.SILVER_FISH.get(), 0xafb0a6, 0xdce1dc, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SILVER_FISH = register("silver_fish", () -> new Item(FFProperties.ItemP.SILVER_FISH));
+    public static final Supplier<Item> COOKED_SILVER_FISH = register("cooked_silver_fish", () -> new Item(FFProperties.ItemP.COOKED_SILVER_FISH));
     public static final Supplier<Item> SILVER_FISH_BUCKET = register("silver_fish_bucket", () -> new MobBucketItem(FFEntities.SILVER_FISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //CARBONFIN
@@ -212,6 +215,17 @@ public class FFItems {
     public static final Supplier<Item> FUR_BEARING_TROUT = register("fur_bearing_trout", () -> new Item(FFProperties.ItemP.FUR_BEARING_TROUT));
     public static final Supplier<Item> COOKED_FUR_BEARING_TROUT = register("cooked_fur_bearing_trout", () -> new Item(FFProperties.ItemP.COOKED_FUR_BEARING_TROUT));
     public static final Supplier<Item> FUR_BEARING_TROUT_BUCKET = register("fur_bearing_trout_bucket", () -> new MobBucketItem(FFEntities.FUR_BEARING_TROUT.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //HERRING
+    public static final Supplier<Item> HERRING_SPAWN_EGG = register("herring_spawn_egg", () -> new SpawnEggItem(FFEntities.HERRING.get(), 0x787d6c, 0xd8e5e0, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> HERRING = register("herring", () -> new Item(FFProperties.ItemP.HERRING));
+    public static final Supplier<Item> COOKED_HERRING = register("cooked_herring", () -> new Item(FFProperties.ItemP.COOKED_HERRING));
+    public static final Supplier<Item> HERRING_BUCKET = register("herring_bucket", () -> new MobBucketItem(FFEntities.HERRING.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //RED HERRING
+    public static final Supplier<Item> RED_HERRING_SPAWN_EGG = register("red_herring_spawn_egg", () -> new SpawnEggItem(FFEntities.RED_HERRING.get(), 0xb12138, 0xfdceb2, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> RED_HERRING = register("red_herring", () -> new Item(FFProperties.ItemP.HERRING));
+    public static final Supplier<Item> RED_HERRING_BUCKET = register("red_herring_bucket", () -> new MobBucketItem(FFEntities.RED_HERRING.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //SLIMEFISH
     public static final Supplier<Item> SLIMEFISH_SPAWN_EGG = register("slimefish_spawn_egg", () -> new SpawnEggItem(FFEntities.SLIMEFISH.get(), 0x44733f, 0x8cd782, FFProperties.ItemP.GENERIC));

@@ -344,10 +344,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SILVER_PEARL.get(), "Silver Pearl");
         build.add(FFItems.MURKY_PEARL.get(), "Murky Pearl");
         build.add(FFItems.ROSE_PEARL.get(), "Rose Pearl");
-        build.add(FFItems.SACABAMBASPIS.get(), "Sacabambaspis");
+        build.add(FFItems.COOKED_SILVER_FISH.get(), "Cooked Silver Fish");
+        build.add(FFItems.COOKED_SACABAMBASPIS.get(), "Cooked Sacabambaspis");
+        build.add(FFItems.SACABAMBASPIS.get(), "Raw Sacabambaspis");
         build.add(FFItems.SACABAMBASPIS_BUCKET.get(), "Bucket of Sacabambaspis");
         build.add(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), "Sacabambaspis Spawn Egg");
-        build.add(FFItems.GOLDFISH.get(), "Goldfish");
+        build.add(FFItems.GOLDFISH.get(), "Raw Goldfish");
+        build.add(FFItems.COOKED_GOLDFISH.get(), "Cooked Goldfish");
         build.add(FFItems.GOLDFISH_BUCKET.get(), "Bucket of Goldfish");
         build.add(FFItems.GOLDFISH_SPAWN_EGG.get(), "Goldfish Spawn Egg");
         build.add(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), "Smithing Template");
@@ -387,7 +390,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.CARBONFIN.get(), "Carbonfin");
         build.add(FFItems.CARBONFIN_BUCKET.get(), "Bucket of Carbonfin");
         build.add(FFItems.CARBONFIN_SPAWN_EGG.get(), "Carbonfin Spawn Egg");
-        build.add(FFItems.SILVER_FISH.get(), "Silver Fish");
+        build.add(FFItems.SILVER_FISH.get(), "Raw Silver Fish");
         build.add(FFItems.SILVER_FISH_BUCKET.get(), "Bucket of Silver Fish");
         build.add(FFItems.SILVER_FISH_SPAWN_EGG.get(), "Silver Fish Spawn Egg");
         build.add(FFItems.AMEFISH.get(), "Amefish");
@@ -463,6 +466,13 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.SWORDFISH.get(), "Swordfish");
         build.add(FFItems.SWORDFISH_BUCKET.get(), "Bucket of Swordfish");
         build.add(FFItems.SWORDFISH_SPAWN_EGG.get(), "Swordfish Spawn Egg");
+        build.add(FFItems.HERRING.get(), "Raw Herring");
+        build.add(FFItems.COOKED_HERRING.get(), "Cooked Herring");
+        build.add(FFItems.HERRING_BUCKET.get(), "Bucket of Herring");
+        build.add(FFItems.HERRING_SPAWN_EGG.get(), "Herring Spawn Egg");
+        build.add(FFItems.RED_HERRING.get(), "Red Herring");
+        build.add(FFItems.RED_HERRING_BUCKET.get(), "Bucket of Red Herring");
+        build.add(FFItems.RED_HERRING_SPAWN_EGG.get(), "Red Herring Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -489,6 +499,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.cumulonimbass", "Cumulonimbass");
         build.add("entity.fishy_fiesta.fur_bearing_trout", "Fur Bearing Trout");
         build.add("entity.fishy_fiesta.swordfish", "Swordfish");
+        build.add("entity.fishy_fiesta.herring", "Herring");
+        build.add("entity.fishy_fiesta.red_herring", "Red Herring");
 
         //BIOMES
         build.add("biome.fishy_fiesta.brinelands", "Brinelands");
@@ -537,6 +549,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.fishy_fiesta.anima_sola.ff_weight", "9lbs");
         build.add("item.fishy_fiesta.fur_bearing_trout.ff_weight", "17lbs");
         build.add("item.fishy_fiesta.swordfish.ff_weight", "97lbs");
+        build.add("item.fishy_fiesta.herring.ff_weight", "1lbs");
+        build.add("item.fishy_fiesta.red_herring.ff_weight", "the weight of the world lbs");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
@@ -610,6 +624,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.disturbance_rail", "Locked In");
         build.add("advancement.fishy_fiesta.disturbance_rail.desc", "Ride over a powered disturbance rail to shock your minecart in place");
+
+        build.add("advancement.fishy_fiesta.red_herring", "It's a Red Herring!");
+        build.add("advancement.fishy_fiesta.red_herring.desc", "Open the language file and looked at this language key");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -778,6 +795,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo ilmenite scaffolding
         //todo fur bearing trout
         addYT(build, FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Small soft eggs that will grow into fur bearing trout");
+        //todo herring
+        addYT(build, FFBlocks.HERRING_ROE.get(), "Small soft eggs that will grow into herrings");
+        //todo red herring
+        addYT(build, FFBlocks.RED_HERRING_ROE.get(), "Small soft eggs that will grow into red herrings");
 
         //POTION
         build.add("item.minecraft.potion.effect.fishy_fiesta.brimstone_vision", "Potion of Brimstone Vision");

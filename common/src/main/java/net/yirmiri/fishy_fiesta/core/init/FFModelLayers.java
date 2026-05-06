@@ -26,4 +26,6 @@ public class FFModelLayers {
     public static final ModelLayerLocation CUMULONIMBASS = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "cumulonimbass"), "main");
     public static final ModelLayerLocation FUR_BEARING_TROUT = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "fur_bearing_trout"), "main");
     public static final ModelLayerLocation SWORDFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "swordfish"), "main");
+    public static final ModelLayerLocation HERRING = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "herring"), "main");
+    public static final ModelLayerLocation RED_HERRING = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "red_herring"), "main");
 }

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0.35,
+  "group": "herring",
+  "ingredient": {
+    "item": "fishy_fiesta:herring"
+  },
+  "result": {
+    "id": "fishy_fiesta:cooked_herring"
+  }
+}

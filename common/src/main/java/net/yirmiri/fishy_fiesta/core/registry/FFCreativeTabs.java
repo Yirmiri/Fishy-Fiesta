@@ -91,6 +91,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.MACKEREL_SPAWN_EGG.get());
 
                         entry.accept(FFItems.GOLDFISH.get());
+                        entry.accept(FFItems.COOKED_GOLDFISH.get());
                         entry.accept(FFItems.GOLDFISH_BUCKET.get());
                         entry.accept(FFItems.GOLDFISH_SPAWN_EGG.get());
 
@@ -103,6 +104,11 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.COOKED_CARP.get());
                         entry.accept(FFItems.CARP_BUCKET.get());
                         entry.accept(FFItems.CARP_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.HERRING.get());
+                        entry.accept(FFItems.COOKED_HERRING.get());
+                        entry.accept(FFItems.HERRING_BUCKET.get());
+                        entry.accept(FFItems.HERRING_SPAWN_EGG.get());
 
                         entry.accept(FFItems.RED_SNAPPER.get());
                         entry.accept(FFItems.COOKED_RED_SNAPPER.get());
@@ -135,11 +141,13 @@ public class FFCreativeTabs {
 
                         //SACABAMBASPIS
                         entry.accept(FFItems.SACABAMBASPIS.get());
+                        entry.accept(FFItems.COOKED_SACABAMBASPIS.get());
                         entry.accept(FFItems.SACABAMBASPIS_BUCKET.get());
                         entry.accept(FFItems.SACABAMBASPIS_SPAWN_EGG.get());
 
                         //UNDERGROUND FISH
                         entry.accept(FFItems.SILVER_FISH.get());
+                        entry.accept(FFItems.COOKED_SILVER_FISH.get());
                         entry.accept(FFItems.SILVER_FISH_BUCKET.get());
                         entry.accept(FFItems.SILVER_FISH_SPAWN_EGG.get());
 
@@ -185,6 +193,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.GOLDFISH_ROE.get());
                         entry.accept(FFBlocks.BASS_ROE.get());
                         entry.accept(FFBlocks.CARP_ROE.get());
+                        entry.accept(FFBlocks.HERRING_ROE.get());
                         entry.accept(FFBlocks.RED_SNAPPER_ROE.get());
                         entry.accept(FFBlocks.TILAPIA_ROE.get());
                         entry.accept(FFBlocks.TETRA_ROE.get());

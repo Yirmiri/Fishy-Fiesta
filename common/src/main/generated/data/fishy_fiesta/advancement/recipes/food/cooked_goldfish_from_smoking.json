@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_goldfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:goldfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:cooked_goldfish_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_goldfish"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:cooked_goldfish_from_smoking"
+    ]
+  }
+}

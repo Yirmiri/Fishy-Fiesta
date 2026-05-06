@@ -39,10 +39,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingT
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
@@ -371,6 +375,32 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                     poseStack.translate(0.05, 0.0F, 0.25);
 
                     SwordfishModel<SwordfishEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+
+        //FF HERRING
+        map.put(FishPlaqueRenderable.basicNames[23], new FishRenderAction<>(
+                List.of(new HerringModel<>(context.bakeLayer(FFModelLayers.HERRING))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/herring.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    HerringModel<HerringEntity> model = models.getFirst();
+                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
+                    model.renderToBuffer(poseStack, consumer, light, overlay);
+                }
+        ));
+
+        //FF RED HERRING
+        map.put(FishPlaqueRenderable.basicNames[24], new FishRenderAction<>(
+                List.of(new RedHerringModel<>(context.bakeLayer(FFModelLayers.RED_HERRING))),
+                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/red_herring.png")));
+                    poseStack.translate(0.05, 0.0F, 0.25);
+
+                    RedHerringModel<RedHerringEntity> model = models.getFirst();
                     model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
                     model.renderToBuffer(poseStack, consumer, light, overlay);
                 }

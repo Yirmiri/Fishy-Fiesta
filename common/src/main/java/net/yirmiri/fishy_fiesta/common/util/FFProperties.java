@@ -179,7 +179,9 @@ public class FFProperties {
         public static final Item.Properties MACKEREL = new Item.Properties().food(FoodP.MACKEREL);
         public static final Item.Properties COOKED_MACKEREL = new Item.Properties().food(FoodP.COOKED_MACKEREL);
         public static final Item.Properties SACABAMBASPIS = new Item.Properties().food(FoodP.SACABAMBASPIS);
+        public static final Item.Properties COOKED_SACABAMBASPIS = new Item.Properties().food(FoodP.COOKED_SACABAMBASPIS);
         public static final Item.Properties GOLDFISH = new Item.Properties().food(FoodP.GOLDFISH);
+        public static final Item.Properties COOKED_GOLDFISH = new Item.Properties().food(FoodP.COOKED_GOLDFISH);
         public static final Item.Properties TETRA = new Item.Properties().food(FoodP.TETRA).stacksTo(99);
         public static final Item.Properties COOKED_TETRA = new Item.Properties().food(FoodP.COOKED_TETRA).stacksTo(99);
         public static final Item.Properties BASS = new Item.Properties().food(FoodP.BASS);
@@ -198,6 +200,7 @@ public class FFProperties {
         public static final Item.Properties MAGMAFIN = new Item.Properties().food(FoodP.MAGMAFIN).fireResistant();
         public static final Item.Properties BONE_FISH = new Item.Properties().food(FoodP.BONE_FISH).fireResistant();
         public static final Item.Properties SILVER_FISH = new Item.Properties().food(FoodP.SILVER_FISH);
+        public static final Item.Properties COOKED_SILVER_FISH = new Item.Properties().food(FoodP.COOKED_SILVER_FISH);
         public static final Item.Properties TILAPIA = new Item.Properties().food(FoodP.TILAPIA);
         public static final Item.Properties COOKED_TILAPIA = new Item.Properties().food(FoodP.COOKED_TILAPIA);
         public static final Item.Properties SLIMEFISH = new Item.Properties().food(FoodP.SLIMEFISH);
@@ -205,6 +208,8 @@ public class FFProperties {
         public static final Item.Properties STRATUSPAWN = new Item.Properties().food(FoodP.STRATUSPAWN);
         public static final Item.Properties FUR_BEARING_TROUT = new Item.Properties().food(FoodP.FUR_BEARING_TROUT);
         public static final Item.Properties COOKED_FUR_BEARING_TROUT = new Item.Properties().food(FoodP.COOKED_FUR_BEARING_TROUT);
+        public static final Item.Properties HERRING = new Item.Properties().food(FoodP.HERRING);
+        public static final Item.Properties COOKED_HERRING = new Item.Properties().food(FoodP.COOKED_HERRING);
 
         //MOLDS
         public static final Item.Properties SHARP_MOLD = new Item.Properties().stacksTo(1)
@@ -273,7 +278,9 @@ public class FFProperties {
         public static final FoodProperties MACKEREL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
         public static final FoodProperties COOKED_MACKEREL = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties SACABAMBASPIS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build();
+        public static final FoodProperties COOKED_SACABAMBASPIS = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
         public static final FoodProperties GOLDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).build();
+        public static final FoodProperties COOKED_GOLDFISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).build();
         public static final FoodProperties TETRA = new FoodProperties.Builder().nutrition(1).saturationModifier(0.1F).fast().build();
         public static final FoodProperties COOKED_TETRA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).fast().build();
         public static final FoodProperties BASS = new FoodProperties.Builder().nutrition(4).saturationModifier(0.3F).build();
@@ -288,13 +295,16 @@ public class FFProperties {
         public static final FoodProperties COOKED_SANDFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties KINDLEFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.4F).build();
         public static final FoodProperties QUARTZFIN = new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build();
-        public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
+        public static final FoodProperties BONE_FISH = new FoodProperties.Builder().nutrition(0).saturationModifier(0.2F).build();
         public static final FoodProperties SILVER_FISH = new FoodProperties.Builder().nutrition(1).saturationModifier(0.2F).build();
+        public static final FoodProperties COOKED_SILVER_FISH = new FoodProperties.Builder().nutrition(-1).saturationModifier(-0.2F).build();
         public static final FoodProperties COOKED_TILAPIA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.8F).build();
         public static final FoodProperties TILAPIA = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
         public static final FoodProperties SLIMEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).build();
         public static final FoodProperties FUR_BEARING_TROUT = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
         public static final FoodProperties COOKED_FUR_BEARING_TROUT = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
+        public static final FoodProperties HERRING = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
+        public static final FoodProperties COOKED_HERRING = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
 
         //SPECIAL FISH
         public static final FoodProperties CUMULONIMBASS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).alwaysEdible()

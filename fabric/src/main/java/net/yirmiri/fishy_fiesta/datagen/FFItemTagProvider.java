@@ -53,6 +53,8 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendChestArmorEnchantable();
         appendHeadArmor();
         appendHeadArmorEnchantable();
+        appendCatFood();
+        appendOcelotFood();
     }
 
     private void appendFishes() {
@@ -60,7 +62,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.MACKEREL.get())
                 .add(FFItems.COOKED_MACKEREL.get())
                 .add(FFItems.SACABAMBASPIS.get())
+                .add(FFItems.COOKED_SACABAMBASPIS.get())
                 .add(FFItems.GOLDFISH.get())
+                .add(FFItems.COOKED_GOLDFISH.get())
                 .add(FFItems.TETRA.get())
                 .add(FFItems.COOKED_TETRA.get())
                 .add(FFItems.BASS.get())
@@ -77,6 +81,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.QUARTZFIN.get())
                 .add(FFItems.BONE_FISH.get())
                 .add(FFItems.SILVER_FISH.get())
+                .add(FFItems.COOKED_SILVER_FISH.get())
                 .add(FFItems.TILAPIA.get())
                 .add(FFItems.COOKED_TILAPIA.get())
                 .add(FFItems.MAGMAFIN.get())
@@ -86,6 +91,9 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.FUR_BEARING_TROUT.get())
                 .add(FFItems.COOKED_FUR_BEARING_TROUT.get())
                 .add(FFItems.SWORDFISH.get())
+                .add(FFItems.HERRING.get())
+                .add(FFItems.COOKED_HERRING.get())
+                .add(FFItems.RED_HERRING.get())
         ;
     }
 
@@ -117,6 +125,38 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.STRATUSPAWN.get())
                 .add(FFItems.FUR_BEARING_TROUT.get())
                 .add(FFItems.SWORDFISH.get())
+                .add(FFItems.HERRING.get())
+                .add(FFItems.RED_HERRING.get())
+        ;
+    }
+
+    private void appendCatFood() {
+        getOrCreateTagBuilder(ItemTags.CAT_FOOD)
+                .add(FFItems.MACKEREL.get())
+                .add(FFItems.GOLDFISH.get())
+                .add(FFItems.TETRA.get())
+                .add(FFItems.CARP.get())
+                .add(FFItems.BASS.get())
+                .add(FFItems.TILAPIA.get())
+                .add(FFItems.FUR_BEARING_TROUT.get())
+                .add(FFItems.SILVER_FISH.get())
+                .add(FFItems.HERRING.get())
+                .add(FFItems.RED_HERRING.get())
+        ;
+    }
+
+    private void appendOcelotFood() {
+        getOrCreateTagBuilder(ItemTags.OCELOT_FOOD)
+                .add(FFItems.MACKEREL.get())
+                .add(FFItems.GOLDFISH.get())
+                .add(FFItems.TETRA.get())
+                .add(FFItems.CARP.get())
+                .add(FFItems.BASS.get())
+                .add(FFItems.TILAPIA.get())
+                .add(FFItems.FUR_BEARING_TROUT.get())
+                .add(FFItems.SILVER_FISH.get())
+                .add(FFItems.HERRING.get())
+                .add(FFItems.RED_HERRING.get())
         ;
     }
 

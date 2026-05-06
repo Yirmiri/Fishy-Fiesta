@@ -56,6 +56,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendSwordfishSpawnsIn();
         appendCopperOreNodeGeneratesIn();
         appendHasOceanRuinCold();
+        appendHerringSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -203,6 +204,14 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())
                 .addOptionalTag(BiomeTags.IS_RIVER.location())
+        ;
+    }
+
+    private void appendHerringSpawnsIn() {
+        tag(FFTags.BiomeT.HERRING_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .add(Biomes.PLAINS)
+                .addOptionalTag(BiomeTags.IS_FOREST.location())
         ;
     }
 

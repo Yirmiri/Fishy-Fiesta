@@ -3,7 +3,9 @@
     "fishy_fiesta:mackerel",
     "fishy_fiesta:cooked_mackerel",
     "fishy_fiesta:sacabambaspis",
+    "fishy_fiesta:cooked_sacabambaspis",
     "fishy_fiesta:goldfish",
+    "fishy_fiesta:cooked_goldfish",
     "fishy_fiesta:tetra",
     "fishy_fiesta:cooked_tetra",
     "fishy_fiesta:bass",
@@ -20,6 +22,7 @@
     "fishy_fiesta:quartzfin",
     "fishy_fiesta:bone_fish",
     "fishy_fiesta:silver_fish",
+    "fishy_fiesta:cooked_silver_fish",
     "fishy_fiesta:tilapia",
     "fishy_fiesta:cooked_tilapia",
     "fishy_fiesta:magmafin",
@@ -28,6 +31,9 @@
     "fishy_fiesta:stratuspawn",
     "fishy_fiesta:fur_bearing_trout",
     "fishy_fiesta:cooked_fur_bearing_trout",
-    "fishy_fiesta:swordfish"
+    "fishy_fiesta:swordfish",
+    "fishy_fiesta:herring",
+    "fishy_fiesta:cooked_herring",
+    "fishy_fiesta:red_herring"
   ]
 }

@@ -25,10 +25,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingT
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;
@@ -104,6 +108,9 @@ public class NeoForgeFishyFiestaClient {
             ItemProperties.register(FFItems.SACABAMBASPIS.get(), EVIL_ID,
                     (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
+            ItemProperties.register(FFItems.COOKED_SACABAMBASPIS.get(), EVIL_ID,
+                    (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
             ItemProperties.register(FFItems.SACABAMBASPIS_BUCKET.get(), EVIL_ID,
                     (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
@@ -147,6 +154,8 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.STRATUSPAWN.get(), StratuspawnRenderer::new);
         event.registerEntityRenderer(FFEntities.FUR_BEARING_TROUT.get(), FurBearingTroutRenderer::new);
         event.registerEntityRenderer(FFEntities.SWORDFISH.get(), SwordfishRenderer::new);
+        event.registerEntityRenderer(FFEntities.HERRING.get(), HerringRenderer::new);
+        event.registerEntityRenderer(FFEntities.RED_HERRING.get(), RedHerringRenderer::new);
     }
 
     @SubscribeEvent
@@ -172,6 +181,8 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.STRATUSPAWN, StratuspawnModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.FUR_BEARING_TROUT, FurBearingTroutModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.SWORDFISH, SwordfishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.HERRING, HerringModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.RED_HERRING, RedHerringModel::createBodyLayer);
     }
 
     @SubscribeEvent

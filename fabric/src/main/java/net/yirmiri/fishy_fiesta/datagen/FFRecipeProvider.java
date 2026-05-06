@@ -881,6 +881,11 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.TETRA.get(), FFItems.COOKED_TETRA.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.TILAPIA.get(), FFItems.COOKED_TILAPIA.get(), 0.35F);
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.FUR_BEARING_TROUT.get(), FFItems.COOKED_FUR_BEARING_TROUT.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.GOLDFISH.get(), FFItems.COOKED_GOLDFISH.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.SACABAMBASPIS.get(), FFItems.COOKED_SACABAMBASPIS.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.SILVER_FISH.get(), FFItems.COOKED_SILVER_FISH.get(), 0.35F);
+        groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
+        groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.RED_HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
@@ -945,6 +950,11 @@ public class FFRecipeProvider extends FabricRecipeProvider {
     public static <T extends AbstractCookingRecipe> void roeCookingRecipe(RecipeOutput recipeOutput, String cookingMethod, RecipeSerializer<T> cookingSerializer, AbstractCookingRecipe.Factory<T> recipeFactory, int cookingTime, ItemLike material, ItemLike result, float experience) {
         SimpleCookingRecipeBuilder var10000 = SimpleCookingRecipeBuilder.generic(Ingredient.of(material), RecipeCategory.FOOD, result, experience, (cookingTime / 2), cookingSerializer, recipeFactory).unlockedBy(getHasName(material), has(material));
         var10000.group("cooked_roe").save(recipeOutput, getItemName(result) + "_from_" + cookingMethod + "_from_" + getItemName(material));
+    }
+
+    public static <T extends AbstractCookingRecipe> void groupedCookingRecipe(String group, RecipeOutput recipeOutput, String cookingMethod, RecipeSerializer<T> cookingSerializer, AbstractCookingRecipe.Factory<T> recipeFactory, int cookingTime, ItemLike material, ItemLike result, float experience) {
+        SimpleCookingRecipeBuilder var10000 = SimpleCookingRecipeBuilder.generic(Ingredient.of(material), RecipeCategory.FOOD, result, experience, (cookingTime / 2), cookingSerializer, recipeFactory).unlockedBy(getHasName(material), has(material));
+        var10000.group(group).save(recipeOutput, getItemName(result) + "_from_" + cookingMethod + "_from_" + getItemName(material));
     }
 
     public static ShapedRecipeBuilder createTrimDupe(ItemLike output, ItemLike ingredient) {

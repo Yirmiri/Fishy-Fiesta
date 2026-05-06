@@ -90,6 +90,7 @@ public class FFTags {
         public static final TagKey<Biome> MAGMAFIN_SPAWNS_IN = create("magmafin_spawns_in");
         public static final TagKey<Biome> FUR_BEARING_TROUT_SPAWNS_IN = create("fur_bearing_trout_spawns_in");
         public static final TagKey<Biome> SWORDFISH_SPAWNS_IN = create("swordfish_spawns_in");
+        public static final TagKey<Biome> HERRING_SPAWNS_IN = create("herring_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

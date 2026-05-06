@@ -26,6 +26,8 @@ public interface FishPlaqueRenderable {
         "ff_stratuspawn",
         "ff_that_one_fish_that_combos_you_straight_into_enemy_walker",
         "ff_swordfish",
+        "ff_herring",
+        "ff_red_herring",
     };
 
     abstract void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks);
