@@ -441,8 +441,6 @@
   "effect.fishy_fiesta.catch_boost.description": "Increases luck and lure of the user.",
   "effect.fishy_fiesta.iron_lung": "Iron Lung",
   "effect.fishy_fiesta.iron_lung.description": "Improves breathing and movement while underwater.",
-  "effect.fishy_fiesta.shuddering": "Shuddering",
-  "effect.fishy_fiesta.shuddering.description": "Immobilizes and disables usage of items from the user.",
   "effect.fishy_fiesta.warding": "Warding",
   "effect.fishy_fiesta.warding.description": "Disables enemies from spawning in a radius around the player.",
   "entity.fishy_fiesta.amefish": "Amefish",

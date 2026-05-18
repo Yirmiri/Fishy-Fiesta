@@ -512,8 +512,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("effect.fishy_fiesta.iron_lung.description", "Improves breathing and movement while underwater.");
         build.add(FFEffects.CATCH_BOOST.value(), "Catch Boost");
         build.add("effect.fishy_fiesta.catch_boost.description", "Increases luck and lure of the user.");
-        build.add(FFEffects.SHUDDERING.value(), "Shuddering");
-        build.add("effect.fishy_fiesta.shuddering.description", "Immobilizes and disables usage of items from the user.");
+//        build.add(FFEffects.SHUDDERING.value(), "Shuddering");
+//        build.add("effect.fishy_fiesta.shuddering.description", "Immobilizes and disables usage of items from the user.");
 
         //DAMAGE
         addDamage(build, FFDamageTypes.CLAM_BITE, "%1$s had their hand bitten off by Clam",

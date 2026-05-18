@@ -401,7 +401,7 @@ public class FFCreativeTabs {
 
                         //SOLESTITE
                         entry.accept(FFItems.SOLESTITE_SHARD.get());
-                        entry.accept(FFItems.SOLESTITE_CRYSTALS.get());
+                        //entry.accept(FFItems.SOLESTITE_CRYSTALS.get());
 
                         entry.accept(FFBlocks.SOLESTITE.get());
                         entry.accept(FFBlocks.SOLESTITE_STAIRS.get());
@@ -422,9 +422,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SOLESTITE_TILE_WALL.get());
 
                         entry.accept(FFBlocks.CHISELED_SOLESTITE.get());
-                        entry.accept(FFBlocks.SOLESTITE_PILLAR.get());
+                        //entry.accept(FFBlocks.SOLESTITE_PILLAR.get());
 
-                        entry.accept(FFBlocks.SOL_LANTERN.get());
+                        //entry.accept(FFBlocks.SOL_LANTERN.get());
 
                         //DARK SOLESTITE
                         entry.accept(FFBlocks.DARK_SOLESTITE.get());
@@ -445,9 +445,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.DARK_SOLESTITE_TILE_WALL.get());
 
                         entry.accept(FFBlocks.CHISELED_DARK_SOLESTITE.get());
-                        entry.accept(FFBlocks.DARK_SOLESTITE_PILLAR.get());
+                        //entry.accept(FFBlocks.DARK_SOLESTITE_PILLAR.get());
 
-                        entry.accept(FFBlocks.LUA_LANTERN.get());
+                        //entry.accept(FFBlocks.LUA_LANTERN.get());
                         
                         //PRISMARINE
                         entry.accept(Items.PRISMARINE_SHARD);
@@ -472,7 +472,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.PRISMARINE_TILE_WALL.get());
 
                         entry.accept(FFBlocks.CHISELED_PRISMARINE.get());
-                        entry.accept(FFBlocks.PRISMARINE_PILLAR.get());
+                        //entry.accept(FFBlocks.PRISMARINE_PILLAR.get());
 
                         entry.accept(Blocks.SEA_LANTERN);
 
@@ -495,9 +495,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.DARK_PRISMARINE_TILE_WALL.get());
 
                         entry.accept(FFBlocks.CHISELED_DARK_PRISMARINE.get());
-                        entry.accept(FFBlocks.DARK_PRISMARINE_PILLAR.get());
+                        //entry.accept(FFBlocks.DARK_PRISMARINE_PILLAR.get());
 
-                        entry.accept(FFBlocks.DEEP_SEA_LANTERN.get());
+                        //entry.accept(FFBlocks.DEEP_SEA_LANTERN.get());
 
                         //CORAL
                         entry.accept(FFBlocks.FLOWER_CORAL_BLOCK.get());

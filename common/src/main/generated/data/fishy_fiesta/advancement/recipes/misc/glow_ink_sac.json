@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_pristine_dark_solestite": {
+    "has_novajelly": {
       "conditions": {
         "items": [
           {
-            "items": "fishy_fiesta:pristine_dark_solestite"
+            "items": "fishy_fiesta:novajelly"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:dark_solestite_pillar_from_pristine_dark_solestite_stonecutting"
+        "recipe": "minecraft:glow_ink_sac"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_pristine_dark_solestite"
+      "has_novajelly"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:dark_solestite_pillar_from_pristine_dark_solestite_stonecutting"
+      "minecraft:glow_ink_sac"
     ]
   }
 }
