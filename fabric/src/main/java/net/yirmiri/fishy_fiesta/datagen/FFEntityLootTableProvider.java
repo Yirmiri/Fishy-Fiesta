@@ -64,18 +64,6 @@ public class FFEntityLootTableProvider extends SimpleFabricLootTableProvider {
                         .when(LootItemRandomChanceCondition.randomChance(0.15F)))
         );
 
-        //SWORDFISH
-        builder.accept(FFEntities.SWORDFISH.get().getDefaultLootTable(), LootTable.lootTable()
-                        .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))
-                                .add(LootItem.lootTableItem(FFItems.SWORDFISH.get())
-                                        .apply(SmeltItemFunction.smelted()
-                                                .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.THIS,
-                                                        EntityPredicate.Builder.entity().flags(EntityFlagsPredicate.Builder.flags().setOnFire(true)))))))
-                        .withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 2.0F))
-                                .add(LootItem.lootTableItem(Items.BONE_MEAL))
-                                .when(LootItemRandomChanceCondition.randomChance(0.8F)))
-        );
-
         //STRATUSPAWN
         builder.accept(FFEntities.STRATUSPAWN.get().getDefaultLootTable(), LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1.0F))

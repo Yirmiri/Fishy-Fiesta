@@ -367,21 +367,8 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         //        }
         //));
 
-        //FF SWORDFISH
-        map.put(FishPlaqueRenderable.basicNames[22], new FishRenderAction<>(
-                List.of(new SwordfishModel<>(context.bakeLayer(FFModelLayers.SWORDFISH))),
-                (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
-                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/swordfish.png")));
-                    poseStack.translate(0.05, 0.0F, 0.25);
-
-                    SwordfishModel<SwordfishEntity> model = models.getFirst();
-                    model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
-                    model.renderToBuffer(poseStack, consumer, light, overlay);
-                }
-        ));
-
         //FF HERRING
-        map.put(FishPlaqueRenderable.basicNames[23], new FishRenderAction<>(
+        map.put(FishPlaqueRenderable.basicNames[22], new FishRenderAction<>(
                 List.of(new HerringModel<>(context.bakeLayer(FFModelLayers.HERRING))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/herring.png")));
@@ -394,7 +381,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         ));
 
         //FF RED HERRING
-        map.put(FishPlaqueRenderable.basicNames[24], new FishRenderAction<>(
+        map.put(FishPlaqueRenderable.basicNames[23], new FishRenderAction<>(
                 List.of(new RedHerringModel<>(context.bakeLayer(FFModelLayers.RED_HERRING))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/red_herring.png")));

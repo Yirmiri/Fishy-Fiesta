@@ -145,9 +145,6 @@ public class FFEvents {
         event.register(FFEntities.FUR_BEARING_TROUT.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 FurBearingTroutEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(FFEntities.SWORDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
-                SwordfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
-
         event.register(FFEntities.HERRING.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 HerringEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }

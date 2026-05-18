@@ -236,7 +236,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendSwordfishSpawnsIn() {
         tag(FFTags.BiomeT.SWORDFISH_SPAWNS_IN)
-                .add(Biomes.WARM_OCEAN)
+
         ;
     }
 

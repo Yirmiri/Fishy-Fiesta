@@ -90,7 +90,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.STRATUSPAWN.get())
                 .add(FFItems.FUR_BEARING_TROUT.get())
                 .add(FFItems.COOKED_FUR_BEARING_TROUT.get())
-                .add(FFItems.SWORDFISH.get())
                 .add(FFItems.HERRING.get())
                 .add(FFItems.COOKED_HERRING.get())
                 .add(FFItems.RED_HERRING.get())
@@ -124,7 +123,6 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.CUMULONIMBASS.get())
                 .add(FFItems.STRATUSPAWN.get())
                 .add(FFItems.FUR_BEARING_TROUT.get())
-                .add(FFItems.SWORDFISH.get())
                 .add(FFItems.HERRING.get())
                 .add(FFItems.RED_HERRING.get())
         ;
@@ -297,18 +295,18 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendTrimmableArmor() {
         getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
                 .add(FFItems.ILMENITE_BOOTS.get())
-                .add(FFItems.ILMENITE_LEGGINGS.get())
-                .add(FFItems.ILMENITE_CHESTPLATE.get())
-                .add(FFItems.ILMENITE_HELMET.get())
+//                .add(FFItems.ILMENITE_LEGGINGS.get())
+//                .add(FFItems.ILMENITE_CHESTPLATE.get())
+//                .add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 
     private void appendArmorEnchantable() {
         getOrCreateTagBuilder(ItemTags.ARMOR_ENCHANTABLE)
                 .add(FFItems.ILMENITE_BOOTS.get())
-                .add(FFItems.ILMENITE_LEGGINGS.get())
-                .add(FFItems.ILMENITE_CHESTPLATE.get())
-                .add(FFItems.ILMENITE_HELMET.get())
+//                .add(FFItems.ILMENITE_LEGGINGS.get())
+//                .add(FFItems.ILMENITE_CHESTPLATE.get())
+//                .add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 
@@ -326,37 +324,37 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     private void appendLegArmor() {
         getOrCreateTagBuilder(ItemTags.LEG_ARMOR)
-                .add(FFItems.ILMENITE_LEGGINGS.get())
+                //.add(FFItems.ILMENITE_LEGGINGS.get())
         ;
     }
 
     private void appendLegArmorEnchantable() {
         getOrCreateTagBuilder(ItemTags.LEG_ARMOR_ENCHANTABLE)
-                .add(FFItems.ILMENITE_LEGGINGS.get())
+                //.add(FFItems.ILMENITE_LEGGINGS.get())
         ;
     }
 
     private void appendChestArmor() {
         getOrCreateTagBuilder(ItemTags.CHEST_ARMOR)
-                .add(FFItems.ILMENITE_CHESTPLATE.get())
+                //.add(FFItems.ILMENITE_CHESTPLATE.get())
         ;
     }
 
     private void appendChestArmorEnchantable() {
         getOrCreateTagBuilder(ItemTags.CHEST_ARMOR_ENCHANTABLE)
-                .add(FFItems.ILMENITE_CHESTPLATE.get())
+                //.add(FFItems.ILMENITE_CHESTPLATE.get())
         ;
     }
 
     private void appendHeadArmor() {
         getOrCreateTagBuilder(ItemTags.HEAD_ARMOR)
-                .add(FFItems.ILMENITE_HELMET.get())
+                //.add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 
     private void appendHeadArmorEnchantable() {
         getOrCreateTagBuilder(ItemTags.HEAD_ARMOR_ENCHANTABLE)
-                .add(FFItems.ILMENITE_HELMET.get())
+                //.add(FFItems.ILMENITE_HELMET.get())
         ;
     }
 

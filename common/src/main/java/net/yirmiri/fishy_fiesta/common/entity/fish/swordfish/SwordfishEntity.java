@@ -58,7 +58,7 @@ public class SwordfishEntity extends AbstractCoolerFish {
     }
 
     public ItemStack getBucketItemStack() {
-        return new ItemStack(FFItems.SWORDFISH_BUCKET.get());
+        return null;// new ItemStack(FFItems.SWORDFISH_BUCKET.get());
     }
 
     protected SoundEvent getAmbientSound() {

@@ -68,7 +68,7 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.UNIVERSE_BANNER_PATTERN.get());
                         entry.accept(FFItems.LUNARY_BANNER_PATTERN.get());
 
-                        if (FFSeasonalEvents.isAprilFools()) { entry.accept(FFItems.BAIT.get()); }
+                        if (FFSeasonalEvents.isAprilFools()) { entry.accept(FFItems.GET_BAITED.get()); }
 
                         entry.accept(FFBlocks.PINEAPPLE.get());
                         entry.accept(FFBlocks.PINEAPPLE_CROWN.get());
@@ -124,9 +124,9 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.TILAPIA_BUCKET.get());
                         entry.accept(FFItems.TILAPIA_SPAWN_EGG.get());
 
-                        entry.accept(FFItems.SWORDFISH.get());
-                        entry.accept(FFItems.SWORDFISH_BUCKET.get());
-                        entry.accept(FFItems.SWORDFISH_SPAWN_EGG.get());
+//                        entry.accept(FFItems.SWORDFISH.get());
+//                        entry.accept(FFItems.SWORDFISH_BUCKET.get());
+//                        entry.accept(FFItems.SWORDFISH_SPAWN_EGG.get());
 
                         entry.accept(FFItems.TETRA.get());
                         entry.accept(FFItems.COOKED_TETRA.get());
@@ -256,9 +256,9 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.ILMENITE_SHOVEL.get());
                         entry.accept(FFItems.ILMENITE_HOE.get());
 
-                        entry.accept(FFItems.ILMENITE_HELMET.get());
-                        entry.accept(FFItems.ILMENITE_CHESTPLATE.get());
-                        entry.accept(FFItems.ILMENITE_LEGGINGS.get());
+//                        entry.accept(FFItems.ILMENITE_HELMET.get());
+//                        entry.accept(FFItems.ILMENITE_CHESTPLATE.get());
+//                        entry.accept(FFItems.ILMENITE_LEGGINGS.get());
                         entry.accept(FFItems.ILMENITE_BOOTS.get());
 
                         entry.accept(FFItems.ILMENITE_ARROW.get());

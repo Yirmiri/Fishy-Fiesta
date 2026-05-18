@@ -33,7 +33,7 @@ public class FFItems {
     public static final Supplier<Item> SILVER_KEY = register("silver_key", () -> new Item(FFProperties.ItemP.UNCOMMON));
     public static final Supplier<Item> MURKY_KEY = register("murky_key", () -> new Item(FFProperties.ItemP.RARE));
     public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
-    public static final Supplier<Item> BAIT = register("bait", () -> new AprilFoolsItem(FFProperties.ItemP.GENERIC)); //joke item
+    public static final Supplier<Item> GET_BAITED = register("bait", () -> new AprilFoolsItem(FFProperties.ItemP.GENERIC)); //joke item
     public static final Supplier<Item> SOLESTITE_SHARD = register("solestite_shard", () -> new Item(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> SOLESTITE_CRYSTALS = register("solestite_crystals", () -> new Item(FFProperties.ItemP.GENERIC));
 
@@ -45,9 +45,9 @@ public class FFItems {
     public static final Supplier<Item> ILMENITE_POWDER_SNOW_BUCKET = register("ilmenite_powder_snow_bucket", () -> new IlmeniteSolidBlockBucketItem(0x8feeff, Blocks.POWDER_SNOW, SoundEvents.BUCKET_EMPTY_POWDER_SNOW, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //ARMORS
-    public static final Supplier<Item> ILMENITE_HELMET = register("ilmenite_helmet", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.HELMET, FFProperties.ItemP.ILMENITE_HELMET));
-    public static final Supplier<Item> ILMENITE_CHESTPLATE = register("ilmenite_chestplate", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.CHESTPLATE, FFProperties.ItemP.ILMENITE_CHESTPLATE));
-    public static final Supplier<Item> ILMENITE_LEGGINGS = register("ilmenite_leggings", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.LEGGINGS, FFProperties.ItemP.ILMENITE_LEGGINGS));
+    //public static final Supplier<Item> ILMENITE_HELMET = register("ilmenite_helmet", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.HELMET, FFProperties.ItemP.ILMENITE_HELMET));
+    //public static final Supplier<Item> ILMENITE_CHESTPLATE = register("ilmenite_chestplate", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.CHESTPLATE, FFProperties.ItemP.ILMENITE_CHESTPLATE));
+    //public static final Supplier<Item> ILMENITE_LEGGINGS = register("ilmenite_leggings", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.LEGGINGS, FFProperties.ItemP.ILMENITE_LEGGINGS));
     public static final Supplier<Item> ILMENITE_BOOTS = register("ilmenite_boots", () -> new ArmorItem(FFArmorMaterials.ILMENITE, ArmorItem.Type.BOOTS, FFProperties.ItemP.ILMENITE_BOOTS));
 
     //TOOLS
@@ -241,11 +241,6 @@ public class FFItems {
     public static final Supplier<Item> STRATUSPAWN_SPAWN_EGG = register("stratuspawn_spawn_egg", () -> new SpawnEggItem(FFEntities.STRATUSPAWN.get(), 0xebefed, 0xacbfcf, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> STRATUSPAWN = register("stratuspawn", () -> new Item(FFProperties.ItemP.STRATUSPAWN));
     public static final Supplier<Item> STRATUSPAWN_BUCKET = register("stratuspawn_bucket", () -> new MobBucketItem(FFEntities.STRATUSPAWN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
-
-    //SWORDFISH
-    public static final Supplier<Item> SWORDFISH_SPAWN_EGG = register("swordfish_spawn_egg", () -> new SpawnEggItem(FFEntities.SWORDFISH.get(), 0x374495, 0xb3c5b5, FFProperties.ItemP.GENERIC));
-    public static final Supplier<Item> SWORDFISH = register("swordfish", () -> new Item(FFProperties.ItemP.GENERIC));
-    public static final Supplier<Item> SWORDFISH_BUCKET = register("swordfish_bucket", () -> new MobBucketItem(FFEntities.SWORDFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     //DR ZEUS FISH!!
     public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), 0xa96580, 0xd7b667, FFProperties.ItemP.GENERIC));

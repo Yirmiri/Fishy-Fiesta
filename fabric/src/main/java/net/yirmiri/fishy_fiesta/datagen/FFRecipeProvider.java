@@ -461,32 +461,32 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BOOTS.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_LEGGINGS.get(), 1)
-                .define('#', FFItems.ILMENITE_INGOT.get())
-                .pattern("###")
-                .pattern("# #")
-                .pattern("# #")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_LEGGINGS.get())));
-
-        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_CHESTPLATE.get(), 1)
-                .define('#', FFItems.ILMENITE_INGOT.get())
-                .pattern("# #")
-                .pattern("###")
-                .pattern("###")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_CHESTPLATE.get())));
-
-        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_HELMET.get(), 1)
-                .define('#', FFItems.ILMENITE_INGOT.get())
-                .pattern("###")
-                .pattern("# #")
-                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HELMET.get())));
-
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.GLOW_INK_SAC, 2)
-                .requires(FFItems.NOVAJELLY.get()).requires(Items.INK_SAC)
-                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get())).save(exporter);
+//        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_LEGGINGS.get(), 1)
+//                .define('#', FFItems.ILMENITE_INGOT.get())
+//                .pattern("###")
+//                .pattern("# #")
+//                .pattern("# #")
+//                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_LEGGINGS.get())));
+//
+//        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_CHESTPLATE.get(), 1)
+//                .define('#', FFItems.ILMENITE_INGOT.get())
+//                .pattern("# #")
+//                .pattern("###")
+//                .pattern("###")
+//                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_CHESTPLATE.get())));
+//
+//        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_HELMET.get(), 1)
+//                .define('#', FFItems.ILMENITE_INGOT.get())
+//                .pattern("###")
+//                .pattern("# #")
+//                .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
+//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_HELMET.get())));
+//
+//        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.GLOW_INK_SAC, 2)
+//                .requires(FFItems.NOVAJELLY.get()).requires(Items.INK_SAC)
+//                .unlockedBy(getHasName(FFItems.NOVAJELLY.get()), has(FFItems.NOVAJELLY.get())).save(exporter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, FFItems.NOVAJELLY_TORCH.get(), 4)
                 .define('X', Ingredient.of(Items.COAL, Items.CHARCOAL)).define('#', Items.STICK).define('S', FFItems.NOVAJELLY.get())

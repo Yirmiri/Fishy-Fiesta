@@ -76,10 +76,6 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.RED_HERRING.get(), RedHerringEntity.createAttributes());
 
         //ENTITY SPAWNS
-        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.SWORDFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
-                FFEntities.SWORDFISH.get(), 4, 1, 5);
-        SpawnPlacements.register(FFEntities.SWORDFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, SwordfishEntity::canSpawn);
-
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.MACKEREL.get(), 4, 2, 6);
         SpawnPlacements.register(FFEntities.MACKEREL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, MackerelEntity::canSpawn);
