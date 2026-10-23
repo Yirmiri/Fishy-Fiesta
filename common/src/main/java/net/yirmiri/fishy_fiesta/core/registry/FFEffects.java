@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.common.publicized.PublicMobEffect;
 import net.azurune.runiclib.core.platform.RLServices;
+import net.azurune.runiclib.core.register.RLAttributes;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.effect.MobEffect;
@@ -19,6 +20,7 @@ public class FFEffects {
     public static final Holder<MobEffect> IRON_LUNG = register("iron_lung", new PublicMobEffect(MobEffectCategory.BENEFICIAL, 0x9aa0cf)
             .addAttributeModifier(Attributes.OXYGEN_BONUS, RunicLib.modid("iron_lung.oxygen_bonus"), 1.0, AttributeModifier.Operation.ADD_VALUE)
             .addAttributeModifier(Attributes.SUBMERGED_MINING_SPEED, RunicLib.modid("iron_lung.submerged_mining_speed"), 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+            .addAttributeModifier(RLAttributes.SWIMMING_SPEED, RunicLib.modid("iron_lung.swimming_speed"), 0.02, AttributeModifier.Operation.ADD_VALUE)
     );
     public static final Holder<MobEffect> CATCH_BOOST = register("catch_boost", new PublicMobEffect(MobEffectCategory.BENEFICIAL, 0x1bd2a0));
 

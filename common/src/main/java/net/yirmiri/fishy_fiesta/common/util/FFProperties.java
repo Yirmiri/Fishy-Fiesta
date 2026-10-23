@@ -1,7 +1,8 @@
 package net.yirmiri.fishy_fiesta.common.util;
 
 import net.azurune.runiclib.RunicLib;
-import net.azurune.runiclib.core.register.RLMobEffects;
+import net.azurune.runiclib.core.register.RLAttributes;
+import net.azurune.runiclib.core.register.RLEffects;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -122,7 +123,7 @@ public class FFProperties {
 
         //ilmenite has +0.6 atk speed
         public static final Item.Properties ILMENITE_SWORD = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 2.5F, -1.8F));
+                .attributes(createIlmeniteSwordAttributes(FFTiers.ILMENITE, 2.5F, -1.8F));
 
         public static final Item.Properties ILMENITE_SHOVEL = new Item.Properties()
                 .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 1.0F, -2.4F));
@@ -167,7 +168,9 @@ public class FFProperties {
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .add(Attributes.ARMOR_TOUGHNESS, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_armor_toughness"), 1.0F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
-                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_speed"), 0.01F,
+                        .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_speed"), 0.006F,
+                                AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
+                        .add(RLAttributes.SWIMMING_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_swimming_speed"), 0.03F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .build());
 
@@ -316,12 +319,21 @@ public class FFProperties {
                 .build();
 
         public static final FoodProperties MAGMAFIN = new FoodProperties.Builder().nutrition(5).saturationModifier(0.5F).alwaysEdible()
-                .effect(new MobEffectInstance(RLMobEffects.BRIMSTONE_VISION, TINY_DUR, NO_AMP), 1.0F)
+                .effect(new MobEffectInstance(RLEffects.BRIMSTONE_VISION, TINY_DUR, NO_AMP), 1.0F)
                 .build();
 
         public static final FoodProperties ANIMA_SOLA = new FoodProperties.Builder().nutrition(7).saturationModifier(0.6F).alwaysEdible()
                 .effect(new MobEffectInstance(FFEffects.WARDING, TINY_DUR, NO_AMP), 1.0F)
-                .effect(new MobEffectInstance(RLMobEffects.CONFUSION, TINY_DUR, NO_AMP), 1.0F)
+                .effect(new MobEffectInstance(RLEffects.CONFUSION, TINY_DUR, NO_AMP), 1.0F)
+                .build();
+    }
+
+    public static ItemAttributeModifiers createIlmeniteSwordAttributes(Tier tier, float attackDamage, float attackSpeed) {
+        return ItemAttributeModifiers.builder()
+                .add(Attributes.SUBMERGED_MINING_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("submerged_mining_speed"), 3.0F, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.MAINHAND)
+                .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_damage"), attackDamage + tier.getAttackDamageBonus(), AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
+                .add(Attributes.ATTACK_SPEED, new AttributeModifier(ResourceLocation.withDefaultNamespace("base_attack_speed"), attackSpeed, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
+                .add(RLAttributes.INVULNERABILITY_REDUCTION, new AttributeModifier(ResourceLocation.withDefaultNamespace("invulnerability_reduction"), 0.5F, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                 .build();
     }
 

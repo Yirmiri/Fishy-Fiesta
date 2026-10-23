@@ -44,11 +44,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
-        build.add("tooltip.fishy_fiesta.ilmenite_helmet", "+wip");
-        build.add("tooltip.fishy_fiesta.ilmenite_chestplate", "+wip");
-        build.add("tooltip.fishy_fiesta.ilmenite_leggings", "+wip");
-        build.add("tooltip.fishy_fiesta.ilmenite_boots", "+Swimming Speed");
-        build.add("tooltip.fishy_fiesta.remove_iframes", "+Halves Target's Immunity");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 

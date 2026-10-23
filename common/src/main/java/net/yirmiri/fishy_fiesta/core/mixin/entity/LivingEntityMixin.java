@@ -48,17 +48,6 @@ public abstract class LivingEntityMixin extends EntityMixin {
         }
     }
 
-    @ModifyArg(method = "travel", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;moveRelative(FLnet/minecraft/world/phys/Vec3;)V", ordinal = 0))
-    private float fishyFiesta$travel(float speed) {
-        if (living.getItemBySlot(EquipmentSlot.FEET).is(FFItems.ILMENITE_BOOTS.get())) {
-            speed += 0.03F;
-        }
-        if (living.hasEffect(FFEffects.IRON_LUNG)) {
-            speed += 0.02F;
-        }
-        return speed;
-    }
-
     @ModifyArg(method = "travel", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;moveRelative(FLnet/minecraft/world/phys/Vec3;)V", ordinal = 1))
     private float fishyFiesta$travelLava(float speed) {
         if (living.isInLava() && living.getItemBySlot(EquipmentSlot.FEET).is(FFItems.ILMENITE_BOOTS.get())) {
