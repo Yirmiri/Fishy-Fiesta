@@ -260,6 +260,11 @@
       "fishy_fiesta:music/biome/siren"
     ]
   },
+  "siren_mono": {
+    "sounds": [
+      "fishy_fiesta:music/jukebox/siren_mono"
+    ]
+  },
   "sleep": {
     "sounds": [
       "fishy_fiesta:entity/zeus/sleep"

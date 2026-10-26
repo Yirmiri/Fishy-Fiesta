@@ -469,6 +469,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.RED_HERRING.get(), "Red Herring");
         build.add(FFItems.RED_HERRING_BUCKET.get(), "Bucket of Red Herring");
         build.add(FFItems.RED_HERRING_SPAWN_EGG.get(), "Red Herring Spawn Egg");
+        build.add(FFItems.SIREN_AMBIENCE_DISC.get(), "Ambience Disc");
+        build.add("item.fishy_fiesta.music_disc_siren.desc", "Artyrian - Siren");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

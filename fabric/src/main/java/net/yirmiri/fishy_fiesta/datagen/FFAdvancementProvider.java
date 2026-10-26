@@ -234,15 +234,15 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("novajelly", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.NOVAJELLY.get()))
                 .save(consumer, FishyFiesta.MOD_ID + ":novajelly");
 
-        AdvancementHolder novajelly_arrow = Advancement.Builder.advancement()
-                .display(new DisplayInfo(new ItemStack(FFItems.NOVAJELLY_ARROW.get()),
-                        Component.translatable("advancement.fishy_fiesta.novajelly_arrow"),
-                        Component.translatable("advancement.fishy_fiesta.novajelly_arrow.desc"),
-                        Optional.empty(), AdvancementType.TASK,
-                        true, true, false))
-                .parent(novajelly)
-                .addCriterion("novajelly_arrow", NovajellyArrowAdvancement.TriggerInstance.trigger())
-                .save(consumer, FishyFiesta.MOD_ID + ":novajelly_arrow");
+//        AdvancementHolder novajelly_arrow = Advancement.Builder.advancement()
+//                .display(new DisplayInfo(new ItemStack(FFItems.NOVAJELLY_ARROW.get()),
+//                        Component.translatable("advancement.fishy_fiesta.novajelly_arrow"),
+//                        Component.translatable("advancement.fishy_fiesta.novajelly_arrow.desc"),
+//                        Optional.empty(), AdvancementType.TASK,
+//                        true, true, false))
+//                .parent(novajelly)
+//                .addCriterion("novajelly_arrow", NovajellyArrowAdvancement.TriggerInstance.trigger())
+//                .save(consumer, FishyFiesta.MOD_ID + ":novajelly_arrow");
 
         AdvancementHolder open_rusty_crate = Advancement.Builder.advancement()
                 .display(new DisplayInfo(new ItemStack(FFBlocks.RUSTY_CRATE.get()),

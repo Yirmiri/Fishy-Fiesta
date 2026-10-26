@@ -115,7 +115,7 @@ public class NovajellyArrowEntity extends AbstractArrow {
         this.playSound(SoundEvents.FIRE_EXTINGUISH, 1.0F, 1.2F / (this.random.nextFloat() * 0.2F + 0.9F));
 
         if (getOwner() instanceof ServerPlayer serverPlayer) {
-            ((NovajellyArrowAdvancement) FFAdvancements.NOVAJELLY_ARROW.get()).trigger(serverPlayer);
+            //((NovajellyArrowAdvancement) FFAdvancements.NOVAJELLY_ARROW.get()).trigger(serverPlayer);
         }
 
         super.onHitEntity(hitResult);

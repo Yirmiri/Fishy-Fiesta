@@ -579,6 +579,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.MAGENTA.getId()).get());
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
 
+                        //CREATIVE
+                        entry.accept(FFItems.SIREN_AMBIENCE_DISC.get());
+
                         //POTIONS
                         entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));
                         entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.LONG_BRIMSTONE_VISION));

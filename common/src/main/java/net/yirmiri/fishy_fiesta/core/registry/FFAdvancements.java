@@ -21,7 +21,7 @@ public class FFAdvancements {
     public static final Supplier<CriterionTrigger<?>> ILMENITE_GOLEM = register("ilmenite_golem", IlmeniteGolemAdvancement::new); //todo
     public static final Supplier<CriterionTrigger<?>> FISH_PLAQUE = register("fish_plaque", FishPlaqueAdvancement::new);
     public static final Supplier<CriterionTrigger<?>> DISTURBANCE_RAIL = register("disturbance_rail", DisturbanceRailAdvancement::new);
-    public static final Supplier<CriterionTrigger<?>> NOVAJELLY_ARROW = register("novajelly_arrow", NovajellyArrowAdvancement::new);
+    public static final Supplier<CriterionTrigger<?>> NOVAJELLY_ARROW = register("novajelly_arrow", NovajellyArrowAdvancement::new); //todo
 
     public static Supplier<CriterionTrigger<?>> register(String id, Supplier<CriterionTrigger<?>> supplier) {
         return RLServices.REGISTRY.register(BuiltInRegistries.TRIGGER_TYPES, FishyFiesta.MOD_ID, id, supplier);

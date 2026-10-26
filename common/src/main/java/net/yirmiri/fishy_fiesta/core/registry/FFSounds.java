@@ -4,11 +4,20 @@ import net.azurune.runiclib.RunicLib;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.item.JukeboxSong;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 
+import java.util.function.Supplier;
+
 public class FFSounds {
+    //JUKEBOX MUSIC
+    public static final Holder<SoundEvent> AMBIENCE_SIREN = register("siren_mono");
+    public static final ResourceKey<JukeboxSong> AMBIENCE_SIREN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "siren"));
+
     //BIOME MUSIC
     public static final Holder<SoundEvent> MUSIC_BRINELANDS = register("music.biome.brinelands");
 

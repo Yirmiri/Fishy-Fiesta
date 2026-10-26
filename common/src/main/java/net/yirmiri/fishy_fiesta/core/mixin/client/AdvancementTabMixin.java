@@ -54,8 +54,8 @@ public abstract class AdvancementTabMixin {
 
         guiGraphics.blit(BACKGROUND, 0, 0, 0, 0, 234, 113, 234, 113);
 
-        drawLayer(guiGraphics, FAR, baseX, baseY, 0.5F);
-        drawLayer(guiGraphics, CLOSE, baseX, baseY, 1.0F);
+        drawLayer(guiGraphics, FAR, baseX, baseY, 0.3F);
+        drawLayer(guiGraphics, CLOSE, baseX, baseY, 0.6F);
 
         this.root.drawConnectivity(guiGraphics, baseX, baseY, true);
         this.root.drawConnectivity(guiGraphics, baseX, baseY, false);

@@ -28,10 +28,7 @@ import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.SteeltideMattockItem;
 import net.yirmiri.fishy_fiesta.core.init.FFTiers;
-import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
-import net.yirmiri.fishy_fiesta.core.registry.FFEffects;
-import net.yirmiri.fishy_fiesta.core.registry.FFRegistries;
-import net.yirmiri.fishy_fiesta.core.registry.FFSoundTypes;
+import net.yirmiri.fishy_fiesta.core.registry.*;
 
 public class FFProperties {
     public static final BooleanProperty LAVALOGGED = BooleanProperty.create("lavalogged");
@@ -117,6 +114,9 @@ public class FFProperties {
         public static final Item.Properties EPIC = new Item.Properties().rarity(Rarity.EPIC);
         public static final Item.Properties EPIC_UNSTACKABLE = new Item.Properties().rarity(Rarity.EPIC).stacksTo(1);
         public static final Item.Properties FIRE_RESISTANT = new Item.Properties().fireResistant();
+
+        //DISCS
+        public static final Item.Properties SIREN_AMBIENCE_DISC = new Item.Properties().jukeboxPlayable(FFSounds.AMBIENCE_SIREN_KEY).rarity(Rarity.EPIC).stacksTo(1);
 
         //TOOLS
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)
