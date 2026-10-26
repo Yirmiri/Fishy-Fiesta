@@ -1,5 +1,7 @@
 {
   "values": [
+    "minecraft:cold_ocean",
+    "minecraft:frozen_ocean",
     "#minecraft:is_deep_ocean"
   ]
 }

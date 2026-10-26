@@ -133,7 +133,7 @@ public class FFProperties {
                 .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 0.5F, -2.2F));
 
         public static final Item.Properties ILMENITE_AXE = new Item.Properties()
-                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 5.5F, -2.5F));
+                .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, 4.0F, -2.5F)); //-1.5 damage
 
         public static final Item.Properties ILMENITE_HOE = new Item.Properties()
                 .attributes(createIlmeniteAttributes(FFTiers.ILMENITE, -1.0F, -0.5F));

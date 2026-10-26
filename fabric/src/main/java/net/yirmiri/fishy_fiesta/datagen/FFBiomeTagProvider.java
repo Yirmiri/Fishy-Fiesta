@@ -342,6 +342,8 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendCopperOreNodeGeneratesIn() {
         tag(FFTags.BiomeT.COPPER_ORE_NODE_GENERATES_IN)
+                .add(Biomes.COLD_OCEAN)
+                .add(Biomes.FROZEN_OCEAN)
                 .addTag(BiomeTags.IS_DEEP_OCEAN)
         ;
     }
