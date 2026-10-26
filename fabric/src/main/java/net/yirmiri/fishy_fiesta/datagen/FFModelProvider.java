@@ -35,6 +35,12 @@ public class FFModelProvider extends FabricModelProvider {
             generator.family(FFBlocks.getDyedMucktuff(colors.getId()).get());
         }
 
+        generator.family(FFBlocks.PITCH_BLOCK.get());
+
+        BlockModelGenerators.BlockFamilyProvider pitchBricks = generator.family(FFBlocks.PITCH_BRICKS.get());
+        pitchBricks.stairs(FFBlocks.PITCH_BRICK_STAIRS.get());
+        pitchBricks.slab(FFBlocks.PITCH_BRICK_SLAB.get());
+
         BlockModelGenerators.BlockFamilyProvider bluepetra = generator.family(FFBlocks.BLUEPETRA.get());
         bluepetra.stairs(FFBlocks.BLUEPETRA_STAIRS.get());
         bluepetra.slab(FFBlocks.BLUEPETRA_SLAB.get());

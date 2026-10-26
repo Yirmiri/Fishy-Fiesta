@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "fishy_fiesta:solestite_shard"
+    },
+    "@": {
+      "item": "fishy_fiesta:solestite_crystals"
+    }
+  },
+  "pattern": [
+    "#@#",
+    "@@@",
+    "#@#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishy_fiesta:sol_lantern"
+  }
+}

@@ -248,9 +248,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.ILMENITE_TILE_SLAB.get(), "Ilmenite Tile Slab");
         build.add(FFBlocks.ILMENITE_PILLAR.get(), "Ilmenite Pillar");
         build.add(FFBlocks.ILMENITE_LAMP.get(), "Ilmenite Lamp");
-        build.add(FFBlocks.SILVER_ENAMELED_GLASS.get(), "Silver Enameled Glass");
-        build.add(FFBlocks.MURKY_ENAMELED_GLASS.get(), "Murky Enameled Glass");
-        build.add(FFBlocks.ROSE_ENAMELED_GLASS.get(), "Rose Enameled Glass");
         build.add(FFBlocks.ILMENITE_BRICKS.get(), "Ilmenite Bricks");
         build.add(FFBlocks.ILMENITE_BRICK_STAIRS.get(), "Ilmenite Brick Stairs");
         build.add(FFBlocks.ILMENITE_BRICK_SLAB.get(), "Ilmenite Brick Slab");
@@ -322,6 +319,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.DARK_SOLESTITE_PILLAR.get(), "Solestite Pillar");
         build.add(FFBlocks.MUCKTUFF.get(), "Mucktuff");
         build.add(FFBlocks.ILMENITE_SCAFFOLDING.get(), "Ilmenite Scaffolding");
+        build.add(FFBlocks.PITCH_BLOCK.get(), "Pitch Block");
+        build.add(FFBlocks.PITCH_BRICKS.get(), "Pitch Bricks");
+        build.add(FFBlocks.PITCH_BRICK_STAIRS.get(), "Pitch Brick Stairs");
+        build.add(FFBlocks.PITCH_BRICK_SLAB.get(), "Pitch Brick Slab");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");
@@ -766,7 +767,6 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo angling table
         //todo nether fish
         //todo ilmenite decorations
-        //todo enameled glass
         //todo novajelly sutff + entity etc
         addYT(build, FFItems.ILMENITE_BOOTS.get(), "Lightweight boots which provide improvement in movement and swimming speed");
         //todo shocker

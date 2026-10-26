@@ -50,10 +50,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.ILMENITE_CHAIN.get())
                 .add(FFBlocks.GHOSTWEAVE.get())
 
-                .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
-                .add(FFBlocks.MURKY_ENAMELED_GLASS.get())
-                .add(FFBlocks.ROSE_ENAMELED_GLASS.get())
-
                 .add(FFBlocks.BARNACLES.get())
 
                 .add(FFBlocks.METAL_CRATE.get())
@@ -161,6 +157,11 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.BLUEPETRA_STAIRS.get())
                 .add(FFBlocks.BLUEPETRA_SLAB.get())
                 .add(FFBlocks.BLUEPETRA_WALL.get())
+
+                .add(FFBlocks.PITCH_BLOCK.get())
+                .add(FFBlocks.PITCH_BRICKS.get())
+                .add(FFBlocks.PITCH_BRICK_STAIRS.get())
+                .add(FFBlocks.PITCH_BRICK_SLAB.get())
 
                 .add(FFBlocks.POLISHED_BLUEPETRA.get())
                 .add(FFBlocks.POLISHED_BLUEPETRA_STAIRS.get())
@@ -335,9 +336,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(Blocks.GRAY_STAINED_GLASS)
                 .add(Blocks.BLACK_STAINED_GLASS)
                 .add(Blocks.BROWN_STAINED_GLASS)
-                .add(FFBlocks.MURKY_ENAMELED_GLASS.get())
-                .add(FFBlocks.ROSE_ENAMELED_GLASS.get())
-                .add(FFBlocks.SILVER_ENAMELED_GLASS.get())
 
                 .addOptional(RunicLib.customid("delicate_dyes", "coral_stained_glass"))
                 .addOptional(RunicLib.customid("delicate_dyes", "umber_stained_glass"))

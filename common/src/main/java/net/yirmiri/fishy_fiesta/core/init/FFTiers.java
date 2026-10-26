@@ -13,7 +13,7 @@ import java.util.Objects;
 import java.util.function.Supplier;
 
 public enum FFTiers implements Tier {
-    STEELTIDE(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 781, 7.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY)),
+    STEELTIDE(BlockTags.INCORRECT_FOR_IRON_TOOL, 781, 7.0F, 4.0F, 17, () -> Ingredient.of(ItemStack.EMPTY)),
     ILMENITE(BlockTags.INCORRECT_FOR_STONE_TOOL, 452, 10.0F, 1.0F, 12, () -> Ingredient.of(FFItems.ILMENITE_INGOT.get()));
 
     private final TagKey<Block> inverseTag;

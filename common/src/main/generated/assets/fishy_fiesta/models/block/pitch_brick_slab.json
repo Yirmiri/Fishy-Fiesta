@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "fishy_fiesta:block/pitch_bricks",
+    "side": "fishy_fiesta:block/pitch_bricks",
+    "top": "fishy_fiesta:block/pitch_bricks"
+  }
+}

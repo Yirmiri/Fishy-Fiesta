@@ -103,6 +103,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties SOLESTITE = BlockBehaviour.Properties.ofFullCopy(Blocks.PRISMARINE).mapColor(MapColor.COLOR_ORANGE);
         public static final BlockBehaviour.Properties LANTERN = BlockBehaviour.Properties.ofFullCopy(Blocks.SEA_LANTERN);
         public static final BlockBehaviour.Properties MUCKTUFF = BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF).sound(FFSoundTypes.SOFT_ROCK);
+        public static final BlockBehaviour.Properties PITCH = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE).sound(SoundType.CORAL_BLOCK);
     }
 
     public static class ItemP {
@@ -170,7 +171,7 @@ public class FFProperties {
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .add(Attributes.MOVEMENT_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_speed"), 0.006F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
-                        .add(RLAttributes.SWIMMING_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_swimming_speed"), 0.06F,
+                        .add(RLAttributes.SWIMMING_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_swimming_speed"), 0.8F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .build());
 

@@ -1,16 +1,16 @@
-// 1.21.1	2026-10-22T23:55:41.4795085	Fishy Fiesta/Tags for minecraft:block
+// 1.21.1	2026-10-26T02:00:23.1503384	Fishy Fiesta/Tags for minecraft:block
 90e173f0ff443b77f6e8b1ec23b86e57feef69a7 data\fishy_fiesta\tags\block\water_overlay_blacklisted.json
 68d31ef19b169f5f1d646928e988fd47fa8f2bf9 data\minecraft\tags\block\coral_blocks.json
 87c73be0291fdb3194853ae696d52be1d27ea11d data\minecraft\tags\block\trapdoors.json
 4d6d21c8a6f4e74c4e774f9c31a766dfb19cd0df data\minecraft\tags\block\mineable\shovel.json
 6822d4c69139c2e71e4c1f1f07d2998412a7cf3d data\minecraft\tags\block\inside_step_sound_blocks.json
-fce9973756690680deb5fda20da614270a1affdc data\minecraft\tags\block\mineable\pickaxe.json
+f476ec2ca1873da95ef1ebf086ae71be5b94855b data\minecraft\tags\block\mineable\pickaxe.json
 984a835f12c583514b244703d6bad1afa79b3402 data\fishy_fiesta\tags\block\mattock_mineable.json
 a995356424c66d61fe677eb7c97c824a88af637d data\fishy_fiesta\tags\block\roe.json
 4b54ac76660b079da9992a3d0093e9d707736164 data\fishy_fiesta\tags\block\ilmenite_ore_replaceable.json
 db77352fc436330663fc51c8c4618e571c6cdf9f data\minecraft\tags\block\pressure_plates.json
-f9ab74226095ee4f2dd143fca362920fa7c6c5a1 data\minecraft\tags\block\mineable\axe.json
 8bf2f2df30bd7fbba1a5f7558425852866c23112 data\minecraft\tags\block\mineable\hoe.json
+f9ab74226095ee4f2dd143fca362920fa7c6c5a1 data\minecraft\tags\block\mineable\axe.json
 0baf707fd8e5c8c3a6517d495285f4f6c2270d04 data\minecraft\tags\block\doors.json
 5d64864f277a829042a8ce748e279d9af2c98f76 data\minecraft\tags\block\corals.json
 b2c5a45858ff5ee7bf1dfa1d56a903d501b0f91a data\fishy_fiesta\tags\block\ocean_ore_replaceable.json

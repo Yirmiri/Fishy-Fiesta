@@ -57,6 +57,20 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                     .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.getDyedRiverRocks(colors.getId()).get()) + "_from_dye"));
         }
 
+        polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICKS.get(), FFBlocks.PITCH_BLOCK.get());
+
+        stairBuilder(FFBlocks.PITCH_BRICK_STAIRS.get(), Ingredient.of(FFBlocks.PITCH_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.PITCH_BRICKS.get()), has(FFBlocks.PITCH_BRICKS.get())).save(exporter);
+
+        slabBuilder(RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICK_SLAB.get(), Ingredient.of(FFBlocks.PITCH_BRICKS.get()))
+                .unlockedBy(getHasName(FFBlocks.PITCH_BRICKS.get()), has(FFBlocks.PITCH_BRICKS.get())).save(exporter);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICK_STAIRS.get(), FFBlocks.PITCH_BLOCK.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICK_SLAB.get(), FFBlocks.PITCH_BLOCK.get(), 2);
+
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICK_STAIRS.get(), FFBlocks.PITCH_BRICKS.get());
+        stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.PITCH_BRICK_SLAB.get(), FFBlocks.PITCH_BRICKS.get(), 2);
+
         stairBuilder(FFBlocks.BLUEPETRA_STAIRS.get(), Ingredient.of(FFBlocks.BLUEPETRA.get()))
                 .unlockedBy(getHasName(FFBlocks.BLUEPETRA.get()), has(FFBlocks.BLUEPETRA.get())).save(exporter);
 
@@ -230,10 +244,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         offerSeaGlassRecipe(exporter, FFBlocks.SILVER_SEA_GLASS.get(), FFItems.SILVER_PEARL.get());
         offerSeaGlassRecipe(exporter, FFBlocks.MURKY_SEA_GLASS.get(), FFItems.MURKY_PEARL.get());
         offerSeaGlassRecipe(exporter, FFBlocks.ROSE_SEA_GLASS.get(), FFItems.ROSE_PEARL.get());
-
-        offerEnameledGlassRecipe(exporter, FFBlocks.SILVER_ENAMELED_GLASS.get(), FFItems.SILVER_PEARL.get());
-        offerEnameledGlassRecipe(exporter, FFBlocks.MURKY_ENAMELED_GLASS.get(), FFItems.MURKY_PEARL.get());
-        offerEnameledGlassRecipe(exporter, FFBlocks.ROSE_ENAMELED_GLASS.get(), FFItems.ROSE_PEARL.get());
 
         offerKeyRecipe(exporter, FFItems.SILVER_KEY.get(), FFItems.SILVER_PEARL.get());
         offerKeyRecipe(exporter, FFItems.MURKY_KEY.get(), FFItems.MURKY_PEARL.get());
@@ -640,13 +650,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         //stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_PRISMARINE_PILLAR.get(), FFBlocks.PRISTINE_DARK_PRISMARINE.get(), 1);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_DARK_PRISMARINE.get(), FFBlocks.PRISTINE_DARK_PRISMARINE.get(), 1);
 
-//        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.DEEP_SEA_LANTERN.get(), 1)
-//                .define('#', Items.PRISMARINE_SHARD).define('@', Items.PRISMARINE_CRYSTALS).define('!', Items.BLACK_DYE)
-//                .pattern("#@#")
-//                .pattern("@!@")
-//                .pattern("#@#")
-//                .unlockedBy(getHasName(Items.PRISMARINE_SHARD), has(Items.PRISMARINE_SHARD))
-//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.DEEP_SEA_LANTERN.get())));
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.DEEP_SEA_LANTERN.get(), 1)
+                .define('#', Items.PRISMARINE_SHARD).define('@', Items.PRISMARINE_CRYSTALS).define('!', Items.BLACK_DYE)
+                .pattern("#@#")
+                .pattern("@!@")
+                .pattern("#@#")
+                .unlockedBy(getHasName(Items.PRISMARINE_SHARD), has(Items.PRISMARINE_SHARD))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.DEEP_SEA_LANTERN.get())));
 
         polished(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.SOLESTITE_TILES.get(), FFBlocks.SOLESTITE_BRICKS.get());
 
@@ -740,21 +750,21 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         //stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.DARK_SOLESTITE_PILLAR.get(), FFBlocks.PRISTINE_DARK_SOLESTITE.get(), 1);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_DARK_SOLESTITE.get(), FFBlocks.PRISTINE_DARK_SOLESTITE.get(), 1);
 
-//        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.LUA_LANTERN.get(), 1)
-//                .define('#', FFItems.SOLESTITE_SHARD.get()).define('@', FFItems.SOLESTITE_CRYSTALS.get()).define('!', Items.BLACK_DYE)
-//                .pattern("#@#")
-//                .pattern("@!@")
-//                .pattern("#@#")
-//                .unlockedBy(getHasName(FFItems.SOLESTITE_SHARD.get()), has(FFItems.SOLESTITE_SHARD.get()))
-//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.LUA_LANTERN.get())));
-//
-//        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SOL_LANTERN.get(), 1)
-//                .define('#', FFItems.SOLESTITE_SHARD.get()).define('@', FFItems.SOLESTITE_CRYSTALS.get())
-//                .pattern("#@#")
-//                .pattern("@@@")
-//                .pattern("#@#")
-//                .unlockedBy(getHasName(FFItems.SOLESTITE_SHARD.get()), has(FFItems.SOLESTITE_SHARD.get()))
-//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SOL_LANTERN.get())));
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.LUA_LANTERN.get(), 1)
+                .define('#', FFItems.SOLESTITE_SHARD.get()).define('@', FFItems.SOLESTITE_CRYSTALS.get()).define('!', Items.BLACK_DYE)
+                .pattern("#@#")
+                .pattern("@!@")
+                .pattern("#@#")
+                .unlockedBy(getHasName(FFItems.SOLESTITE_SHARD.get()), has(FFItems.SOLESTITE_SHARD.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.LUA_LANTERN.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SOL_LANTERN.get(), 1)
+                .define('#', FFItems.SOLESTITE_SHARD.get()).define('@', FFItems.SOLESTITE_CRYSTALS.get())
+                .pattern("#@#")
+                .pattern("@@@")
+                .pattern("#@#")
+                .unlockedBy(getHasName(FFItems.SOLESTITE_SHARD.get()), has(FFItems.SOLESTITE_SHARD.get()))
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SOL_LANTERN.get())));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SOLESTITE.get(), 1)
                 .define('#', FFItems.SOLESTITE_SHARD.get())
@@ -1000,16 +1010,6 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern(" # ")
                 .pattern(" # ")
                 .pattern("## ")
-                .unlockedBy(getHasName(input), has(input))
-                .save(exporter);
-    }
-
-    public void offerEnameledGlassRecipe(RecipeOutput exporter, ItemLike output, Item input) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, output, 4)
-                .define('@', Items.GLASS).define('#', input).define('!', FFItems.ILMENITE_INGOT.get())
-                .pattern("!@!")
-                .pattern("@#@")
-                .pattern("!@!")
                 .unlockedBy(getHasName(input), has(input))
                 .save(exporter);
     }

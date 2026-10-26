@@ -45,6 +45,11 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.RIVER_ROCKS.get());
         addDyedBlocks();
 
+        dropSelf(FFBlocks.PITCH_BLOCK.get());
+        dropSelf(FFBlocks.PITCH_BRICKS.get());
+        dropSelf(FFBlocks.PITCH_BRICK_STAIRS.get());
+        add(FFBlocks.PITCH_BRICK_SLAB.get(), createSlabItemTable(FFBlocks.PITCH_BRICK_SLAB.get()));
+
         dropSelf(FFBlocks.BLUEPETRA.get());
         dropSelf(FFBlocks.BLUEPETRA_STAIRS.get());
         add(FFBlocks.BLUEPETRA_SLAB.get(), createSlabItemTable(FFBlocks.BLUEPETRA_SLAB.get()));
@@ -159,10 +164,6 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.CHISELED_ILMENITE.get());
 
         dropSelf(FFBlocks.DISTURBANCE_RAIL.get());
-
-        dropSelf(FFBlocks.SILVER_ENAMELED_GLASS.get());
-        dropSelf(FFBlocks.MURKY_ENAMELED_GLASS.get());
-        dropSelf(FFBlocks.ROSE_ENAMELED_GLASS.get());
 
         dropSelf(FFBlocks.TEPID_TETRITE.get());
         dropSelf(FFBlocks.TEPID_TETRITE_STAIRS.get());

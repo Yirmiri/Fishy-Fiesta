@@ -38,6 +38,11 @@ public class FFBlocks {
     public static final Supplier<Block> FISH_PLAQUE = register("fish_plaque", () -> new FishPlaqueBlock(FFProperties.BlockP.PLAQUE), true);
     public static final Supplier<Block> DISTURBANCE_RAIL = register("disturbance_rail", () -> new DisturbanceRailBlock(FFProperties.BlockP.RAIL), true);
 
+    public static final Supplier<Block> PITCH_BLOCK = register("pitch_block", () -> new Block(FFProperties.BlockP.PITCH), true);
+    public static final Supplier<Block> PITCH_BRICKS = register("pitch_bricks", () -> new Block(FFProperties.BlockP.PITCH), true);
+    public static final Supplier<Block> PITCH_BRICK_STAIRS = register("pitch_brick_stairs", () -> new PublicStairBlock(PITCH_BRICKS.get().defaultBlockState(), FFProperties.BlockP.PITCH), true);
+    public static final Supplier<Block> PITCH_BRICK_SLAB = register("pitch_brick_slab", () -> new SlabBlock(FFProperties.BlockP.PITCH), true);
+
     //CRATES
     public static final Supplier<Block> CRATE = register("crate", () -> new CrateBlock(ItemTags.AXES, FFProperties.BlockP.CRATE), true);
     public static final Supplier<Block> MOSSY_CRATE = register("mossy_crate", () -> new OpenableCrateBlock(ItemTags.AXES, CRATE.get().defaultBlockState(), FFLootTables.MOSSY_CRATE, FFProperties.BlockP.CRATE), true);
@@ -87,9 +92,6 @@ public class FFBlocks {
     public static final Supplier<Block> SILVER_SEA_GLASS = register("silver_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
     public static final Supplier<Block> MURKY_SEA_GLASS = register("murky_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
     public static final Supplier<Block> ROSE_SEA_GLASS = register("rose_sea_glass", () -> new SeaGlassBlock(FFProperties.BlockP.SEA_GLASS), true);
-    public static final Supplier<Block> SILVER_ENAMELED_GLASS = register("silver_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
-    public static final Supplier<Block> MURKY_ENAMELED_GLASS = register("murky_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
-    public static final Supplier<Block> ROSE_ENAMELED_GLASS = register("rose_enameled_glass", () -> new EnameledGlassBlock(FFProperties.BlockP.ENAMELED_GLASS), true);
 
     //NOVAJELLY
     public static final Supplier<Block> NOVAJELLY_TORCH = register("novajelly_torch", () -> new NovajellyTorchBlock(FFProperties.BlockP.NOVAJELLY_TORCH), false);
