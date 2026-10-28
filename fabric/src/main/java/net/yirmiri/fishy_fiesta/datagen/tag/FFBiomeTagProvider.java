@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.datagen;
+package net.yirmiri.fishy_fiesta.datagen.tag;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;

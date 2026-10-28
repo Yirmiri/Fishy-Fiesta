@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.datagen;
+package net.yirmiri.fishy_fiesta.datagen.tag;
 
 import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -402,6 +402,11 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendUnderwaterSoil() {
         getOrCreateTagBuilder(FFTags.BlockT.UNDERWATER_SOIL)
                 .addOptionalTag(BlockTags.DIRT)
+                .addOptionalTag(BlockTags.SAND)
+                .add(Blocks.GRAVEL)
+                .add(Blocks.CLAY)
+                .add(Blocks.MUD)
+                .add(Blocks.MUDDY_MANGROVE_ROOTS)
                 .add(FFBlocks.GHOSTWEAVE.get())
         ;
     }

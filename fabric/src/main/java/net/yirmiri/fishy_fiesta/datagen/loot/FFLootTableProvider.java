@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.datagen;
+package net.yirmiri.fishy_fiesta.datagen.loot;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
@@ -247,6 +247,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         
         add(FFBlocks.GHOSTWEAVE.get(), block -> createSingleItemTableWithSilkTouch(block, FFBlocks.COLD_THERMOSLATE.get()));
         dropSelf(FFBlocks.GHOSTWEEDS.get());
+
+        dropSelf(FFBlocks.VIOLA_BELLS.get());
 
         dropSelf(FFBlocks.SOLESTITE.get());
         dropSelf(FFBlocks.SOLESTITE_STAIRS.get());

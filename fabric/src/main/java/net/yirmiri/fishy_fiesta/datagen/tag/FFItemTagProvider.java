@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.datagen;
+package net.yirmiri.fishy_fiesta.datagen.tag;
 
 import net.azurune.runiclib.RunicLib;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -55,6 +55,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendHeadArmorEnchantable();
         appendCatFood();
         appendOcelotFood();
+        appendSmallFlowers();
     }
 
     private void appendFishes() {
@@ -208,6 +209,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.DECORATED_POT_SHERDS)
                 .add(FFItems.WAVETIDE_POTTERY_SHERD.get())
                 .add(FFItems.CELESTIAL_POTTERY_SHERD.get())
+        ;
+    }
+
+    private void appendSmallFlowers() {
+        getOrCreateTagBuilder(ItemTags.SMALL_FLOWERS)
+                .add(FFBlocks.VIOLA_BELLS.get().asItem())
         ;
     }
 

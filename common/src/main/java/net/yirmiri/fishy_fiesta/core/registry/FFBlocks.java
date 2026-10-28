@@ -5,6 +5,7 @@ import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.util.ColorRGBA;
 import net.minecraft.util.valueproviders.ConstantInt;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.*;
@@ -177,6 +178,9 @@ public class FFBlocks {
     public static final Supplier<Block> DARK_PRISMARINE_PILLAR = register("dark_prismarine_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.SOLESTITE), true);
 
     public static final Supplier<Block> DEEP_SEA_LANTERN = register("deep_sea_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
+
+    //NATURAL
+    public static final Supplier<Block> VIOLA_BELLS = register("viola_bells", () -> new UnderwaterFlowerBlock(MobEffects.WATER_BREATHING, 7, true, FFProperties.BlockP.UNDERWATER_FLOWER), true);
 
     //DEEP END
     public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);

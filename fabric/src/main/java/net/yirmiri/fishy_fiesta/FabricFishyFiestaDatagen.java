@@ -6,6 +6,14 @@ import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
 import net.yirmiri.fishy_fiesta.datagen.*;
+import net.yirmiri.fishy_fiesta.datagen.loot.FFCrateLootProvider;
+import net.yirmiri.fishy_fiesta.datagen.loot.FFEntityLootTableProvider;
+import net.yirmiri.fishy_fiesta.datagen.loot.FFFishingLootProvider;
+import net.yirmiri.fishy_fiesta.datagen.loot.FFLootTableProvider;
+import net.yirmiri.fishy_fiesta.datagen.tag.FFBiomeTagProvider;
+import net.yirmiri.fishy_fiesta.datagen.tag.FFBlockTagProvider;
+import net.yirmiri.fishy_fiesta.datagen.tag.FFEntityTypeTagProvider;
+import net.yirmiri.fishy_fiesta.datagen.tag.FFItemTagProvider;
 
 public class FabricFishyFiestaDatagen implements DataGeneratorEntrypoint {
     @Override

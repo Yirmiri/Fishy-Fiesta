@@ -880,6 +880,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .pattern("###")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_SCAFFOLDING.get())));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.MAGENTA_DYE, 1).group("magenta_dye")
+                .requires(FFBlocks.VIOLA_BELLS.get().asItem()).unlockedBy(getHasName(FFBlocks.VIOLA_BELLS.get().asItem()), has(FFBlocks.VIOLA_BELLS.get().asItem())).save(exporter);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

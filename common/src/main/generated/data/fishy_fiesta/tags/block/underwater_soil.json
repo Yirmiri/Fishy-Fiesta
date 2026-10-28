@@ -4,6 +4,14 @@
       "id": "#minecraft:dirt",
       "required": false
     },
+    {
+      "id": "#minecraft:sand",
+      "required": false
+    },
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
     "fishy_fiesta:ghostweave"
   ]
 }
