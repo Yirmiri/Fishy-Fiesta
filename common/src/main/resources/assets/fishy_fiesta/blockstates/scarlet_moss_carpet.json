@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "overlay=true": {
+      "model": "fishy_fiesta:block/scarlet_moss_carpet_overlay"
+    },
+    "overlay=false": {
+      "model": "fishy_fiesta:block/scarlet_moss_carpet"
+    }
+  }
+}

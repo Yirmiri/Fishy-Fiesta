@@ -1,17 +1,13 @@
 {
   "values": [
     {
-      "id": "#minecraft:dirt",
+      "id": "#minecraft:lush_ground_replaceable",
       "required": false
     },
     {
       "id": "#minecraft:sand",
       "required": false
     },
-    "minecraft:gravel",
-    "minecraft:clay",
-    "minecraft:mud",
-    "minecraft:muddy_mangrove_roots",
     "fishy_fiesta:ghostweave"
   ]
 }

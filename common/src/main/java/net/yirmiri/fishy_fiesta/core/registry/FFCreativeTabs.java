@@ -320,8 +320,16 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.STORMY_CLOUD_BLOCK.get());
 
                         //NATURAL
+                        entry.accept(FFBlocks.SCARLET_ROTALA.get());
+                        entry.accept(FFBlocks.BROMELIAD.get());
                         entry.accept(FFBlocks.VIOLA_BELLS.get());
 
+                        //SCARLET SHALLOWS
+                        entry.accept(FFBlocks.SCARLET_MOSS_BLOCK.get());
+                        entry.accept(FFBlocks.SCARLET_MOSS_CARPET.get());
+                        entry.accept(FFBlocks.SCARLET_SEAGRASS.get());
+
+                        //DEEP END
                         entry.accept(FFBlocks.GHOSTWEAVE.get());
                         entry.accept(FFBlocks.GHOSTWEEDS.get());
 

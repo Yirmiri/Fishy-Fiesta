@@ -5,12 +5,16 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.MultifaceBlock;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -249,6 +253,13 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.GHOSTWEEDS.get());
 
         dropSelf(FFBlocks.VIOLA_BELLS.get());
+        dropSelf(FFBlocks.BROMELIAD.get());
+        add(FFBlocks.SCARLET_ROTALA.get(), block -> createSinglePropConditionTable(block, DoublePlantBlock.HALF, DoubleBlockHalf.LOWER));
+
+        add(FFBlocks.SCARLET_SEAGRASS.get(), BlockLootSubProvider::createShearsOnlyDrop);
+        add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), createDoublePlantShearsDrop(FFBlocks.SCARLET_SEAGRASS.get()));
+        dropSelf(FFBlocks.SCARLET_MOSS_BLOCK.get());
+        dropSelf(FFBlocks.SCARLET_MOSS_CARPET.get());
 
         dropSelf(FFBlocks.SOLESTITE.get());
         dropSelf(FFBlocks.SOLESTITE_STAIRS.get());

@@ -216,6 +216,11 @@ public class FFModelProvider extends FabricModelProvider {
 
         generator.createTrivialCube(FFBlocks.SOL_LANTERN.get());
         generator.createTrivialCube(FFBlocks.LUA_LANTERN.get());
+
+        generator.createDoublePlant(FFBlocks.SCARLET_ROTALA.get(), BlockModelGenerators.TintState.NOT_TINTED);
+        generator.createTrivialCube(FFBlocks.SCARLET_MOSS_BLOCK.get());
+        generator.createCrossBlockWithDefaultItem(FFBlocks.SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
+        generator.createDoublePlant(FFBlocks.TALL_SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
     }
 
     @Override

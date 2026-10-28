@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "fishy_fiesta:block/scarlet_moss_block"
+  }
+}

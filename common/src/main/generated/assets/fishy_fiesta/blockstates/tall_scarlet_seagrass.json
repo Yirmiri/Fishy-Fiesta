@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "fishy_fiesta:block/tall_scarlet_seagrass_bottom"
+    },
+    "half=upper": {
+      "model": "fishy_fiesta:block/tall_scarlet_seagrass_top"
+    }
+  }
+}

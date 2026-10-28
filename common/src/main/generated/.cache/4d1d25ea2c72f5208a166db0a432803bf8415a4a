@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-28T13:24:04.0023331	Fishy Fiesta/Tags for minecraft:item
+// 1.21.1	2026-10-28T18:12:36.4088827	Fishy Fiesta/Tags for minecraft:item
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\item\enchantable\head_armor.json
 c77ce5b6db1fd96848635a56ae0406b38151c6cd data\minecraft\tags\item\arrows.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\item\chest_armor.json
@@ -12,6 +12,7 @@ c77ce5b6db1fd96848635a56ae0406b38151c6cd data\minecraft\tags\item\arrows.json
 d98b5768afd366703b68967a7360797b993770fb data\fishy_fiesta\tags\item\pearls.json
 a31313e4990999c85adfbac72e1d2f8edd5444f0 data\minecraft\tags\item\swords.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\item\enchantable\leg_armor.json
+10270634e71ee776eab6b54f461b14a0528cce95 data\minecraft\tags\item\small_flowers.json
 dc7a8d9005a76fef7c02beeece0c15d5cbddb201 data\minecraft\tags\item\pickaxes.json
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\foot_armor.json
 4f10a0540bb640de2fc35f1a939a2c26070bba54 data\minecraft\tags\item\axes.json
@@ -27,6 +28,7 @@ b601690591be864f25cce7893d0e33692b7851e5 data\fishy_fiesta\tags\item\filled_ilme
 7000ed1fb8bd794dce40d94fdeab995444564cea data\minecraft\tags\item\enchantable\armor.json
 f4c9d89792c50d395c23141294867301fe794c37 data\fishy_fiesta\tags\item\rusty_crate_keys.json
 264c9b224d9ccdbf6d7a74e34feee683a45c9281 data\minecraft\tags\item\hoes.json
+97604cb5bf4201a80a8f42083857eb130ad9caa9 data\minecraft\tags\item\tall_flowers.json
 5929c6b68c2cad44ef6595d438964c53d08bb2b1 data\fishy_fiesta\tags\item\fishing_hooks.json
 b848bdddc8a70b0261d61c91fa8d540683475d5a data\minecraft\tags\item\fishes.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\item\enchantable\chest_armor.json

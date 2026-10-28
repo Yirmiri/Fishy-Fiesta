@@ -12,6 +12,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
+import net.yirmiri.fishy_fiesta.common.block.PublicSeagrassBlock;
 import net.yirmiri.fishy_fiesta.common.block.angling_table.AnglingTableBlock;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFBlockSets;
@@ -181,6 +182,14 @@ public class FFBlocks {
 
     //NATURAL
     public static final Supplier<Block> VIOLA_BELLS = register("viola_bells", () -> new UnderwaterFlowerBlock(MobEffects.WATER_BREATHING, 7, true, FFProperties.BlockP.UNDERWATER_FLOWER), true);
+    public static final Supplier<Block> BROMELIAD = register("bromeliad", () -> new UnderwaterFlowerBlock(MobEffects.POISON, 5, true, FFProperties.BlockP.UNDERWATER_FLOWER_ROOT), true);
+    public static final Supplier<Block> SCARLET_ROTALA = register("scarlet_rotala", () -> new UnderwaterTallFlowerBlock(FFProperties.BlockP.UNDERWATER_FLOWER), true);
+
+    //SCARLET SHALLOWS
+    public static final Supplier<Block> SCARLET_MOSS_BLOCK = register("scarlet_moss_block", () -> new ScarletMossBlock(FFProperties.BlockP.MOSS), true);
+    public static final Supplier<Block> SCARLET_MOSS_CARPET = register("scarlet_moss_carpet", () -> new ScarletMossCarpetBlock(FFProperties.BlockP.MOSS), true);
+    public static final Supplier<Block> TALL_SCARLET_SEAGRASS = register("tall_scarlet_seagrass", () -> new TallScarletSeagrassBlock(FFProperties.BlockP.TALL_SEAGRASS), false);
+    public static final Supplier<Block> SCARLET_SEAGRASS = register("scarlet_seagrass", () -> new PublicSeagrassBlock(TALL_SCARLET_SEAGRASS.get(), FFProperties.BlockP.SEAGRASS), true);
 
     //DEEP END
     public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);

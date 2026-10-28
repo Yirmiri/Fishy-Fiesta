@@ -325,6 +325,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PITCH_BRICK_SLAB.get(), "Pitch Brick Slab");
         build.add(FFBlocks.GHOSTWEEDS.get(), "Ghostweeds");
         build.add(FFBlocks.VIOLA_BELLS.get(), "Viola Bells");
+        build.add(FFBlocks.BROMELIAD.get(), "Bromeliad");
+        build.add(FFBlocks.SCARLET_ROTALA.get(), "Scarlet Rotala");
+        build.add(FFBlocks.SCARLET_SEAGRASS.get(), "Scarlet Seagrass");
+        build.add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), "Tall Scarlet Seagrass");
+        build.add(FFBlocks.SCARLET_MOSS_BLOCK.get(), "Scarlet Moss Block");
+        build.add(FFBlocks.SCARLET_MOSS_CARPET.get(), "Scarlet Moss Carpet");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");

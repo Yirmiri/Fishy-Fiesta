@@ -56,6 +56,7 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
         appendCatFood();
         appendOcelotFood();
         appendSmallFlowers();
+        appendTallFlowers();
     }
 
     private void appendFishes() {
@@ -215,6 +216,13 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
     private void appendSmallFlowers() {
         getOrCreateTagBuilder(ItemTags.SMALL_FLOWERS)
                 .add(FFBlocks.VIOLA_BELLS.get().asItem())
+                .add(FFBlocks.BROMELIAD.get().asItem())
+        ;
+    }
+
+    private void appendTallFlowers() {
+        getOrCreateTagBuilder(ItemTags.TALL_FLOWERS)
+                .add(FFBlocks.SCARLET_ROTALA.get().asItem())
         ;
     }
 

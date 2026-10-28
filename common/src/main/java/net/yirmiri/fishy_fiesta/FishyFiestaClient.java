@@ -89,6 +89,10 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.NOVAJELLY_CANDLE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.GHOSTWEEDS.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.VIOLA_BELLS.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.BROMELIAD.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_ROTALA.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_SEAGRASS.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.TALL_SCARLET_SEAGRASS.get(), RenderType.cutout());
 
         //TRANSLUCENT
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SILVER_SEA_GLASS.get(), RenderType.translucent());
@@ -96,5 +100,6 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.ROSE_SEA_GLASS.get(), RenderType.translucent());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.NOVAJELLY_TORCH.get(), RenderType.translucent());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.WALL_NOVAJELLY_TORCH.get(), RenderType.translucent());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_MOSS_CARPET.get(), RenderType.translucent());
     }
 }
