@@ -9,11 +9,11 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 
 public class GhostweaveBlock extends DirectionalBlock {
-    public static final MapCodec<ShockerBlock> CODEC = simpleCodec(ShockerBlock::new);
+    public static final MapCodec<GhostweaveBlock> CODEC = simpleCodec(GhostweaveBlock::new);
 
     public GhostweaveBlock(Properties properties) {
         super(properties);
-        this.registerDefaultState(this.getStateDefinition().any()
+        registerDefaultState(getStateDefinition().any()
                 .setValue(FACING, Direction.UP)
         );
     }
@@ -23,10 +23,10 @@ public class GhostweaveBlock extends DirectionalBlock {
         return CODEC;
     }
 
-//    @Override //todo add rotation
-//    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-//        return super.getStateForPlacement(ctx).setValue(FACING, ctx.getNearestLookingDirection().getOpposite());
-//    }
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+        return super.getStateForPlacement(ctx).setValue(FACING, ctx.getNearestLookingDirection().getOpposite());
+    }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
@@ -34,4 +34,3 @@ public class GhostweaveBlock extends DirectionalBlock {
         super.createBlockStateDefinition(builder);
     }
 }
-//todo allow vegetation probably

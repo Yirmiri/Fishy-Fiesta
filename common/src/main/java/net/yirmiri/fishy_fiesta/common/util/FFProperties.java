@@ -101,6 +101,9 @@ public class FFProperties {
         public static final BlockBehaviour.Properties LANTERN = BlockBehaviour.Properties.ofFullCopy(Blocks.SEA_LANTERN);
         public static final BlockBehaviour.Properties MUCKTUFF = BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF).sound(FFSoundTypes.SOFT_ROCK);
         public static final BlockBehaviour.Properties PITCH = BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE).sound(SoundType.CORAL_BLOCK);
+
+        //PLANTS
+        public static final BlockBehaviour.Properties GHOSTWEEDS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).sound(SoundType.ROOTS).offsetType(BlockBehaviour.OffsetType.XZ);
     }
 
     public static class ItemP {

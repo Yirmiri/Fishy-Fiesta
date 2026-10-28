@@ -323,6 +323,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PITCH_BRICKS.get(), "Pitch Bricks");
         build.add(FFBlocks.PITCH_BRICK_STAIRS.get(), "Pitch Brick Stairs");
         build.add(FFBlocks.PITCH_BRICK_SLAB.get(), "Pitch Brick Slab");
+        build.add(FFBlocks.GHOSTWEEDS.get(), "Ghostweeds");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");

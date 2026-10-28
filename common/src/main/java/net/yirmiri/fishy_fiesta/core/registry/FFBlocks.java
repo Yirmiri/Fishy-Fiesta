@@ -180,6 +180,7 @@ public class FFBlocks {
 
     //DEEP END
     public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);
+    public static final Supplier<Block> GHOSTWEEDS = register("ghostweeds", () -> new GhostweedsBlock(FFProperties.BlockP.GHOSTWEEDS), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);

@@ -246,6 +246,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
                 .apply(LimitCount.limitCount(IntRange.range(1, 5))))));
         
         add(FFBlocks.GHOSTWEAVE.get(), block -> createSingleItemTableWithSilkTouch(block, FFBlocks.COLD_THERMOSLATE.get()));
+        dropSelf(FFBlocks.GHOSTWEEDS.get());
 
         dropSelf(FFBlocks.SOLESTITE.get());
         dropSelf(FFBlocks.SOLESTITE_STAIRS.get());

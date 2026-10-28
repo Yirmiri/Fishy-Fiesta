@@ -1,22 +1,29 @@
 {
   "variants": {
-    "facing=east": {
-      "model": "fishy_fiesta:block/ghostweave"
-    },
-    "facing=north": {
-      "model": "fishy_fiesta:block/ghostweave"
-    },
-    "facing=south": {
-      "model": "fishy_fiesta:block/ghostweave"
-    },
-    "facing=west": {
-      "model": "fishy_fiesta:block/ghostweave"
-    },
     "facing=up": {
       "model": "fishy_fiesta:block/ghostweave"
     },
     "facing=down": {
-      "model": "fishy_fiesta:block/ghostweave"
+      "model": "fishy_fiesta:block/ghostweave",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "fishy_fiesta:block/ghostweave",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "fishy_fiesta:block/ghostweave",
+      "x": 270
+    },
+    "facing=east": {
+      "model": "fishy_fiesta:block/ghostweave",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "fishy_fiesta:block/ghostweave",
+      "x": 90,
+      "y": 270
     }
   }
 }

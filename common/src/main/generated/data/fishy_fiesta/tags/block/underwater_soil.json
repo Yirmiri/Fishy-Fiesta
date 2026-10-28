@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#minecraft:dirt",
+      "required": false
+    },
+    "fishy_fiesta:ghostweave"
+  ]
+}

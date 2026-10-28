@@ -18,6 +18,7 @@ public class FFTags {
         public static final TagKey<Block> OCEAN_ORE_REPLACEABLE = create("ocean_ore_replaceable");
         public static final TagKey<Block> MATTOCK_MINEABLE = create("mattock_mineable");
         public static final TagKey<Block> WATER_OVERLAY_BLACKLISTED = create("water_overlay_blacklisted");
+        public static final TagKey<Block> UNDERWATER_SOIL = create("underwater_soil");
 
         private static TagKey<Block> create(String id) {
             return TagKey.create(Registries.BLOCK, RunicLib.customid(FishyFiesta.MOD_ID, id));

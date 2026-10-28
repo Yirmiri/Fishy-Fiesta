@@ -43,6 +43,7 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendOceanOreReplaceable();
         appendMineableWithMattock();
         appendWaterOverlayBlacklisted();
+        appendUnderwaterSoil();
     }
 
     private void appendMineableWithPickaxe() {
@@ -395,6 +396,13 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendMineableWithHoe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
                 .add(FFBlocks.PUFFER_BLOCK.get())
+        ;
+    }
+
+    private void appendUnderwaterSoil() {
+        getOrCreateTagBuilder(FFTags.BlockT.UNDERWATER_SOIL)
+                .addOptionalTag(BlockTags.DIRT)
+                .add(FFBlocks.GHOSTWEAVE.get())
         ;
     }
 

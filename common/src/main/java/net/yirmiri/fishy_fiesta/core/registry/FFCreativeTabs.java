@@ -51,6 +51,8 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.STEELTIDE_MATTOCK.get());
                         entry.accept(FFItems.CROWN.get());
 
+                        entry.accept(FFItems.MUSIC_DISC_CHA.get());
+
                         entry.accept(FFItems.VENTO_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.ANCHOR_MOLDING_TEMPLATE.get());
@@ -307,9 +309,6 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());
 
-                        //MUSIC DISC
-                        entry.accept(FFItems.MUSIC_DISC_CHA.get());
-
                         entry.accept(FFBlocks.BARNACLES.get());
                         entry.accept(FFBlocks.DUNE_SAND.get());
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
@@ -318,6 +317,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLOUD_BLOCK.get());
                         entry.accept(FFBlocks.RAINY_CLOUD_BLOCK.get());
                         entry.accept(FFBlocks.STORMY_CLOUD_BLOCK.get());
+
+                        //NATURAL
+                        entry.accept(FFBlocks.GHOSTWEAVE.get());
+                        entry.accept(FFBlocks.GHOSTWEEDS.get());
 
                         entry.accept(FFBlocks.PITCH_BLOCK.get());
                         entry.accept(FFBlocks.PITCH_BRICKS.get());
@@ -341,7 +344,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_SLAB.get());
                         entry.accept(FFBlocks.BLUEPETRA_BRICK_WALL.get());
 
-                        //THERMALSLATE
+                        //THERMOSLATE
                         entry.accept(FFBlocks.COLD_THERMOSLATE.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_STAIRS.get());
                         entry.accept(FFBlocks.COLD_THERMOSLATE_SLAB.get());
