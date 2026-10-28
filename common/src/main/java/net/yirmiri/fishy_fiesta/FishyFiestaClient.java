@@ -93,6 +93,8 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_ROTALA.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_SEAGRASS.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.TALL_SCARLET_SEAGRASS.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_KELP.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.SCARLET_KELP_PLANT.get(), RenderType.cutout());
 
         //TRANSLUCENT
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SILVER_SEA_GLASS.get(), RenderType.translucent());

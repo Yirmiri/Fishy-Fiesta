@@ -260,6 +260,8 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), createDoublePlantShearsDrop(FFBlocks.SCARLET_SEAGRASS.get()));
         dropSelf(FFBlocks.SCARLET_MOSS_BLOCK.get());
         dropSelf(FFBlocks.SCARLET_MOSS_CARPET.get());
+        dropSelf(FFBlocks.SCARLET_KELP.get());
+        dropOther(FFBlocks.SCARLET_KELP_PLANT.get(), FFBlocks.SCARLET_KELP.get());
 
         dropSelf(FFBlocks.SOLESTITE.get());
         dropSelf(FFBlocks.SOLESTITE_STAIRS.get());

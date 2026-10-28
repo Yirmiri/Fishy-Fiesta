@@ -12,7 +12,9 @@ import net.minecraft.data.models.blockstates.VariantProperties;
 import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -221,6 +223,9 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.SCARLET_MOSS_BLOCK.get());
         generator.createCrossBlockWithDefaultItem(FFBlocks.SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
         generator.createDoublePlant(FFBlocks.TALL_SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
+
+        generator.createGrowingPlant(FFBlocks.SCARLET_KELP.get(), FFBlocks.SCARLET_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
+        generator.skipAutoItemBlock(FFBlocks.SCARLET_KELP_PLANT.get());
     }
 
     @Override
@@ -422,6 +427,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.AMBIENCE_DISC_SIREN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_CHA.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_PROPEL.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

@@ -328,6 +328,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SCARLET_MOSS_BLOCK.get());
                         entry.accept(FFBlocks.SCARLET_MOSS_CARPET.get());
                         entry.accept(FFBlocks.SCARLET_SEAGRASS.get());
+                        entry.accept(FFBlocks.SCARLET_KELP.get());
 
                         //DEEP END
                         entry.accept(FFBlocks.GHOSTWEAVE.get());
