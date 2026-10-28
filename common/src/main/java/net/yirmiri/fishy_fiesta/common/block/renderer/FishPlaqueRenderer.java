@@ -355,6 +355,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                     model.renderToBuffer(poseStack, consumer, light, overlay);
                 }
         ));
+
         //ZEUS FOR SOME REASON IDK
         //map.put(FishPlaqueRenderable.basicNames[21], new FishRenderAction<>(
         //        List.of(new StratuspawnModel<>(context.bakeLayer(FFModelLayers.SLIMEFISH))), // TODO: CHANGE RENDERLAYER

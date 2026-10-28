@@ -3,6 +3,6 @@
   "description": {
     "translate": "item.fishy_fiesta.music_disc_cha.desc"
   },
-  "length_in_seconds": 148.0,
+  "length_in_seconds": 250.0,
   "sound_event": "fishy_fiesta:cha"
 }

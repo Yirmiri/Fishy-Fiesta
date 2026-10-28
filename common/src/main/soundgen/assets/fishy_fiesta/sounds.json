@@ -265,6 +265,11 @@
       "fishy_fiesta:music/biome/siren"
     ]
   },
+  "propel": {
+    "sounds": [
+      "fishy_fiesta:music/jukebox/propel"
+    ]
+  },
   "siren_mono": {
     "sounds": [
       "fishy_fiesta:music/jukebox/siren_mono"

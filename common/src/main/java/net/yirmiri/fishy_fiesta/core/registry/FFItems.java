@@ -39,6 +39,7 @@ public class FFItems {
 
     //DISCS
     public static final Supplier<Item> MUSIC_DISC_CHA = register("music_disc_cha", () -> new Item(FFProperties.ItemP.CHA_MUSIC_DISC));
+    public static final Supplier<Item> MUSIC_DISC_PROPEL = register("music_disc_propel", () -> new Item(FFProperties.ItemP.PROPEL_MUSIC_DISC));
     public static final Supplier<Item> AMBIENCE_DISC_SIREN = register("ambience_disc_siren", () -> new Item(FFProperties.ItemP.SIREN_AMBIENCE_DISC));
 
     //ILMENITE
