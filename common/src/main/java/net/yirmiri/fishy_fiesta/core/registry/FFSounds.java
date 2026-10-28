@@ -15,6 +15,8 @@ import java.util.function.Supplier;
 
 public class FFSounds {
     //JUKEBOX MUSIC
+    public static final Holder<SoundEvent> CHA = register("cha");
+    public static final ResourceKey<JukeboxSong> CHA_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "cha"));
     public static final Holder<SoundEvent> AMBIENCE_SIREN = register("siren_mono");
     public static final ResourceKey<JukeboxSong> AMBIENCE_SIREN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "siren"));
 

@@ -189,6 +189,11 @@
       "fishy_fiesta:entity/zeus/boom2"
     ]
   },
+  "cha": {
+    "sounds": [
+      "fishy_fiesta:music/jukebox/cha"
+    ]
+  },
   "dr_zeus_misc": {
     "sounds": [
       "fishy_fiesta:entity/zeus/bleh",

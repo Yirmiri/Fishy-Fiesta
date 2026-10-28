@@ -1,7 +1,7 @@
 {
   "comparator_output": 9,
   "description": {
-    "translate": "item.fishy_fiesta.music_disc_siren.desc"
+    "translate": "item.fishy_fiesta.ambience_disc_siren.desc"
   },
   "length_in_seconds": 161.0,
   "sound_event": "fishy_fiesta:siren_mono"

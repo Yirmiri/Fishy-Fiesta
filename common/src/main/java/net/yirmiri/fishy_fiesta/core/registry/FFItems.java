@@ -38,7 +38,8 @@ public class FFItems {
     public static final Supplier<Item> SOLESTITE_CRYSTALS = register("solestite_crystals", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //DISCS
-    public static final Supplier<Item> SIREN_AMBIENCE_DISC = register("siren_ambience_disc", () -> new Item(FFProperties.ItemP.SIREN_AMBIENCE_DISC));
+    public static final Supplier<Item> MUSIC_DISC_CHA = register("music_disc_cha", () -> new Item(FFProperties.ItemP.CHA_MUSIC_DISC));
+    public static final Supplier<Item> AMBIENCE_DISC_SIREN = register("ambience_disc_siren", () -> new Item(FFProperties.ItemP.SIREN_AMBIENCE_DISC));
 
     //ILMENITE
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));

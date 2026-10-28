@@ -116,6 +116,7 @@ public class FFProperties {
         public static final Item.Properties FIRE_RESISTANT = new Item.Properties().fireResistant();
 
         //DISCS
+        public static final Item.Properties CHA_MUSIC_DISC = new Item.Properties().jukeboxPlayable(FFSounds.CHA_KEY).rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties SIREN_AMBIENCE_DISC = new Item.Properties().jukeboxPlayable(FFSounds.AMBIENCE_SIREN_KEY).rarity(Rarity.EPIC).stacksTo(1);
 
         //TOOLS

@@ -414,7 +414,8 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.RED_HERRING_SPAWN_EGG.get(),
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFBlocks.RED_HERRING_ROE.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.SIREN_AMBIENCE_DISC.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.AMBIENCE_DISC_SIREN.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MUSIC_DISC_CHA.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

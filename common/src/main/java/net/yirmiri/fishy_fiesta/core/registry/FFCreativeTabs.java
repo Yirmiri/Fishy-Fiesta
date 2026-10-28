@@ -307,6 +307,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CLAM.get());
                         entry.accept(FFItems.COOKED_ROE.get());
 
+                        //MUSIC DISC
+                        entry.accept(FFItems.MUSIC_DISC_CHA.get());
+
                         entry.accept(FFBlocks.BARNACLES.get());
                         entry.accept(FFBlocks.DUNE_SAND.get());
                         entry.accept(FFBlocks.DUNE_SAND_LAYER.get());
@@ -580,7 +583,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.getDyedRiverRocks(DyeColor.PINK.getId()).get());
 
                         //CREATIVE
-                        entry.accept(FFItems.SIREN_AMBIENCE_DISC.get());
+                        entry.accept(FFItems.AMBIENCE_DISC_SIREN.get());
 
                         //POTIONS
                         entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));
