@@ -31,7 +31,7 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
         this.left_fin = root.getChild("left_fin");
         this.right_fin = root.getChild("right_fin");
         this.head = root.getChild("head");
-        this.mouth = root.getChild("mouth");
+        this.mouth = this.head.getChild("mouth");
     }
     
     public static LayerDefinition createBodyLayer() {
@@ -54,7 +54,7 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
 
         PartDefinition head = PartDefinition.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 21).addBox(-1.5F, -2.5F, -2.0F, 3.0F, 5.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 19.5F, -9.0F));
 
-        PartDefinition mouth = PartDefinition.addOrReplaceChild("mouth", CubeListBuilder.create().texOffs(14, 25).addBox(-1.5F, -4.0F, -1.0F, 3.0F, 4.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, 22.0F, -11.0F, 0.2618F, 0.0F, 0.0F));
+        PartDefinition mouth = head.addOrReplaceChild("mouth", CubeListBuilder.create().texOffs(14, 25).addBox(-1.5F, -4.0F, -1.0F, 3.0F, 4.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, 2.5F, -2.0F, 0.2618F, 0.0F, 0.0F));
         return LayerDefinition.create(MeshDefinition, 64, 64);
     }
 
@@ -82,5 +82,30 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float headmove = (Mth.sin(ageInTicks * 0.2F) + 1.0F) * 0.5F;
+            this.head.yRot = 0.0F - (0.8F * headmove);
+            this.head.x = 0.0F + (1.2F * headmove);
+
+            this.tail.yRot = 0.0F + 0.15F * Mth.sin(ageInTicks * 0.5F);
+            this.tail_fin.yRot = 0.0F + 0.15F * Mth.sin(ageInTicks * 0.5F);
+
+            this.mouth.xRot = 0.4F + 0.2F * Mth.sin(ageInTicks * 0.5F);
+
+            this.left_fin.zRot = 0.9F + 0.4F * Mth.sin(ageInTicks * 0.25F);
+            this.right_fin.zRot = -0.9F - 0.4F * Mth.sin(ageInTicks * 0.25F);
+        }
+        else {
+            this.head.x = 0.0F;
+            this.head.yRot = 0.0F;
+
+            this.tail.yRot = 0.0F;
+            this.tail_fin.yRot = 0.0F;
+
+            this.mouth.xRot = 0.2618F;
+
+            this.left_fin.zRot = 0.7854F;
+            this.right_fin.zRot = -0.7854F;
+        }
     }
 }
