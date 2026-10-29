@@ -105,7 +105,7 @@ public class FFProperties {
         //PLANTS
         public static final BlockBehaviour.Properties UNDERWATER_FLOWER = BlockBehaviour.Properties.ofFullCopy(Blocks.POPPY).offsetType(BlockBehaviour.OffsetType.XZ);
         public static final BlockBehaviour.Properties UNDERWATER_FLOWER_ROOT = BlockBehaviour.Properties.ofFullCopy(Blocks.POPPY).sound(SoundType.ROOTS).offsetType(BlockBehaviour.OffsetType.XZ);
-        public static final BlockBehaviour.Properties GHOSTWEEDS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).sound(SoundType.ROOTS).offsetType(BlockBehaviour.OffsetType.XZ);
+        public static final BlockBehaviour.Properties GHOSTWEEDS = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS).sound(SoundType.ROOTS);
         public static final BlockBehaviour.Properties SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.SEAGRASS);
         public static final BlockBehaviour.Properties TALL_SEAGRASS = BlockBehaviour.Properties.ofFullCopy(Blocks.TALL_SEAGRASS);
         public static final BlockBehaviour.Properties MOSS = BlockBehaviour.Properties.ofFullCopy(Blocks.MOSS_BLOCK);
