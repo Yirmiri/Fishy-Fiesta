@@ -18,14 +18,23 @@ public class PuffBigModelMixin implements FishPlaqueRenderable {
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
         if (doingTheGriddy) {
-            this.root.xRot = 0.0F + 0.025F * Mth.sin(ageInTicks * 0.25F);
-            this.root.yRot = 0.0F + 0.2F * Mth.sin(ageInTicks * 0.5F);
-            this.rightBlueFin.zRot = -0.2F + 0.4F * Mth.sin(ageInTicks * 0.5F);
-            this.leftBlueFin.zRot = 0.2F - 0.4F * Mth.sin(ageInTicks * 0.5F);
+            float mth = Mth.sin(ageInTicks * 0.5F);
+            float sq = 0.1F * mth;
+
+            this.root.y = 0.0F + (mth * 1.7F);
+            this.root.xScale = 1.0F - sq;
+            this.root.yScale = 1.0F - sq;
+            this.root.zScale = 1.0F - sq;
+
+            this.rightBlueFin.zRot = -0.2F + 0.4F * mth;
+            this.leftBlueFin.zRot = 0.2F - 0.4F * mth;
         }
         else {
-            this.root.xRot = 0.0F;
-            this.root.yRot = 0.0F;
+            this.root.y = 0.0F;
+            this.root.xScale = 1.0F;
+            this.root.yScale = 1.0F;
+            this.root.zScale = 1.0F;
+
             this.rightBlueFin.zRot = 0.2F;
             this.leftBlueFin.zRot = -0.2F;
         }

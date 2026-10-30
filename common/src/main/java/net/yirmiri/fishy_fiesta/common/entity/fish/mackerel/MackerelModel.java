@@ -13,10 +13,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 public class MackerelModel<T extends MackerelEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;
     private final ModelPart tailFin;
+    private final ModelPart leftFin;
+    private final ModelPart rightFin;
 
     public MackerelModel(ModelPart root) {
         this.root = root;
         this.tailFin = root.getChild("tail_fin");
+        this.leftFin = root.getChild("left_fin");
+        this.rightFin = root.getChild("right_fin");
     }
 
     public static LayerDefinition createBodyLayer() {
@@ -66,14 +70,20 @@ public class MackerelModel<T extends MackerelEntity> extends EntityModel<T> impl
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
         if (doingTheGriddy) {
-            this.tailFin.yRot = 1.0F * 0.45F * Mth.sin(0.6F * ageInTicks);
-            this.root.yRot =  0.2F * 0.45F * Mth.sin(0.6F * ageInTicks);
-            this.root.xRot =  0.05F * 0.45F * Mth.sin(0.6F * ageInTicks);
+            float mth = Mth.sin(0.6F * ageInTicks);
+
+            this.tailFin.yRot = 1.0F * 0.45F * mth;
+            this.leftFin.zRot = -0.75F + (0.25F * mth);
+            this.rightFin.zRot = 0.75F - (0.25F * mth);
+            //this.root.yRot =  0.2F * 0.45F * mth;
+            //this.root.xRot =  0.05F * 0.45F * mth;
         }
         else {
-            this.tailFin.yRot = 0;
-            this.root.yRot = 0;
-            this.root.xRot = 0;
+            this.tailFin.yRot = 0F;
+            this.leftFin.zRot = -0.5236F;
+            this.rightFin.zRot = 0.5236F;
+            //this.root.yRot = 0;
+            //this.root.xRot = 0;
         }
     }
 

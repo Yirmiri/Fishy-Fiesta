@@ -151,6 +151,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.TROPICAL_FISH_ROE.get(), "Tropical Fish Roe");
         build.add(FFBlocks.PUFFERFISH_ROE.get(), "Pufferfish Roe");
         build.add(FFBlocks.MACKEREL_ROE.get(), "Mackerel Roe");
+        build.add(FFBlocks.HERRING_ROE.get(), "Herring Roe");
+        build.add(FFBlocks.RED_HERRING_ROE.get(), "Red Herring Roe");
         build.add(FFBlocks.GOLDFISH_ROE.get(), "Goldfish Roe");
         build.add(FFBlocks.SACABAMBASPIS_ROE.get(), "Sacabambaspis Roe");
         build.add(FFBlocks.ILMENITE_BLOCK.get(), "Block of Ilmenite");
@@ -283,7 +285,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SLIMEFISH_ROE.get(), "Slimefish Roe");
         build.add(FFBlocks.CUMULONIMBASS_ROE.get(), "Cumulonimbass Roe");
         build.add(FFBlocks.STRATUSPAWN_ROE.get(), "Stratuspawn Roe");
-        build.add(FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Fur Bearing Trout Roe");
+        build.add(FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Fur-Bearing Trout Roe");
         build.add(FFBlocks.SOLESTITE.get(), "Solestite");
         build.add(FFBlocks.SOLESTITE_STAIRS.get(), "Solestite Stairs");
         build.add(FFBlocks.SOLESTITE_SLAB.get(), "Solestite Slab");
@@ -465,10 +467,10 @@ public class FFLangProvider extends FabricLanguageProvider {
 //        build.add(FFItems.ILMENITE_LEGGINGS.get(), "Ilmenite Leggings");
 //        build.add(FFItems.ILMENITE_CHESTPLATE.get(), "Ilmenite Chestplate");
 //        build.add(FFItems.ILMENITE_HELMET.get(), "Ilmenite Helmet");
-        build.add(FFItems.FUR_BEARING_TROUT.get(), "Raw Fur Bearing Trout");
-        build.add(FFItems.COOKED_FUR_BEARING_TROUT.get(), "Cooked Fur Bearing Trout");
-        build.add(FFItems.FUR_BEARING_TROUT_BUCKET.get(), "Bucket of Fur Bearing Trout");
-        build.add(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(), "Fur Bearing Trout Spawn Egg");
+        build.add(FFItems.FUR_BEARING_TROUT.get(), "Raw Fur-Bearing Trout");
+        build.add(FFItems.COOKED_FUR_BEARING_TROUT.get(), "Cooked Fur-Bearing Trout");
+        build.add(FFItems.FUR_BEARING_TROUT_BUCKET.get(), "Bucket of Fur-Bearing Trout");
+        build.add(FFItems.FUR_BEARING_TROUT_SPAWN_EGG.get(), "Fur-Bearing Trout Spawn Egg");
 //        build.add(FFItems.SWORDFISH.get(), "Swordfish");
 //        build.add(FFItems.SWORDFISH_BUCKET.get(), "Bucket of Swordfish");
 //        build.add(FFItems.SWORDFISH_SPAWN_EGG.get(), "Swordfish Spawn Egg");
@@ -509,7 +511,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.slimefish", "Slimefish");
         build.add("entity.fishy_fiesta.stratuspawn", "Stratuspawn");
         build.add("entity.fishy_fiesta.cumulonimbass", "Cumulonimbass");
-        build.add("entity.fishy_fiesta.fur_bearing_trout", "Fur Bearing Trout");
+        build.add("entity.fishy_fiesta.fur_bearing_trout", "Fur-Bearing Trout");
         build.add("entity.fishy_fiesta.swordfish", "Swordfish");
         build.add("entity.fishy_fiesta.herring", "Herring");
         build.add("entity.fishy_fiesta.red_herring", "Red Herring");
@@ -808,7 +810,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         //todo ilmenite tools
         //todo ilmenite scaffolding
         //todo fur bearing trout
-        addYT(build, FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Small soft eggs that will grow into fur bearing trout");
+        addYT(build, FFBlocks.FUR_BEARING_TROUT_ROE.get(), "Small soft eggs that will grow into fur-bearing trout");
         //todo herring
         addYT(build, FFBlocks.HERRING_ROE.get(), "Small soft eggs that will grow into herrings");
         //todo red herring

@@ -17,6 +17,7 @@ public class GoldfishModel<T extends GoldfishEntity> extends EntityModel<T> impl
     private final ModelPart rightSmallFin;
     private final ModelPart leftFin;
     private final ModelPart leftSmallFin;
+    private final ModelPart head;
 
     public GoldfishModel(ModelPart root) {
         this.root = root;
@@ -26,6 +27,7 @@ public class GoldfishModel<T extends GoldfishEntity> extends EntityModel<T> impl
         this.rightSmallFin = root.getChild("right_small_fin");
         this.leftFin = root.getChild("left_fin");
         this.leftSmallFin = root.getChild("left_small_fin");
+        this.head = root.getChild("head");
     }
 
     public static LayerDefinition createBodyLayer() {
@@ -80,6 +82,39 @@ public class GoldfishModel<T extends GoldfishEntity> extends EntityModel<T> impl
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mx1 = (Mth.sin(ageInTicks * 0.4F)) * 0.5F;
+            float mx2 = (Mth.sin(ageInTicks * 0.2F));
+            float mx3 = Mth.sin(0.3F * ageInTicks);
+            float mx4 = Mth.sin(0.3F * (ageInTicks + 5));
+
+            this.head.yRot = -0.4F - (0.8F * mx1);
+            this.head.x = 4.0F - (0.2F * mx1);
+            this.head.z = -4.6F + (5F * mx1);
+
+            this.tail.yRot = 0.0F + (0.2F * mx3);
+            this.tailFin.yRot = 0.0F + (0.45F * mx3);
+
+            this.rightFin.zRot = 0.75F - (0.4F * mx2);
+            this.leftFin.zRot = -0.75F + (0.4F * mx2);
+
+            this.rightSmallFin.zRot = 0.75F - (0.3F * mx4);
+            this.leftSmallFin.zRot = -0.75F + (0.3F * mx4);
+        }
+        else {
+            this.head.x = 4.0F;
+            this.head.z = -7.0F;
+            this.head.yRot = 0.0F;
+
+            this.tail.yRot = 0.0F;
+            this.tailFin.yRot = 0.0F;
+
+            this.rightFin.zRot = 0.7854F;
+            this.leftFin.zRot = -0.7854F;
+
+            this.rightSmallFin.zRot = 0.7854F;
+            this.leftSmallFin.zRot = -0.7854F;
+        }
     }
 
     @Override
