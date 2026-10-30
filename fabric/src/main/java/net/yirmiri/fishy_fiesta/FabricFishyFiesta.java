@@ -191,6 +191,15 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COPPER_ORE_NODE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.ORE_NODE_COPPER);
 
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.BROMELIAD_GENERATES_IN), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.PATCH_BROMELIAD);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.VIOLA_BELLS_GENERATES_IN), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.PATCH_VIOLA_BELLS);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.SCARLET_ROTALA_GENERATES_IN), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.PATCH_SCARLET_ROTALA);
+
         //NETWORKING
         PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);
     }

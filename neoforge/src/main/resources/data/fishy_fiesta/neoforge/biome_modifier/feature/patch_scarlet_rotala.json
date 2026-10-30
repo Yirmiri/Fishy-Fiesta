@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:scarlet_rotala_generates_in",
+  "features": "fishy_fiesta:patch_scarlet_rotala",
+  "step": "vegetal_decoration"
+}

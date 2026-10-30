@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "fishy_fiesta:block/viola_bells_gravel"
+  }
+}

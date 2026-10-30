@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:viola_bells_generates_in",
+  "features": "fishy_fiesta:patch_viola_bells",
+  "step": "vegetal_decoration"
+}

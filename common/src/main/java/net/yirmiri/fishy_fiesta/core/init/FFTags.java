@@ -78,6 +78,9 @@ public class FFTags {
         public static final TagKey<Biome> TEPID_TETRITE_GENERATES_IN = create("tepid_tetrite_generates_in");
         public static final TagKey<Biome> CLEMENT_TETRITE_GENERATES_IN = create("clement_tetrite_generates_in");
         public static final TagKey<Biome> COPPER_ORE_NODE_GENERATES_IN = create("copper_ore_node_generates_in");
+        public static final TagKey<Biome> BROMELIAD_GENERATES_IN = create("bromeliad_generates_in");
+        public static final TagKey<Biome> VIOLA_BELLS_GENERATES_IN = create("viola_bells_generates_in");
+        public static final TagKey<Biome> SCARLET_ROTALA_GENERATES_IN = create("scarlet_rotala_generates_in");
 
         //SPAWNS IN
         public static final TagKey<Biome> MACKEREL_SPAWNS_IN = create("mackerel_spawns_in");

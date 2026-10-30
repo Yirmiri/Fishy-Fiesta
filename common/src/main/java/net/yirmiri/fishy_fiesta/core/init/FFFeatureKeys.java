@@ -22,6 +22,11 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> DUNE_SLOPE = createKey("dune_slope");
         public static final ResourceKey<PlacedFeature> SINGLE_CLAM = createKey("single_clam");
 
+        //NATURE
+        public static final ResourceKey<PlacedFeature> PATCH_BROMELIAD = createKey("patch_bromeliad");
+        public static final ResourceKey<PlacedFeature> PATCH_VIOLA_BELLS = createKey("patch_viola_bells");
+        public static final ResourceKey<PlacedFeature> PATCH_SCARLET_ROTALA = createKey("patch_scarlet_rotala");
+
         //ORE
         public static final ResourceKey<PlacedFeature> ORE_ILMENITE_BURIED = createKey("ore_ilmenite_buried");
         public static final ResourceKey<PlacedFeature> ORE_ILMENITE_SMALL = createKey("ore_ilmenite_small");

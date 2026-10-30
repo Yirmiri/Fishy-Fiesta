@@ -14,6 +14,9 @@ public class FFFeatures {
     public static final Supplier<Feature<?>> DUNE_SLOPE = register("dune_slope", DuneSlopeFeature::new);
     public static final Supplier<Feature<?>> SINGLE_CLAM = register("single_clam", SingleClamFeature::new);
 
+    //NATURE
+    public static final Supplier<Feature<?>> UNDERWATER_PATCH = register("underwater_patch", UnderwaterPatchFeature::new);
+
     //BOULDER
     public static final Supplier<Feature<?>> BOULDER = register("boulder", BoulderFeature::new);
     public static final Supplier<Feature<?>> ORE_NODE = register("ore_node", OreNodeFeature::new);

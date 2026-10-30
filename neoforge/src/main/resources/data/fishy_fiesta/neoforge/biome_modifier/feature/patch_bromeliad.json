@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#fishy_fiesta:bromeliad_generates_in",
+  "features": "fishy_fiesta:patch_bromeliad",
+  "step": "vegetal_decoration"
+}

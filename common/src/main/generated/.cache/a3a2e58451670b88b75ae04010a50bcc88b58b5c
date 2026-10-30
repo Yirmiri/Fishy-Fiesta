@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-28T19:25:46.7991142	Fishy Fiesta/Tags for minecraft:worldgen/biome
+// 1.21.1	2026-10-30T16:58:30.0499876	Fishy Fiesta/Tags for minecraft:worldgen/biome
 0c32baa17c4e9fc015c85bc1ddfce1347355d175 data\fishy_fiesta\tags\worldgen\biome\mackerel_spawns_in.json
 e4de679595e6a1f3a72fc2f15c7b1404dff38f0f data\fishy_fiesta\tags\worldgen\biome\has_modded_fishing_tables.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\sacabambaspis_spawns_in.json
@@ -24,6 +24,7 @@ f33c17a4ae4e3019eadd08f2db2ca109589dbcb9 data\fishy_fiesta\tags\worldgen\biome\a
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\swordfish_spawns_in.json
 9c1627a69588b5a43888e81dbd7582b78239e4b5 data\fishy_fiesta\tags\worldgen\biome\fishing_in_swamp.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ocean_ruin_warm.json
+f20f5d279bd490dc14208c9860e29f8b32bd824b data\fishy_fiesta\tags\worldgen\biome\scarlet_rotala_generates_in.json
 ea95cfc3d8a165e6398d66908fd8b2a2123575e5 data\fishy_fiesta\tags\worldgen\biome\carp_spawns_in.json
 4b0751f3852941416de9149c143ccf2ec1dcc64e data\fishy_fiesta\tags\worldgen\biome\copper_ore_node_generates_in.json
 8977462a315bd0a1b8f565c83909cf771c768f35 data\fishy_fiesta\tags\worldgen\biome\fur_bearing_trout_spawns_in.json
@@ -32,10 +33,12 @@ a0289acfc28df885de2d7b9d296de795038215a2 data\fishy_fiesta\tags\worldgen\biome\f
 847a5e35f7f369860961413f5a49df2a83b4aea4 data\fishy_fiesta\tags\worldgen\biome\magmafin_spawns_in.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\extra_bluepetra_boulder_generates_in.json
 45f9327535d79c2ccaf702ca53bc0ac9028012d7 data\minecraft\tags\worldgen\biome\produces_corals_from_bonemeal.json
+6da7190ccb8f6b1e65242c7ea5834a1a69fd5db2 data\fishy_fiesta\tags\worldgen\biome\viola_bells_generates_in.json
 c4d6a40ffc3ffe572e12bc913c9427c7a540e3df data\fishy_fiesta\tags\worldgen\biome\fishing_in_warm_ocean.json
 e45e94a55a2ed5f012123d0a4f60b79410a2d967 data\fishy_fiesta\tags\worldgen\biome\tepid_tetrite_generates_in.json
 2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\fishing_in_desert.json
 2a24787e6d653f9f24758c6f3bf2c570987db0f5 data\fishy_fiesta\tags\worldgen\biome\tilapia_spawns_in.json
+2043d993b5c98671ccc4d0d811c8a49856263cbb data\fishy_fiesta\tags\worldgen\biome\bromeliad_generates_in.json
 5dd033920ca505b5a5fda5983f915b56187a10b7 data\fishy_fiesta\tags\worldgen\biome\fishing_in_forest.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\minecraft\tags\worldgen\biome\has_structure\ocean_ruin_cold.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data\fishy_fiesta\tags\worldgen\biome\disables_ocean_monuments.json

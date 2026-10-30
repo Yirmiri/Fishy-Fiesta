@@ -1,0 +1,10 @@
+{
+  "type": "fishy_fiesta:underwater_patch",
+  "config": {
+    "block": {
+      "Name": "fishy_fiesta:bromeliad",
+      "Properties": {}
+    },
+    "tall": false
+  }
+}

@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "gravel=false": {
       "model": "fishy_fiesta:block/viola_bells"
+    },
+    "gravel=true": {
+      "model": "fishy_fiesta:block/viola_bells_gravel"
     }
   }
 }

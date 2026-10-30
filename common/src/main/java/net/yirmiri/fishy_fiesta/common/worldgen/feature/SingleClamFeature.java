@@ -9,7 +9,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
-import net.yirmiri.fishy_fiesta.common.block.ClamBlock;
+import net.yirmiri.fishy_fiesta.common.block.nature.ClamBlock;
 import net.yirmiri.fishy_fiesta.common.block.enums.PearlState;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 

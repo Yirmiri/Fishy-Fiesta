@@ -3,9 +3,9 @@ package net.yirmiri.fishy_fiesta.core.registry;
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.block.entity.FishPlaqueBlockEntity;
+import net.yirmiri.fishy_fiesta.common.block.entity.fish_plaque.FishPlaqueBlockEntity;
 import net.yirmiri.fishy_fiesta.common.block.entity.PearlLanternBlockEntity;
-import net.yirmiri.fishy_fiesta.common.block.entity.ValveBlockEntity;
+import net.yirmiri.fishy_fiesta.common.block.entity.valve.ValveBlockEntity;
 
 import java.util.function.Supplier;
 

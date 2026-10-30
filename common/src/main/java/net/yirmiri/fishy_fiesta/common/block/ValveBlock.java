@@ -3,9 +3,6 @@ package net.yirmiri.fishy_fiesta.common.block;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundSource;
-import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -27,10 +24,8 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.yirmiri.fishy_fiesta.FishyFiesta;
-import net.yirmiri.fishy_fiesta.common.block.entity.ValveBlockEntity;
+import net.yirmiri.fishy_fiesta.common.block.entity.valve.ValveBlockEntity;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 public class ValveBlock extends BaseEntityBlock {
     private static final VoxelShape[] SHAPES = new VoxelShape[]{

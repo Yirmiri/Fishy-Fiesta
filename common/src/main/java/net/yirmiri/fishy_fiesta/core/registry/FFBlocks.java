@@ -12,8 +12,11 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
-import net.yirmiri.fishy_fiesta.common.block.PublicSeagrassBlock;
-import net.yirmiri.fishy_fiesta.common.block.angling_table.AnglingTableBlock;
+import net.yirmiri.fishy_fiesta.common.block.publics.*;
+import net.yirmiri.fishy_fiesta.common.block.entity.angling_table.AnglingTableBlock;
+import net.yirmiri.fishy_fiesta.common.block.entity.fish_plaque.FishPlaqueBlock;
+import net.yirmiri.fishy_fiesta.common.block.nature.*;
+import net.yirmiri.fishy_fiesta.common.block.publics.PublicSeagrassBlock;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFBlockSets;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
@@ -181,7 +184,7 @@ public class FFBlocks {
     public static final Supplier<Block> DEEP_SEA_LANTERN = register("deep_sea_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
 
     //NATURAL
-    public static final Supplier<Block> VIOLA_BELLS = register("viola_bells", () -> new UnderwaterFlowerBlock(MobEffects.WATER_BREATHING, 7, true, FFProperties.BlockP.UNDERWATER_FLOWER), true);
+    public static final Supplier<Block> VIOLA_BELLS = register("viola_bells", () -> new ViolaBellsBlock(MobEffects.WATER_BREATHING, 7, true, FFProperties.BlockP.UNDERWATER_FLOWER), true);
     public static final Supplier<Block> BROMELIAD = register("bromeliad", () -> new UnderwaterFlowerBlock(MobEffects.POISON, 5, true, FFProperties.BlockP.UNDERWATER_FLOWER_ROOT), true);
     public static final Supplier<Block> SCARLET_ROTALA = register("scarlet_rotala", () -> new UnderwaterTallFlowerBlock(FFProperties.BlockP.UNDERWATER_FLOWER), true);
 

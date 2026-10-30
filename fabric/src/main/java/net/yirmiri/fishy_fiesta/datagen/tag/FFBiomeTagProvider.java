@@ -57,6 +57,9 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendCopperOreNodeGeneratesIn();
         appendHasOceanRuinCold();
         appendHerringSpawnsIn();
+        appendViolaBellsGeneratesIn();
+        appendBromeliadGeneratesIn();
+        appendScarletRotalaGeneratesIn();
     }
 
     //=====================FISHING=====================
@@ -291,9 +294,37 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         ;
     }
 
+    private void appendViolaBellsGeneratesIn() {
+        tag(FFTags.BiomeT.VIOLA_BELLS_GENERATES_IN)
+                .add(Biomes.WARM_OCEAN)
+                .add(Biomes.LUKEWARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
+    private void appendScarletRotalaGeneratesIn() {
+        tag(FFTags.BiomeT.SCARLET_ROTALA_GENERATES_IN)
+                .add(Biomes.OCEAN)
+                .add(Biomes.WARM_OCEAN)
+                .add(Biomes.LUKEWARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
+    private void appendBromeliadGeneratesIn() {
+        tag(FFTags.BiomeT.BROMELIAD_GENERATES_IN)
+                .add(Biomes.OCEAN)
+                .add(Biomes.DEEP_OCEAN)
+                .add(Biomes.COLD_OCEAN)
+                .add(Biomes.DEEP_COLD_OCEAN)
+                .add(Biomes.WARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
     private void appendColdThermalVentGeneratesIn() {
         tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN)
-                .add(Biomes.DEEP_COLD_OCEAN) //todo remove when dunes is added
+                .add(Biomes.DEEP_COLD_OCEAN)
         ;
     }
 
