@@ -71,7 +71,21 @@ public class CarpModel<T extends CarpEntity> extends EntityModel<T> implements F
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.4F) + 1.0F);
+            float mth2 = Mth.sin(ageInTicks * 0.4F);
 
+            this.tail.yRot = 0.0F + (0.25F * mth1);
+
+            this.right_fin.zRot = 0.5F - (0.3F * mth2);
+            this.left_fin.zRot = -0.5F + (0.3F * mth2);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+
+            this.right_fin.zRot = 0.3927F;
+            this.left_fin.zRot = -0.3927F;
+        }
     }
 
     @Override

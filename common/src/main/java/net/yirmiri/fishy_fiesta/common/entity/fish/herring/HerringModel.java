@@ -68,7 +68,23 @@ public class HerringModel<T extends HerringEntity> extends EntityModel<T> implem
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        // Remember to sync with red herring
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.4F) + 1.0F);
+            float mth2 = Mth.sin(ageInTicks * 0.5F);
 
+            this.tail.yRot = 0.0F + (0.125F * mth1);
+            this.tail_fin.yRot = 0.0F + (0.4F * mth1);
+
+            this.left_fin.zRot = 0.0F + (0.25F * mth2);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+            this.tail_fin.yRot = 0.0F;
+
+            this.right_fin.zRot = 0.0F;
+            this.left_fin.zRot = 0.0F;
+        }
     }
 
     @Override

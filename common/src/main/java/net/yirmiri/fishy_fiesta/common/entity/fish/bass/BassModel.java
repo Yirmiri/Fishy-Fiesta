@@ -99,10 +99,11 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
             float mth2 = Mth.sin(ageInTicks * 0.5F);
 
             this.body.yRot = 0.0F - (0.45F * mth1);
-            this.body.z = 0.0F - (0.7F * mth1);
+            this.body.z = 0.0F - (0.1F * mth1);
+            this.body.y = -3.5F - (0.01F * mth1);
 
             this.body_back.yRot = 0.0F + (0.45F * mth1);
-            this.body_back.z = 0.0F + (0.7F * mth1);
+            this.body_back.z = 0.0F + (0.1F * mth1);
 
             this.head.yRot = 0.0F - (0.8F * mth1);
             this.head.x = 0.0F + (1.2F * mth1);
@@ -117,6 +118,7 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
         else {
             this.body.yRot = 0.0F;
             this.body.z = 0.0F;
+            this.body.y = -3.5F;
 
             this.body_back.yRot = 0.0F;
             this.body_back.z = 0.0F;

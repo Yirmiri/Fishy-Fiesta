@@ -13,6 +13,7 @@ public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> 
     private final ModelPart root;
     private final ModelPart tail;
     private final ModelPart tail_fin;
+    private final ModelPart mouth;
     private final ModelPart right_front_fin;
     private final ModelPart right_back_fin;
     private final ModelPart left_front_fin;
@@ -22,6 +23,7 @@ public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> 
         this.root = root;
         this.tail = root.getChild("tail");
         this.tail_fin = tail.getChild("tail_fin");
+        this.mouth = root.getChild("mouth");
         this.right_front_fin = root.getChild("right_front_fin");
         this.right_back_fin = root.getChild("right_back_fin");
         this.left_front_fin = root.getChild("left_front_fin");
@@ -97,7 +99,7 @@ public class SilverFishModel<T extends SilverFishEntity> extends EntityModel<T> 
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
-
+        // ...nah
     }
 
     @Override
