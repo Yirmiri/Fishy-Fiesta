@@ -33,7 +33,9 @@ public class FishyFiesta {
     public static ResourceLocation id(String id) {
         return RunicLib.customid(MOD_ID, id);
     }
-}//fix boulders on icebergs in frozen ocean
+}
+//todo
+//fix boulders on icebergs in frozen ocean
 //fix lots of clams
 //balance spawn rates to match vanilla more
 //flower pots for lots of plants (only if allowed out of water)

@@ -1,5 +1,7 @@
 package net.yirmiri.fishy_fiesta.core.registry;
 
+import com.terraformersmc.biolith.api.biome.BiomePlacement;
+import com.terraformersmc.biolith.api.surface.SurfaceGeneration;
 import net.azurune.runiclib.RunicLib;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -18,10 +20,10 @@ public class FFBiomes {
     }
 
     public static void loadBiomePlacements() {
-        //BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, BRINELANDS, 0.3);
+        BiomePlacement.replaceOverworld(Biomes.DEEP_COLD_OCEAN, BRINELANDS, 0.3);
     }
 
     public static void loadSurfaceRules() {
-        //SurfaceGeneration.addOverworldSurfaceRules(RunicLib.customid(FishyFiesta.MOD_ID, "ff_surface_rules"), FFSurfaceRules.loadSurfaceRules());
+        SurfaceGeneration.addOverworldSurfaceRules(RunicLib.customid(FishyFiesta.MOD_ID, "ff_surface_rules"), FFSurfaceRules.loadSurfaceRules());
     }
 }
