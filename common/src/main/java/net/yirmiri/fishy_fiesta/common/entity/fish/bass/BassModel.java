@@ -7,6 +7,7 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
+import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
 
 public class BassModel<T extends BassEntity> extends EntityModel<T> implements FishPlaqueRenderable {
@@ -95,20 +96,51 @@ public class BassModel<T extends BassEntity> extends EntityModel<T> implements F
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
         if (doingTheGriddy) {
-            float mth1 = (Mth.sin(ageInTicks * 0.4F) + 1.0F) * 0.5F;
+            float mth1 = (Mth.sin(ageInTicks * 0.3F));
             float mth2 = Mth.sin(ageInTicks * 0.5F);
+            boolean frontFlop = mth1 <= 0.0F;
 
-            this.body.yRot = 0.0F - (0.45F * mth1);
-            this.body.z = 0.0F - (0.1F * mth1);
-            this.body.y = -3.5F - (0.01F * mth1);
+            float bodyYRot = 0.0F;
+            float bodyZ = 0.0F;
+            float bodyY = -3.5F;
+            float headYRot = 0.0F;
+            float headX = 0.0F;
+            float bodyBackYRot = 0.0F;
+            float bodyBackZ = 0.0F;
+            float tailYRot = 0.0F;
+            float tailFinYRot = 0.0F;
 
-            this.body_back.yRot = 0.0F + (0.45F * mth1);
-            this.body_back.z = 0.0F + (0.1F * mth1);
+            if (frontFlop) {
+                mth1 = -mth1;
 
-            this.head.yRot = 0.0F - (0.8F * mth1);
-            this.head.x = 0.0F + (1.2F * mth1);
-            this.tail.yRot = 0.0F + 0.15F * mth1;
-            this.tail_fin.yRot = 0.0F + 0.15F * mth1;
+                bodyYRot = 0.0F - (0.8F * mth1);
+                bodyZ = 0.0F - (0.2F * mth1);
+                bodyY = -3.5F - (0.04F * mth1);
+
+                headYRot = 0.0F - (0.5F * mth1);
+                headX = 0.0F + (0.9F * mth1);
+            }
+            else {
+                bodyBackYRot = 0.0F + (0.8F * mth1);
+                bodyBackZ = 0.0F + (0.2F * mth1);
+                bodyY = -3.5F - (0.01F * mth1);
+
+                tailYRot = 0.0F + 0.3F * mth1;
+                tailFinYRot = 0.0F + 0.3F * mth1;
+            }
+
+            this.body.yRot = bodyYRot;
+            this.body.z = bodyZ;
+            this.body.y = bodyY;
+
+            this.head.yRot = headYRot;
+            this.head.x = headX;
+
+            this.body_back.yRot = bodyBackYRot;
+            this.body_back.z = bodyBackZ;
+
+            this.tail.yRot = tailYRot;
+            this.tail_fin.yRot = tailFinYRot;
 
             this.mouth.xRot = 0.4F + 0.2F * mth2;
 

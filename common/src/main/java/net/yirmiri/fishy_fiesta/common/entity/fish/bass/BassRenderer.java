@@ -23,7 +23,7 @@ public class BassRenderer extends MobRenderer<BassEntity, BassModel<BassEntity>>
     protected void setupRotations(BassEntity entity, PoseStack poseStack, float ageInTicks, float rotationYaw, float partialTicks, float scale) {
         super.setupRotations(entity, poseStack, ageInTicks, rotationYaw, partialTicks, scale);
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
-        poseStack.translate(0, 0.05f, 0);
+        poseStack.translate(0, 0.025f, 0);
 
         float pitch = entity.getPitch(partialTicks);
         poseStack.mulPose(Axis.XP.rotationDegrees(pitch));

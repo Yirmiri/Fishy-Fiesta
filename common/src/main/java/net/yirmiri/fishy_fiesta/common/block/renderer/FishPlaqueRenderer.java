@@ -154,7 +154,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
                 List.of(new BassModel<>(context.bakeLayer(FFModelLayers.BASS))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/bass.png")));
-                    poseStack.translate(0.04, -0.13F, 0.18);
+                    poseStack.translate(0.04, -0.06F, 0.18);
 
                     BassModel<BassEntity> model = models.getFirst();
                     model.setupAnimsForFishyPlaque(plaque.isDancing(), plaque.danceTicks(partialTicks));
