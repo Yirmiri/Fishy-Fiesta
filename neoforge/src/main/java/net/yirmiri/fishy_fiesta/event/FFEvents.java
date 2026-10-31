@@ -45,7 +45,6 @@ public class FFEvents {
         FFRegistries.NoteBlockInst.FF_GUITAR.soundEvent = FFSounds.ILMENITE_NOTE.getDelegate();
 
         FFRegistries.loadRegistries();
-        FFBiomes.loadBiomePlacements();
         FFBiomes.loadSurfaceRules();
     }
 

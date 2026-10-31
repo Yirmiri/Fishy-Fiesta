@@ -34,6 +34,11 @@ public class FishyFiesta {
         return RunicLib.customid(MOD_ID, id);
     }
 }
+//TODO IMPORTANT
+//fix lithostitched on fabric
+//figure out how to load surface rules without biolith and remove biolith fully from the project
+//make brinelands depth not just the region otherwise sometimes itll be fucky and happen outside brinelands
+
 //todo
 //fix boulders on icebergs in frozen ocean
 //fix lots of clams

@@ -5,6 +5,7 @@ plugins {
 
 repositories {
     maven { url = "https://cursemaven.com" }
+    maven { url = "https://api.modrinth.com/maven" }
 }
 
 base {
@@ -25,6 +26,7 @@ dependencies {
     modImplementation files("indev-fabric-runiclib-1.21.1.jar")
 
     modImplementation "curse.maven:biolith-852512:${fabric_biolith}"
+    //modImplementation "maven.modrinth:lithostitched:${lithostitched_version}-fabric-21.1" //todo what the f**k fabric
 }
 
 loom {

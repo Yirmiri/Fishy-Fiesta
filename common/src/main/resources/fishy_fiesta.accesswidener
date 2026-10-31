@@ -1,4 +1,4 @@
-accessWidener   v2  named
+accessWidener v2 named
 
 accessible method net/minecraft/data/models/model/ModelTemplates create (Ljava/lang/String;[Lnet/minecraft/data/models/model/TextureSlot;)Lnet/minecraft/data/models/model/ModelTemplate;
 

@@ -5,6 +5,7 @@ plugins {
 
 repositories {
     maven { url = "https://cursemaven.com" }
+    maven { url = "https://api.modrinth.com/maven" }
 }
 
 neoForge {
@@ -30,6 +31,7 @@ dependencies {
     implementation files("indev-neoforge-runiclib-1.21.1.jar")
 
     implementation "curse.maven:biolith-852512:${neoforge_biolith}"
+    compileOnly "maven.modrinth:lithostitched:${lithostitched_version}-neoforge-21.1"
 }
 
 configurations {

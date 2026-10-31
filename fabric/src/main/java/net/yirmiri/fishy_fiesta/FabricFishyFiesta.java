@@ -47,7 +47,6 @@ public class FabricFishyFiesta implements ModInitializer {
     public void onInitialize() {
         FishyFiesta.init();
         FFRegistries.loadRegistries();
-        FFBiomes.loadBiomePlacements();
         FFBiomes.loadSurfaceRules();
 
         //DEFAULT ATTRIBUTES
