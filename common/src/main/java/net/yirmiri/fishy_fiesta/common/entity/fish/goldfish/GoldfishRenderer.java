@@ -23,7 +23,6 @@ public class GoldfishRenderer extends MobRenderer<GoldfishEntity, GoldfishModel<
     protected void setupRotations(GoldfishEntity entity, PoseStack poseStack, float ageInTicks, float rotationYaw, float partialTicks, float scale) {
         super.setupRotations(entity, poseStack, ageInTicks, rotationYaw, partialTicks, scale);
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
-        poseStack.translate(0, 0.38f, 0);
 
         if (entity.isInWater() || !entity.onGround()) {
             float pitch = entity.getPitch(partialTicks);
@@ -31,7 +30,7 @@ public class GoldfishRenderer extends MobRenderer<GoldfishEntity, GoldfishModel<
         }
 
         if (!entity.isInWater()) {
-            poseStack.translate(0.1F, -0.1f, -0.1F);
+            poseStack.translate(0.38F, 0.25f, 0);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
         } else {
             poseStack.mulPose(Axis.YP.rotationDegrees(j));
