@@ -56,7 +56,13 @@ public class TetraModel<T extends TetraEntity> extends EntityModel<T> implements
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
-
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.6F) - 1.0F);
+            this.tail.yRot = 0.0F - (0.2F * mth1);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+        }
     }
 
     @Override

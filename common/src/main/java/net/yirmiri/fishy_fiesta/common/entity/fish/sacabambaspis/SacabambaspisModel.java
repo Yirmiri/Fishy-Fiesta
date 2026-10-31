@@ -48,7 +48,16 @@ public class SacabambaspisModel<T extends SacabambaspisEntity> extends EntityMod
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.3F) - 1.0F);
 
+            this.tail.yRot = 0.0F - (0.1F * mth1);
+            this.tailFin.yRot = 0.0F - (0.25F * mth1);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+            this.tailFin.yRot = 0.0F;
+        }
     }
 
     @Override

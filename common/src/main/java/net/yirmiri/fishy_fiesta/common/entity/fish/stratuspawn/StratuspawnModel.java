@@ -54,7 +54,20 @@ public class StratuspawnModel<T extends StratuspawnEntity> extends EntityModel<T
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.1F) - 1.0F);
+            float mth2 = (Mth.sin(ageInTicks * 0.3F) - 1.0F);
+            this.tail.xRot = 0.0F - (0.25F * mth1);
 
+            this.left_fin.zRot  = 0.0F - (0.1F * mth2);
+            this.right_fin.zRot = 0.0F + (0.1F * mth2);
+        }
+        else {
+            this.tail.xRot = 0.0F;
+
+            this.left_fin.zRot  = 0.0F;
+            this.right_fin.zRot = 0.0F;
+        }
     }
 
     @Override

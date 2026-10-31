@@ -45,7 +45,7 @@ public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> implem
         PartDefinition body = head.addOrReplaceChild("body", CubeListBuilder.create().texOffs(10, 11).addBox(-1.5F, -2.0F, 0.0F, 3.0F, 4.0F, 4.0F, new CubeDeformation(0.0F))
                 .texOffs(14, 4).addBox(0.0F, -3.0F, 0.0F, 0.0F, 1.0F, 6.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 0.0F, 0.0F));
 
-        PartDefinition cube_r2 = body.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(18, 1).addBox(0.0F, 0.0F, 0.0F, 0.0F, 5.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, 2.0F, 0.0F, 0.5236F, 0.0F, 0.0F));
+        PartDefinition body_fin = body.addOrReplaceChild("body_fin", CubeListBuilder.create().texOffs(18, 1).addBox(0.0F, 0.0F, 0.0F, 0.0F, 5.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, 2.0F, 0.0F, 0.5236F, 0.0F, 0.0F));
 
         PartDefinition tail = body.addOrReplaceChild("tail", CubeListBuilder.create().texOffs(0, 15).addBox(-1.5F, -1.5F, 0.0F, 3.0F, 3.0F, 4.0F, new CubeDeformation(0.0F))
                 .texOffs(0, 0).addBox(0.0F, 1.5F, 0.0F, 0.0F, 2.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -0.5F, 4.0F));
@@ -74,7 +74,31 @@ public class AmefishModel<T extends AmefishEntity> extends EntityModel<T> implem
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
-        // TODO: FILL THIS IN IDIOT
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.5F) - 1.0F);
+            float mth2 = (Mth.sin(ageInTicks * 0.4F));
+            float mult1 = (0.4F * mth1);
+            float mult2 = (0.4F * mth2);
+
+            this.head.yRot = 0.0F + mult1;
+            this.body.yRot = 0.0F - (0.35F * mth1);
+
+            this.tail.yRot = 0.0F - (0.2F * mth1);
+            this.tail_fin.yRot = 0.0F - mult1;
+
+            this.left_fin.zRot = 0.5F + mult2;
+            this.right_fin.zRot = -0.5F - mult2;
+        }
+        else {
+            this.head.yRot = 0.0F;
+            this.body.yRot = 0.0F;
+
+            this.tail.yRot = 0.0F;
+            this.tail_fin.yRot = 0.0F;
+
+            this.left_fin.zRot = 0.3927F;
+            this.right_fin.zRot = -0.3927F;
+        }
     }
 
     @Override

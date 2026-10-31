@@ -84,7 +84,19 @@ public class RedSnapperModel<T extends RedSnapperEntity> extends EntityModel<T> 
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.4F) - 1.0F);
+            this.tail.yRot = 0.0F - (0.1F * mth1);
+            this.tail_fin.yRot = 0.0F - (0.15F * mth1);
 
+            this.left_fin.zRot  = 0.0F - (0.4F * mth1);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+            this.tail_fin.yRot = 0.0F;
+
+            this.left_fin.zRot  = 0.22F;
+        }
     }
 
     @Override

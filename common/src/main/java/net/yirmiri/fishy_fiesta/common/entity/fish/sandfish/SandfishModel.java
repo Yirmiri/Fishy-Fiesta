@@ -77,7 +77,18 @@ public class SandfishModel<T extends SandfishEntity> extends EntityModel<T> impl
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.3F) - 1.0F);
+            float mth2 = (Mth.sin(ageInTicks * 0.15F) - 1.0F);
+            this.tail.yRot = 0.0F - (0.25F * mth1);
 
+            this.left_fin.zRot  = 0.0F - (0.4F * mth2);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+
+            this.left_fin.zRot  = 0.8727F;
+        }
     }
 
     @Override

@@ -70,17 +70,24 @@ public class FurBearingTroutModel<T extends FurBearingTroutEntity> extends Entit
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
         if (doingTheGriddy) {
-            this.back.yRot = 1.2F * 0.25F * Mth.sin(0.4F * ageInTicks);
-            if (this.back.yRot >= 0.0F)
-            {
+            float mth1 = Mth.sin(0.4F * ageInTicks);
+            this.back.yRot = 1.2F * (0.4F * mth1);
+            if (this.back.yRot <= 0.0F) {
                 this.body.yRot = this.back.yRot;
-                this.body.x = 0.5F + -this.back.yRot;
+                this.body.x = 0.0F - (0.4F * mth1);
+                this.body.z = 0.0F - (0.15F * mth1);
                 this.back.yRot = -this.body.yRot;
+            }
+            else {
+                this.body.yRot = 0;
+                this.body.x = 0.0F;
+                this.body.z = 0.0F;
             }
         }
         else {
             this.back.yRot = 0;
-            this.body.x = 0.5F;
+            this.body.x = 0.0F;
+            this.body.z = 0.0F;
             this.body.yRot = 0;
         }
     }

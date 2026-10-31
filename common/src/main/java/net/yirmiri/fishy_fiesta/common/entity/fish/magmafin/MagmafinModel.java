@@ -60,12 +60,27 @@ public class MagmafinModel<T extends MagmafinEntity> extends EntityModel<T> impl
     }
 
     @Override
-    public void renderToBuffer(PoseStack poseStack, VertexConsumer vertexConsumer, int i, int i1, int i2) {
-        this.root().render(poseStack, vertexConsumer, i, i1, i2);
+    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.3F));
+            float mth2 = (Mth.sin(ageInTicks * 0.4F) - 1.0F);
+
+            this.left_fin.zRot = 0.15F - (0.3F * mth1);
+
+            this.tail.yRot = 0.0F - (0.1F * mth2);
+            this.tail_fin.yRot = 0.0F - (0.25F * mth2);
+        }
+        else {
+            this.left_fin.zRot = 0.3F;
+            this.right_fin.zRot = -0.3F;
+
+            this.tail.yRot = 0.0F;
+            this.tail_fin.yRot = 0.0F;
+        }
     }
 
     @Override
-    public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
-
+    public void renderToBuffer(PoseStack poseStack, VertexConsumer vertexConsumer, int i, int i1, int i2) {
+        this.root().render(poseStack, vertexConsumer, i, i1, i2);
     }
 }

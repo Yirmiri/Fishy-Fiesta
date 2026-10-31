@@ -65,7 +65,20 @@ public class CarbonfinModel<T extends CarbonfinEntity> extends EntityModel<T> im
 
     @Override
     public void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks) {
+        if (doingTheGriddy) {
+            float mth1 = (Mth.sin(ageInTicks * 0.2F));
+            float mth2 = (Mth.sin(ageInTicks * 0.4F) - 1.0F);
+            this.tail.yRot = 0.0F + (0.4F * mth1);
 
+            this.right_fin.zRot = 0.0F + (0.25F * mth2);
+            this.left_fin.zRot  = 0.0F - (0.25F * mth2);
+        }
+        else {
+            this.tail.yRot = 0.0F;
+
+            this.right_fin.zRot = 0.0F;
+            this.left_fin.zRot  = 0.0F;
+        }
     }
 
     @Override
