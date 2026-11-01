@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:chiseled_solestite_from_pristine_solestite_stonecutting"
+        "recipe": "fishy_fiesta:chiseled_solestite_from_pristine_solestite_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:chiseled_solestite_from_pristine_solestite_stonecutting"
+      "fishy_fiesta:chiseled_solestite_from_pristine_solestite_stonecutting"
     ]
   }
 }

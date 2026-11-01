@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:solestite_tiles_from_solestite_bricks_stonecutting"
+        "recipe": "fishy_fiesta:solestite_tiles_from_solestite_bricks_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:solestite_tiles_from_solestite_bricks_stonecutting"
+      "fishy_fiesta:solestite_tiles_from_solestite_bricks_stonecutting"
     ]
   }
 }

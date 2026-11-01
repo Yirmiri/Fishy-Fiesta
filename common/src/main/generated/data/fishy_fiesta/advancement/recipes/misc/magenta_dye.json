@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:magenta_dye"
+        "recipe": "fishy_fiesta:magenta_dye"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:magenta_dye"
+      "fishy_fiesta:magenta_dye"
     ]
   }
 }

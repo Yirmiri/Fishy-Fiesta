@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:_from_nugget"
+        "recipe": "fishy_fiesta:_from_nugget"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:_from_nugget"
+      "fishy_fiesta:_from_nugget"
     ]
   }
 }

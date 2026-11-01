@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:cooked_silver_fish_from_smelting"
+        "recipe": "fishy_fiesta:cooked_silver_fish_from_smelting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:cooked_silver_fish_from_smelting"
+      "fishy_fiesta:cooked_silver_fish_from_smelting"
     ]
   }
 }

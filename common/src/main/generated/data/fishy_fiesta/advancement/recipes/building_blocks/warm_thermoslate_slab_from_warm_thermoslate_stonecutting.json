@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:warm_thermoslate_slab_from_warm_thermoslate_stonecutting"
+        "recipe": "fishy_fiesta:warm_thermoslate_slab_from_warm_thermoslate_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:warm_thermoslate_slab_from_warm_thermoslate_stonecutting"
+      "fishy_fiesta:warm_thermoslate_slab_from_warm_thermoslate_stonecutting"
     ]
   }
 }

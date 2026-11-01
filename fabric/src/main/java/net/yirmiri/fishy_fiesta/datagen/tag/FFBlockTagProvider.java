@@ -413,7 +413,14 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .addOptionalTag(BlockTags.LUSH_GROUND_REPLACEABLE)
                 .addOptionalTag(BlockTags.SAND)
                 .add(FFBlocks.GHOSTWEAVE.get())
+                .add(FFBlocks.MUCKTUFF.get())
+                .add(FFBlocks.RIVER_ROCKS.get())
         ;
+
+        for (DyeColor colors : DyeColor.values()) {
+            getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedRiverRocks(colors.getId()).get());
+            getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedMucktuff(colors.getId()).get());
+        }
     }
 
     private void appendMineableWithAxe() {

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:dark_solestite_brick_stairs_from_dark_solestite_bricks_stonecutting"
+        "recipe": "fishy_fiesta:dark_solestite_brick_stairs_from_dark_solestite_bricks_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:dark_solestite_brick_stairs_from_dark_solestite_bricks_stonecutting"
+      "fishy_fiesta:dark_solestite_brick_stairs_from_dark_solestite_bricks_stonecutting"
     ]
   }
 }

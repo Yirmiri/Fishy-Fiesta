@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:pitch_brick_slab_from_pitch_bricks_stonecutting"
+        "recipe": "fishy_fiesta:pitch_brick_slab_from_pitch_bricks_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:pitch_brick_slab_from_pitch_bricks_stonecutting"
+      "fishy_fiesta:pitch_brick_slab_from_pitch_bricks_stonecutting"
     ]
   }
 }

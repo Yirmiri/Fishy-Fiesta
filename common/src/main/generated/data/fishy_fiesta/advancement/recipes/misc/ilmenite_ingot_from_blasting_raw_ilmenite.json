@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:ilmenite_ingot_from_blasting_raw_ilmenite"
+        "recipe": "fishy_fiesta:ilmenite_ingot_from_blasting_raw_ilmenite"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:ilmenite_ingot_from_blasting_raw_ilmenite"
+      "fishy_fiesta:ilmenite_ingot_from_blasting_raw_ilmenite"
     ]
   }
 }

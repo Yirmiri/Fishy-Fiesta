@@ -8,6 +8,8 @@
       "id": "#minecraft:sand",
       "required": false
     },
-    "fishy_fiesta:ghostweave"
+    "fishy_fiesta:ghostweave",
+    "fishy_fiesta:mucktuff",
+    "fishy_fiesta:river_rocks"
   ]
 }
