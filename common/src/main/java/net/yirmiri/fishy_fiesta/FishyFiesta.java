@@ -41,7 +41,9 @@ public class FishyFiesta {
 
 //todo
 //fix boulders on icebergs in frozen ocean
-//fix lots of clams
+//fix lots of clams spawning
+//rework clams
 //balance spawn rates to match vanilla more
 //flower pots for lots of plants (only if allowed out of water)
-//animation on rotala
+//animation on rotala and scarlet sea grass
+//fix bluepetra top
