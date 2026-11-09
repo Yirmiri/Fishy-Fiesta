@@ -270,6 +270,11 @@
       "fishy_fiesta:music/jukebox/propel"
     ]
   },
+  "puffer": {
+    "sounds": [
+      "fishy_fiesta:music/jukebox/puffer"
+    ]
+  },
   "siren_mono": {
     "sounds": [
       "fishy_fiesta:music/jukebox/siren_mono"

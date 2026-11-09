@@ -53,6 +53,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.MUSIC_DISC_CHA.get());
                         entry.accept(FFItems.MUSIC_DISC_PROPEL.get());
+                        entry.accept(FFItems.MUSIC_DISC_PUFFER.get());
 
                         entry.accept(FFItems.VENTO_MOLDING_TEMPLATE.get());
                         entry.accept(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get());

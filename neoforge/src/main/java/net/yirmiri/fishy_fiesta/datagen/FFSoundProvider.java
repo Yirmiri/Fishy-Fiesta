@@ -100,6 +100,7 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
         add(FFSounds.AMBIENCE_SIREN, "music/jukebox", "siren_mono");
         add(FFSounds.CHA, "music/jukebox", "cha");
         add(FFSounds.PROPEL, "music/jukebox", "propel");
+        add(FFSounds.PUFFER, "music/jukebox", "puffer");
 
         registerAllDiscoverables();
     }

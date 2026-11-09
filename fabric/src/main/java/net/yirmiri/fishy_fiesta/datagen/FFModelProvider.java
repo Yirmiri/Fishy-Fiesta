@@ -427,6 +427,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.AMBIENCE_DISC_SIREN.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_CHA.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_PROPEL.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MUSIC_DISC_PUFFER.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 

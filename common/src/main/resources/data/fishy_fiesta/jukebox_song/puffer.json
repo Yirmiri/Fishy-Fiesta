@@ -1,0 +1,8 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "translate": "item.fishy_fiesta.music_disc_puffer.desc"
+  },
+  "length_in_seconds": 134.0,
+  "sound_event": "fishy_fiesta:puffer"
+}
