@@ -176,11 +176,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         map.put(FishPlaqueRenderable.basicNames[6], new FishRenderAction<>(
                 List.of(new MackerelModel<>(context.bakeLayer(FFModelLayers.MACKEREL))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
-                    String fishName = plaque.getTheItem().getHoverName().getString().toLowerCase(Locale.ROOT);
-                    String fishID = (FFSeasonalEvents.isAprilFools() || fishName.equals("raw fish"))
-                            ? "textures/entity/fish/mackerel_april_fools.png"
-                            : "textures/entity/fish/mackerel.png"
-                    ;
+                    String fishID = (FFSeasonalEvents.isAprilFools()) ? "textures/entity/fish/mackerel_april_fools.png" : "textures/entity/fish/mackerel.png";
 
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, fishID)));
                     poseStack.translate(0.0, -0.1, 0.15);
