@@ -2,6 +2,7 @@ package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -38,20 +39,30 @@ public abstract class ItemEntityMixin {
         }
     }
 
-    @Inject(method = "playerTouch", at = @At("HEAD"))
+    @Inject(method = "playerTouch", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;onItemPickup(Lnet/minecraft/world/entity/item/ItemEntity;)V", shift = At.Shift.AFTER))
     private void fishyFiesta$playerTouch(Player player, CallbackInfo ci) {
         boolean isAprilFools = FFSeasonalEvents.isAprilFools();
         boolean isWhitelisted = getItem().is(FFTags.ItemT.APRIL_FOOLS_TOOLTIP_WHITELISTED);
-        boolean hasDelay = !hasPickUpDelay();
 
-        if (!(isAprilFools && isWhitelisted && hasDelay)) return;
+        if (isAprilFools && isWhitelisted) {
+            FFUtil.stack = getItem().copy();
+            FFUtil.time = System.currentTimeMillis() + 4000;
 
-        FFUtil.stack = getItem().copy();
-        FFUtil.time = System.currentTimeMillis() + 4000;
 
-        player.displayClientMessage(Component.translatable("fishy_fiesta.april_fools.catch", getItem().getHoverName())
-                .withStyle(ChatFormatting.BOLD), true);
+            //TODO: Make this into a packet S2C
+            player.displayClientMessage(Component.translatable("fishy_fiesta.april_fools.catch", getItem().getHoverName())
+                    .withStyle(ChatFormatting.BOLD), true);
 
-        player.playSound(FFSounds.ILMENITE_NOTE.value(), 0.7F, 1.0F);
+            player.level().playSound(
+                    null,
+                    player.position().x,
+                    player.position().y,
+                    player.position().z,
+                    FFSounds.ILMENITE_NOTE.value(),
+                    SoundSource.PLAYERS,
+                    0.7F,
+                    1.0F
+            );
+        }
     }
 }

@@ -31,7 +31,7 @@ dependencies {
     implementation files("indev-neoforge-runiclib-1.21.1.jar")
 
     implementation "curse.maven:biolith-852512:${neoforge_biolith}"
-    compileOnly "maven.modrinth:lithostitched:${lithostitched_version}-neoforge-21.1"
+    compileOnly "maven.modrinth:${lithostitched_modrinth_id}:${lithostitched_nf}"
 }
 
 configurations {

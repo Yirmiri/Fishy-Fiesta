@@ -26,7 +26,7 @@ dependencies {
     modImplementation files("indev-fabric-runiclib-1.21.1.jar")
 
     modImplementation "curse.maven:biolith-852512:${fabric_biolith}"
-    //modImplementation "maven.modrinth:lithostitched:${lithostitched_version}-fabric-21.1" //todo what the f**k fabric
+    //modImplementation "maven.modrinth:${lithostitched_modrinth_id}:${lithostitched_fabric}"
 }
 
 loom {
