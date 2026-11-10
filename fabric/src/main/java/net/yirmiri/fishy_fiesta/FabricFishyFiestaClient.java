@@ -63,6 +63,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinModel;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
@@ -188,9 +189,13 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
         EntityRendererRegistry.register(FFEntities.RED_HERRING.get(), RedHerringRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_HERRING, RedHerringModel::createBodyLayer);
 
-        //CLIENT NETWORKING
+        //SERVER TO CLIENT NETWORKING
         ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->
-                FFPayloads.areYouReadyKids(payload, context.player())
+                FFPayloads.Client.areYouReadyKids(payload, context.player())
+        );
+
+        ClientPlayNetworking.registerGlobalReceiver(UltrakillReferencePayload.ID, (payload, context) ->
+                FFPayloads.Client.sizeOne(payload, context.player())
         );
     }
 

@@ -84,6 +84,8 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
 
         add(FFSounds.PUFFER_BLOCK_BURP, "block/puffer_block/misc", "burp1");
 
+        add(FFSounds.SUCCESS, "misc/joke", "success");
+
         add(FFSounds.SOFT_ROCK_BREAK, "block/soft_rock", "place1", "place2", "place3");
         add(FFSounds.SOFT_ROCK_PLACE, "block/soft_rock", "place1", "place2", "place3");
         add(FFSounds.SOFT_ROCK_STEP, "block/soft_rock", "hit1", "hit2", "hit3");

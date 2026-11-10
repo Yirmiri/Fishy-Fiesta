@@ -35,6 +35,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.core.init.FFFeatureKeys;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFBiomes;
@@ -201,5 +202,6 @@ public class FabricFishyFiesta implements ModInitializer {
 
         //NETWORKING
         PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);
+        PayloadTypeRegistry.playS2C().register(UltrakillReferencePayload.ID, UltrakillReferencePayload.CODEC);
     }
 }

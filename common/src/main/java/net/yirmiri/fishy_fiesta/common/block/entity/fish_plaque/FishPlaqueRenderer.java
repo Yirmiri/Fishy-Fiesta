@@ -61,9 +61,11 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tetra.TetraModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaModel;
+import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity> {
@@ -174,7 +176,13 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         map.put(FishPlaqueRenderable.basicNames[6], new FishRenderAction<>(
                 List.of(new MackerelModel<>(context.bakeLayer(FFModelLayers.MACKEREL))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
-                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/mackerel.png")));
+                    String fishName = plaque.getTheItem().getHoverName().getString().toLowerCase(Locale.ROOT);
+                    String fishID = (FFSeasonalEvents.isAprilFools() || fishName.equals("raw fish"))
+                            ? "textures/entity/fish/mackerel_april_fools.png"
+                            : "textures/entity/fish/mackerel.png"
+                    ;
+
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, fishID)));
                     poseStack.translate(0.0, -0.1, 0.15);
 
                     MackerelModel<MackerelEntity> model = models.getFirst();

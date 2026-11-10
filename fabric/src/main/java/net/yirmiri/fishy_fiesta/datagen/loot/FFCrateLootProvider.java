@@ -70,6 +70,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(Items.TRIDENT, 6, 0)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.88F, 0.99F))))
+                        .add(item(FFItems.MUSIC_DISC_PUFFER.get(), 3, 1)) // Added just for test - I'm aware we're changing loot around soon (Arty)
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
@@ -139,6 +140,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(Items.ENCHANTED_GOLDEN_APPLE, 2, 1))
                         .add(item(FFItems.OBSIDIAN_HOOK.get(), 7, 1))
+                        .add(item(FFItems.MUSIC_DISC_CHA.get(), 3, 1)) // Added just for test - I'm aware we're changing loot around soon (Arty)
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.IRON_INGOT, 20, 0)

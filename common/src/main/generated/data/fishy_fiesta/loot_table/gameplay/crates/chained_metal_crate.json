@@ -113,6 +113,12 @@
           "name": "fishy_fiesta:obsidian_hook",
           "quality": 1,
           "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:music_disc_cha",
+          "quality": 1,
+          "weight": 3
         }
       ],
       "rolls": 1.0

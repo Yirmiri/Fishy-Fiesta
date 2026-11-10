@@ -1,11 +1,15 @@
 package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
+import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
@@ -44,25 +48,8 @@ public abstract class ItemEntityMixin {
         boolean isAprilFools = FFSeasonalEvents.isAprilFools();
         boolean isWhitelisted = getItem().is(FFTags.ItemT.APRIL_FOOLS_TOOLTIP_WHITELISTED);
 
-        if (isAprilFools && isWhitelisted) {
-            FFUtil.stack = getItem().copy();
-            FFUtil.time = System.currentTimeMillis() + 4000;
-
-
-            //TODO: Make this into a packet S2C
-            player.displayClientMessage(Component.translatable("fishy_fiesta.april_fools.catch", getItem().getHoverName())
-                    .withStyle(ChatFormatting.BOLD), true);
-
-            player.level().playSound(
-                    null,
-                    player.position().x,
-                    player.position().y,
-                    player.position().z,
-                    FFSounds.ILMENITE_NOTE.value(),
-                    SoundSource.PLAYERS,
-                    0.7F,
-                    1.0F
-            );
+        if (isAprilFools && isWhitelisted && player instanceof ServerPlayer svpl) {
+            RLServices.NETWORK.sendToPlayer(svpl, new UltrakillReferencePayload(this.getItem()));
         }
     }
 }

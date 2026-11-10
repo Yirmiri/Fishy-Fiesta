@@ -34,6 +34,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
+import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.core.init.FFPayloads;
 import net.yirmiri.fishy_fiesta.core.registry.*;
 
@@ -52,13 +53,23 @@ public class FFEvents {
     public static void networkingSetup(final RegisterPayloadHandlersEvent event) {
         final PayloadRegistrar reg = event.registrar("FV1").executesOn(HandlerThread.NETWORK);
 
-        // Sanity
+        // SERVER 2 CLIENT
         reg.playToClient(
                 PineapplePayload.ID,
                 PineapplePayload.CODEC,
                 (payload, ctx) -> {
                     ctx.enqueueWork(() -> {
-                        FFPayloads.areYouReadyKids(payload, (LocalPlayer)ctx.player());
+                        FFPayloads.Client.areYouReadyKids(payload, (LocalPlayer)ctx.player());
+                    });
+                }
+        );
+
+        reg.playToClient(
+                UltrakillReferencePayload.ID,
+                UltrakillReferencePayload.CODEC,
+                (payload, ctx) -> {
+                    ctx.enqueueWork(() -> {
+                        FFPayloads.Client.sizeOne(payload, (LocalPlayer)ctx.player());
                     });
                 }
         );

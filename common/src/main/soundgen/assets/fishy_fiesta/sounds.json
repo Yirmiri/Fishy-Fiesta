@@ -255,6 +255,11 @@
       "fishy_fiesta:entity/zeus/look"
     ]
   },
+  "misc.suck_cess": {
+    "sounds": [
+      "fishy_fiesta:misc/joke/success"
+    ]
+  },
   "mitosis": {
     "sounds": [
       "fishy_fiesta:entity/zeus/mitosis"

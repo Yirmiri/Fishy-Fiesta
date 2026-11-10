@@ -64,6 +64,9 @@ public class FFSounds {
     public static final Holder<SoundEvent> ILMENITE_CHAIN_FALL = register("block.ilmenite_chain.fall");
     public static final Holder<SoundEvent> ILMENITE_CHAIN_HIT = register("block.ilmenite_chain.hit");
 
+    //WHEN SIZE 2
+    public static final Holder<SoundEvent> SUCCESS = register("misc.suck_cess");
+
     // DR ZEUS!!!
     public static final Holder<SoundEvent> MISC = register("dr_zeus_misc");
     public static final Holder<SoundEvent> RARE = register("dr_zeus_rare");
