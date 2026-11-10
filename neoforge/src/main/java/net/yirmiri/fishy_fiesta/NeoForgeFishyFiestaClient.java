@@ -63,10 +63,7 @@ import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinRenderer;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
-import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFItems;
-import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
+import net.yirmiri.fishy_fiesta.core.registry.*;
 
 @EventBusSubscriber(modid = FishyFiesta.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class NeoForgeFishyFiestaClient {
@@ -115,6 +112,9 @@ public class NeoForgeFishyFiestaClient {
                     (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
             ItemProperties.register(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), EVIL_ID,
+                    (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
+            ItemProperties.register(FFBlocks.SACABAMBASPIS_ROE.get().asItem(), EVIL_ID,
                     (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
             ItemProperties.register(FFItems.MACKEREL.get(), APRIL_FOOLS_ID,

@@ -67,10 +67,7 @@ import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
-import net.yirmiri.fishy_fiesta.core.registry.FFBlockEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
-import net.yirmiri.fishy_fiesta.core.registry.FFItems;
-import net.yirmiri.fishy_fiesta.core.registry.FFParticles;
+import net.yirmiri.fishy_fiesta.core.registry.*;
 import net.yirmiri.fishy_fiesta.core.init.FFPayloads;
 
 @Environment(EnvType.CLIENT)
@@ -213,6 +210,9 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
                 (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
         ItemProperties.register(FFItems.SACABAMBASPIS_SPAWN_EGG.get(), EVIL_ID,
+                (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
+
+        ItemProperties.register(FFBlocks.SACABAMBASPIS_ROE.get().asItem(), EVIL_ID,
                 (itemStack, clientWorld, livingEntity, seed) -> FishyFiestaClient.EVILbool ? 1.0F : 0.0F);
 
         ItemProperties.register(FFItems.MACKEREL.get(), APRIL_FOOLS_ID,
