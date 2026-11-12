@@ -1,0 +1,8 @@
+{
+  "comparator_output": 14,
+  "description": {
+    "translate": "item.fishy_fiesta.ambience_disc_14am.desc"
+  },
+  "length_in_seconds": 311.0,
+  "sound_event": "fishy_fiesta:14am_mono"
+}

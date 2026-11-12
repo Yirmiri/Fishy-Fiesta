@@ -1,4 +1,9 @@
 {
+  "14am_mono": {
+    "sounds": [
+      "fishy_fiesta:music/jukebox/14am_mono"
+    ]
+  },
   "armor.ilmenite.equip": {
     "sounds": [
       "fishy_fiesta:misc/armor/ilmenite1",
@@ -268,6 +273,11 @@
   "music.biome.brinelands": {
     "sounds": [
       "fishy_fiesta:music/biome/siren"
+    ]
+  },
+  "music.biome.deep_end": {
+    "sounds": [
+      "fishy_fiesta:music/biome/14am"
     ]
   },
   "propel": {

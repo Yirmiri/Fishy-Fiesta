@@ -21,11 +21,16 @@ public class FFSounds {
     public static final ResourceKey<JukeboxSong> PROPEL_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "propel"));
     public static final Holder<SoundEvent> PUFFER = register("puffer");
     public static final ResourceKey<JukeboxSong> PUFFER_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "puffer"));
+
     public static final Holder<SoundEvent> AMBIENCE_SIREN = register("siren_mono");
     public static final ResourceKey<JukeboxSong> AMBIENCE_SIREN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "siren"));
 
+    public static final Holder<SoundEvent> AMBIENCE_14AM = register("14am_mono");
+    public static final ResourceKey<JukeboxSong> AMBIENCE_14AM_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "14am"));
+
     //BIOME MUSIC
     public static final Holder<SoundEvent> MUSIC_BRINELANDS = register("music.biome.brinelands");
+    public static final Holder<SoundEvent> MUSIC_DEEP_END = register("music.biome.deep_end");
 
     //MISC
     public static final Holder<SoundEvent> CRATE_OPEN = register("block.crate.open");

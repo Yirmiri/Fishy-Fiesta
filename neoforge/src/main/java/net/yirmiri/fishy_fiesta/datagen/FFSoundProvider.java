@@ -100,6 +100,10 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
 
         add(FFSounds.MUSIC_BRINELANDS, "music/biome", "siren");
         add(FFSounds.AMBIENCE_SIREN, "music/jukebox", "siren_mono");
+
+        add(FFSounds.MUSIC_DEEP_END, "music/biome", "14am");
+        add(FFSounds.AMBIENCE_14AM, "music/jukebox", "14am_mono");
+
         add(FFSounds.CHA, "music/jukebox", "cha");
         add(FFSounds.PROPEL, "music/jukebox", "propel");
         add(FFSounds.PUFFER, "music/jukebox", "puffer");
