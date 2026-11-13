@@ -12,9 +12,7 @@ import net.minecraft.data.models.blockstates.VariantProperties;
 import net.minecraft.data.models.model.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
@@ -428,7 +426,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MUSIC_DISC_CHA.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_PROPEL.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_PUFFER.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.AMBIENCE_DISC_14AM.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 

@@ -12,6 +12,8 @@ public class FFSurfaceRules {
     private static final SurfaceRules.RuleSource DUNE_SAND = makeStateRule(FFBlocks.DUNE_SAND.get());
     private static final SurfaceRules.RuleSource SAND = makeStateRule(Blocks.SAND);
     private static final SurfaceRules.RuleSource SANDSTONE = makeStateRule(Blocks.SANDSTONE);
+    private static final SurfaceRules.RuleSource GHOSTWEAVE = makeStateRule(FFBlocks.GHOSTWEAVE.get());
+    private static final SurfaceRules.RuleSource COLD_THERMOSLATE = makeStateRule(FFBlocks.COLD_THERMOSLATE.get());
 
     private static SurfaceRules.RuleSource makeStateRule(Block block) {
         return SurfaceRules.state(block.defaultBlockState());
@@ -23,7 +25,8 @@ public class FFSurfaceRules {
 
     public static SurfaceRules.RuleSource loadSurfaceRules() {
         return SurfaceRules.sequence(
-                loadBrinelands()
+                loadBrinelands(),
+                loadDeepEnd()
         );
     }
 
@@ -37,6 +40,21 @@ public class FFSurfaceRules {
                         SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR, brineBands()),
                         SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, brineBands()),
                         SurfaceRules.ifTrue(SurfaceRules.UNDER_CEILING, brineBands())
+                )
+        );
+        return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), brineRules);
+    }
+
+    public static SurfaceRules.RuleSource loadDeepEnd() {
+        SurfaceRules.RuleSource brineRules = SurfaceRules.ifTrue(
+                SurfaceRules.isBiome(FFBiomes.DEEP_END),
+                SurfaceRules.sequence(
+                        SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, GHOSTWEAVE),
+                        SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, COLD_THERMOSLATE),
+                        SurfaceRules.ifTrue(SurfaceRules.DEEP_UNDER_FLOOR, COLD_THERMOSLATE),
+                        SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR, COLD_THERMOSLATE),
+                        SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, COLD_THERMOSLATE),
+                        SurfaceRules.ifTrue(SurfaceRules.UNDER_CEILING, COLD_THERMOSLATE)
                 )
         );
         return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), brineRules);

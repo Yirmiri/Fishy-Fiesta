@@ -11,8 +11,6 @@ import net.minecraft.world.item.JukeboxSong;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 
-import java.util.function.Supplier;
-
 public class FFSounds {
     //JUKEBOX MUSIC
     public static final Holder<SoundEvent> CHA = register("cha");
@@ -25,8 +23,8 @@ public class FFSounds {
     public static final Holder<SoundEvent> AMBIENCE_SIREN = register("siren_mono");
     public static final ResourceKey<JukeboxSong> AMBIENCE_SIREN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "siren"));
 
-    public static final Holder<SoundEvent> AMBIENCE_14AM = register("14am_mono");
-    public static final ResourceKey<JukeboxSong> AMBIENCE_14AM_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "14am"));
+    public static final Holder<SoundEvent> AMBIENCE_ARRHYTHMIA = register("arrhythmia_mono");
+    public static final ResourceKey<JukeboxSong> AMBIENCE_ARRHYTHMIA_KEY = ResourceKey.create(Registries.JUKEBOX_SONG, RunicLib.customid(FishyFiesta.MOD_ID, "arrhythmia"));
 
     //BIOME MUSIC
     public static final Holder<SoundEvent> MUSIC_BRINELANDS = register("music.biome.brinelands");

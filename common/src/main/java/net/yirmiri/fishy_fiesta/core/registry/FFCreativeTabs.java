@@ -600,7 +600,7 @@ public class FFCreativeTabs {
 
                         //CREATIVE
                         entry.accept(FFItems.AMBIENCE_DISC_SIREN.get());
-                        entry.accept(FFItems.AMBIENCE_DISC_14AM.get());
+                        entry.accept(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get());
 
                         //POTIONS
                         entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));

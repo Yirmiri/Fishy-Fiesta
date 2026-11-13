@@ -489,8 +489,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.fishy_fiesta.music_disc_puffer.desc", "MistyRockandRoll - Puffer");
         build.add(FFItems.AMBIENCE_DISC_SIREN.get(), "Ambience Disc");
         build.add("item.fishy_fiesta.ambience_disc_siren.desc", "Artyrian - Siren");
-        build.add(FFItems.AMBIENCE_DISC_14AM.get(), "Ambience Disc");
-        build.add("item.fishy_fiesta.ambience_disc_14am.desc", "Artyrian - 14am");
+        build.add(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get(), "Ambience Disc");
+        build.add("item.fishy_fiesta.ambience_disc_arrhythmia.desc", "Artyrian - Arrhythmia");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");

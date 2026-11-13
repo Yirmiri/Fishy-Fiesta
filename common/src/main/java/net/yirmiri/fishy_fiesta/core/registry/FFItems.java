@@ -43,7 +43,7 @@ public class FFItems {
     public static final Supplier<Item> MUSIC_DISC_PUFFER = register("music_disc_puffer", () -> new Item(FFProperties.ItemP.PUFFER_MUSIC_DISC));
 
     public static final Supplier<Item> AMBIENCE_DISC_SIREN = register("ambience_disc_siren", () -> new Item(FFProperties.ItemP.SIREN_AMBIENCE_DISC));
-    public static final Supplier<Item> AMBIENCE_DISC_14AM = register("ambience_disc_14am", () -> new Item(FFProperties.ItemP.AFTER_HOURS_AMBIENCE_DISC));
+    public static final Supplier<Item> AMBIENCE_DISC_ARRHYTHMIA = register("ambience_disc_arrhythmia", () -> new Item(FFProperties.ItemP.ARRHYTHMIA_AMBIENCE_DISC));
 
     //ILMENITE
     public static final Supplier<Item> ILMENITE_BUCKET = register("ilmenite_bucket", () -> new IlmeniteBucketItem(0xffffff, Fluids.EMPTY, FFProperties.ItemP.GENERIC));

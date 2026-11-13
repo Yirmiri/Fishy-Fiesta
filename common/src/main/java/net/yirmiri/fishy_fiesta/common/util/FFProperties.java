@@ -131,7 +131,7 @@ public class FFProperties {
         public static final Item.Properties PROPEL_MUSIC_DISC = new Item.Properties().jukeboxPlayable(FFSounds.PROPEL_KEY).rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties PUFFER_MUSIC_DISC = new Item.Properties().jukeboxPlayable(FFSounds.PUFFER_KEY).rarity(Rarity.RARE).stacksTo(1);
         public static final Item.Properties SIREN_AMBIENCE_DISC = new Item.Properties().jukeboxPlayable(FFSounds.AMBIENCE_SIREN_KEY).rarity(Rarity.EPIC).stacksTo(1);
-        public static final Item.Properties AFTER_HOURS_AMBIENCE_DISC = new Item.Properties().jukeboxPlayable(FFSounds.AMBIENCE_14AM_KEY).rarity(Rarity.EPIC).stacksTo(1);
+        public static final Item.Properties ARRHYTHMIA_AMBIENCE_DISC = new Item.Properties().jukeboxPlayable(FFSounds.AMBIENCE_ARRHYTHMIA_KEY).rarity(Rarity.EPIC).stacksTo(1);
 
         //TOOLS
         public static final Item.Properties STEELTIDE_PICKAXE = new Item.Properties().rarity(Rarity.RARE)

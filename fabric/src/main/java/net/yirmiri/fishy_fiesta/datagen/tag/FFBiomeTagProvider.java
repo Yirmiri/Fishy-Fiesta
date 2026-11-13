@@ -105,6 +105,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.FROZEN_OCEAN)
                 .add(Biomes.DEEP_FROZEN_OCEAN)
                 .add(FFBiomes.BRINELANDS)
+                .add(FFBiomes.DEEP_END)
         ;
     }
 
@@ -257,6 +258,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendIsDeepOcean() {
         tag(BiomeTags.IS_DEEP_OCEAN)
                 .add(FFBiomes.BRINELANDS)
+                .add(FFBiomes.DEEP_END)
         ;
     }
 
@@ -325,6 +327,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendColdThermalVentGeneratesIn() {
         tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN)
                 .add(Biomes.DEEP_COLD_OCEAN)
+                .add(FFBiomes.DEEP_END)
         ;
     }
 
