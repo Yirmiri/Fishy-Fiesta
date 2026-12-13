@@ -5,7 +5,7 @@
     {
       "biome": "fishy_fiesta:brinelands",
       "parameters": {
-        "temperature": [-0.5, 0.5],
+        "temperature": [0.5, 1.0],
         "humidity": [-1.0, 1.0],
         "continentalness": [-1.25, -0.655],
         "erosion": [-1.0, 1.0],
