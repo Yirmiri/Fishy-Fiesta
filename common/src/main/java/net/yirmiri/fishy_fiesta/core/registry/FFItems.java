@@ -35,7 +35,6 @@ public class FFItems {
     public static final Supplier<Item> ROSE_KEY = register("rose_key", () -> new Item(FFProperties.ItemP.EPIC));
     public static final Supplier<Item> GET_BAITED = register("bait", () -> new AprilFoolsItem(FFProperties.ItemP.GENERIC)); //joke item
     public static final Supplier<Item> SOLESTITE_SHARD = register("solestite_shard", () -> new Item(FFProperties.ItemP.GENERIC));
-    public static final Supplier<Item> SOLESTITE_CRYSTALS = register("solestite_crystals", () -> new Item(FFProperties.ItemP.GENERIC));
 
     //DISCS
     public static final Supplier<Item> MUSIC_DISC_CHA = register("music_disc_cha", () -> new Item(FFProperties.ItemP.CHA_MUSIC_DISC));

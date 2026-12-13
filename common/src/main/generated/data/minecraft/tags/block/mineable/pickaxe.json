@@ -1,7 +1,6 @@
 {
   "values": [
     "fishy_fiesta:ilmenite_chain",
-    "fishy_fiesta:ghostweave",
     "fishy_fiesta:barnacles",
     "fishy_fiesta:metal_crate",
     "fishy_fiesta:mossy_metal_crate",
@@ -144,13 +143,9 @@
     "fishy_fiesta:dark_solestite_stairs",
     "fishy_fiesta:dark_solestite_slab",
     "fishy_fiesta:chiseled_solestite",
-    "fishy_fiesta:solestite_pillar",
     "fishy_fiesta:chiseled_dark_solestite",
-    "fishy_fiesta:dark_solestite_pillar",
     "fishy_fiesta:chiseled_prismarine",
-    "fishy_fiesta:prismarine_pillar",
     "fishy_fiesta:chiseled_dark_prismarine",
-    "fishy_fiesta:dark_prismarine_pillar",
     "fishy_fiesta:pristine_solestite",
     "fishy_fiesta:pristine_solestite_stairs",
     "fishy_fiesta:pristine_solestite_slab",

@@ -164,12 +164,8 @@ public class FFModelProvider extends FabricModelProvider {
         darkPrismarineBricks.stairs(FFBlocks.DARK_PRISMARINE_BRICK_STAIRS.get());
         darkPrismarineBricks.slab(FFBlocks.DARK_PRISMARINE_BRICK_SLAB.get());
 
-        generator.createAxisAlignedPillarBlock(FFBlocks.PRISMARINE_PILLAR.get(), TexturedModel.COLUMN);
         generator.createTrivialCube(FFBlocks.CHISELED_PRISMARINE.get());
-
-        generator.createAxisAlignedPillarBlock(FFBlocks.DARK_PRISMARINE_PILLAR.get(), TexturedModel.COLUMN);
         generator.createTrivialCube(FFBlocks.CHISELED_DARK_PRISMARINE.get());
-        generator.createTrivialCube(FFBlocks.DEEP_SEA_LANTERN.get());
 
         generator.createActiveRail(FFBlocks.DISTURBANCE_RAIL.get());
 
@@ -208,14 +204,8 @@ public class FFModelProvider extends FabricModelProvider {
         darkSolestiteBricks.stairs(FFBlocks.DARK_SOLESTITE_BRICK_STAIRS.get());
         darkSolestiteBricks.slab(FFBlocks.DARK_SOLESTITE_BRICK_SLAB.get());
 
-        generator.createAxisAlignedPillarBlock(FFBlocks.SOLESTITE_PILLAR.get(), TexturedModel.COLUMN);
         generator.createTrivialCube(FFBlocks.CHISELED_SOLESTITE.get());
-
-        generator.createAxisAlignedPillarBlock(FFBlocks.DARK_SOLESTITE_PILLAR.get(), TexturedModel.COLUMN);
         generator.createTrivialCube(FFBlocks.CHISELED_DARK_SOLESTITE.get());
-
-        generator.createTrivialCube(FFBlocks.SOL_LANTERN.get());
-        generator.createTrivialCube(FFBlocks.LUA_LANTERN.get());
 
         generator.createDoublePlant(FFBlocks.SCARLET_ROTALA.get(), BlockModelGenerators.TintState.NOT_TINTED);
         generator.createTrivialCube(FFBlocks.SCARLET_MOSS_BLOCK.get());
@@ -229,7 +219,6 @@ public class FFModelProvider extends FabricModelProvider {
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
         generator.generateFlatItem(FFItems.SOLESTITE_SHARD.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.SOLESTITE_CRYSTALS.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ILMENITE_ARROW.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.NOVAJELLY_ARROW.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.SILVER_KEY.get(), ModelTemplates.FLAT_ITEM);

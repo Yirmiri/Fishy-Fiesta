@@ -56,7 +56,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendMineableWithPickaxe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(FFBlocks.ILMENITE_CHAIN.get())
-                .add(FFBlocks.GHOSTWEAVE.get())
 
                 .add(FFBlocks.BARNACLES.get())
 
@@ -234,16 +233,10 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(FFBlocks.DARK_SOLESTITE_SLAB.get())
 
                 .add(FFBlocks.CHISELED_SOLESTITE.get())
-                .add(FFBlocks.SOLESTITE_PILLAR.get())
-
                 .add(FFBlocks.CHISELED_DARK_SOLESTITE.get())
-                .add(FFBlocks.DARK_SOLESTITE_PILLAR.get())
 
                 .add(FFBlocks.CHISELED_PRISMARINE.get())
-                .add(FFBlocks.PRISMARINE_PILLAR.get())
-
                 .add(FFBlocks.CHISELED_DARK_PRISMARINE.get())
-                .add(FFBlocks.DARK_PRISMARINE_PILLAR.get())
 
                 .add(FFBlocks.PRISTINE_SOLESTITE.get())
                 .add(FFBlocks.PRISTINE_SOLESTITE_STAIRS.get())
@@ -412,7 +405,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(FFTags.BlockT.UNDERWATER_SOIL)
                 .addOptionalTag(BlockTags.LUSH_GROUND_REPLACEABLE)
                 .addOptionalTag(BlockTags.SAND)
-                .add(FFBlocks.GHOSTWEAVE.get())
                 .add(FFBlocks.MUCKTUFF.get())
                 .add(FFBlocks.RIVER_ROCKS.get())
         ;

@@ -1,6 +1,7 @@
 package net.yirmiri.fishy_fiesta.common.entity.misc.ilmenite_arrow;
 
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.AbstractArrow;
@@ -43,14 +44,13 @@ public class IlmeniteArrowEntity extends AbstractArrow {
     @Override
     public void tick() {
         super.tick();
-
-        if (tickCount == 1) {
-            setDeltaMovement(getDeltaMovement().scale(2.25));
+        if (level().isClientSide && !inGround) {
+            level().addParticle(ParticleTypes.BUBBLE_POP, getX(), getY(), getZ(), 0.0, 0.0, 0.0);
         }
     }
 
     @Override
-    protected double getDefaultGravity() {
-        return 0.1;
+    protected float getWaterInertia() {
+        return 0.85F;
     }
 }

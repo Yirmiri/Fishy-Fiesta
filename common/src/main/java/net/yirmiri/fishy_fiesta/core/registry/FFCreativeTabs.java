@@ -331,10 +331,6 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.SCARLET_SEAGRASS.get());
                         entry.accept(FFBlocks.SCARLET_KELP.get());
 
-                        //DEEP END
-                        entry.accept(FFBlocks.GHOSTWEAVE.get());
-                        entry.accept(FFBlocks.GHOSTWEEDS.get());
-
                         entry.accept(FFBlocks.PITCH_BLOCK.get());
                         entry.accept(FFBlocks.PITCH_BRICKS.get());
                         entry.accept(FFBlocks.PITCH_BRICK_STAIRS.get());
@@ -421,7 +417,6 @@ public class FFCreativeTabs {
 
                         //SOLESTITE
                         entry.accept(FFItems.SOLESTITE_SHARD.get());
-                        entry.accept(FFItems.SOLESTITE_CRYSTALS.get());
 
                         entry.accept(FFBlocks.SOLESTITE.get());
                         entry.accept(FFBlocks.SOLESTITE_STAIRS.get());
@@ -444,8 +439,6 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.CHISELED_SOLESTITE.get());
                         //entry.accept(FFBlocks.SOLESTITE_PILLAR.get());
 
-                        entry.accept(FFBlocks.SOL_LANTERN.get());
-
                         //DARK SOLESTITE
                         entry.accept(FFBlocks.DARK_SOLESTITE.get());
                         entry.accept(FFBlocks.DARK_SOLESTITE_STAIRS.get());
@@ -466,8 +459,6 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.CHISELED_DARK_SOLESTITE.get());
                         //entry.accept(FFBlocks.DARK_SOLESTITE_PILLAR.get());
-
-                        entry.accept(FFBlocks.LUA_LANTERN.get());
                         
                         //PRISMARINE
                         entry.accept(Items.PRISMARINE_SHARD);
@@ -516,8 +507,6 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.CHISELED_DARK_PRISMARINE.get());
                         //entry.accept(FFBlocks.DARK_PRISMARINE_PILLAR.get());
-
-                        entry.accept(FFBlocks.DEEP_SEA_LANTERN.get());
 
                         //CORAL
                         entry.accept(FFBlocks.FLOWER_CORAL_BLOCK.get());

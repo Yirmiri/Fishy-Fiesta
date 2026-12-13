@@ -18,7 +18,6 @@ public class FFDynamicRegistryProvider extends FabricDynamicRegistryProvider {
         var biomeLookup = provider.lookupOrThrow(Registries.BIOME);
 
         entries.add(biomeLookup.getOrThrow(FFBiomes.BRINELANDS));
-        entries.add(biomeLookup.getOrThrow(FFBiomes.DEEP_END));
     }
 
     @Override

@@ -124,9 +124,6 @@ public class FFBlocks {
     public static final Supplier<Block> SOLESTITE_TILE_WALL = register("solestite_tile_wall", () -> new WallBlock(FFProperties.BlockP.SOLESTITE), true);
 
     public static final Supplier<Block> CHISELED_SOLESTITE = register("chiseled_solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
-    public static final Supplier<Block> SOLESTITE_PILLAR = register("solestite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.SOLESTITE), true);
-
-    public static final Supplier<Block> SOL_LANTERN = register("sol_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
 
     //DARK SOLESTITE
     public static final Supplier<Block> DARK_SOLESTITE = register("dark_solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
@@ -147,9 +144,6 @@ public class FFBlocks {
     public static final Supplier<Block> DARK_SOLESTITE_TILE_WALL = register("dark_solestite_tile_wall", () -> new WallBlock(FFProperties.BlockP.SOLESTITE), true);
 
     public static final Supplier<Block> CHISELED_DARK_SOLESTITE = register("chiseled_dark_solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
-    public static final Supplier<Block> DARK_SOLESTITE_PILLAR = register("dark_solestite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.SOLESTITE), true);
-
-    public static final Supplier<Block> LUA_LANTERN = register("lua_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
 
     //PRISMARINE
     public static final Supplier<Block> PRISTINE_PRISMARINE = register("pristine_prismarine", () -> new Block(FFProperties.BlockP.PRISMARINE), true);
@@ -162,7 +156,6 @@ public class FFBlocks {
     public static final Supplier<Block> PRISMARINE_TILE_WALL = register("prismarine_tile_wall", () -> new WallBlock(FFProperties.BlockP.PRISMARINE), true);
 
     public static final Supplier<Block> CHISELED_PRISMARINE = register("chiseled_prismarine", () -> new Block(FFProperties.BlockP.PRISMARINE), true);
-    public static final Supplier<Block> PRISMARINE_PILLAR = register("prismarine_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.PRISMARINE), true);
 
     //DARK PRISMARINE
     public static final Supplier<Block> DARK_PRISMARINE_BRICKS = register("dark_prismarine_bricks", () -> new Block(FFProperties.BlockP.PRISMARINE), true);
@@ -179,9 +172,6 @@ public class FFBlocks {
     public static final Supplier<Block> DARK_PRISMARINE_TILE_WALL = register("dark_prismarine_tile_wall", () -> new WallBlock(FFProperties.BlockP.PRISMARINE), true);
 
     public static final Supplier<Block> CHISELED_DARK_PRISMARINE = register("chiseled_dark_prismarine", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
-    public static final Supplier<Block> DARK_PRISMARINE_PILLAR = register("dark_prismarine_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.SOLESTITE), true);
-
-    public static final Supplier<Block> DEEP_SEA_LANTERN = register("deep_sea_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
 
     //NATURAL
     public static final Supplier<Block> VIOLA_BELLS = register("viola_bells", () -> new ViolaBellsBlock(MobEffects.WATER_BREATHING, 7, true, FFProperties.BlockP.UNDERWATER_FLOWER), true);
@@ -195,10 +185,6 @@ public class FFBlocks {
     public static final Supplier<Block> SCARLET_SEAGRASS = register("scarlet_seagrass", () -> new PublicSeagrassBlock(TALL_SCARLET_SEAGRASS.get(), FFProperties.BlockP.SEAGRASS), true);
     public static final Supplier<Block> SCARLET_KELP = register("scarlet_kelp", () -> new ScarletKelpBlock(FFProperties.BlockP.KELP), true);
     public static final Supplier<Block> SCARLET_KELP_PLANT = register("scarlet_kelp_plant", () -> new ScarletKelpPlantBlock(FFProperties.BlockP.KELP_PLANT), false);
-
-    //DEEP END
-    public static final Supplier<Block> GHOSTWEAVE = register("ghostweave", () -> new GhostweaveBlock(FFProperties.BlockP.GHOSTWEAVE), true);
-    public static final Supplier<Block> GHOSTWEEDS = register("ghostweeds", () -> new GhostweedsBlock(FFProperties.BlockP.GHOSTWEEDS), true);
 
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
