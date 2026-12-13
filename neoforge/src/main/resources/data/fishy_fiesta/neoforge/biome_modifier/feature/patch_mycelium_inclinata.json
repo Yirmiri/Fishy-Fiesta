@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:mushroom_fields",
+  "features": "fishy_fiesta:patch_mycelium_inclinata",
+  "step": "vegetal_decoration"
+}

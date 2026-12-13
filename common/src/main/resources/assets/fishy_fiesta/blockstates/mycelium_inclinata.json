@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata1"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata2"
+      },
+      {
+        "model": "fishy_fiesta:block/mycelium_inclinata3"
+      }
+    ]
+  }
+}

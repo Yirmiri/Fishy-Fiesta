@@ -66,6 +66,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ENAMELED_GLASS = BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(2.0F, 50.0F);
         public static final BlockBehaviour.Properties PLAQUE = BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).strength(0.5F, 0.5F);
         public static final BlockBehaviour.Properties RAIL = BlockBehaviour.Properties.ofFullCopy(Blocks.RAIL);
+        public static final BlockBehaviour.Properties SHORT_GRASS_OF = BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS);
 
         //ILMENITE
         public static final BlockBehaviour.Properties ILMENITE = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);

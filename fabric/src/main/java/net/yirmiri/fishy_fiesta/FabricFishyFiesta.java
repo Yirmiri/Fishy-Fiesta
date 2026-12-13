@@ -9,6 +9,7 @@ import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.SpawnPlacements;
+import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
@@ -199,6 +200,9 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.SCARLET_ROTALA_GENERATES_IN), GenerationStep.Decoration.VEGETAL_DECORATION,
                 FFFeatureKeys.PlacedFeatures.PATCH_SCARLET_ROTALA);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS), GenerationStep.Decoration.VEGETAL_DECORATION,
+                FFFeatureKeys.PlacedFeatures.PATCH_MYCELIUM_INCLINATA);
 
         //NETWORKING
         PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);

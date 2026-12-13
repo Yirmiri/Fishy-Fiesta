@@ -186,6 +186,9 @@ public class FFBlocks {
     public static final Supplier<Block> SCARLET_KELP = register("scarlet_kelp", () -> new ScarletKelpBlock(FFProperties.BlockP.KELP), true);
     public static final Supplier<Block> SCARLET_KELP_PLANT = register("scarlet_kelp_plant", () -> new ScarletKelpPlantBlock(FFProperties.BlockP.KELP_PLANT), false);
 
+    //MUSHROOM FIELDS
+    public static final Supplier<Block> MYCELIUM_INCLINATA = register("mycelium_inclinata", () -> new PublicTallGrassBlock(FFProperties.BlockP.SHORT_GRASS_OF), true);
+
     //THERMOSLATE
     public static final Supplier<Block> COLD_THERMOSLATE_VENT = register("cold_thermoslate_vent", () -> new ThermalVentBlock(FFProperties.BlockP.THERMOSLATE), true);
     public static final Supplier<Block> COLD_THERMOSLATE = register("cold_thermoslate", () -> new Block(FFProperties.BlockP.THERMOSLATE), true);

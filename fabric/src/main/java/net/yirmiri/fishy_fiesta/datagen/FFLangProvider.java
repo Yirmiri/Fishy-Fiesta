@@ -326,6 +326,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.SCARLET_MOSS_CARPET.get(), "Scarlet Moss Carpet");
         build.add(FFBlocks.SCARLET_KELP.get(), "Scarlet Kelp");
         build.add(FFBlocks.SCARLET_KELP_PLANT.get(), "Scarlet Kelp Plant");
+        build.add(FFBlocks.MYCELIUM_INCLINATA.get(), "Mycelium Inclinata");
 
         //ITEMS
         build.add(FFItems.RAW_ILMENITE.get(), "Raw Ilmenite");

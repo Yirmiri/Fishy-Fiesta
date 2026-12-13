@@ -325,6 +325,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.BROMELIAD.get());
                         entry.accept(FFBlocks.VIOLA_BELLS.get());
 
+                        //MUSHROOM FIELDS
+                        entry.accept(FFBlocks.MYCELIUM_INCLINATA.get());
+
                         //SCARLET SHALLOWS
                         entry.accept(FFBlocks.SCARLET_MOSS_BLOCK.get());
                         entry.accept(FFBlocks.SCARLET_MOSS_CARPET.get());
