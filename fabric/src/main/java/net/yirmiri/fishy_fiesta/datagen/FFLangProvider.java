@@ -320,12 +320,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.VIOLA_BELLS.get(), "Viola Bells");
         build.add(FFBlocks.BROMELIAD.get(), "Bromeliad");
         build.add(FFBlocks.SCARLET_ROTALA.get(), "Scarlet Rotala");
-        build.add(FFBlocks.SCARLET_SEAGRASS.get(), "Scarlet Seagrass");
-        build.add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), "Tall Scarlet Seagrass");
-        build.add(FFBlocks.SCARLET_MOSS_BLOCK.get(), "Scarlet Moss Block");
-        build.add(FFBlocks.SCARLET_MOSS_CARPET.get(), "Scarlet Moss Carpet");
-        build.add(FFBlocks.SCARLET_KELP.get(), "Scarlet Kelp");
-        build.add(FFBlocks.SCARLET_KELP_PLANT.get(), "Scarlet Kelp Plant");
+//        build.add(FFBlocks.SCARLET_SEAGRASS.get(), "Scarlet Seagrass");
+//        build.add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), "Tall Scarlet Seagrass");
+//        build.add(FFBlocks.SCARLET_MOSS_BLOCK.get(), "Scarlet Moss Block");
+//        build.add(FFBlocks.SCARLET_MOSS_CARPET.get(), "Scarlet Moss Carpet");
+//        build.add(FFBlocks.SCARLET_KELP.get(), "Scarlet Kelp");
+//        build.add(FFBlocks.SCARLET_KELP_PLANT.get(), "Scarlet Kelp Plant");
         build.add(FFBlocks.MYCELIUM_INCLINATA.get(), "Mycelium Inclinata");
 
         //ITEMS

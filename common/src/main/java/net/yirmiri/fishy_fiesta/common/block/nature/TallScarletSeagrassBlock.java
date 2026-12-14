@@ -12,8 +12,8 @@ public class TallScarletSeagrassBlock extends TallSeagrassBlock {
         super(properties);
     }
 
-    @Override
-    public ItemStack getCloneItemStack(LevelReader reader, BlockPos pos, BlockState state) {
-        return new ItemStack(FFBlocks.SCARLET_SEAGRASS.get());
-    }
+//    @Override
+//    public ItemStack getCloneItemStack(LevelReader reader, BlockPos pos, BlockState state) {
+//        return new ItemStack(FFBlocks.SCARLET_SEAGRASS.get());
+//    }
 }

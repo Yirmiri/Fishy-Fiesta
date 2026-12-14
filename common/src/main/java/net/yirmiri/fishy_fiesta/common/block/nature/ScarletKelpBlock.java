@@ -9,8 +9,8 @@ public class ScarletKelpBlock extends KelpBlock {
         super(properties);
     }
 
-    @Override
-    public Block getBodyBlock() {
-        return FFBlocks.SCARLET_KELP_PLANT.get();
-    }
+//    @Override
+//    public Block getBodyBlock() {
+//        return FFBlocks.SCARLET_KELP_PLANT.get();
+//    }
 }

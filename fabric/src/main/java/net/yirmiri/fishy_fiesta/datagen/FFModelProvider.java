@@ -208,12 +208,12 @@ public class FFModelProvider extends FabricModelProvider {
         generator.createTrivialCube(FFBlocks.CHISELED_DARK_SOLESTITE.get());
 
         generator.createDoublePlant(FFBlocks.SCARLET_ROTALA.get(), BlockModelGenerators.TintState.NOT_TINTED);
-        generator.createTrivialCube(FFBlocks.SCARLET_MOSS_BLOCK.get());
-        generator.createCrossBlockWithDefaultItem(FFBlocks.SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
-        generator.createDoublePlant(FFBlocks.TALL_SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
-
-        generator.createGrowingPlant(FFBlocks.SCARLET_KELP.get(), FFBlocks.SCARLET_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
-        generator.skipAutoItemBlock(FFBlocks.SCARLET_KELP_PLANT.get());
+//        generator.createTrivialCube(FFBlocks.SCARLET_MOSS_BLOCK.get());
+//        generator.createCrossBlockWithDefaultItem(FFBlocks.SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
+//        generator.createDoublePlant(FFBlocks.TALL_SCARLET_SEAGRASS.get(), BlockModelGenerators.TintState.NOT_TINTED);
+//
+//        generator.createGrowingPlant(FFBlocks.SCARLET_KELP.get(), FFBlocks.SCARLET_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
+//        generator.skipAutoItemBlock(FFBlocks.SCARLET_KELP_PLANT.get());
     }
 
     @Override
@@ -416,7 +416,7 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MUSIC_DISC_PROPEL.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MUSIC_DISC_PUFFER.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get().asItem(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
+        //generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

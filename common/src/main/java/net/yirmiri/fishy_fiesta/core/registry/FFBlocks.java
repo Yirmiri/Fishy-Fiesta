@@ -179,12 +179,12 @@ public class FFBlocks {
     public static final Supplier<Block> SCARLET_ROTALA = register("scarlet_rotala", () -> new UnderwaterTallFlowerBlock(FFProperties.BlockP.UNDERWATER_FLOWER), true);
 
     //SCARLET SHALLOWS
-    public static final Supplier<Block> SCARLET_MOSS_BLOCK = register("scarlet_moss_block", () -> new ScarletMossBlock(FFProperties.BlockP.MOSS), true);
-    public static final Supplier<Block> SCARLET_MOSS_CARPET = register("scarlet_moss_carpet", () -> new ScarletMossCarpetBlock(FFProperties.BlockP.MOSS_CARPET), true);
-    public static final Supplier<Block> TALL_SCARLET_SEAGRASS = register("tall_scarlet_seagrass", () -> new TallScarletSeagrassBlock(FFProperties.BlockP.TALL_SEAGRASS), false);
-    public static final Supplier<Block> SCARLET_SEAGRASS = register("scarlet_seagrass", () -> new PublicSeagrassBlock(TALL_SCARLET_SEAGRASS.get(), FFProperties.BlockP.SEAGRASS), true);
-    public static final Supplier<Block> SCARLET_KELP = register("scarlet_kelp", () -> new ScarletKelpBlock(FFProperties.BlockP.KELP), true);
-    public static final Supplier<Block> SCARLET_KELP_PLANT = register("scarlet_kelp_plant", () -> new ScarletKelpPlantBlock(FFProperties.BlockP.KELP_PLANT), false);
+//    public static final Supplier<Block> SCARLET_MOSS_BLOCK = register("scarlet_moss_block", () -> new ScarletMossBlock(FFProperties.BlockP.MOSS), true);
+//    public static final Supplier<Block> SCARLET_MOSS_CARPET = register("scarlet_moss_carpet", () -> new ScarletMossCarpetBlock(FFProperties.BlockP.MOSS_CARPET), true);
+//    public static final Supplier<Block> TALL_SCARLET_SEAGRASS = register("tall_scarlet_seagrass", () -> new TallScarletSeagrassBlock(FFProperties.BlockP.TALL_SEAGRASS), false);
+//    public static final Supplier<Block> SCARLET_SEAGRASS = register("scarlet_seagrass", () -> new PublicSeagrassBlock(TALL_SCARLET_SEAGRASS.get(), FFProperties.BlockP.SEAGRASS), true);
+//    public static final Supplier<Block> SCARLET_KELP = register("scarlet_kelp", () -> new ScarletKelpBlock(FFProperties.BlockP.KELP), true);
+//    public static final Supplier<Block> SCARLET_KELP_PLANT = register("scarlet_kelp_plant", () -> new ScarletKelpPlantBlock(FFProperties.BlockP.KELP_PLANT), false);
 
     //MUSHROOM FIELDS
     public static final Supplier<Block> MYCELIUM_INCLINATA = register("mycelium_inclinata", () -> new PublicTallGrassBlock(FFProperties.BlockP.SHORT_GRASS_OF), true);

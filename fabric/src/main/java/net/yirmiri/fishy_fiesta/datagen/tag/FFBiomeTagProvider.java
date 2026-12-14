@@ -104,7 +104,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.DEEP_COLD_OCEAN)
                 .add(Biomes.FROZEN_OCEAN)
                 .add(Biomes.DEEP_FROZEN_OCEAN)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -256,25 +256,25 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendIsDeepOcean() {
         tag(BiomeTags.IS_DEEP_OCEAN)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
     private void appendHasShipwreck() {
         tag(BiomeTags.HAS_SHIPWRECK)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
     private void appendHasRuinedPortalOcean() {
         tag(BiomeTags.HAS_RUINED_PORTAL_OCEAN)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
     private void appendProducesCoralsFromBonemeal() {
         tag(BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -290,7 +290,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendPlaysUnderwaterMusic() {
         tag(BiomeTags.PLAYS_UNDERWATER_MUSIC)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 
@@ -352,7 +352,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .add(Biomes.DEEP_COLD_OCEAN)
                 .add(Biomes.FROZEN_OCEAN)
                 .add(Biomes.DEEP_FROZEN_OCEAN)
-                .add(FFBiomes.BRINELANDS)
+                //.add(FFBiomes.BRINELANDS)
         ;
     }
 

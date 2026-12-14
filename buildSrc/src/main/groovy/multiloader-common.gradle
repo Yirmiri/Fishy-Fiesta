@@ -102,14 +102,7 @@ processResources {
             'java_version'                          : java_version,
 
             'neoforge_runiclib'                     : neoforge_runiclib,
-            'fabric_runiclib'                       : fabric_runiclib,
-
-            'neoforge_biolith'                      : neoforge_biolith,
-            'fabric_biolith'                        : fabric_biolith,
-
-            'lithostitched_modrinth_id'             : lithostitched_modrinth_id,
-            'lithostitched_nf'                      : lithostitched_nf,
-            'lithostitched_fabric'                  : lithostitched_fabric
+            'fabric_runiclib'                       : fabric_runiclib
     ]
 
     filesMatching(['pack.mcmeta', 'fabric.mod.json', 'META-INF/mods.toml', 'META-INF/neoforge.mods.toml', '*.mixins.json']) {

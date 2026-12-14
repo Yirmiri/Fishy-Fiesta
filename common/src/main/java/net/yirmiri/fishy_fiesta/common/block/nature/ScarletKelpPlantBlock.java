@@ -9,8 +9,8 @@ public class ScarletKelpPlantBlock extends KelpPlantBlock {
         super(properties);
     }
 
-    @Override
-    public GrowingPlantHeadBlock getHeadBlock() {
-        return (GrowingPlantHeadBlock) FFBlocks.SCARLET_KELP.get();
-    }
+//    @Override
+//    public GrowingPlantHeadBlock getHeadBlock() {
+//        return (GrowingPlantHeadBlock) FFBlocks.SCARLET_KELP.get();
+//    }
 }

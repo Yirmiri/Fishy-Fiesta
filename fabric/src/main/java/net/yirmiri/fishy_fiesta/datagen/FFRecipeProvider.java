@@ -869,11 +869,11 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .requires(FFBlocks.SCARLET_ROTALA.get().asItem())
                 .unlockedBy(getHasName(FFBlocks.SCARLET_ROTALA.get().asItem()), has(FFBlocks.SCARLET_ROTALA.get().asItem())).save(exporter);
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SCARLET_MOSS_CARPET.get(), 3)
-                .define('#', FFBlocks.SCARLET_MOSS_BLOCK.get())
-                .pattern("##")
-                .unlockedBy(getHasName(FFBlocks.SCARLET_MOSS_BLOCK.get()), has(FFBlocks.SCARLET_MOSS_BLOCK.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SCARLET_MOSS_CARPET.get())));
+//        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SCARLET_MOSS_CARPET.get(), 3)
+//                .define('#', FFBlocks.SCARLET_MOSS_BLOCK.get())
+//                .pattern("##")
+//                .unlockedBy(getHasName(FFBlocks.SCARLET_MOSS_BLOCK.get()), has(FFBlocks.SCARLET_MOSS_BLOCK.get()))
+//                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SCARLET_MOSS_CARPET.get())));
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {
@@ -890,7 +890,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         simpleCookingRecipe(exporter, m, s, f, time, FFItems.SILVER_FISH.get(), FFItems.COOKED_SILVER_FISH.get(), 0.35F);
         groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
         groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.RED_HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
-        simpleCookingRecipe(exporter, m, s, f, time, FFBlocks.SCARLET_KELP.get(), Items.DRIED_KELP, 0.1F);
+        //simpleCookingRecipe(exporter, m, s, f, time, FFBlocks.SCARLET_KELP.get(), Items.DRIED_KELP, 0.1F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);

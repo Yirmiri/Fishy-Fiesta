@@ -24,24 +24,24 @@ public class FFSurfaceRules {
 
     public static SurfaceRules.RuleSource loadSurfaceRules() {
         return SurfaceRules.sequence(
-                loadBrinelands()
+                //loadBrinelands()
         );
     }
 
-    public static SurfaceRules.RuleSource loadBrinelands() {
-        SurfaceRules.RuleSource brineRules = SurfaceRules.ifTrue(
-                SurfaceRules.isBiome(FFBiomes.BRINELANDS),
-                SurfaceRules.sequence(
-                        SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, brineBands()),
-                        SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, brineBands()),
-                        SurfaceRules.ifTrue(SurfaceRules.DEEP_UNDER_FLOOR, brineBands()),
-                        SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR, brineBands()),
-                        SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, brineBands()),
-                        SurfaceRules.ifTrue(SurfaceRules.UNDER_CEILING, brineBands())
-                )
-        );
-        return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), brineRules);
-    }
+//    public static SurfaceRules.RuleSource loadBrinelands() {
+//        SurfaceRules.RuleSource brineRules = SurfaceRules.ifTrue(
+//                SurfaceRules.isBiome(FFBiomes.BRINELANDS),
+//                SurfaceRules.sequence(
+//                        SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, brineBands()),
+//                        SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, brineBands()),
+//                        SurfaceRules.ifTrue(SurfaceRules.DEEP_UNDER_FLOOR, brineBands()),
+//                        SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR, brineBands()),
+//                        SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, brineBands()),
+//                        SurfaceRules.ifTrue(SurfaceRules.UNDER_CEILING, brineBands())
+//                )
+//        );
+//        return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), brineRules);
+//    }
 
 //    public static SurfaceRules.RuleSource loadDunesRules() {
 //        SurfaceRules.RuleSource duneRules = SurfaceRules.ifTrue(SurfaceRules.isBiome(FFBiomes.DUNES), SurfaceRules.sequence(

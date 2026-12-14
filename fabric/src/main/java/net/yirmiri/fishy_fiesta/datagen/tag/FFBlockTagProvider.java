@@ -396,8 +396,8 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     private void appendMineableWithHoe() {
         getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_HOE)
                 .add(FFBlocks.PUFFER_BLOCK.get())
-                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
-                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
+//                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
+//                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
     }
 
@@ -437,43 +437,43 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
     private void appendSmallDripleafPlaceable() {
         getOrCreateTagBuilder(BlockTags.SMALL_DRIPLEAF_PLACEABLE)
-                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
+                //.add(FFBlocks.SCARLET_MOSS_BLOCK.get())
         ;
     }
 
     private void appendSnifferEggHatchBoost() {
         getOrCreateTagBuilder(BlockTags.SNIFFER_EGG_HATCH_BOOST)
-                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
+                //.add(FFBlocks.SCARLET_MOSS_BLOCK.get())
         ;
     }
 
     private void appendDirt() {
         getOrCreateTagBuilder(BlockTags.DIRT)
-                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
+                //.add(FFBlocks.SCARLET_MOSS_BLOCK.get())
         ;
     }
 
     private void appendCombinationStepSoundBlocks() {
         getOrCreateTagBuilder(BlockTags.COMBINATION_STEP_SOUND_BLOCKS)
-                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
+                //.add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
     }
 
     private void appendSwordEfficient() {
         getOrCreateTagBuilder(BlockTags.SWORD_EFFICIENT)
-                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
+                //.add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
     }
 
     private void appendMangroveLogsCanGrowThrough() {
         getOrCreateTagBuilder(BlockTags.MANGROVE_LOGS_CAN_GROW_THROUGH)
-                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
+                //.add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
     }
 
     private void appendMangroveRootsCanGrowThrough() {
         getOrCreateTagBuilder(BlockTags.MANGROVE_ROOTS_CAN_GROW_THROUGH)
-                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
+                //.add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
     }
 

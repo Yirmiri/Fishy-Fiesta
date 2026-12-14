@@ -1,0 +1,16 @@
+{
+  "music.under_water": {
+    "sounds": [
+      {
+        "name": "fishy_fiesta:music/biome/arrhythmia",
+        "stream": true,
+        "volume": 1.0
+      },
+      {
+        "name": "fishy_fiesta:music/biome/siren",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  }
+}

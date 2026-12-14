@@ -249,12 +249,12 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.BROMELIAD.get());
         add(FFBlocks.SCARLET_ROTALA.get(), block -> createSinglePropConditionTable(block, DoublePlantBlock.HALF, DoubleBlockHalf.LOWER));
 
-        add(FFBlocks.SCARLET_SEAGRASS.get(), BlockLootSubProvider::createShearsOnlyDrop);
-        add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), createDoublePlantShearsDrop(FFBlocks.SCARLET_SEAGRASS.get()));
-        dropSelf(FFBlocks.SCARLET_MOSS_BLOCK.get());
-        dropSelf(FFBlocks.SCARLET_MOSS_CARPET.get());
-        dropSelf(FFBlocks.SCARLET_KELP.get());
-        dropOther(FFBlocks.SCARLET_KELP_PLANT.get(), FFBlocks.SCARLET_KELP.get());
+//        add(FFBlocks.SCARLET_SEAGRASS.get(), BlockLootSubProvider::createShearsOnlyDrop);
+//        add(FFBlocks.TALL_SCARLET_SEAGRASS.get(), createDoublePlantShearsDrop(FFBlocks.SCARLET_SEAGRASS.get()));
+//        dropSelf(FFBlocks.SCARLET_MOSS_BLOCK.get());
+//        dropSelf(FFBlocks.SCARLET_MOSS_CARPET.get());
+//        dropSelf(FFBlocks.SCARLET_KELP.get());
+//        dropOther(FFBlocks.SCARLET_KELP_PLANT.get(), FFBlocks.SCARLET_KELP.get());
 
         dropSelf(FFBlocks.SOLESTITE.get());
         dropSelf(FFBlocks.SOLESTITE_STAIRS.get());

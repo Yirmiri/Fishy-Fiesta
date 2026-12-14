@@ -44,7 +44,7 @@ public class IlmeniteArrowEntity extends AbstractArrow {
     @Override
     public void tick() {
         super.tick();
-        if (level().isClientSide && !inGround) {
+        if (level().isClientSide && !inGround && isUnderWater()) {
             level().addParticle(ParticleTypes.BUBBLE_POP, getX(), getY(), getZ(), 0.0, 0.0, 0.0);
         }
     }

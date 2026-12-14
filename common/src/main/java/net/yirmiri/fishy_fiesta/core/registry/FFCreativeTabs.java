@@ -329,10 +329,10 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MYCELIUM_INCLINATA.get());
 
                         //SCARLET SHALLOWS
-                        entry.accept(FFBlocks.SCARLET_MOSS_BLOCK.get());
-                        entry.accept(FFBlocks.SCARLET_MOSS_CARPET.get());
-                        entry.accept(FFBlocks.SCARLET_SEAGRASS.get());
-                        entry.accept(FFBlocks.SCARLET_KELP.get());
+//                        entry.accept(FFBlocks.SCARLET_MOSS_BLOCK.get());
+//                        entry.accept(FFBlocks.SCARLET_MOSS_CARPET.get());
+//                        entry.accept(FFBlocks.SCARLET_SEAGRASS.get());
+//                        entry.accept(FFBlocks.SCARLET_KELP.get());
 
                         entry.accept(FFBlocks.PITCH_BLOCK.get());
                         entry.accept(FFBlocks.PITCH_BRICKS.get());
