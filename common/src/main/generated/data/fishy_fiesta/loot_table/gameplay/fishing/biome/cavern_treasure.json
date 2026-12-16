@@ -33,6 +33,16 @@
         },
         {
           "type": "minecraft:item",
+          "name": "fishy_fiesta:vento_molding_template",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:sacabambaspis_roe",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "function": "minecraft:enchant_randomly",

@@ -246,10 +246,10 @@ public class FFItems {
     public static final Supplier<Item> STRATUSPAWN = register("stratuspawn", () -> new Item(FFProperties.ItemP.STRATUSPAWN));
     public static final Supplier<Item> STRATUSPAWN_BUCKET = register("stratuspawn_bucket", () -> new MobBucketItem(FFEntities.STRATUSPAWN.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
-    //DR ZEUS FISH!!
-    public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), 0xa96580, 0xd7b667, FFProperties.ItemP.GENERIC));
-    public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
-    public static final Supplier<Item> DRZEUS_BUCKET = register("drzeus_bucket", () -> new MobBucketItem(FFEntities.DRZEUS.get(), Fluids.WATER, SoundEvents.LIGHTNING_BOLT_THUNDER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    //DR. ZEUS
+    //public static final Supplier<Item> DRZEUS_SPAWN_EGG = register("drzeus_spawn_egg", () -> new SpawnEggItem(FFEntities.DRZEUS.get(), 0xa96580, 0xd7b667, FFProperties.ItemP.GENERIC));
+    //public static final Supplier<Item> DRZEUS = register("drzeus", () -> new DrZeusItem(FFProperties.ItemP.EPIC_UNSTACKABLE.component(DataComponents.CUSTOM_DATA, CustomData.EMPTY)));
+    //public static final Supplier<Item> DRZEUS_BUCKET = register("drzeus_bucket", () -> new MobBucketItem(FFEntities.DRZEUS.get(), Fluids.WATER, SoundEvents.LIGHTNING_BOLT_THUNDER, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
     public static Supplier<Item> register(String id, Supplier<Item> supplier) {
         return RLServices.REGISTRY.registerItem(FishyFiesta.MOD_ID, id, supplier);

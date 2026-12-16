@@ -20,7 +20,6 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> COLD_THERMAL_VENT = createKey("cold_thermal_vent");
         public static final ResourceKey<PlacedFeature> DISK_RIVER_ROCKS = createKey("disk_river_rocks");
         public static final ResourceKey<PlacedFeature> DUNE_SLOPE = createKey("dune_slope");
-        public static final ResourceKey<PlacedFeature> SINGLE_CLAM = createKey("single_clam");
 
         //NATURE
         public static final ResourceKey<PlacedFeature> PATCH_BROMELIAD = createKey("patch_bromeliad");
@@ -36,6 +35,7 @@ public class FFFeatureKeys {
         public static final ResourceKey<PlacedFeature> ORE_ALGID_TETRITE = createKey("ore_algid_tetrite");
         public static final ResourceKey<PlacedFeature> ORE_MURKY_TETRITE = createKey("ore_murky_tetrite");
         public static final ResourceKey<PlacedFeature> ORE_MUCKTUFF = createKey("ore_mucktuff");
+        public static final ResourceKey<PlacedFeature> ORE_PITCH_BLOCK = createKey("ore_pitch_block");
 
         //BOULDERS
         public static final ResourceKey<PlacedFeature> BLUEPETRA_BOULDER = createKey("bluepetra_boulder");

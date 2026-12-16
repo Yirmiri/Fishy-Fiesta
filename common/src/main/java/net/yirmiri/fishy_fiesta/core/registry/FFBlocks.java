@@ -39,7 +39,7 @@ public class FFBlocks {
     public static final Supplier<Block> CLOUD_BLOCK = register("cloud_block", () -> new CloudBlock(RAINY_CLOUD_BLOCK.get().defaultBlockState(), FFProperties.BlockP.CLOUD), false);
     public static final Supplier<Block> PINEAPPLE = register("pineapple", () -> new PineappleBlock(FFProperties.BlockP.PINEAPPLE), true);
     public static final Supplier<Block> PINEAPPLE_CROWN = register("pineapple_crown", () -> new PineappleCrownBlock(FFProperties.BlockP.SHORT_GRASS), true);
-    public static final Supplier<Block> ANGLING_TABLE = register("angling_table", () -> new AnglingTableBlock(FFProperties.BlockP.TABLE), true);
+    //public static final Supplier<Block> ANGLING_TABLE = register("angling_table", () -> new AnglingTableBlock(FFProperties.BlockP.TABLE), true);
     public static final Supplier<Block> FISH_PLAQUE = register("fish_plaque", () -> new FishPlaqueBlock(FFProperties.BlockP.PLAQUE), true);
     public static final Supplier<Block> DISTURBANCE_RAIL = register("disturbance_rail", () -> new DisturbanceRailBlock(FFProperties.BlockP.RAIL), true);
 

@@ -237,7 +237,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.PINEAPPLE.get(), "Pineapple");
         build.add(FFBlocks.PINEAPPLE_CROWN.get(), "Pineapple Crown");
         build.add(FFBlocks.ILMENITE_BARS.get(), "Ilmenite Bars");
-        build.add(FFBlocks.ANGLING_TABLE.get(), "Angling Table");
+        //build.add(FFBlocks.ANGLING_TABLE.get(), "Angling Table");
         build.add(FFBlocks.CUT_ILMENITE.get(), "Cut Ilmenite");
         build.add(FFBlocks.CUT_ILMENITE_STAIRS.get(), "Cut Ilmenite Stairs");
         build.add(FFBlocks.CUT_ILMENITE_SLAB.get(), "Cut Ilmenite Slab");
@@ -404,9 +404,9 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.COOKED_SANDFISH.get(), "Cooked Sandfish");
         build.add(FFItems.SANDFISH_BUCKET.get(), "Bucket of Sandfish");
         build.add(FFItems.SANDFISH_SPAWN_EGG.get(), "Sandfish Spawn Egg");
-        build.add(FFItems.DRZEUS.get(), "Dr. Zeus");
-        build.add(FFItems.DRZEUS_BUCKET.get(), "Bucket of Dr. Zeus");
-        build.add(FFItems.DRZEUS_SPAWN_EGG.get(), "Dr. Zeus Spawn Egg");
+//        build.add(FFItems.DRZEUS.get(), "Dr. Zeus");
+//        build.add(FFItems.DRZEUS_BUCKET.get(), "Bucket of Dr. Zeus");
+//        build.add(FFItems.DRZEUS_SPAWN_EGG.get(), "Dr. Zeus Spawn Egg");
         build.add(FFItems.DEBUG_HOOK.get(), "Debug Hook");
         build.add(FFItems.KINDLEFIN.get(), "Kindlefin");
         build.add(FFItems.PINEAPPLE_SLICE.get(), "Pineapple Slice");
@@ -430,7 +430,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFBlocks.NOVAJELLY_CANDLE.get(), "Novajelly Candle");
         build.add(FFItems.NOVAJELLY_SPAWN_EGG.get(), "Novajelly Spawn Egg");
         build.add(FFItems.NOVAJELLY_BUCKET.get(), "Bucket of Novajelly");
-        build.add(FFItems.NOVAJELLY_ARROW.get(), "Zapping Arrow");
+        build.add(FFItems.NOVAJELLY_ARROW.get(), "Novajelly Arrow");
         build.add(FFItems.ILMENITE_ARROW.get(), "Ilmenite Arrow");
         build.add(FFItems.TILAPIA.get(), "Raw Tilapia");
         build.add(FFItems.COOKED_TILAPIA.get(), "Cooked Tilapia");
@@ -564,12 +564,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
 
-        //ADVANCEMENTS (selftodo uppercase some words)
+        //ADVANCEMENTS
         build.add("advancement.fishy_fiesta.root", "Fishy Fiesta");
         build.add("advancement.fishy_fiesta.root.desc", "Teach a fisher to fish and you feed them for a lifetime");
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite", "The Metal of the Sea");
-        build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an ilmenite ingot, a lightweight and resistant metal used for sea applications");
+        build.add("advancement.fishy_fiesta.obtain_ilmenite.desc", "Acquire an Ilmenite Ingot, a lightweight and resistant metal used for sea applications");
 
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "Walk Like an Egyptian");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
@@ -587,22 +587,19 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_steeltide_mattock.desc", "Reclaim a steeltide mattock from a crate, a multitool with a blade so sharp it slices through water");
 
         build.add("advancement.fishy_fiesta.fill_ilmenite_bucket", "It's More Efficient That Way");
-        build.add("advancement.fishy_fiesta.fill_ilmenite_bucket.desc", "Fill an ilmenite bucket all the way to the point it peeks just over the brim");
+        build.add("advancement.fishy_fiesta.fill_ilmenite_bucket.desc", "Fill an Ilmenite Bucket all the way to the point it peeks just over the brim");
 
         build.add("advancement.fishy_fiesta.hatch_roe", "How Roe-mantic");
         build.add("advancement.fishy_fiesta.hatch_roe.desc", "Hatch fish from roe");
-
-        build.add("advancement.fishy_fiesta.hatch_roe_sac", "Seven Years Different");
-        build.add("advancement.fishy_fiesta.hatch_roe_sac.desc", "Obtain sacabambaspis roe which contains a long lost ancient fish");
 
         build.add("advancement.fishy_fiesta.obtain_all_fish", "We're Gonna Need a Bigger Rod");
         build.add("advancement.fishy_fiesta.obtain_all_fish.desc", "Fish up every fish that a fisherman could fish up");
 
         build.add("advancement.fishy_fiesta.apply_hook", "Hooked on a Feeling");
-        build.add("advancement.fishy_fiesta.apply_hook.desc", "Upgrade a fishing rod by applying any hook to it");
+        build.add("advancement.fishy_fiesta.apply_hook.desc", "Upgrade a Fishing Rod by applying any hook to it");
 
         build.add("advancement.fishy_fiesta.double_fish", "One Fish Two Fish");
-        build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a steeltide hook");
+        build.add("advancement.fishy_fiesta.double_fish.desc", "Reel in an additional item using a Steeltide Hook");
 
         build.add("advancement.fishy_fiesta.apply_mold", "Plastic Hammer");
         build.add("advancement.fishy_fiesta.apply_mold.desc", "Personalize a stick held tool by applying any mold to it");
@@ -611,31 +608,28 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_all_molds.desc", "Obtain all molding templates");
 
         build.add("advancement.fishy_fiesta.open_rusty_crate", "...Another Fisher's Treasure");
-        build.add("advancement.fishy_fiesta.open_rusty_crate.desc", "Tear open a rusty crate with a pickaxe, a rare treasure fished from the Nether's lava sea");
+        build.add("advancement.fishy_fiesta.open_rusty_crate.desc", "Tear open a Rusty Crate with a pickaxe, a rare treasure fished from the Nether's lava sea");
 
         build.add("advancement.fishy_fiesta.interact_clam", "Don't Be Shellfish");
-        build.add("advancement.fishy_fiesta.interact_clam.desc", "Sneak up to a clam and take it's pearl which it forms while in water at night");
+        build.add("advancement.fishy_fiesta.interact_clam.desc", "Sneak up to a Clam and take it's pearl which it forms while in water at night");
 
         build.add("advancement.fishy_fiesta.obtain_any_cloud", "Living on Cloud Nine");
-        build.add("advancement.fishy_fiesta.obtain_any_cloud.desc", "Reel in any cloud block from sky fishing");
+        build.add("advancement.fishy_fiesta.obtain_any_cloud.desc", "Reel in any Cloud Block from sky fishing");
 
         build.add("advancement.fishy_fiesta.lava_fishing", "Hot Reels");
-        build.add("advancement.fishy_fiesta.lava_fishing.desc", "Attain an obsidian hook to catch fish in molten lava");
+        build.add("advancement.fishy_fiesta.lava_fishing.desc", "Attain an Obsidian Hook to catch fish in molten lava");
 
         build.add("advancement.fishy_fiesta.ilmenite_golem", "Do Golems Dream of Eternal Sleep?");
-        build.add("advancement.fishy_fiesta.ilmenite_golem.desc", "Construct an ilmenite golem from ilmenite and a pumpkin");
+        build.add("advancement.fishy_fiesta.ilmenite_golem.desc", "Construct an Ilmenite Golem from ilmenite and a pumpkin");
 
         build.add("advancement.fishy_fiesta.novajelly", "Bioshock");
-        build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a novajelly and obtain its shocking, glowing essence");
-
-        build.add("advancement.fishy_fiesta.novajelly_arrow", "Conductive Corpse");
-        build.add("advancement.fishy_fiesta.novajelly_arrow.desc", "Shoot a zapping arrow and have it zap onto a target");
+        build.add("advancement.fishy_fiesta.novajelly.desc", "Kill a Novajelly and obtain its shocking, glowing essence");
 
         build.add("advancement.fishy_fiesta.fish_plaque", "Today is a Good Morning");
-        build.add("advancement.fishy_fiesta.fish_plaque.desc", "Display a catch on a fish plaque");
+        build.add("advancement.fishy_fiesta.fish_plaque.desc", "Display a catch on a Fish Plaque");
 
         build.add("advancement.fishy_fiesta.disturbance_rail", "Locked In");
-        build.add("advancement.fishy_fiesta.disturbance_rail.desc", "Ride over a powered disturbance rail to shock your minecart in place");
+        build.add("advancement.fishy_fiesta.disturbance_rail.desc", "Ride over a powered Disturbance Rail to shock a Minecart in place");
 
         build.add("advancement.fishy_fiesta.red_herring", "It's a Red Herring!");
         build.add("advancement.fishy_fiesta.red_herring.desc", "Open the language file and looked at this language key");

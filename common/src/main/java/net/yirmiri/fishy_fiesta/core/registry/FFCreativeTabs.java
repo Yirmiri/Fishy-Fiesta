@@ -26,13 +26,13 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.GOLDEN_HOOK.get());
                         entry.accept(FFItems.ILMENITE_HOOK.get());
                         entry.accept(FFItems.EMERALD_HOOK.get());
-                        entry.accept(FFItems.OBSIDIAN_HOOK.get());
+                        //entry.accept(FFItems.OBSIDIAN_HOOK.get());
                         entry.accept(FFItems.PEARL_HOOK.get());
                         entry.accept(FFItems.STEELTIDE_HOOK.get());
                         entry.accept(FFItems.ANTIQUE_HOOK.get());
 
                         //IMPORTANT BLOCKS
-                        entry.accept(FFBlocks.ANGLING_TABLE.get());
+                        //entry.accept(FFBlocks.ANGLING_TABLE.get());
                         entry.accept(FFBlocks.FISH_PLAQUE.get());
 
                         entry.accept(FFBlocks.CRATE.get());
@@ -43,9 +43,9 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.MOSSY_METAL_CRATE.get());
                         entry.accept(FFBlocks.CHAINED_METAL_CRATE.get());
 
-                        entry.accept(FFBlocks.RUSTY_CRATE.get());
-                        entry.accept(FFBlocks.MOSSY_RUSTY_CRATE.get());
-                        entry.accept(FFBlocks.CHAINED_RUSTY_CRATE.get());
+                        //entry.accept(FFBlocks.RUSTY_CRATE.get());
+                        //entry.accept(FFBlocks.MOSSY_RUSTY_CRATE.get());
+                        //entry.accept(FFBlocks.CHAINED_RUSTY_CRATE.get());
 
                         //TREASURE
                         entry.accept(FFItems.STEELTIDE_MATTOCK.get());
@@ -181,44 +181,44 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CUMULONIMBASS_SPAWN_EGG.get());
 
                         //NETHER FISH
-                        entry.accept(FFItems.BONE_FISH.get());
-                        entry.accept(FFItems.KINDLEFIN.get());
-                        entry.accept(FFItems.QUARTZFIN.get());
+                        //entry.accept(FFItems.BONE_FISH.get());
+                        //entry.accept(FFItems.KINDLEFIN.get());
+                        //entry.accept(FFItems.QUARTZFIN.get());
 
-                        entry.accept(FFItems.MAGMAFIN.get());
-                        entry.accept(FFItems.MAGMAFIN_BUCKET.get());
-                        entry.accept(FFItems.MAGMAFIN_SPAWN_EGG.get());
+                        //entry.accept(FFItems.MAGMAFIN.get());
+                        //entry.accept(FFItems.MAGMAFIN_BUCKET.get());
+                        //entry.accept(FFItems.MAGMAFIN_SPAWN_EGG.get());
 
-                        entry.accept(FFItems.ANIMA_SOLA.get());
+                        //entry.accept(FFItems.ANIMA_SOLA.get());
 
                         //ROE
-                        entry.accept(FFBlocks.COD_ROE.get());
-                        entry.accept(FFBlocks.SALMON_ROE.get());
-                        entry.accept(FFBlocks.TROPICAL_FISH_ROE.get());
-                        entry.accept(FFBlocks.PUFFERFISH_ROE.get());
-
-                        entry.accept(FFBlocks.MACKEREL_ROE.get());
-                        entry.accept(FFBlocks.GOLDFISH_ROE.get());
-                        entry.accept(FFBlocks.BASS_ROE.get());
-                        entry.accept(FFBlocks.CARP_ROE.get());
-                        entry.accept(FFBlocks.HERRING_ROE.get());
-                        entry.accept(FFBlocks.RED_SNAPPER_ROE.get());
-                        entry.accept(FFBlocks.TILAPIA_ROE.get());
-                        entry.accept(FFBlocks.TETRA_ROE.get());
-                        entry.accept(FFBlocks.SANDFISH_ROE.get());
-                        entry.accept(FFBlocks.FUR_BEARING_TROUT_ROE.get());
+//                        entry.accept(FFBlocks.COD_ROE.get());
+//                        entry.accept(FFBlocks.SALMON_ROE.get());
+//                        entry.accept(FFBlocks.TROPICAL_FISH_ROE.get());
+//                        entry.accept(FFBlocks.PUFFERFISH_ROE.get());
+//
+//                        entry.accept(FFBlocks.MACKEREL_ROE.get());
+//                        entry.accept(FFBlocks.GOLDFISH_ROE.get());
+//                        entry.accept(FFBlocks.BASS_ROE.get());
+//                        entry.accept(FFBlocks.CARP_ROE.get());
+//                        entry.accept(FFBlocks.HERRING_ROE.get());
+//                        entry.accept(FFBlocks.RED_SNAPPER_ROE.get());
+//                        entry.accept(FFBlocks.TILAPIA_ROE.get());
+//                        entry.accept(FFBlocks.TETRA_ROE.get());
+//                        entry.accept(FFBlocks.SANDFISH_ROE.get());
+//                        entry.accept(FFBlocks.FUR_BEARING_TROUT_ROE.get());
 
                         entry.accept(FFBlocks.SACABAMBASPIS_ROE.get());
 
-                        entry.accept(FFBlocks.SILVER_FISH_ROE.get());
-                        entry.accept(FFBlocks.CARBONFIN_ROE.get());
-                        entry.accept(FFBlocks.AMEFISH_ROE.get());
-                        entry.accept(FFBlocks.SLIMEFISH_ROE.get());
-
-                        entry.accept(FFBlocks.STRATUSPAWN_ROE.get());
-                        entry.accept(FFBlocks.CUMULONIMBASS_ROE.get());
-
-                        entry.accept(FFBlocks.MAGMAFIN_ROE.get());
+//                        entry.accept(FFBlocks.SILVER_FISH_ROE.get());
+//                        entry.accept(FFBlocks.CARBONFIN_ROE.get());
+//                        entry.accept(FFBlocks.AMEFISH_ROE.get());
+//                        entry.accept(FFBlocks.SLIMEFISH_ROE.get());
+//
+//                        entry.accept(FFBlocks.STRATUSPAWN_ROE.get());
+//                        entry.accept(FFBlocks.CUMULONIMBASS_ROE.get());
+//
+//                        entry.accept(FFBlocks.MAGMAFIN_ROE.get());
 
                         //ILMENITE
                         entry.accept(FFBlocks.ILMENITE_ORE.get());
@@ -595,19 +595,19 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get());
 
                         //POTIONS
-                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.LONG_BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.LONG_BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.LONG_BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.BRIMSTONE_VISION));
-                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.LONG_BRIMSTONE_VISION));
-
-                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.WARDING));
-                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.WARDING));
-                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.WARDING));
-                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.WARDING));
+//                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.LONG_BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.LONG_BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.LONG_BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.BRIMSTONE_VISION));
+//                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.LONG_BRIMSTONE_VISION));
+//
+//                        entry.accept(PotionContents.createItemStack(Items.POTION, FFPotions.WARDING));
+//                        entry.accept(PotionContents.createItemStack(Items.SPLASH_POTION, FFPotions.WARDING));
+//                        entry.accept(PotionContents.createItemStack(Items.LINGERING_POTION, FFPotions.WARDING));
+//                        entry.accept(PotionContents.createItemStack(Items.TIPPED_ARROW, FFPotions.WARDING));
                     }).build());
 
     public static void load() {

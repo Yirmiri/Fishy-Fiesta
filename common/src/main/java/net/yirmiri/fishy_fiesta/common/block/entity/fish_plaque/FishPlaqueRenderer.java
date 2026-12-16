@@ -360,7 +360,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         ));
 
         //ZEUS FOR SOME REASON IDK
-        //map.put(FishPlaqueRenderable.basicNames[21], new FishRenderAction<>(
+        //map.put(FishPlaqueRenderable.basicNames[x], new FishRenderAction<>(
         //        List.of(new StratuspawnModel<>(context.bakeLayer(FFModelLayers.SLIMEFISH))), // TODO: CHANGE RENDERLAYER
         //        (models, layers, plaque, poseStack, buffer, light, overlay) -> {
         //            VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/drzeus.png")));
@@ -373,7 +373,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         //));
 
         //FF HERRING
-        map.put(FishPlaqueRenderable.basicNames[22], new FishRenderAction<>(
+        map.put(FishPlaqueRenderable.basicNames[21], new FishRenderAction<>(
                 List.of(new HerringModel<>(context.bakeLayer(FFModelLayers.HERRING))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/herring.png")));
@@ -386,7 +386,7 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         ));
 
         //FF RED HERRING
-        map.put(FishPlaqueRenderable.basicNames[23], new FishRenderAction<>(
+        map.put(FishPlaqueRenderable.basicNames[22], new FishRenderAction<>(
                 List.of(new RedHerringModel<>(context.bakeLayer(FFModelLayers.RED_HERRING))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
                     VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/red_herring.png")));

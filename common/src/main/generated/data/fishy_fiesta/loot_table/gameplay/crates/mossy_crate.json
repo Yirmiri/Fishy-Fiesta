@@ -16,6 +16,11 @@
         },
         {
           "type": "minecraft:item",
+          "name": "fishy_fiesta:clockwork_molding_template",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "add": false,
@@ -65,6 +70,11 @@
           "name": "fishy_fiesta:silver_key",
           "quality": 1,
           "weight": 9
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:music_disc_cha",
+          "weight": 11
         }
       ],
       "rolls": 1.0
@@ -160,6 +170,22 @@
           ],
           "name": "minecraft:coal",
           "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 64.0,
+                "min": 45.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:prismarine_shard",
+          "weight": 12
         }
       ],
       "functions": [

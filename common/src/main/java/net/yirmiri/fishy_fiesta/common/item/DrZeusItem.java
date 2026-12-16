@@ -38,7 +38,7 @@ public class DrZeusItem extends Item {
             lightning.moveTo(player.position());
             level.addFreshEntity(lightning);
         }));
-        register("mitosis", ((player, level) -> player.addItem(FFItems.DRZEUS.get().getDefaultInstance())));
+        //register("mitosis", ((player, level) -> player.addItem(FFItems.DRZEUS.get().getDefaultInstance())));
         register("inspo", ((player, level) -> {
             var random = level.getRandom();
             var pickOptional = BuiltInRegistries.MOB_EFFECT.entrySet().stream()

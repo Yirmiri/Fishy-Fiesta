@@ -75,6 +75,16 @@
         },
         {
           "type": "minecraft:item",
+          "name": "fishy_fiesta:radiant_molding_template",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:music_disc_propel",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "function": "minecraft:enchant_randomly",
@@ -101,24 +111,6 @@
           "name": "fishy_fiesta:rose_pearl",
           "quality": 1,
           "weight": 12
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_golden_apple",
-          "quality": 1,
-          "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fishy_fiesta:obsidian_hook",
-          "quality": 1,
-          "weight": 7
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fishy_fiesta:music_disc_cha",
-          "quality": 1,
-          "weight": 3
         }
       ],
       "rolls": 1.0

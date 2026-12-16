@@ -212,6 +212,8 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(FFItems.SILVER_PEARL.get(), 15, 1))
                 .add(item(Items.NAUTILUS_SHELL, 12, 0))
                 .add(item(Items.NAME_TAG, 20, 0))
+                .add(item(FFItems.VENTO_MOLDING_TEMPLATE.get(), 12, 0))
+                .add(item(FFBlocks.SACABAMBASPIS_ROE.get(), 7, 0))
                 .add(item(Items.BOOK, 15, 1).apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
                 .add(item(Items.FISHING_ROD, 16, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))
                 .add(item(Items.BOW, 16, 0).apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(20F, 22F))).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.54F, 0.82F))))

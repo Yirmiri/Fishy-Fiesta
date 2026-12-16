@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "group": "corroded_hook",
+  "group": "antique_hook",
   "key": {
     "#": {
       "item": "minecraft:gold_nugget"

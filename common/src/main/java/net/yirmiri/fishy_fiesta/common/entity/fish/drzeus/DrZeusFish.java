@@ -20,6 +20,6 @@ public class DrZeusFish extends AbstractCoolerFish {
 
     @Override
     public ItemStack getBucketItemStack() {
-        return FFItems.DRZEUS_BUCKET.get().getDefaultInstance();
+        return null;//FFItems.DRZEUS_BUCKET.get().getDefaultInstance();
     }
 }

@@ -15,6 +15,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;
@@ -87,8 +88,8 @@ public class FFEntities {
     public static final Supplier<EntityType<SandfishEntity>> SANDFISH = register("sandfish", () -> EntityType.Builder.of(SandfishEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "sandfish"));
 
-    public static final Supplier<EntityType<DrZeusFish>> DRZEUS = register("drzeus", () -> EntityType.Builder.of(DrZeusFish::new,
-            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "drzeus"));
+    //public static final Supplier<EntityType<DrZeusFish>> DRZEUS = register("drzeus", () -> EntityType.Builder.of(DrZeusFish::new,
+            //MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.65F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "drzeus"));
 
     public static final Supplier<EntityType<SilverFishEntity>> SILVER_FISH = register("silver_fish", () -> EntityType.Builder.of(SilverFishEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.6F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "silver_fish"));
@@ -117,7 +118,7 @@ public class FFEntities {
     public static final Supplier<EntityType<HerringEntity>> HERRING = register("herring", () -> EntityType.Builder.of(HerringEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "herring"));
 
-    public static final Supplier<EntityType<net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity>> RED_HERRING = register("red_herring", () -> EntityType.Builder.of(net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity::new,
+    public static final Supplier<EntityType<RedHerringEntity>> RED_HERRING = register("red_herring", () -> EntityType.Builder.of(RedHerringEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "red_herring"));
 
     private static <T extends EntityType<?>> Supplier<T> register(String id, Supplier<T> supplier) {

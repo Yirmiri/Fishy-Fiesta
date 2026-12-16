@@ -34,10 +34,19 @@ public class FishyFiesta {
         return RunicLib.customid(MOD_ID, id);
     }
 }
-
-//todo
-//fix boulders on icebergs in frozen ocean
-//fix lots of clams spawning
-//rework clams
-//balance spawn rates to match vanilla more
 //fix bluepetra top
+
+//todo V1.1
+//Clam Rework:
+//- Can now display items inside of them
+//- Now only produces pearls when there is (some sort of junk) item inside and they are closed underwater (converts after some time and it is night, moon phase influences rarity of the pearl produced)
+//- Can now generate on new "Clam Hills", basically a bunch of sandstone with the clam ontop
+//Lava Fishing:
+//- Add Magmafin + other lava fishes (have a spawn cap that is very low to prevent unnecessary lag in the Nether)
+//- Add Rusty Crates
+//- Fix lavalogged blocks
+//Misc:
+//- Add roe, obtained by breeding two fish, one of the fish will swim down and create the roe on the ocean floor
+//- New molding templates (to match rest of the existing hook types)
+//- Consider sky islands (only if cloud blocks can prevent creating block shadows)
+//- Additional polish, bug fixes, and balance changes

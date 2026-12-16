@@ -95,7 +95,6 @@ public class ClamBlock extends HorizontalDirectionalBlock implements SimpleWater
 
             return InteractionResult.SUCCESS;
         }
-
         return super.useWithoutItem(state, level, pos, player, hitResult);
     }
 

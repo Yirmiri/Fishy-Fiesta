@@ -6,6 +6,7 @@ import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
+import net.minecraft.world.level.material.Fluids;
 
 public class BoulderFeature extends Feature<BoulderFeatureConfig> {
     public BoulderFeature() {
@@ -19,6 +20,8 @@ public class BoulderFeature extends Feature<BoulderFeatureConfig> {
         RandomSource random = ctx.random();
         WorldGenLevel level = ctx.level();
         BlockState block = config.block();
+
+        if (!level.getFluidState(pos).is(Fluids.WATER)) return false;
 
         pos = pos.below(random.nextInt(3));
         float size = config.size() + (random.nextFloat() - 0.5F);

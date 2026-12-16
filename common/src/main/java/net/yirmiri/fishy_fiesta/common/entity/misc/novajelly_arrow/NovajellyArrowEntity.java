@@ -24,9 +24,9 @@ import java.util.Comparator;
 import java.util.List;
 
 public class NovajellyArrowEntity extends AbstractArrow {
-    private static final double HOMING_RANGE = 7.0;
+    private static final double HOMING_RANGE = 6.0;
     private static final double HOMING_STRENGTH = 0.3;
-    private static final double MAX_SPEED = 1.2;
+    private static final double MAX_SPEED = 1.3;
     private LivingEntity target;
 
     public NovajellyArrowEntity(EntityType<NovajellyArrowEntity> type, Level level) {

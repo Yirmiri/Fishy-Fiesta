@@ -5,6 +5,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
+import net.minecraft.world.level.material.Fluids;
 
 public class OreNodeFeature extends Feature<OreNodeFeatureConfig> {
     public OreNodeFeature() {
@@ -17,6 +18,8 @@ public class OreNodeFeature extends Feature<OreNodeFeatureConfig> {
         BlockPos pos = ctx.origin();
         RandomSource random = ctx.random();
         WorldGenLevel level = ctx.level();
+
+        if (!level.getFluidState(pos).is(Fluids.WATER)) return false;
 
         float size = config.size() + (random.nextFloat() - 0.5F);
 

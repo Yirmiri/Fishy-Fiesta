@@ -256,10 +256,10 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.SILVER_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MURKY_PEARL.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ROSE_PEARL.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DRZEUS.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DRZEUS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
-        generator.generateFlatItem(FFItems.DRZEUS_SPAWN_EGG.get(),
-                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        //generator.generateFlatItem(FFItems.DRZEUS.get(), ModelTemplates.FLAT_ITEM);
+        //generator.generateFlatItem(FFItems.DRZEUS_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+//        generator.generateFlatItem(FFItems.DRZEUS_SPAWN_EGG.get(),
+//                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.COOKED_GOLDFISH.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.GOLDFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
@@ -442,7 +442,7 @@ public class FFModelProvider extends FabricModelProvider {
     }
 
     private void createAnglingTable(BlockModelGenerators generator) {
-        TextureMapping textureMapping = (new TextureMapping()).put(TextureSlot.PARTICLE, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.DOWN, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_bottom")).put(TextureSlot.UP, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_top")).put(TextureSlot.NORTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.SOUTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.EAST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side")).put(TextureSlot.WEST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side"));
-        generator.blockStateOutput.accept(generator.createSimpleBlock(FFBlocks.ANGLING_TABLE.get(), ModelTemplates.CUBE.create(FFBlocks.ANGLING_TABLE.get(), textureMapping, generator.modelOutput)));
+        //TextureMapping textureMapping = (new TextureMapping()).put(TextureSlot.PARTICLE, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.DOWN, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_bottom")).put(TextureSlot.UP, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_top")).put(TextureSlot.NORTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.SOUTH, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_front")).put(TextureSlot.EAST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side")).put(TextureSlot.WEST, TextureMapping.getBlockTexture(FFBlocks.ANGLING_TABLE.get(), "_side"));
+        //generator.blockStateOutput.accept(generator.createSimpleBlock(FFBlocks.ANGLING_TABLE.get(), ModelTemplates.CUBE.create(FFBlocks.ANGLING_TABLE.get(), textureMapping, generator.modelOutput)));
     }
 }

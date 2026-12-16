@@ -1,5 +1,5 @@
 {
-  "parent": "fishy_fiesta:hatch_roe_sac",
+  "parent": "fishy_fiesta:hatch_roe",
   "criteria": {
     "obtain_amefish": {
       "conditions": {

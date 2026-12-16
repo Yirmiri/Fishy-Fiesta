@@ -186,9 +186,6 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.ORE_MUCKTUFF);
 
-        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN), GenerationStep.Decoration.UNDERGROUND_ORES,
-                FFFeatureKeys.PlacedFeatures.SINGLE_CLAM);
-
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COPPER_ORE_NODE_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.ORE_NODE_COPPER);
 
@@ -203,6 +200,9 @@ public class FabricFishyFiesta implements ModInitializer {
 
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS), GenerationStep.Decoration.VEGETAL_DECORATION,
                 FFFeatureKeys.PlacedFeatures.PATCH_MYCELIUM_INCLINATA);
+
+        BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
+                FFFeatureKeys.PlacedFeatures.ORE_PITCH_BLOCK);
 
         //NETWORKING
         PayloadTypeRegistry.playS2C().register(PineapplePayload.ID, PineapplePayload.CODEC);

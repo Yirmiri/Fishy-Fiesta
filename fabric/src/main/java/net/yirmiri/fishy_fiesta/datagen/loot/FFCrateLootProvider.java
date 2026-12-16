@@ -35,6 +35,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                 .withPool(LootPool.lootPool() //TREASURE POOL
                         .add(item(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 12, 0))
                         .add(item(FFItems.MEANDER_BANNER_PATTERN.get(), 10, 0))
+                        .add(item(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), 11, 0))
                         .add(item(FFItems.WAVETIDE_POTTERY_SHERD.get(), 15, -1)
                             .apply(SetItemCountFunction.setCount(UniformGenerator.between(6F, 12F))))
                         .add(item(FFItems.SILVER_PEARL.get(), 15, 1)
@@ -42,6 +43,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(Items.BOOK, 15, 2)
                             .apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
                         .add(item(FFItems.SILVER_KEY.get(), 9, 1))
+                        .add(item(FFItems.MUSIC_DISC_CHA.get(), 11, 0))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
@@ -56,6 +58,8 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                             .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
                         .add(item(Items.COAL, 15, 0)
                             .apply(SetItemCountFunction.setCount(UniformGenerator.between(16F, 26F))))
+                        .add(item(Items.PRISMARINE_SHARD, 12, 0)
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(45F, 64F))))
                 )
         );
 
@@ -63,19 +67,19 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                 .withPool(LootPool.lootPool() //TREASURE POOL
                         .add(item(FFItems.REEF_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 12, 0))
                         .add(item(FFItems.UNIVERSE_BANNER_PATTERN.get(), 10, -1))
-                        .add(item(FFItems.CLOCKWORK_MOLDING_TEMPLATE.get(), 11, 0))
+                        .add(item(FFItems.ANCHOR_MOLDING_TEMPLATE.get(), 11, 0))
                         .add(item(FFBlocks.PUFFER_BLOCK.get(), 4, 0))
                         .add(item(FFBlocks.CLAM.get(), 7, 0))
                         .add(item(FFItems.MURKY_PEARL.get(), 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(Items.TRIDENT, 6, 0)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.88F, 0.99F))))
-                        .add(item(FFItems.MUSIC_DISC_PUFFER.get(), 3, 1)) // Added just for test - I'm aware we're changing loot around soon (Arty)
+                        .add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 21F))))
-                        .add(item(FFItems.RAW_ILMENITE.get(), 18, 0)
+                        .add(item(FFItems.ILMENITE_INGOT.get(), 18, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(27F, 31F))))
                         .add(item(Items.BOOK, 15, 2)
                                 .apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
@@ -83,10 +87,11 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(FFItems.PINEAPPLE_SLICE.get(), 12, 2)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(3F, 7F))))
-                        .add(item(Items.PRISMARINE_SHARD, 12, 0)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(45F, 64F))))
                         .add(item(Items.NAUTILUS_SHELL, 10, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
+                        .add(item(FFItems.ILMENITE_SWORD.get(), 7, 0)
+                                .apply(EnchantWithLevelsFunction.enchantWithLevels(rl, UniformGenerator.between(27F, 32F))))
+                        .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F)))
                 )
         );
 
@@ -110,8 +115,6 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 21F))))
                         .add(item(Items.RAW_GOLD, 18, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(8F, 11F))))
-                        .add(item(FFItems.ILMENITE_INGOT.get(), 16, 0)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 18F))))
                         .add(item(Items.LAPIS_LAZULI, 15, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(22F, 32F))))
                         .add(item(FFItems.SILVER_PEARL.get(), 11, 0)
@@ -134,13 +137,13 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(FFItems.STEELTIDE_MATTOCK.get(), 8, 1)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
                         .add(item(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 10, 0))
+                        .add(item(FFItems.RADIANT_MOLDING_TEMPLATE.get(), 11, 0))
+                        .add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
                         .add(item(Items.BOOK, 13, 2)
                                 .apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
                         .add(item(FFItems.ROSE_PEARL.get(), 12, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
-                        .add(item(Items.ENCHANTED_GOLDEN_APPLE, 2, 1))
-                        .add(item(FFItems.OBSIDIAN_HOOK.get(), 7, 1))
-                        .add(item(FFItems.MUSIC_DISC_CHA.get(), 3, 1)) // Added just for test - I'm aware we're changing loot around soon (Arty)
+                        //.add(item(FFItems.OBSIDIAN_HOOK.get(), 7, 1))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.IRON_INGOT, 20, 0)

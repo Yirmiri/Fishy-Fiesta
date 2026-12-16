@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
+import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.common.block.nature.ThermalVentBlock;
 
 public class HydrothermalVentFeature extends Feature<HydrothermalVentFeatureConfig> {
@@ -22,6 +23,8 @@ public class HydrothermalVentFeature extends Feature<HydrothermalVentFeatureConf
         RandomSource random = ctx.random();
         WorldGenLevel level = ctx.level();
         pos = pos.below(random.nextInt(3));
+
+        if (!level.getFluidState(pos).is(Fluids.WATER)) return false;
 
         createThermalVent(config.block(), config.ventBlock(), level, pos.below(), ctx.random(), config.height(), config.baseRadius());
 

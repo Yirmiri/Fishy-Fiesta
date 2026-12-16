@@ -25,30 +25,30 @@ public class FFTrades {
         //ROE
         int emeralds = 8;
         int level = 4;
-        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
-                new ItemCost(Items.EMERALD, emeralds),
-                Optional.empty(),
-                new ItemStack(FFBlocks.TROPICAL_FISH_ROE.get(), 1),
-                3,
-                30,
-                RLTrade.LOW_MULT)
-        );
-        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
-                new ItemCost(Items.EMERALD, emeralds),
-                Optional.empty(),
-                new ItemStack(FFBlocks.TETRA_ROE.get(), 1),
-                3,
-                30,
-                RLTrade.LOW_MULT)
-        );
-        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
-                new ItemCost(Items.EMERALD, emeralds),
-                Optional.empty(),
-                new ItemStack(FFBlocks.RED_SNAPPER_ROE.get(), 1),
-                3,
-                30,
-                RLTrade.LOW_MULT)
-        );
+//        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
+//                new ItemCost(Items.EMERALD, emeralds),
+//                Optional.empty(),
+//                new ItemStack(FFBlocks.TROPICAL_FISH_ROE.get(), 1),
+//                3,
+//                30,
+//                RLTrade.LOW_MULT)
+//        );
+//        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
+//                new ItemCost(Items.EMERALD, emeralds),
+//                Optional.empty(),
+//                new ItemStack(FFBlocks.TETRA_ROE.get(), 1),
+//                3,
+//                30,
+//                RLTrade.LOW_MULT)
+//        );
+//        add(VillagerProfession.FISHERMAN, level, (entity, random) -> new MerchantOffer(
+//                new ItemCost(Items.EMERALD, emeralds),
+//                Optional.empty(),
+//                new ItemStack(FFBlocks.RED_SNAPPER_ROE.get(), 1),
+//                3,
+//                30,
+//                RLTrade.LOW_MULT)
+//        );
 
         //Fish + Cooking
         add(VillagerProfession.FISHERMAN, 1, (entity, random) -> new MerchantOffer(
@@ -72,23 +72,23 @@ public class FFTrades {
     private static void wanderer() {
         int emeralds = 8;
 
-        add(false, (entity, random) -> new MerchantOffer(
-                new ItemCost(Items.EMERALD, emeralds),
-                Optional.empty(),
-                new ItemStack(FFBlocks.CARBONFIN_ROE.get(), 1),
-                3,
-                30,
-                RLTrade.LOW_MULT)
-        );
-
-        add(false, (entity, random) -> new MerchantOffer(
-                new ItemCost(Items.EMERALD, emeralds),
-                Optional.empty(),
-                new ItemStack(FFBlocks.AMEFISH_ROE.get(), 1),
-                3,
-                30,
-                RLTrade.LOW_MULT)
-        );
+//        add(false, (entity, random) -> new MerchantOffer(
+//                new ItemCost(Items.EMERALD, emeralds),
+//                Optional.empty(),
+//                new ItemStack(FFBlocks.CARBONFIN_ROE.get(), 1),
+//                3,
+//                30,
+//                RLTrade.LOW_MULT)
+//        );
+//
+//        add(false, (entity, random) -> new MerchantOffer(
+//                new ItemCost(Items.EMERALD, emeralds),
+//                Optional.empty(),
+//                new ItemStack(FFBlocks.AMEFISH_ROE.get(), 1),
+//                3,
+//                30,
+//                RLTrade.LOW_MULT)
+//        );
     }
 
     private static void add(VillagerProfession prof, int level, VillagerTrades.ItemListing offer) { RLServices.REGISTRY.registerVillagerTrade(() -> new RLTrade.Profession(prof, level, offer)); }

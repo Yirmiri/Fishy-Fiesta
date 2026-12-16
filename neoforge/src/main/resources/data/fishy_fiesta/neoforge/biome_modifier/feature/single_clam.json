@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_ocean",
-  "features": "fishy_fiesta:single_clam",
-  "step": "underground_ores"
-}

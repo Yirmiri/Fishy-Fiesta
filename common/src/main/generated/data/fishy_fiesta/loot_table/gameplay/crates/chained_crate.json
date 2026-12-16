@@ -17,7 +17,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:clockwork_molding_template",
+          "name": "fishy_fiesta:anchor_molding_template",
           "weight": 11
         },
         {
@@ -65,9 +65,8 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:music_disc_puffer",
-          "quality": 1,
-          "weight": 3
+          "name": "fishy_fiesta:music_disc_propel",
+          "weight": 11
         }
       ],
       "rolls": 1.0
@@ -104,7 +103,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "fishy_fiesta:raw_ilmenite",
+          "name": "fishy_fiesta:ilmenite_ingot",
           "weight": 18
         },
         {
@@ -159,22 +158,6 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 64.0,
-                "min": 45.0
-              },
-              "function": "minecraft:set_count"
-            }
-          ],
-          "name": "minecraft:prismarine_shard",
-          "weight": 12
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
                 "max": 2.0,
                 "min": 1.0
               },
@@ -183,6 +166,33 @@
           ],
           "name": "minecraft:nautilus_shell",
           "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 32.0,
+                "min": 27.0
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "fishy_fiesta:ilmenite_sword",
+          "weight": 7
+        }
+      ],
+      "functions": [
+        {
+          "add": false,
+          "damage": {
+            "type": "minecraft:uniform",
+            "max": 0.77,
+            "min": 0.66
+          },
+          "function": "minecraft:set_damage"
         }
       ],
       "rolls": 1.0
