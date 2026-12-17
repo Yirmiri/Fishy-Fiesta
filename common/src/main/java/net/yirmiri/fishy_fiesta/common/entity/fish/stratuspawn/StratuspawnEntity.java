@@ -42,7 +42,7 @@ public class StratuspawnEntity extends AbstractCoolerFish {
         boolean biomeCondition = biome.is(BiomeTags.IS_OVERWORLD);
         boolean yCondition = pos.getY() >= BiomeFishing.SKY_START;
 
-        return basicCondition && biomeCondition && yCondition && !level.canSeeSky(pos);
+        return basicCondition && biomeCondition && yCondition && level.canSeeSky(pos);
     }
 
     @Override

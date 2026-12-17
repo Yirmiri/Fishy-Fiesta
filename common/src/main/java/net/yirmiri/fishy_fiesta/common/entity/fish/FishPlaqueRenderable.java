@@ -26,6 +26,11 @@ public interface FishPlaqueRenderable {
         "ff_stratuspawn",
         "ff_herring",
         "ff_red_herring",
+        "ff_rainbow_trout",
+        "ff_parrotfish",
+        "ff_bluegill",
+        "ff_crownfish",
+        "ff_razorback",
     };
 
     abstract void setupAnimsForFishyPlaque(boolean doingTheGriddy, float ageInTicks);

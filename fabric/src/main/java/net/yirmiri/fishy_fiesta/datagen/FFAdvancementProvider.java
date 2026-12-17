@@ -145,6 +145,11 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .addCriterion("obtain_stratuspawn", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.STRATUSPAWN.get()))
                 .addCriterion("obtain_fur_bearing_trout", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.FUR_BEARING_TROUT.get()))
                 .addCriterion("obtain_herring", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.HERRING.get()))
+                .addCriterion("obtain_rainbow_trout", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.RAINBOW_TROUT.get()))
+                .addCriterion("obtain_parrotfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.PARROTFISH.get()))
+                .addCriterion("obtain_bluegill", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.BLUEGILL.get()))
+                .addCriterion("obtain_crownfish", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.CROWNFISH.get()))
+                .addCriterion("obtain_razorback", InventoryChangeTrigger.TriggerInstance.hasItems(FFItems.RAZORBACK.get()))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .save(consumer, FishyFiesta.MOD_ID + ":obtain_all_fish");
 

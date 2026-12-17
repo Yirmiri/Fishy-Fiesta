@@ -891,6 +891,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
         groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
         groupedCookingRecipe("herring", exporter, m, s, f, time, FFItems.RED_HERRING.get(), FFItems.COOKED_HERRING.get(), 0.35F);
         //simpleCookingRecipe(exporter, m, s, f, time, FFBlocks.SCARLET_KELP.get(), Items.DRIED_KELP, 0.1F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.BLUEGILL.get(), FFItems.COOKED_BLUEGILL.get(), 0.35F);
+        simpleCookingRecipe(exporter, m, s, f, time, FFItems.RAZORBACK.get(), FFItems.COOKED_RAZORBACK.get(), 0.35F);
 
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.COD_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);
         roeCookingRecipe(exporter, m, s, f, time, FFBlocks.SALMON_ROE.get(), FFItems.COOKED_ROE.get(), 0.35F);

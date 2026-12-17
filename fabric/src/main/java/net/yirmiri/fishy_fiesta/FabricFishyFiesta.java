@@ -14,14 +14,20 @@ import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
@@ -75,6 +81,12 @@ public class FabricFishyFiesta implements ModInitializer {
         FabricDefaultAttributeRegistry.register(FFEntities.SWORDFISH.get(), SwordfishEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.HERRING.get(), HerringEntity.createAttributes());
         FabricDefaultAttributeRegistry.register(FFEntities.RED_HERRING.get(), RedHerringEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RAINBOW_TROUT.get(), RainbowTroutEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.PARROTFISH.get(), ParrotfishEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.BLUEGILL.get(), BluegillEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.CROWNFISH.get(), CrownfishEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.RAZORBACK.get(), RazorbackEntity.createAttributes());
+        FabricDefaultAttributeRegistry.register(FFEntities.OARFISH.get(), OarfishEntity.createAttributes());
 
         //ENTITY SPAWNS
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
@@ -148,6 +160,30 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.HERRING_SPAWNS_IN), MobCategory.WATER_AMBIENT,
                 FFEntities.HERRING.get(), 4, 3, 6);
         SpawnPlacements.register(FFEntities.HERRING.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, HerringEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.RAINBOW_TROUT.get(), 4, 2, 4);
+        SpawnPlacements.register(FFEntities.RAINBOW_TROUT.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, RainbowTroutEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.PARROTFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.PARROTFISH.get(), 3, 1, 2);
+        SpawnPlacements.register(FFEntities.PARROTFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, ParrotfishEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.BLUEGILL_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.BLUEGILL.get(), 4, 3, 6);
+        SpawnPlacements.register(FFEntities.BLUEGILL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, BluegillEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(BiomeTags.IS_OVERWORLD), MobCategory.WATER_AMBIENT,
+                FFEntities.CROWNFISH.get(), 1, 1, 1);
+        SpawnPlacements.register(FFEntities.CROWNFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, CrownfishEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.RAZORBACK_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.RAZORBACK.get(), 4, 2, 5);
+        SpawnPlacements.register(FFEntities.RAZORBACK.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, RazorbackEntity::canSpawn);
+
+        BiomeModifications.addSpawn(BiomeSelectors.tag(FFTags.BiomeT.OARFISH_SPAWNS_IN), MobCategory.WATER_AMBIENT,
+                FFEntities.OARFISH.get(), 2, 1, 2);
+        SpawnPlacements.register(FFEntities.OARFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, OarfishEntity::canSpawn);
 
         //BIOME MODIFICATIONS
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,

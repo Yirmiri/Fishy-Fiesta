@@ -417,6 +417,30 @@ public class FFModelProvider extends FabricModelProvider {
         generator.generateFlatItem(FFItems.MUSIC_DISC_PUFFER.get().asItem(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get().asItem(), ModelTemplates.FLAT_ITEM);
         //generator.generateFlatItem(FFBlocks.SCARLET_KELP.get().asItem(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RAINBOW_TROUT.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RAINBOW_TROUT_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RAINBOW_TROUT_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.PARROTFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.PARROTFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.PARROTFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.BLUEGILL.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_BLUEGILL.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BLUEGILL_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BLUEGILL_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.CROWNFISH.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CROWNFISH_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.CROWNFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.RAZORBACK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.COOKED_RAZORBACK.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RAZORBACK_BUCKET.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.RAZORBACK_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
+        generator.generateFlatItem(FFItems.OARFISH_SPAWN_EGG.get(),
+                new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
     }
 
     private void createRoe(BlockModelGenerators generator, Block block) {

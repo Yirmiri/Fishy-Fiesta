@@ -12,14 +12,20 @@ import net.neoforged.neoforge.network.registration.HandlerThread;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
@@ -100,10 +106,22 @@ public class FFEvents {
         event.put(FFEntities.SWORDFISH.get(), SwordfishEntity.createAttributes().build());
         event.put(FFEntities.HERRING.get(), HerringEntity.createAttributes().build());
         event.put(FFEntities.RED_HERRING.get(), RedHerringEntity.createAttributes().build());
+        event.put(FFEntities.RAINBOW_TROUT.get(), RainbowTroutEntity.createAttributes().build());
+        event.put(FFEntities.PARROTFISH.get(), ParrotfishEntity.createAttributes().build());
+        event.put(FFEntities.BLUEGILL.get(), BluegillEntity.createAttributes().build());
+        event.put(FFEntities.CROWNFISH.get(), CrownfishEntity.createAttributes().build());
+        event.put(FFEntities.RAZORBACK.get(), RazorbackEntity.createAttributes().build());
+        event.put(FFEntities.OARFISH.get(), OarfishEntity.createAttributes().build());
     }
 
     @SubscribeEvent
     public static void onRegisterSpawnPlacementsEvent(RegisterSpawnPlacementsEvent event) {
+        event.register(FFEntities.OARFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                OarfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.RAZORBACK.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                RazorbackEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
         event.register(FFEntities.SLIMEFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SlimefishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
 
@@ -157,5 +175,17 @@ public class FFEvents {
 
         event.register(FFEntities.HERRING.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 HerringEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.RAINBOW_TROUT.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                RainbowTroutEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.PARROTFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                ParrotfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.BLUEGILL.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                BluegillEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(FFEntities.CROWNFISH.get(), SpawnPlacementTypes.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                CrownfishEntity::canSpawn, RegisterSpawnPlacementsEvent.Operation.OR);
     }
 }

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:bluegill_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:bluegill",
+    "minCount": 3,
+    "maxCount": 6,
+    "weight": 12
+  }
+}

@@ -43,6 +43,12 @@ public class FFEntityTypeTagProvider extends FabricTagProvider.EntityTypeTagProv
                 .add(FFEntities.STRATUSPAWN.get())
                 .add(FFEntities.FUR_BEARING_TROUT.get())
                 .add(FFEntities.SWORDFISH.get())
+                .add(FFEntities.RAINBOW_TROUT.get())
+                .add(FFEntities.PARROTFISH.get())
+                .add(FFEntities.BLUEGILL.get())
+                .add(FFEntities.CROWNFISH.get())
+                .add(FFEntities.RAZORBACK.get())
+                .add(FFEntities.OARFISH.get())
         ;
     }
 

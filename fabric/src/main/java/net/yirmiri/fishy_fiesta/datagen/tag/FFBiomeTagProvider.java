@@ -60,6 +60,11 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendViolaBellsGeneratesIn();
         appendBromeliadGeneratesIn();
         appendScarletRotalaGeneratesIn();
+        appendRainbowTroutSpawnsIn();
+        appendParrotfishSpawnsIn();
+        appendBluegillSpawnsIn();
+        appendRazorbackSpawnsIn();
+        appendOarfishSpawnsIn();
     }
 
     //=====================FISHING=====================
@@ -149,14 +154,28 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     //=====================SPAWNS=====================
     private void appendMagmafinSpawnsIn() {
         tag(FFTags.BiomeT.MAGMAFIN_SPAWNS_IN)
-                .add(Biomes.NETHER_WASTES)
-                .add(Biomes.BASALT_DELTAS)
+                //.add(Biomes.NETHER_WASTES)
+                //.add(Biomes.BASALT_DELTAS)
         ;
     }
 
     private void appendSandfishSpawnsIn() {
         tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+                .addOptionalTag(BiomeTags.IS_BADLANDS.location())
+        ;
+    }
+
+    private void appendRazorbackSpawnsIn() {
+        tag(FFTags.BiomeT.RAZORBACK_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+                .addOptionalTag(BiomeTags.IS_BADLANDS.location())
+        ;
+    }
+
+    private void appendOarfishSpawnsIn() {
+        tag(FFTags.BiomeT.OARFISH_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.IS_OCEAN.location())
         ;
     }
 
@@ -169,11 +188,27 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         ;
     }
 
+    private void appendBluegillSpawnsIn() {
+        tag(FFTags.BiomeT.BLUEGILL_SPAWNS_IN)
+                .add(Biomes.PLAINS)
+                .addOptionalTag(BiomeTags.IS_FOREST.location())
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+        ;
+    }
+
     private void appendRedSnapperSpawnsIn() {
         tag(FFTags.BiomeT.RED_SNAPPER_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
                 .addOptionalTag(BiomeTags.IS_JUNGLE.location())
                 .addOptionalTag(BiomeTags.HAS_OCEAN_RUIN_WARM.location())
+        ;
+    }
+
+    private void appendParrotfishSpawnsIn() {
+        tag(FFTags.BiomeT.PARROTFISH_SPAWNS_IN)
+                .addOptionalTag(BiomeTags.HAS_OCEAN_RUIN_WARM.location())
+                .add(Biomes.LUKEWARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
         ;
     }
 
@@ -206,6 +241,12 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendMackerelSpawnsIn() {
         tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+        ;
+    }
+
+    private void appendRainbowTroutSpawnsIn() {
+        tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_RIVER.location())
         ;
     }

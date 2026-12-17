@@ -28,4 +28,10 @@ public class FFModelLayers {
     public static final ModelLayerLocation SWORDFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "swordfish"), "main");
     public static final ModelLayerLocation HERRING = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "herring"), "main");
     public static final ModelLayerLocation RED_HERRING = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "red_herring"), "main");
+    public static final ModelLayerLocation RAINBOW_TROUT = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "rainbow_trout"), "main");
+    public static final ModelLayerLocation PARROTFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "parrotfish"), "main");
+    public static final ModelLayerLocation BLUEGILL = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "bluegill"), "main");
+    public static final ModelLayerLocation CROWNFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "crownfish"), "main");
+    public static final ModelLayerLocation RAZORBACK = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "razorback"), "main");
+    public static final ModelLayerLocation OARFISH = new ModelLayerLocation(RunicLib.customid(FishyFiesta.MOD_ID, "oarfish"), "main");
 }

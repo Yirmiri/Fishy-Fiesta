@@ -3,6 +3,10 @@
     {
       "id": "#minecraft:has_structure/ruined_portal_desert",
       "required": false
+    },
+    {
+      "id": "#minecraft:is_badlands",
+      "required": false
     }
   ]
 }

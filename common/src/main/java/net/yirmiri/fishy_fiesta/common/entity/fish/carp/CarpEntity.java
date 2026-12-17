@@ -28,10 +28,10 @@ public class CarpEntity extends AbstractCoolerFish {
     public static boolean canSpawn(EntityType<CarpEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
-        boolean biomeCondition = biome.is(FFTags.BiomeT.BASS_SPAWNS_IN);
+        boolean biomeCondition = biome.is(FFTags.BiomeT.CARP_SPAWNS_IN);
         boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
 
-        return basicCondition && biomeCondition && yCondition;
+        return basicCondition && biomeCondition && yCondition && level.canSeeSky(pos);
     }
 
     @Override

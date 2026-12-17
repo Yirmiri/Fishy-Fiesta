@@ -6,8 +6,10 @@ import net.minecraft.world.entity.MobCategory;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.drzeus.DrZeusFish;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutEntity;
@@ -15,6 +17,10 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.goldfish.GoldfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
@@ -96,6 +102,24 @@ public class FFEntities {
 
     public static final Supplier<EntityType<TilapiaEntity>> TILAPIA = register("tilapia", () -> EntityType.Builder.of(TilapiaEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "tilapia"));
+
+    public static final Supplier<EntityType<RainbowTroutEntity>> RAINBOW_TROUT = register("rainbow_trout", () -> EntityType.Builder.of(RainbowTroutEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.6F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "rainbow_trout"));
+
+    public static final Supplier<EntityType<ParrotfishEntity>> PARROTFISH = register("parrotfish", () -> EntityType.Builder.of(ParrotfishEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.6F, 0.5F).build(FishyFiesta.MOD_ID + ":" + "parrotfish"));
+
+    public static final Supplier<EntityType<BluegillEntity>> BLUEGILL = register("bluegill", () -> EntityType.Builder.of(BluegillEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.5F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "bluegill"));
+
+    public static final Supplier<EntityType<CrownfishEntity>> CROWNFISH = register("crownfish", () -> EntityType.Builder.of(CrownfishEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.4F, 0.3F).build(FishyFiesta.MOD_ID + ":" + "crownfish"));
+
+    public static final Supplier<EntityType<RazorbackEntity>> RAZORBACK = register("razorback", () -> EntityType.Builder.of(RazorbackEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.6F, 0.4F).build(FishyFiesta.MOD_ID + ":" + "razorback"));
+
+    public static final Supplier<EntityType<OarfishEntity>> OARFISH = register("oarfish", () -> EntityType.Builder.of(OarfishEntity::new,
+            MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(2.0F, 0.7F).build(FishyFiesta.MOD_ID + ":" + "oarfish"));
 
     public static final Supplier<EntityType<MagmafinEntity>> MAGMAFIN = register("magmafin", () -> EntityType.Builder.of(MagmafinEntity::new,
             MobCategory.WATER_AMBIENT).clientTrackingRange(4).sized(0.75F, 0.45F).build(FishyFiesta.MOD_ID + ":" + "magmafin"));

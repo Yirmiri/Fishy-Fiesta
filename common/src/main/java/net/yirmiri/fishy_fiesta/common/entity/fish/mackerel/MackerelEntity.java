@@ -31,7 +31,7 @@ public class MackerelEntity extends AbstractCoolerFish {
         boolean biomeCondition = biome.is(FFTags.BiomeT.MACKEREL_SPAWNS_IN);
         boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
 
-        return basicCondition && biomeCondition && yCondition;
+        return basicCondition && biomeCondition && yCondition && level.canSeeSky(pos);
     }
 
     public ItemStack getBucketItemStack() {

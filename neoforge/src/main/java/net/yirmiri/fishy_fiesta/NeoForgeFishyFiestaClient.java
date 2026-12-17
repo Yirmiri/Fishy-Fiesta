@@ -15,10 +15,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutModel;
@@ -31,6 +35,15 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
@@ -156,6 +169,12 @@ public class NeoForgeFishyFiestaClient {
         event.registerEntityRenderer(FFEntities.SWORDFISH.get(), SwordfishRenderer::new);
         event.registerEntityRenderer(FFEntities.HERRING.get(), HerringRenderer::new);
         event.registerEntityRenderer(FFEntities.RED_HERRING.get(), RedHerringRenderer::new);
+        event.registerEntityRenderer(FFEntities.RAINBOW_TROUT.get(), RainbowTroutRenderer::new);
+        event.registerEntityRenderer(FFEntities.PARROTFISH.get(), ParrotfishRenderer::new);
+        event.registerEntityRenderer(FFEntities.BLUEGILL.get(), BluegillRenderer::new);
+        event.registerEntityRenderer(FFEntities.CROWNFISH.get(), CrownfishRenderer::new);
+        event.registerEntityRenderer(FFEntities.RAZORBACK.get(), RazorbackRenderer::new);
+        event.registerEntityRenderer(FFEntities.OARFISH.get(), OarfishRenderer::new);
     }
 
     @SubscribeEvent
@@ -183,6 +202,12 @@ public class NeoForgeFishyFiestaClient {
         event.registerLayerDefinition(FFModelLayers.SWORDFISH, SwordfishModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.HERRING, HerringModel::createBodyLayer);
         event.registerLayerDefinition(FFModelLayers.RED_HERRING, RedHerringModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.RAINBOW_TROUT, RainbowTroutModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.PARROTFISH, ParrotfishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.BLUEGILL, BluegillModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.CROWNFISH, CrownfishModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.RAZORBACK, RazorbackModel::createBodyLayer);
+        event.registerLayerDefinition(FFModelLayers.OARFISH, OarfishModel::createBodyLayer);
     }
 
     @SubscribeEvent

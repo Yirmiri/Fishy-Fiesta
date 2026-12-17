@@ -203,7 +203,12 @@ public class FishPlaqueBlock extends HorizontalDirectionalBlock implements Simpl
                     Map.entry(FFItems.CUMULONIMBASS.get(), FishPlaqueRenderable.basicNames[19]),
                     Map.entry(FFItems.STRATUSPAWN.get(), FishPlaqueRenderable.basicNames[20]),
                     Map.entry(FFItems.HERRING.get(), FishPlaqueRenderable.basicNames[21]),
-                    Map.entry(FFItems.RED_HERRING.get(), FishPlaqueRenderable.basicNames[22])
+                    Map.entry(FFItems.RED_HERRING.get(), FishPlaqueRenderable.basicNames[22]),
+                    Map.entry(FFItems.RAINBOW_TROUT.get(), FishPlaqueRenderable.basicNames[23]),
+                    Map.entry(FFItems.PARROTFISH.get(), FishPlaqueRenderable.basicNames[24]),
+                    Map.entry(FFItems.BLUEGILL.get(), FishPlaqueRenderable.basicNames[25]),
+                    Map.entry(FFItems.CROWNFISH.get(), FishPlaqueRenderable.basicNames[26]),
+                    Map.entry(FFItems.RAZORBACK.get(), FishPlaqueRenderable.basicNames[27])
             ));
             integrationEntryPoint(modifiable);
             ITEM_MAP = Map.copyOf(modifiable);

@@ -10,14 +10,22 @@ import net.yirmiri.fishy_fiesta.core.init.FFTags;
 
 public class BiomeFishing {
     public static int SKY_START = 256; //move to config?
-    public static int CAVERN_START = 48;
+    public static int CAVERN_START = 40;
     public static int DEEPSLATE_START = -8;
+
+    public static boolean isCavern(Level level, BlockPos pos) {
+        return pos.getY() > DEEPSLATE_START && pos.getY() <= CAVERN_START && !level.canSeeSky(pos);
+    }
+
+    public static boolean isDeepslate(Level level, BlockPos pos) {
+        return pos.getY() <= DEEPSLATE_START && !level.canSeeSky(pos);
+    }
 
     public static ResourceKey<LootTable> getModdedFishingLoot(Level level, BlockPos pos) {
         boolean skyLayer = pos.getY() >= SKY_START;
         boolean surfaceLayer = pos.getY() > CAVERN_START && pos.getY() < SKY_START;
-        boolean cavernLayer = pos.getY() > DEEPSLATE_START && pos.getY() <= CAVERN_START;
-        boolean deepslateLayer = pos.getY() <= DEEPSLATE_START;
+        boolean cavernLayer = isCavern(level, pos);
+        boolean deepslateLayer = isDeepslate(level, pos);
 
         if (surfaceLayer) {
             if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_FOREST)) {

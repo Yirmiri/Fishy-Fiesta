@@ -47,6 +47,10 @@ public class FishyFiesta {
 //- Fix lavalogged blocks
 //Misc:
 //- Add roe, obtained by breeding two fish, one of the fish will swim down and create the roe on the ocean floor
+//- register roe for new fish that were added at the end of v1 (rainbow trout, oarfish, razorback, parrotfish)
 //- New molding templates (to match rest of the existing hook types)
+//- Add Grayling, Cornetfish, Koi, June Sucker, Mossfin, Halibut and Expfish (requires code or new assets)
+//- Add cooked fish for the ones that don't have it
+//- Add Oarfish cake-like block
 //- Consider sky islands (only if cloud blocks can prevent creating block shadows)
 //- Additional polish, bug fixes, and balance changes

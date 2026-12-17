@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:parrotfish_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:parrotfish",
+    "minCount": 1,
+    "maxCount": 2,
+    "weight": 9
+  }
+}

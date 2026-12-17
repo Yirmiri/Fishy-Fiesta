@@ -230,21 +230,28 @@ public class FFProperties {
         public static final Item.Properties COOKED_FUR_BEARING_TROUT = new Item.Properties().food(FoodP.COOKED_FUR_BEARING_TROUT);
         public static final Item.Properties HERRING = new Item.Properties().food(FoodP.HERRING);
         public static final Item.Properties COOKED_HERRING = new Item.Properties().food(FoodP.COOKED_HERRING);
+        public static final Item.Properties RAINBOW_TROUT = new Item.Properties().food(FoodP.RAINBOW_TROUT);
+        public static final Item.Properties PARROTFISH = new Item.Properties().food(FoodP.PARROTFISH);
+        public static final Item.Properties BLUEGILL = new Item.Properties().food(FoodP.BLUEGILL);
+        public static final Item.Properties COOKED_BLUEGILL = new Item.Properties().food(FoodP.COOKED_BLUEGILL);
+        public static final Item.Properties CROWNFISH = new Item.Properties().food(FoodP.CROWNFISH).rarity(Rarity.UNCOMMON);
+        public static final Item.Properties RAZORBACK = new Item.Properties().food(FoodP.RAZORBACK);
+        public static final Item.Properties COOKED_RAZORBACK = new Item.Properties().food(FoodP.COOKED_RAZORBACK);
 
         //MOLDS
-        public static final Item.Properties SHARP_MOLD = new Item.Properties().stacksTo(1)
+        public static final Item.Properties SHARP_MOLD = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.SHARP));
 
-        public static final Item.Properties CLOCKWORK_MOLD = new Item.Properties().stacksTo(1)
+        public static final Item.Properties CLOCKWORK_MOLD = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.CLOCKWORK));
 
-        public static final Item.Properties RADIANT_MOLD = new Item.Properties().rarity(Rarity.RARE).stacksTo(1)
+        public static final Item.Properties RADIANT_MOLD = new Item.Properties().rarity(Rarity.RARE)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.RADIANT));
 
-        public static final Item.Properties ANCHOR_MOLD = new Item.Properties().stacksTo(1)
+        public static final Item.Properties ANCHOR_MOLD = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.ANCHOR));
 
-        public static final Item.Properties VENTO_MOLD = new Item.Properties().stacksTo(1)
+        public static final Item.Properties VENTO_MOLD = new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)
                 .component(FFComponents.MOLD_TYPE.get(), new MoldTypeComponent(MoldTypeComponent.MoldMaterial.VENTO));
 
         //HOOKS
@@ -325,6 +332,13 @@ public class FFProperties {
         public static final FoodProperties COOKED_FUR_BEARING_TROUT = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
         public static final FoodProperties HERRING = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
         public static final FoodProperties COOKED_HERRING = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build();
+        public static final FoodProperties RAINBOW_TROUT = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).build();
+        public static final FoodProperties PARROTFISH = new FoodProperties.Builder().nutrition(4).saturationModifier(0.2F).build();
+        public static final FoodProperties BLUEGILL = new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build();
+        public static final FoodProperties COOKED_BLUEGILL = new FoodProperties.Builder().nutrition(4).saturationModifier(0.6F).build();
+        public static final FoodProperties CROWNFISH = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5F).build();
+        public static final FoodProperties RAZORBACK = new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build();
+        public static final FoodProperties COOKED_RAZORBACK = new FoodProperties.Builder().nutrition(5).saturationModifier(0.7F).build();
 
         //SPECIAL FISH
         public static final FoodProperties CUMULONIMBASS = new FoodProperties.Builder().nutrition(3).saturationModifier(0.2F).alwaysEdible()

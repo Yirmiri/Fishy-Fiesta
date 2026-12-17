@@ -17,10 +17,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.amefish.AmefishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.bass.BassRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.bluegill.BluegillRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carbonfin.CarbonfinRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.carp.CarpRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.crownfish.CrownfishRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.cumulonimbass.CumulonimbassRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.fur_bearing_trout.FurBearingTroutModel;
@@ -33,6 +37,14 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.mackerel.MackerelRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.magmafin.MagmafinRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
@@ -185,6 +197,24 @@ public class FabricFishyFiestaClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(FFEntities.RED_HERRING.get(), RedHerringRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RED_HERRING, RedHerringModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.RAINBOW_TROUT.get(), RainbowTroutRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAINBOW_TROUT, RainbowTroutModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.PARROTFISH.get(), ParrotfishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.PARROTFISH, ParrotfishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.BLUEGILL.get(), BluegillRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.BLUEGILL, BluegillModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.CROWNFISH.get(), CrownfishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.CROWNFISH, CrownfishModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.RAZORBACK.get(), RazorbackRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.RAZORBACK, RazorbackModel::createBodyLayer);
+
+        EntityRendererRegistry.register(FFEntities.OARFISH.get(), OarfishRenderer::new);
+        EntityModelLayerRegistry.registerModelLayer(FFModelLayers.OARFISH, OarfishModel::createBodyLayer);
 
         //SERVER TO CLIENT NETWORKING
         ClientPlayNetworking.registerGlobalReceiver(PineapplePayload.ID, (payload, context) ->

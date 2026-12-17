@@ -96,6 +96,11 @@ public class FFTags {
         public static final TagKey<Biome> FUR_BEARING_TROUT_SPAWNS_IN = create("fur_bearing_trout_spawns_in");
         public static final TagKey<Biome> SWORDFISH_SPAWNS_IN = create("swordfish_spawns_in");
         public static final TagKey<Biome> HERRING_SPAWNS_IN = create("herring_spawns_in");
+        public static final TagKey<Biome> RAINBOW_TROUT_SPAWNS_IN = create("rainbow_trout_spawns_in");
+        public static final TagKey<Biome> PARROTFISH_SPAWNS_IN = create("parrotfish_spawns_in");
+        public static final TagKey<Biome> BLUEGILL_SPAWNS_IN = create("bluegill_spawns_in");
+        public static final TagKey<Biome> RAZORBACK_SPAWNS_IN = create("razorback_spawns_in");
+        public static final TagKey<Biome> OARFISH_SPAWNS_IN = create("oarfish_spawns_in");
 
         private static TagKey<Biome> create(String id) {
             return TagKey.create(Registries.BIOME, RunicLib.customid(FishyFiesta.MOD_ID, id));

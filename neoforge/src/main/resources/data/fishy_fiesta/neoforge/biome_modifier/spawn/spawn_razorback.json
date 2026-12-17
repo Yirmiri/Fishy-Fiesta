@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:razorback_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:razorback",
+    "minCount": 2,
+    "maxCount": 5,
+    "weight": 14
+  }
+}

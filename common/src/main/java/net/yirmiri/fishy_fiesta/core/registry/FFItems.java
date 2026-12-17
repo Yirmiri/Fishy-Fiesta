@@ -214,6 +214,36 @@ public class FFItems {
     public static final Supplier<Item> COOKED_TILAPIA = register("cooked_tilapia", () -> new Item(FFProperties.ItemP.COOKED_TILAPIA));
     public static final Supplier<Item> TILAPIA_BUCKET = register("tilapia_bucket", () -> new MobBucketItem(FFEntities.TILAPIA.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
 
+    //RAINBOW TROUT
+    public static final Supplier<Item> RAINBOW_TROUT_SPAWN_EGG = register("rainbow_trout_spawn_egg", () -> new SpawnEggItem(FFEntities.RAINBOW_TROUT.get(), 0xc6335d, 0x627c2b, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> RAINBOW_TROUT = register("rainbow_trout", () -> new Item(FFProperties.ItemP.RAINBOW_TROUT));
+    public static final Supplier<Item> RAINBOW_TROUT_BUCKET = register("rainbow_trout_bucket", () -> new MobBucketItem(FFEntities.RAINBOW_TROUT.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //PARROTFISH
+    public static final Supplier<Item> PARROTFISH_SPAWN_EGG = register("parrotfish_spawn_egg", () -> new SpawnEggItem(FFEntities.PARROTFISH.get(), 0x4c45a2, 0x25bbe4, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> PARROTFISH = register("parrotfish", () -> new Item(FFProperties.ItemP.PARROTFISH));
+    public static final Supplier<Item> PARROTFISH_BUCKET = register("parrotfish_bucket", () -> new MobBucketItem(FFEntities.PARROTFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //BLUEGILL
+    public static final Supplier<Item> BLUEGILL_SPAWN_EGG = register("bluegill_spawn_egg", () -> new SpawnEggItem(FFEntities.BLUEGILL.get(), 0x6c96af, 0xbb8062, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> BLUEGILL = register("bluegill", () -> new Item(FFProperties.ItemP.BLUEGILL));
+    public static final Supplier<Item> COOKED_BLUEGILL = register("cooked_bluegill", () -> new Item(FFProperties.ItemP.COOKED_BLUEGILL));
+    public static final Supplier<Item> BLUEGILL_BUCKET = register("bluegill_bucket", () -> new MobBucketItem(FFEntities.BLUEGILL.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //CROWNFISH
+    public static final Supplier<Item> CROWNFISH_SPAWN_EGG = register("crownfish_spawn_egg", () -> new SpawnEggItem(FFEntities.CROWNFISH.get(), 0xc32d4a, 0xfbcb2b, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> CROWNFISH = register("crownfish", () -> new Item(FFProperties.ItemP.CROWNFISH));
+    public static final Supplier<Item> CROWNFISH_BUCKET = register("crownfish_bucket", () -> new MobBucketItem(FFEntities.CROWNFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //RAZORBACK
+    public static final Supplier<Item> RAZORBACK_SPAWN_EGG = register("razorback_spawn_egg", () -> new SpawnEggItem(FFEntities.RAZORBACK.get(), 0x5c7f48, 0xe1bc26, FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> RAZORBACK = register("razorback", () -> new Item(FFProperties.ItemP.RAZORBACK));
+    public static final Supplier<Item> COOKED_RAZORBACK = register("cooked_razorback", () -> new Item(FFProperties.ItemP.COOKED_RAZORBACK));
+    public static final Supplier<Item> RAZORBACK_BUCKET = register("razorback_bucket", () -> new MobBucketItem(FFEntities.RAZORBACK.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, FFProperties.ItemP.GENERIC_UNSTACKABLE));
+
+    //OARFISH
+    public static final Supplier<Item> OARFISH_SPAWN_EGG = register("oarfish_spawn_egg", () -> new SpawnEggItem(FFEntities.OARFISH.get(), 0xa4a39e, 0xb05a4e, FFProperties.ItemP.GENERIC));
+
     //FUR BEARING TROUT
     public static final Supplier<Item> FUR_BEARING_TROUT_SPAWN_EGG = register("fur_bearing_trout_spawn_egg", () -> new SpawnEggItem(FFEntities.FUR_BEARING_TROUT.get(), 0xe3e0cc, 0x738944, FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> FUR_BEARING_TROUT = register("fur_bearing_trout", () -> new Item(FFProperties.ItemP.FUR_BEARING_TROUT));

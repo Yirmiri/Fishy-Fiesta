@@ -31,6 +31,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_bluegill": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:bluegill"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_bone_fish": {
       "conditions": {
         "items": [
@@ -66,6 +76,16 @@
         "items": [
           {
             "items": "minecraft:cod"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_crownfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:crownfish"
           }
         ]
       },
@@ -141,6 +161,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "obtain_parrotfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:parrotfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "obtain_pufferfish": {
       "conditions": {
         "items": [
@@ -156,6 +186,26 @@
         "items": [
           {
             "items": "fishy_fiesta:quartzfin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_rainbow_trout": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:rainbow_trout"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "obtain_razorback": {
+      "conditions": {
+        "items": [
+          {
+            "items": "fishy_fiesta:razorback"
           }
         ]
       },
@@ -353,6 +403,21 @@
     ],
     [
       "obtain_herring"
+    ],
+    [
+      "obtain_rainbow_trout"
+    ],
+    [
+      "obtain_parrotfish"
+    ],
+    [
+      "obtain_bluegill"
+    ],
+    [
+      "obtain_crownfish"
+    ],
+    [
+      "obtain_razorback"
     ]
   ],
   "sends_telemetry_event": true

@@ -482,6 +482,24 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.fishy_fiesta.ambience_disc_siren.desc", "Artyrian - Siren");
         build.add(FFItems.AMBIENCE_DISC_ARRHYTHMIA.get(), "Ambience Disc");
         build.add("item.fishy_fiesta.ambience_disc_arrhythmia.desc", "Artyrian - Arrhythmia");
+        build.add(FFItems.RAINBOW_TROUT.get(), "Rainbow Trout");
+        build.add(FFItems.RAINBOW_TROUT_BUCKET.get(), "Bucket of Rainbow Trout");
+        build.add(FFItems.RAINBOW_TROUT_SPAWN_EGG.get(), "Rainbow Trout Spawn Egg");
+        build.add(FFItems.PARROTFISH.get(), "Parrotfish");
+        build.add(FFItems.PARROTFISH_BUCKET.get(), "Bucket of Parrotfish");
+        build.add(FFItems.PARROTFISH_SPAWN_EGG.get(), "Parrotfish Spawn Egg");
+        build.add(FFItems.BLUEGILL.get(), "Raw Bluegill");
+        build.add(FFItems.COOKED_BLUEGILL.get(), "Cooked Bluegill");
+        build.add(FFItems.BLUEGILL_BUCKET.get(), "Bucket of Bluegill");
+        build.add(FFItems.BLUEGILL_SPAWN_EGG.get(), "Bluegill Spawn Egg");
+        build.add(FFItems.CROWNFISH.get(), "Crownfish");
+        build.add(FFItems.CROWNFISH_BUCKET.get(), "Bucket of Crownfish");
+        build.add(FFItems.CROWNFISH_SPAWN_EGG.get(), "Crownfish Spawn Egg");
+        build.add(FFItems.RAZORBACK.get(), "Raw Razorback");
+        build.add(FFItems.COOKED_RAZORBACK.get(), "Cooked Razorback");
+        build.add(FFItems.RAZORBACK_BUCKET.get(), "Bucket of Razorback");
+        build.add(FFItems.RAZORBACK_SPAWN_EGG.get(), "Razorback Spawn Egg");
+        build.add(FFItems.OARFISH_SPAWN_EGG.get(), "Oarfish Spawn Egg");
 
         //ENTITIES
         build.add("entity.fishy_fiesta.mackerel", "Mackerel");
@@ -510,9 +528,19 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("entity.fishy_fiesta.swordfish", "Swordfish");
         build.add("entity.fishy_fiesta.herring", "Herring");
         build.add("entity.fishy_fiesta.red_herring", "Red Herring");
+        build.add("entity.fishy_fiesta.rainbow_trout", "Rainbow Trout");
+        build.add("entity.fishy_fiesta.parrotfish", "Parrotfish");
+        build.add("entity.fishy_fiesta.bluegill", "Bluegill");
+        build.add("entity.fishy_fiesta.crownfish", "Crownfish");
+        build.add("entity.fishy_fiesta.razorback", "Razorback");
+        build.add("entity.fishy_fiesta.oarfish", "Oarfish");
 
         //BIOMES
         build.add("biome.fishy_fiesta.brinelands", "Brinelands");
+        build.add("biome.fishy_fiesta.dunes", "Dunes");
+        build.add("biome.fishy_fiesta.scarlet_shallows", "Scarlet Shallows");
+        build.add("biome.fishy_fiesta.deep_end", "Deep End");
+        build.add("biome.fishy_fiesta.prismatic_cove", "Prismatic Cove");
 
         //EFFECTS
         build.add(FFEffects.WARDING.value(), "Warding");
@@ -535,10 +563,10 @@ public class FFLangProvider extends FabricLanguageProvider {
         //WEIGHTS
         build.add("item.minecraft.cod.ff_weight", "16lbs");
         build.add("item.minecraft.salmon.ff_weight", "12lbs");
-        build.add("item.minecraft.tropical_fish.ff_weight", "0.1lbs");
+        build.add("item.minecraft.tropical_fish.ff_weight", "0.2lbs");
         build.add("item.minecraft.pufferfish.ff_weight", "8lbs");
         build.add("item.fishy_fiesta.mackerel.ff_weight", "3lbs");
-        build.add("item.fishy_fiesta.goldfish.ff_weight", "60lbs");
+        build.add("item.fishy_fiesta.goldfish.ff_weight", "the weight of the world lbs");
         build.add("item.fishy_fiesta.bass.ff_weight", "5lbs");
         build.add("item.fishy_fiesta.carp.ff_weight", "15lbs");
         build.add("item.fishy_fiesta.tetra.ff_weight", "0.1lbs");
@@ -559,7 +587,12 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("item.fishy_fiesta.fur_bearing_trout.ff_weight", "17lbs");
         build.add("item.fishy_fiesta.swordfish.ff_weight", "97lbs");
         build.add("item.fishy_fiesta.herring.ff_weight", "1lbs");
-        build.add("item.fishy_fiesta.red_herring.ff_weight", "the weight of the world lbs");
+        build.add("item.fishy_fiesta.red_herring.ff_weight", "1lbs");
+        build.add("item.fishy_fiesta.rainbow_trout.ff_weight", "4lbs");
+        build.add("item.fishy_fiesta.parrotfish.ff_weight", "6lbs");
+        build.add("item.fishy_fiesta.bluegill.ff_weight", "0.5lbs");
+        build.add("item.fishy_fiesta.crownfish.ff_weight", "27lbs");
+        build.add("item.fishy_fiesta.razorback.ff_weight", "6lbs");
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");

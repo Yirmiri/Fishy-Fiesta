@@ -107,6 +107,15 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.CARP_BUCKET.get());
                         entry.accept(FFItems.CARP_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.RAINBOW_TROUT.get());
+                        entry.accept(FFItems.RAINBOW_TROUT_BUCKET.get());
+                        entry.accept(FFItems.RAINBOW_TROUT_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.BLUEGILL.get());
+                        entry.accept(FFItems.COOKED_BLUEGILL.get());
+                        entry.accept(FFItems.BLUEGILL_BUCKET.get());
+                        entry.accept(FFItems.BLUEGILL_SPAWN_EGG.get());
+
                         entry.accept(FFItems.HERRING.get());
                         entry.accept(FFItems.COOKED_HERRING.get());
                         entry.accept(FFItems.HERRING_BUCKET.get());
@@ -128,6 +137,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.TILAPIA_BUCKET.get());
                         entry.accept(FFItems.TILAPIA_SPAWN_EGG.get());
 
+                        entry.accept(FFItems.PARROTFISH.get());
+                        entry.accept(FFItems.PARROTFISH_BUCKET.get());
+                        entry.accept(FFItems.PARROTFISH_SPAWN_EGG.get());
+
 //                        entry.accept(FFItems.SWORDFISH.get());
 //                        entry.accept(FFItems.SWORDFISH_BUCKET.get());
 //                        entry.accept(FFItems.SWORDFISH_SPAWN_EGG.get());
@@ -136,6 +149,13 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.COOKED_TETRA.get());
                         entry.accept(FFItems.TETRA_BUCKET.get());
                         entry.accept(FFItems.TETRA_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.OARFISH_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.RAZORBACK.get());
+                        entry.accept(FFItems.COOKED_RAZORBACK.get());
+                        entry.accept(FFItems.RAZORBACK_BUCKET.get());
+                        entry.accept(FFItems.RAZORBACK_SPAWN_EGG.get());
 
                         entry.accept(FFItems.SANDFISH.get());
                         entry.accept(FFItems.COOKED_SANDFISH.get());
@@ -170,6 +190,10 @@ public class FFCreativeTabs {
                         entry.accept(FFItems.SLIMEFISH.get());
                         entry.accept(FFItems.SLIMEFISH_BUCKET.get());
                         entry.accept(FFItems.SLIMEFISH_SPAWN_EGG.get());
+
+                        entry.accept(FFItems.CROWNFISH.get());
+                        entry.accept(FFItems.CROWNFISH_BUCKET.get());
+                        entry.accept(FFItems.CROWNFISH_SPAWN_EGG.get());
 
                         //SKY FISH
                         entry.accept(FFItems.STRATUSPAWN.get());

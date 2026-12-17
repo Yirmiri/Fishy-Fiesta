@@ -95,6 +95,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.HERRING.get())
                 .add(FFItems.COOKED_HERRING.get())
                 .add(FFItems.RED_HERRING.get())
+                .add(FFItems.RAINBOW_TROUT.get())
+                .add(FFItems.PARROTFISH.get())
+                .add(FFItems.BLUEGILL.get())
+                .add(FFItems.RED_SNAPPER.get())
+                .add(FFItems.CROWNFISH.get())
+                .add(FFItems.RAZORBACK.get())
         ;
     }
 
@@ -127,6 +133,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.FUR_BEARING_TROUT.get())
                 .add(FFItems.HERRING.get())
                 .add(FFItems.RED_HERRING.get())
+                .add(FFItems.RAINBOW_TROUT.get())
+                .add(FFItems.PARROTFISH.get())
+                .add(FFItems.BLUEGILL.get())
+                .add(FFItems.RED_SNAPPER.get())
+                .add(FFItems.CROWNFISH.get())
+                .add(FFItems.RAZORBACK.get())
         ;
     }
 
@@ -142,6 +154,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_FISH.get())
                 .add(FFItems.HERRING.get())
                 .add(FFItems.RED_HERRING.get())
+                .add(FFItems.RAINBOW_TROUT.get())
+                .add(FFItems.PARROTFISH.get())
+                .add(FFItems.BLUEGILL.get())
+                .add(FFItems.RED_SNAPPER.get())
+                .add(FFItems.SACABAMBASPIS.get())
+                .add(FFItems.RAZORBACK.get())
         ;
     }
 
@@ -157,6 +175,12 @@ public class FFItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(FFItems.SILVER_FISH.get())
                 .add(FFItems.HERRING.get())
                 .add(FFItems.RED_HERRING.get())
+                .add(FFItems.RAINBOW_TROUT.get())
+                .add(FFItems.PARROTFISH.get())
+                .add(FFItems.BLUEGILL.get())
+                .add(FFItems.RED_SNAPPER.get())
+                .add(FFItems.SACABAMBASPIS.get())
+                .add(FFItems.RAZORBACK.get())
         ;
     }
 

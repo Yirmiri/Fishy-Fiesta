@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fishy_fiesta:rainbow_trout_spawns_in",
+  "spawners": {
+    "type": "fishy_fiesta:rainbow_trout",
+    "minCount": 2,
+    "maxCount": 4,
+    "weight": 12
+  }
+}
