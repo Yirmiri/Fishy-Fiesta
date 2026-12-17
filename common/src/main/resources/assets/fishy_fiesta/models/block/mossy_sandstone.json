@@ -3,6 +3,6 @@
   "textures": {
     "bottom": "minecraft:block/sandstone_bottom",
     "side": "fishy_fiesta:block/mossy_sandstone",
-    "top": "minecraft:block/sandstone_top"
+    "top": "fishy_fiesta:block/mossy_sandstone_top"
   }
 }
