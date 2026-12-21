@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.common.entity.fish.red_herring;
+package net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;

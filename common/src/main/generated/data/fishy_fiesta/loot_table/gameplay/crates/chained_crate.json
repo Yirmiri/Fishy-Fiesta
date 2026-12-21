@@ -62,11 +62,6 @@
           ],
           "name": "minecraft:trident",
           "weight": 6
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fishy_fiesta:music_disc_propel",
-          "weight": 11
         }
       ],
       "rolls": 1.0

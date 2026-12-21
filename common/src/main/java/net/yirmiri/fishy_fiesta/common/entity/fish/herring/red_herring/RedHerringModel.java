@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.common.entity.fish.red_herring;
+package net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
@@ -8,7 +8,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.Mth;
 import net.yirmiri.fishy_fiesta.common.entity.fish.FishPlaqueRenderable;
-import net.yirmiri.fishy_fiesta.common.entity.fish.herring.HerringModel;
 
 public class RedHerringModel<T extends RedHerringEntity> extends EntityModel<T> implements FishPlaqueRenderable {
     private final ModelPart root;

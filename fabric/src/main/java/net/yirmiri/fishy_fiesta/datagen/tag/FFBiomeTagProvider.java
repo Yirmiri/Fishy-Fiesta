@@ -45,11 +45,6 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendFishingInSwamp();
         appendFishingInRiver();
         appendHasLavaFishingLoot();
-        appendFishingInOcean();
-        appendFishingInColdOcean();
-        appendFishingInWarmOcean();
-        appendFishingInSnow();
-        appendFishingInDesert();
         appendTilapiaSpawnsIn();
         appendMagmafinSpawnsIn();
         appendFurBearingTroutSpawnsIn();
@@ -73,62 +68,12 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_FOREST.location())
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_SWAMP.location())
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_RIVER.location())
-                .addOptionalTag(FFTags.BiomeT.FISHING_IN_OCEAN.location())
-                .addOptionalTag(FFTags.BiomeT.FISHING_IN_COLD_OCEAN.location())
-                .addOptionalTag(FFTags.BiomeT.FISHING_IN_WARM_OCEAN.location())
-                .addOptionalTag(FFTags.BiomeT.FISHING_IN_DESERT.location())
-                .addOptionalTag(FFTags.BiomeT.FISHING_IN_SNOW.location())
         ;
     }
 
     private void appendHasLavaFishingLoot() {
         tag(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)
 
-        ;
-    }
-
-    private void appendFishingInOcean() {
-        tag(FFTags.BiomeT.FISHING_IN_OCEAN)
-                .add(Biomes.OCEAN)
-                .add(Biomes.DEEP_OCEAN)
-                .addOptionalTag(BiomeTags.IS_BEACH.location())
-        ;
-    }
-
-    private void appendFishingInWarmOcean() {
-        tag(FFTags.BiomeT.FISHING_IN_WARM_OCEAN)
-                .add(Biomes.LUKEWARM_OCEAN)
-                .add(Biomes.DEEP_LUKEWARM_OCEAN)
-                .add(Biomes.WARM_OCEAN)
-        ;
-    }
-
-    private void appendFishingInColdOcean() {
-        tag(FFTags.BiomeT.FISHING_IN_COLD_OCEAN)
-                .add(Biomes.COLD_OCEAN)
-                .add(Biomes.DEEP_COLD_OCEAN)
-                .add(Biomes.FROZEN_OCEAN)
-                .add(Biomes.DEEP_FROZEN_OCEAN)
-                //.add(FFBiomes.BRINELANDS)
-        ;
-    }
-
-    private void appendFishingInDesert() {
-        tag(FFTags.BiomeT.FISHING_IN_DESERT)
-                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
-                .addOptionalTag(BiomeTags.HAS_DESERT_PYRAMID.location())
-                .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
-                .addOptionalTag(BiomeTags.IS_SAVANNA.location())
-                .addOptionalTag(BiomeTags.IS_BADLANDS.location())
-        ;
-    }
-
-    private void appendFishingInSnow() {
-        tag(FFTags.BiomeT.FISHING_IN_SNOW)
-                .addOptionalTag(BiomeTags.SPAWNS_SNOW_FOXES.location())
-                .addOptionalTag(BiomeTags.HAS_VILLAGE_SNOWY.location())
-                .add(Biomes.SNOWY_PLAINS)
-                .addOptionalTag(BiomeTags.IS_MOUNTAIN.location())
         ;
     }
 
@@ -162,6 +107,9 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendSandfishSpawnsIn() {
         tag(FFTags.BiomeT.SANDFISH_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+                .addOptionalTag(BiomeTags.HAS_DESERT_PYRAMID.location())
+                .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
+                .addOptionalTag(BiomeTags.IS_SAVANNA.location())
                 .addOptionalTag(BiomeTags.IS_BADLANDS.location())
         ;
     }
@@ -169,6 +117,9 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendRazorbackSpawnsIn() {
         tag(FFTags.BiomeT.RAZORBACK_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+                .addOptionalTag(BiomeTags.HAS_DESERT_PYRAMID.location())
+                .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
+                .addOptionalTag(BiomeTags.IS_SAVANNA.location())
                 .addOptionalTag(BiomeTags.IS_BADLANDS.location())
         ;
     }
@@ -242,6 +193,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.MACKEREL_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_FOREST.location())
                 .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .add(Biomes.MUSHROOM_FIELDS)
         ;
     }
 

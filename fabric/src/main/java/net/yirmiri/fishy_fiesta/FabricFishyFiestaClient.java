@@ -45,8 +45,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutMod
 import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackRenderer;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringRenderer;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring.RedHerringModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring.RedHerringRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperRenderer;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisModel;

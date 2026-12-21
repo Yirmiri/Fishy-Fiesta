@@ -53,8 +53,8 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutEnt
 import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackModel;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringModel;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring.RedHerringEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring.RedHerringModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperModel;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
@@ -75,7 +75,6 @@ import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 import java.util.List;
-import java.util.Locale;
 import java.util.Map;
 
 public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity> {

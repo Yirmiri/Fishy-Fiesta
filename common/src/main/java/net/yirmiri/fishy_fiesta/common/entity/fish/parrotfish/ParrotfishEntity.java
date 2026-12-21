@@ -28,11 +28,10 @@ public class ParrotfishEntity extends AbstractCoolerFish {
     public static boolean canSpawn(EntityType<ParrotfishEntity> entity, LevelAccessor level, MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
-        boolean biomeCondition = biome.is(FFTags.BiomeT.CARP_SPAWNS_IN);
-        boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
-        boolean needsSky = level.canSeeSky(pos);
+        boolean biomeCondition = biome.is(FFTags.BiomeT.PARROTFISH_SPAWNS_IN);
+        boolean yCondition = BiomeFishing.canSurfaceFishSpawn((Level) level, pos);
 
-        return basicCondition && biomeCondition && yCondition && needsSky;
+        return basicCondition && biomeCondition && yCondition;
     }
 
     @Override

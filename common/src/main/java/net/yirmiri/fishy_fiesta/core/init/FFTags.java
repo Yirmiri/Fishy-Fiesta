@@ -63,11 +63,18 @@ public class FFTags {
         public static final TagKey<Biome> FISHING_IN_FOREST = create("fishing_in_forest");
         public static final TagKey<Biome> FISHING_IN_SWAMP = create("fishing_in_swamp");
         public static final TagKey<Biome> FISHING_IN_RIVER = create("fishing_in_river");
-        public static final TagKey<Biome> FISHING_IN_OCEAN = create("fishing_in_ocean");
-        public static final TagKey<Biome> FISHING_IN_WARM_OCEAN = create("fishing_in_warm_ocean");
-        public static final TagKey<Biome> FISHING_IN_COLD_OCEAN = create("fishing_in_cold_ocean");
-        public static final TagKey<Biome> FISHING_IN_SNOW = create("fishing_in_snow");
+        public static final TagKey<Biome> FISHING_IN_COLD_RIVER = create("fishing_in_cold_river");
+        public static final TagKey<Biome> FISHING_IN_SNOWY_FOREST = create("fishing_in_snowy_forest");
+        public static final TagKey<Biome> FISHING_IN_JUNGLE = create("fishing_in_jungle");
         public static final TagKey<Biome> FISHING_IN_DESERT = create("fishing_in_desert");
+        public static final TagKey<Biome> FISHING_IN_BEACH = create("fishing_in_beach");
+        public static final TagKey<Biome> FISHING_IN_TEMPERATE_OCEAN = create("fishing_in_temperature_ocean");
+        public static final TagKey<Biome> FISHING_IN_COLD_OCEAN = create("fishing_in_cold_ocean");
+        public static final TagKey<Biome> FISHING_IN_FROZEN_OCEAN = create("fishing_in_frozen_ocean");
+        public static final TagKey<Biome> FISHING_IN_WARM_OCEAN = create("fishing_in_warm_ocean");
+        public static final TagKey<Biome> FISHING_IN_MUSHROOM_ISLAND = create("fishing_in_mushroom_island");
+        public static final TagKey<Biome> FISHING_IN_MOUNTAINS = create("fishing_in_mountain");
+        public static final TagKey<Biome> FISHING_IN_LUSH_CAVES = create("fishing_in_lush_caves");
 
         //FEATURE SPAWNS
         public static final TagKey<Biome> BLUEPETRA_BOULDER_GENERATES_IN = create("bluepetra_boulder_generates_in");

@@ -5,6 +5,18 @@
       "required": false
     },
     {
+      "id": "#minecraft:has_structure/desert_pyramid",
+      "required": false
+    },
+    {
+      "id": "#minecraft:has_structure/village_desert",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_savanna",
+      "required": false
+    },
+    {
       "id": "#minecraft:is_badlands",
       "required": false
     }

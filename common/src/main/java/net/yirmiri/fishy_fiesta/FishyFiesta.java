@@ -34,9 +34,24 @@ public class FishyFiesta {
         return RunicLib.customid(MOD_ID, id);
     }
 }
-//fix bluepetra top
+//todo v1.0
+//finish biome fishing spawns
+//fix surface spawns (can see sky replaced with new biomefishing method) (also more like vanilla spawns)
+//changelog
+//tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
 
-//todo V1.1
+//fix bluepetra top ===(NOT REQUIRED)===
+//update spawn locations of cod, salmon, pufferfish, and tropical fish ===(NOT REQUIRED)===
+//add mossfin ===(NOT REQUIRED)===
+//buff tropical fish nutrition and saturation ===(NOT REQUIRED)===
+//pineapple ===(NOT REQUIRED)===
+//vanilla tabs ===(NOT REQUIRED)===
+
+//INTEGRATION: citrine fish
+//INTEGRATION: redstone fish
+//INTEGRATION: wolfram hook
+
+//todo v1.1
 //Clam Rework:
 //- Can now display items inside of them
 //- Now only produces pearls when there is (some sort of junk) item inside and they are closed underwater (converts after some time and it is night, moon phase influences rarity of the pearl produced)
@@ -49,7 +64,7 @@ public class FishyFiesta {
 //- Add roe, obtained by breeding two fish, one of the fish will swim down and create the roe on the ocean floor
 //- register roe for new fish that were added at the end of v1 (rainbow trout, oarfish, razorback, parrotfish)
 //- New molding templates (to match rest of the existing hook types)
-//- Add Grayling, Cornetfish, Koi, June Sucker, Mossfin, Halibut and Expfish (requires code or new assets)
+//- Add Grayling, Cornetfish, Koi, June Sucker, Halibut and Expfish (requires code or new assets)
 //- Add cooked fish for the ones that don't have it
 //- Add Oarfish cake-like block
 //- Consider sky islands (only if cloud blocks can prevent creating block shadows)

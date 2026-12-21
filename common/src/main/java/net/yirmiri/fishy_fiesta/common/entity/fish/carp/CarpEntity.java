@@ -29,9 +29,9 @@ public class CarpEntity extends AbstractCoolerFish {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
         boolean biomeCondition = biome.is(FFTags.BiomeT.CARP_SPAWNS_IN);
-        boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
+        boolean yCondition = BiomeFishing.canSurfaceFishSpawn((Level) level, pos);
 
-        return basicCondition && biomeCondition && yCondition && level.canSeeSky(pos);
+        return basicCondition && biomeCondition && yCondition;
     }
 
     @Override

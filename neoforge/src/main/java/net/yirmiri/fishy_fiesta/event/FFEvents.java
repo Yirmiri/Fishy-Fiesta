@@ -26,7 +26,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.oarfish.OarfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish.ParrotfishEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.rainbow_trout.RainbowTroutEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.razorback.RazorbackEntity;
-import net.yirmiri.fishy_fiesta.common.entity.fish.red_herring.RedHerringEntity;
+import net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring.RedHerringEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.red_snapper.RedSnapperEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sacabambaspis.SacabambaspisEntity;
 import net.yirmiri.fishy_fiesta.common.entity.fish.sandfish.SandfishEntity;

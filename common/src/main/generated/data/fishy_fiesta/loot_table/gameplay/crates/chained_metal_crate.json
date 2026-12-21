@@ -80,11 +80,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fishy_fiesta:music_disc_propel",
-          "weight": 11
-        },
-        {
-          "type": "minecraft:item",
           "functions": [
             {
               "function": "minecraft:enchant_randomly",

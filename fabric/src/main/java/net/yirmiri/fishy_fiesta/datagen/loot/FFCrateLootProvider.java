@@ -74,7 +74,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         .add(item(Items.TRIDENT, 6, 0)
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.88F, 0.99F))))
-                        .add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
+                        //.add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
 
                 ).withPool(LootPool.lootPool() //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
@@ -138,7 +138,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.66F, 0.77F))))
                         .add(item(FFItems.SELENE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), 10, 0))
                         .add(item(FFItems.RADIANT_MOLDING_TEMPLATE.get(), 11, 0))
-                        .add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
+                        //.add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
                         .add(item(Items.BOOK, 13, 2)
                                 .apply(EnchantRandomlyFunction.randomApplicableEnchantment(rl)))
                         .add(item(FFItems.ROSE_PEARL.get(), 12, 1)

@@ -11,26 +11,6 @@
     {
       "id": "#fishy_fiesta:fishing_in_river",
       "required": false
-    },
-    {
-      "id": "#fishy_fiesta:fishing_in_ocean",
-      "required": false
-    },
-    {
-      "id": "#fishy_fiesta:fishing_in_cold_ocean",
-      "required": false
-    },
-    {
-      "id": "#fishy_fiesta:fishing_in_warm_ocean",
-      "required": false
-    },
-    {
-      "id": "#fishy_fiesta:fishing_in_desert",
-      "required": false
-    },
-    {
-      "id": "#fishy_fiesta:fishing_in_snow",
-      "required": false
     }
   ]
 }

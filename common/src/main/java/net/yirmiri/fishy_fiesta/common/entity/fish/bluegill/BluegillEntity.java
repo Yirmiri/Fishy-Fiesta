@@ -32,10 +32,9 @@ public class BluegillEntity extends AbstractCoolerFish {
         Holder<Biome> biome = level.getBiome(pos);
         boolean basicCondition = level.getFluidState(pos.below()).is(FluidTags.WATER) && level.getBlockState(pos.above()).is(Blocks.WATER);
         boolean biomeCondition = biome.is(FFTags.BiomeT.BLUEGILL_SPAWNS_IN);
-        boolean yCondition = pos.getY() >= BiomeFishing.CAVERN_START && pos.getY() <= BiomeFishing.SKY_START;
-        boolean needsSky = level.canSeeSky(pos);
+        boolean yCondition = BiomeFishing.canSurfaceFishSpawn((Level) level, pos);
 
-        return basicCondition && biomeCondition && yCondition && needsSky;
+        return basicCondition && biomeCondition && yCondition;
     }
 
     public static AttributeSupplier.Builder createAttributes() {

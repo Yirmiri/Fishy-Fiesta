@@ -7,22 +7,27 @@
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:mackerel",
-          "weight": 52
+          "weight": 50
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:carp",
-          "weight": 45
+          "weight": 50
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:bass",
-          "weight": 45
+          "weight": 50
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:herring",
-          "weight": 47
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bluegill",
+          "weight": 40
         }
       ],
       "rolls": 1.0

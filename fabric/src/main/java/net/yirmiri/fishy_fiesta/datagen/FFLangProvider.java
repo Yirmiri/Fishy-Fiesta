@@ -474,7 +474,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.RED_HERRING_SPAWN_EGG.get(), "Red Herring Spawn Egg");
         build.add(FFItems.MUSIC_DISC_CHA.get(), "Music Disc");
         build.add("item.fishy_fiesta.music_disc_cha.desc", "Artyrian - Cha");
-        build.add(FFItems.MUSIC_DISC_PROPEL.get(), "Music Disc");
+        //build.add(FFItems.MUSIC_DISC_PROPEL.get(), "Music Disc");
         build.add("item.fishy_fiesta.music_disc_propel.desc", "Artyrian - Propel");
         build.add(FFItems.MUSIC_DISC_PUFFER.get(), "Music Disc");
         build.add("item.fishy_fiesta.music_disc_puffer.desc", "MistyRockandRoll - Puffer");

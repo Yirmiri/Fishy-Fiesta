@@ -126,10 +126,25 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 FFLootTables.GENERIC_TREASURE, FFLootTables.OVERWORLD_CRATES, builder);
 
         builder.accept(FFLootTables.FOREST_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.MACKEREL.get(), 52, 0))
-                .add(item(FFItems.CARP.get(), 45, 0))
-                .add(item(FFItems.BASS.get(), 45, 0))
-                .add(item(FFItems.HERRING.get(), 47, 0))
+                .add(item(FFItems.MACKEREL.get(), 50, 0))
+                .add(item(FFItems.CARP.get(), 50, 0))
+                .add(item(FFItems.BASS.get(), 50, 0))
+                .add(item(FFItems.HERRING.get(), 40, 0))
+                .add(item(FFItems.BLUEGILL.get(), 40, 0))
+        ));
+
+        //=====================RIVER=====================
+        biomeLoot(FFLootTables.RIVER_FISHING, FFLootTables.RIVER_FISH, FFLootTables.GENERIC_JUNK,
+                FFLootTables.GENERIC_TREASURE, FFLootTables.OVERWORLD_CRATES, builder);
+
+        builder.accept(FFLootTables.RIVER_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
+                .add(item(Items.SALMON, 50, 0))
+                .add(item(FFItems.MACKEREL.get(), 30, 0))
+                .add(item(FFItems.GOLDFISH.get(), 40, 0))
+                .add(item(FFItems.CARP.get(), 50, 0))
+                .add(item(FFItems.RAINBOW_TROUT.get(), 50, 0))
+                .add(item(FFItems.BLUEGILL.get(), 50, 0))
+                .add(item(FFItems.HERRING.get(), 50, 0))
         ));
 
         //=====================SWAMP=====================
@@ -137,11 +152,12 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 FFLootTables.GENERIC_TREASURE, FFLootTables.OVERWORLD_CRATES, builder);
 
         builder.accept(FFLootTables.SWAMP_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.TETRA.get(), 55, 0))
-                .add(item(FFItems.CARP.get(), 48, 0))
-                .add(item(FFItems.RED_SNAPPER.get(), 48, 0))
-                .add(item(FFItems.GOLDFISH.get(), 38, 0))
                 .add(item(Items.TROPICAL_FISH, 40, 0))
+                .add(item(FFItems.GOLDFISH.get(), 40, 0))
+                .add(item(FFItems.CARP.get(), 50, 0))
+                .add(item(FFItems.RED_SNAPPER.get(), 50, 0))
+                .add(item(FFItems.TETRA.get(), 45, 0))
+                .add(item(FFItems.SLIMEFISH.get(), 25, 0))
         ));
 
         builder.accept(FFLootTables.SWAMP_JUNK, LootTable.lootTable().withPool(LootPool.lootPool()
@@ -160,19 +176,6 @@ public class FFFishingLootProvider extends SimpleFabricLootTableProvider {
                 .add(item(Items.FISHING_ROD, 12, 1).apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.77F, 0.92F))))
                 .add(item(Items.INK_SAC, 1, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(10F, 10F))))
                 .add(item(Items.GLASS_BOTTLE, 14, 0).apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
-        ));
-
-        //=====================RIVER=====================
-        biomeLoot(FFLootTables.RIVER_FISHING, FFLootTables.RIVER_FISH, FFLootTables.GENERIC_JUNK,
-                FFLootTables.GENERIC_TREASURE, FFLootTables.OVERWORLD_CRATES, builder);
-
-        builder.accept(FFLootTables.RIVER_FISH, LootTable.lootTable().withPool(LootPool.lootPool()
-                .add(item(FFItems.MACKEREL.get(), 45, 0))
-                .add(item(FFItems.CARP.get(), 45, 0))
-                .add(item(FFItems.BASS.get(), 45, 0))
-                .add(item(FFItems.GOLDFISH.get(), 36, 0))
-                .add(item(Items.SALMON, 48, 0))
-                .add(item(FFItems.HERRING.get(), 48, 0))
         ));
 
         //=====================CAVERN=====================

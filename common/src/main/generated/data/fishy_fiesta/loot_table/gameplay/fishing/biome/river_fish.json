@@ -6,33 +6,38 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
           "name": "fishy_fiesta:mackerel",
-          "weight": 45
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fishy_fiesta:carp",
-          "weight": 45
-        },
-        {
-          "type": "minecraft:item",
-          "name": "fishy_fiesta:bass",
-          "weight": 45
+          "weight": 30
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:goldfish",
-          "weight": 36
+          "weight": 40
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:salmon",
-          "weight": 48
+          "name": "fishy_fiesta:carp",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:rainbow_trout",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bluegill",
+          "weight": 50
         },
         {
           "type": "minecraft:item",
           "name": "fishy_fiesta:herring",
-          "weight": 48
+          "weight": 50
         }
       ],
       "rolls": 1.0

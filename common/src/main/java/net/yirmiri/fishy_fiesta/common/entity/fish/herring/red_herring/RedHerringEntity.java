@@ -1,4 +1,4 @@
-package net.yirmiri.fishy_fiesta.common.entity.fish.red_herring;
+package net.yirmiri.fishy_fiesta.common.entity.fish.herring.red_herring;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvent;
