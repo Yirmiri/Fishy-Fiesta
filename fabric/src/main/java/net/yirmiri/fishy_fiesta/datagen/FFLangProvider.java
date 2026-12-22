@@ -607,7 +607,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots", "Walk Like an Egyptian");
         build.add("advancement.fishy_fiesta.obtain_ilmenite_boots.desc", "Craft ilmenite treads, a lightweight set of boots that increases movement and swimming speed");
 
-        build.add("advancement.fishy_fiesta.use_anchor", "10,000 Leagues Under the Sea");
+        build.add("advancement.fishy_fiesta.use_anchor", "20,000 Leagues Under the Sea");
         build.add("advancement.fishy_fiesta.use_anchor.desc", "Use an anchor, a heavy tool that is used to walk amongst the sea floor");
 
         build.add("advancement.fishy_fiesta.obtain_all_pearls", "A Glimmer in the Dark");

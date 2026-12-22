@@ -38,6 +38,7 @@ public class FishyFiesta {
 //finish biome fishing spawns
 //changelog
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
+//make fish not put eyes up the water
 
 //fix bluepetra top ===(NOT REQUIRED)===
 //update spawn locations of cod, salmon, pufferfish, and tropical fish ===(NOT REQUIRED)===

@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T14:39:57.5967034	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-12-22T13:27:26.2734336	Fishy Fiesta/Block Loot Tables
 079e7a8536d1d38649b686f3674e1a531df915a8 data\fishy_fiesta\loot_table\blocks\mycelium_inclinata.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
 9dc54f3a753505f512bd325d4b95071336e4610b data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_slab.json
@@ -29,8 +29,8 @@ b3ee67fc4b947c94a046058c32bafdfd967e9613 data\fishy_fiesta\loot_table\blocks\sol
 3aa1ef807fb28b72760c3213ec8697b891fb4a65 data\fishy_fiesta\loot_table\blocks\ilmenite_block.json
 b406ecd35974c1690aa44a59ddcf844dc0be80b0 data\fishy_fiesta\loot_table\blocks\smooth_tepid_tetrite_stairs.json
 153dc1505dbbf602d5564bc8c501fc72f3d5c59e data\fishy_fiesta\loot_table\blocks\white_river_rocks.json
-429abc253cd889900ced5f9bf454a49559aaa18d data\fishy_fiesta\loot_table\blocks\orange_mucktuff.json
 2e61926d819e38598b57ef86bf27513e2367977b data\fishy_fiesta\loot_table\blocks\solestite_tile_slab.json
+429abc253cd889900ced5f9bf454a49559aaa18d data\fishy_fiesta\loot_table\blocks\orange_mucktuff.json
 cf6ae127c9d02b5615e5ca4297cc3cb617451a6e data\fishy_fiesta\loot_table\blocks\algid_tetrite_stairs.json
 bc61973b125bbdac3dd67ad2837377dc519c3cdb data\fishy_fiesta\loot_table\blocks\cold_thermoslate_brick_wall.json
 e9e37872cafe20904980f555404f5c3a53765629 data\fishy_fiesta\loot_table\blocks\smooth_murky_tetrite.json
