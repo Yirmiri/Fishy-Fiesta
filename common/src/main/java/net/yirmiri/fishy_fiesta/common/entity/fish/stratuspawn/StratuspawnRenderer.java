@@ -25,14 +25,16 @@ public class StratuspawnRenderer extends MobRenderer<StratuspawnEntity, Stratusp
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
         poseStack.translate(0, 0.38f, 0);
 
-        float pitch = entity.getPitch(partialTicks);
-        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+        //float pitch = entity.getPitch(partialTicks);
+        //poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
 
         if (!entity.isInWater()) {
             poseStack.translate(0.1F, -0.1f, -0.1F);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
         } else {
+            float pitch = Mth.lerp(partialTicks, entity.xRotO, entity.getXRot());
             poseStack.mulPose(Axis.YP.rotationDegrees(j));
+            poseStack.mulPose(Axis.XP.rotationDegrees(-pitch));
         }
     }
 }

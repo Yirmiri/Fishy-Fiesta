@@ -36,7 +36,6 @@ public class FishyFiesta {
 }
 //todo v1.0
 //finish biome fishing spawns
-//fix surface spawns (can see sky replaced with new biomefishing method) (also more like vanilla spawns)
 //changelog
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
 

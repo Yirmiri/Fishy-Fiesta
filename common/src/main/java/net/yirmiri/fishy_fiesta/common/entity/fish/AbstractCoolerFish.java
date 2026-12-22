@@ -5,7 +5,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.animal.AbstractSchoolingFish;
 import net.minecraft.world.level.Level;
 
-public abstract class AbstractCoolerFish extends AbstractSchoolingFish {
+public abstract class AbstractCoolerFish extends AbstractSchoolingFish { //even though this is mostly replaced by smooth swim look control id still keep this around
     private final int tilt;
     private float previousPitch;
     private float currentPitch;

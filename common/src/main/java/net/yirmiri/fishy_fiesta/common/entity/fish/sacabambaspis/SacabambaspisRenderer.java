@@ -36,8 +36,11 @@ public class SacabambaspisRenderer extends MobRenderer<SacabambaspisEntity, Saca
         float angle = 4.3F * Mth.sin(0.6F * ageInTicks);
         poseStack.mulPose(Axis.YP.rotationDegrees(angle));
 
-        float pitch = entity.getPitch(partialTicks);
-        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+        //float pitch = entity.getPitch(partialTicks);
+        //poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+
+        float pitch = Mth.lerp(partialTicks, entity.xRotO, entity.getXRot());
+        poseStack.mulPose(Axis.XP.rotationDegrees(-pitch));
 
         if (!entity.isInWater()) {
             poseStack.translate(0.1F, 0.1F, -0.1F);

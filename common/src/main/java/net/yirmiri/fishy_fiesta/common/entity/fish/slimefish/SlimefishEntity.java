@@ -16,6 +16,7 @@ import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.SpawnGroupData;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.control.SmoothSwimmingLookControl;
 import net.minecraft.world.entity.animal.AbstractFish;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.CustomData;
@@ -25,6 +26,7 @@ import net.minecraft.world.level.ServerLevelAccessor;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.common.entity.fish.AbstractCoolerFish;
+import net.yirmiri.fishy_fiesta.common.entity.fish.FFSmoothSwimmingMoveControl;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
 import net.yirmiri.fishy_fiesta.core.registry.FFEntities;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
@@ -32,6 +34,8 @@ import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 public class SlimefishEntity extends AbstractCoolerFish {
     public SlimefishEntity(EntityType<SlimefishEntity> entityType, Level world) {
         super(60, FFEntities.SLIMEFISH.get(), world);
+        moveControl = new FFSmoothSwimmingMoveControl(this, 85, 10, 0.05F, 0.1F, true);
+        lookControl = new SmoothSwimmingLookControl(this, 10);
     }
 
     public static AttributeSupplier.Builder createAttributes() {

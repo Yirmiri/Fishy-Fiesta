@@ -27,12 +27,15 @@ public class FurBearingTroutRenderer extends MobRenderer<FurBearingTroutEntity, 
         float angle = 4.3F * Mth.sin(0.6F * ageInTicks);
         poseStack.mulPose(Axis.YP.rotationDegrees(angle));
 
-        float pitch = entity.getPitch(partialTicks);
-        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+        //float pitch = entity.getPitch(partialTicks);
+        //poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
 
         if (!entity.isInWater()) {
             poseStack.translate(0.1F, 0.1F, -0.1F);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
+        } else {
+            float pitch = Mth.lerp(partialTicks, entity.xRotO, entity.getXRot());
+            poseStack.mulPose(Axis.XP.rotationDegrees(-pitch));
         }
     }
 }

@@ -18,8 +18,10 @@
     "entity.FishingHookMixin",
     "entity.ItemEntityMixin",
     "entity.LivingEntityMixin",
+    "entity.SchoolingFishAccessor",
     "entity.fish.CodMixin",
     "entity.fish.PufferfishMixin",
+    "entity.fish.SalmonMixin",
     "entity.fish.TadpoleMixin",
     "entity.fish.TropicalFishMixin",
     "entity.fish.WaterAnimalMixin"
@@ -38,8 +40,12 @@
     "client.renderers.SalmonRendererMixin",
     "client.renderers.TropFishRendererMixin",
     "entity.fish.CodModelMixin",
+    "entity.fish.CodRendererMixin",
     "entity.fish.PuffBigModelMixin",
-    "entity.fish.SalmonModelMixin"
+    "entity.fish.PufferfishRendererMixin",
+    "entity.fish.SalmonModelMixin",
+    "entity.fish.SalmonRendererMixin",
+    "entity.fish.TropicalFishRendererMixin"
   ],
   "server": [],
   "injectors": {

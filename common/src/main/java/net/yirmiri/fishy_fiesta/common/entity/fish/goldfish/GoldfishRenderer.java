@@ -25,15 +25,14 @@ public class GoldfishRenderer extends MobRenderer<GoldfishEntity, GoldfishModel<
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
 
         if (entity.isInWater() || !entity.onGround()) {
-            float pitch = entity.getPitch(partialTicks);
-            poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+            float pitch = Mth.lerp(partialTicks, entity.xRotO, entity.getXRot());
+            poseStack.mulPose(Axis.YP.rotationDegrees(j));
+            poseStack.mulPose(Axis.XP.rotationDegrees(-pitch));
         }
 
         if (!entity.isInWater()) {
             poseStack.translate(0.38F, 0.25f, 0);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
-        } else {
-            poseStack.mulPose(Axis.YP.rotationDegrees(j));
         }
     }
 }

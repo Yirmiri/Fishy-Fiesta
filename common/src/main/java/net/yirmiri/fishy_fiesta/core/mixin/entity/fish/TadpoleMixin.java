@@ -5,5 +5,5 @@ import org.spongepowered.asm.mixin.Mixin;
 
 @Mixin(Tadpole.class)
 public abstract class TadpoleMixin extends WaterAnimalMixin {
-    @Override public int fishyfiesta$getTilt() { return 60; }
+    //@Override public int fishyfiesta$getTilt() { return 60; }
 }

@@ -25,8 +25,8 @@ public class CarbonfinRenderer extends MobRenderer<CarbonfinEntity, CarbonfinMod
         super.setupRotations(entity, poseStack, ageInTicks, rotationYaw, partialTicks, scale);
         float j = 4.3F * Mth.sin(0.4F * ageInTicks);
 
-        float pitch = entity.getPitch(partialTicks);
-        poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
+        //float pitch = entity.getPitch(partialTicks);
+        //poseStack.mulPose(Axis.XP.rotationDegrees(pitch));
 
         poseStack.mulPose(Axis.YP.rotationDegrees(j));
         if (!entity.isInWater()) {
@@ -40,6 +40,9 @@ public class CarbonfinRenderer extends MobRenderer<CarbonfinEntity, CarbonfinMod
         if (!entity.isInWater()) {
             poseStack.translate(0.1F, 0.1F, -0.1F);
             poseStack.mulPose(Axis.ZP.rotationDegrees(90.0F));
+        } else {
+            float pitch = Mth.lerp(partialTicks, entity.xRotO, entity.getXRot());
+            poseStack.mulPose(Axis.XP.rotationDegrees(-pitch));
         }
     }
 }
