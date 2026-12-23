@@ -874,6 +874,15 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 //                .pattern("##")
 //                .unlockedBy(getHasName(FFBlocks.SCARLET_MOSS_BLOCK.get()), has(FFBlocks.SCARLET_MOSS_BLOCK.get()))
 //                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.SCARLET_MOSS_CARPET.get())));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.SOL_LANTERN.get())
+                .define('S', FFItems.SOLESTITE_SHARD.get())
+                .define('C', Items.PRISMARINE_CRYSTALS)
+                .pattern("SCS")
+                .pattern("CCC")
+                .pattern("SCS")
+                .unlockedBy("has_prismarine_crystals", has(Items.PRISMARINE_CRYSTALS))
+                .save(exporter);
     }
 
     public static <T extends AbstractCookingRecipe> void cookRecipes(RecipeOutput exporter, String m, RecipeSerializer<T> s, AbstractCookingRecipe.Factory<T> f, int time) {

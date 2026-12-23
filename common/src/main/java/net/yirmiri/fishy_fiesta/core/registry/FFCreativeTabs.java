@@ -465,6 +465,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.CHISELED_SOLESTITE.get());
                         //entry.accept(FFBlocks.SOLESTITE_PILLAR.get());
+                        entry.accept(FFBlocks.SOL_LANTERN.get());
 
                         //DARK SOLESTITE
                         entry.accept(FFBlocks.DARK_SOLESTITE.get());

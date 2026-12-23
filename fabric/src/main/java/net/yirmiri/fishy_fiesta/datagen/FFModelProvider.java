@@ -214,6 +214,8 @@ public class FFModelProvider extends FabricModelProvider {
 //
 //        generator.createGrowingPlant(FFBlocks.SCARLET_KELP.get(), FFBlocks.SCARLET_KELP_PLANT.get(), BlockModelGenerators.TintState.NOT_TINTED);
 //        generator.skipAutoItemBlock(FFBlocks.SCARLET_KELP_PLANT.get());
+
+        generator.createTrivialCube(FFBlocks.SOL_LANTERN.get());
     }
 
     @Override

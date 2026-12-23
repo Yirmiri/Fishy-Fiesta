@@ -124,6 +124,7 @@ public class FFBlocks {
     public static final Supplier<Block> SOLESTITE_TILE_WALL = register("solestite_tile_wall", () -> new WallBlock(FFProperties.BlockP.SOLESTITE), true);
 
     public static final Supplier<Block> CHISELED_SOLESTITE = register("chiseled_solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
+    public static final Supplier<Block> SOL_LANTERN = register("sol_lantern", () -> new Block(FFProperties.BlockP.LANTERN), true);
 
     //DARK SOLESTITE
     public static final Supplier<Block> DARK_SOLESTITE = register("dark_solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);
