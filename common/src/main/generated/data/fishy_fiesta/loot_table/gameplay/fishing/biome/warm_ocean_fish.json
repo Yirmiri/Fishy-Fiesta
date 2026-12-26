@@ -23,6 +23,11 @@
           "type": "minecraft:item",
           "name": "fishy_fiesta:parrotfish",
           "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:tetra",
+          "weight": 50
         }
       ],
       "rolls": 1.0

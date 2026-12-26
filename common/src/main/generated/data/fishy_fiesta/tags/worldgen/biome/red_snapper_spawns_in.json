@@ -11,6 +11,8 @@
     {
       "id": "#minecraft:has_structure/ocean_ruin_warm",
       "required": false
-    }
+    },
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean"
   ]
 }

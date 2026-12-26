@@ -132,6 +132,22 @@
           ],
           "name": "minecraft:glass_bottle",
           "weight": 14
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 64.0,
+                "min": 45.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "fishy_fiesta:solestite_shard",
+          "weight": 12
         }
       ],
       "rolls": 1.0

@@ -8,5 +8,5 @@ Thank you DRiSFsh for creating the banner & logo art for the mod
 Thank you MistyRockAndRoll for composing the "Puffer" track
 Thank you Stellari for creating the "Tetrite", "Parrotfish" item and "Selene Smithing Template" textures
 Thank you Betwixer for creating the "Dune Sand" and "Mossy Sandstone" textures
-Thank you SirPancakess for creating the "Serenader" and the "Sandfish" model and texture
+Thank you SirPancakess for creating the "Sandfish", unreleased "Serenader", and Ilmenite armor model and texture
 Thank you Pearlision for letting us bring the "Novajelly" to life

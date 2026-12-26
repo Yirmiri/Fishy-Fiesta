@@ -40,6 +40,7 @@ public class FishyFiesta {
 //make fish not put eyes up the water
 //conduit stuff
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
+//feed parrotfish coral for sand
 
 //fish more like normal fish behaviour but smooth ===(NOT REQUIRED)===
 //fix bluepetra top ===(NOT REQUIRED)===

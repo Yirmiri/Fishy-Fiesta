@@ -247,7 +247,7 @@ public class FFRecipeProvider extends FabricRecipeProvider {
 
         offerKeyRecipe(exporter, FFItems.SILVER_KEY.get(), FFItems.SILVER_PEARL.get());
         offerKeyRecipe(exporter, FFItems.MURKY_KEY.get(), FFItems.MURKY_PEARL.get());
-        offerKeyRecipe(exporter, FFItems.ROSE_KEY.get(), FFItems.ROSE_PEARL.get());
+        //offerKeyRecipe(exporter, FFItems.ROSE_KEY.get(), FFItems.ROSE_PEARL.get());
 
         createTrimDupe(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get(), FFBlocks.BLUEPETRA.get())
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.WAVE_ARMOR_TRIM_SMITHING_TEMPLATE.get())));

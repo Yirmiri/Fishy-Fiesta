@@ -214,7 +214,6 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
                 .addOptionalTag(BiomeTags.HAS_DESERT_PYRAMID.location())
                 .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
-                .addOptionalTag(BiomeTags.IS_SAVANNA.location())
                 .addOptionalTag(BiomeTags.IS_BADLANDS.location())
         ;
     }
@@ -258,6 +257,8 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
                 .addOptionalTag(BiomeTags.IS_JUNGLE.location())
                 .addOptionalTag(BiomeTags.HAS_OCEAN_RUIN_WARM.location())
+                .add(Biomes.LUKEWARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
         ;
     }
 
@@ -322,6 +323,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.TETRA_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_SWAMP.location())
                 .addOptionalTag(BiomeTags.IS_JUNGLE.location())
+                .addOptionalTag(BiomeTags.HAS_OCEAN_RUIN_WARM.location())
         ;
     }
 

@@ -65,7 +65,6 @@ public class IlmeniteMilkBucketItem extends UseTimeItem {
                 return ItemUtils.startUsingInstantly(level, player, hand);
             }
         }
-
         return InteractionResultHolder.pass(stack);
     }
 
@@ -76,7 +75,7 @@ public class IlmeniteMilkBucketItem extends UseTimeItem {
         if (living instanceof ServerPlayer serverplayer) {
             CriteriaTriggers.CONSUME_ITEM.trigger(serverplayer, stack);
             serverplayer.awardStat(Stats.ITEM_USED.get(this));
-            serverplayer.getCooldowns().addCooldown(this, 400);
+            //serverplayer.getCooldowns().addCooldown(this, 400);
         }
 
         if (!level.isClientSide) {
@@ -96,7 +95,6 @@ public class IlmeniteMilkBucketItem extends UseTimeItem {
                 stack.set(FFComponents.USES_LEFT.get(), usesLeft);
             }
         }
-
         return stack;
     }
 

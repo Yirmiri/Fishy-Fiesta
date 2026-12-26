@@ -123,6 +123,8 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1F, 2F))))
                         .add(item(FFItems.WAVETIDE_POTTERY_SHERD.get(), 14, -1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(6F, 12F))))
+                        .add(item(FFItems.SOLESTITE_SHARD.get(), 12, 0)
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(45F, 64F))))
                 )
         );
 

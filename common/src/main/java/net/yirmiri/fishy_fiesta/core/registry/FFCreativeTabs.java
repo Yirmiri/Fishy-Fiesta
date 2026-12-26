@@ -315,7 +315,7 @@ public class FFCreativeTabs {
 
                         entry.accept(FFItems.SILVER_KEY.get());
                         entry.accept(FFItems.MURKY_KEY.get());
-                        entry.accept(FFItems.ROSE_KEY.get());
+                        //entry.accept(FFItems.ROSE_KEY.get());
 
                         //NOVAJELLY
                         entry.accept(FFItems.NOVAJELLY_BUCKET.get());
