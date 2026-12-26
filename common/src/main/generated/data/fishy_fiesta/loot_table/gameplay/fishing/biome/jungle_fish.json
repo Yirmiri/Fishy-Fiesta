@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:razorback",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:red_snapper",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:tetra",
+          "weight": 45
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

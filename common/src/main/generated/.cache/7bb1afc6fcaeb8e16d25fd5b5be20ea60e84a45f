@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-23T14:55:42.8536158	Fishy Fiesta/Block Loot Tables
+// 1.21.1	2026-12-26T01:56:33.473306	Fishy Fiesta/Block Loot Tables
 079e7a8536d1d38649b686f3674e1a531df915a8 data\fishy_fiesta\loot_table\blocks\mycelium_inclinata.json
 b39a50cffd7cf409cdd5df7d2fb1f01ffcb376ef data\fishy_fiesta\loot_table\blocks\dune_sand.json
 9dc54f3a753505f512bd325d4b95071336e4610b data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_slab.json
@@ -54,7 +54,6 @@ bbe8061fcb4e40cf1414f6671c5ce0d69a46ff76 data\fishy_fiesta\loot_table\blocks\blu
 12c1a7a71bba523b255a2e38e1503e465d04a149 data\fishy_fiesta\loot_table\blocks\clement_tetrite.json
 6e2ea063ef22edf473bb5592a34f939749855476 data\fishy_fiesta\loot_table\blocks\smooth_tepid_tetrite.json
 6c19e40be6aa67bfcdfd4f0cf2089965c1a88a0e data\fishy_fiesta\loot_table\blocks\black_mucktuff.json
-2aaf1c1b0cc203b07c6a32c690a36b65287a7a0f data\fishy_fiesta\loot_table\blocks\ilmenite_scaffolding.json
 0ad8a70bfe2de3e5ec26bfd322c31d0ab9c2d2e7 data\fishy_fiesta\loot_table\blocks\prismarine_tile_stairs.json
 df9a3fbbf89d68e1610aea18aebc6547939736df data\fishy_fiesta\loot_table\blocks\mackerel_roe.json
 327b888ba31f46b7cc4ea4de9ec0c231e64caeed data\fishy_fiesta\loot_table\blocks\salmon_roe.json
@@ -115,6 +114,7 @@ d967f2ef0fb50c0f216d7cc172153943c2b5c182 data\fishy_fiesta\loot_table\blocks\cle
 f148a8d97eedf94412aed540e4303cf2cb6b3c01 data\fishy_fiesta\loot_table\blocks\green_river_rocks.json
 647a146f994b735735081992044f5169f4274c31 data\fishy_fiesta\loot_table\blocks\algid_tetrite.json
 3ac65fb9620982132a26b2614f6b2b45ce9cf8d1 data\fishy_fiesta\loot_table\blocks\pristine_solestite_slab.json
+2aaf1c1b0cc203b07c6a32c690a36b65287a7a0f data\fishy_fiesta\loot_table\blocks\bolstered_scaffolding.json
 5e2905bcac59ce01bd7c54895d5135fef558ace4 data\fishy_fiesta\loot_table\blocks\solestite_tile_wall.json
 a8b18c61210b12c5c498a2a98047d684e5d34d73 data\fishy_fiesta\loot_table\blocks\carbonfin_roe.json
 fd0b44684460c540cb0699b391a2cf5f4f0dbe74 data\fishy_fiesta\loot_table\blocks\warm_thermoslate_brick_wall.json
@@ -159,7 +159,6 @@ c24ad4d114173bc65c9e553fe98117e35db755c6 data\fishy_fiesta\loot_table\blocks\blu
 4fb304e2b3e18c2f4e206fd7f7f20a68171f948a data\fishy_fiesta\loot_table\blocks\magenta_mucktuff.json
 83536f660ae36d9d72f56275ed613bb0eb1a8d0e data\fishy_fiesta\loot_table\blocks\magmafin_roe.json
 e231d55a1d32e75cf542033144a178e60c7e4e85 data\fishy_fiesta\loot_table\blocks\pristine_dark_prismarine_stairs.json
-a00a14fd66b32228baa54ddc633408fe6488d295 data\fishy_fiesta\loot_table\blocks\shocker.json
 a732e2e050b4aa15fe87e83fc9da63638e9720ee data\fishy_fiesta\loot_table\blocks\viola_bells.json
 ed17bf90659f5494f39fbf6c9a0bade8272f2d0f data\fishy_fiesta\loot_table\blocks\smooth_clement_tetrite.json
 2a6ad9c43fc3e55ab8e50d93b156fde94844148c data\fishy_fiesta\loot_table\blocks\pitch_brick_slab.json

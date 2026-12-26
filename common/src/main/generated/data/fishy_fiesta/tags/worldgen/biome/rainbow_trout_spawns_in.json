@@ -3,6 +3,10 @@
     {
       "id": "#minecraft:is_river",
       "required": false
+    },
+    {
+      "id": "#minecraft:is_mountain",
+      "required": false
     }
   ]
 }

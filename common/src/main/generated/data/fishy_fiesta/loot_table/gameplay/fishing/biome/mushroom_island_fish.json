@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:mackerel",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:silver_fish",
+          "weight": 35
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

@@ -60,6 +60,18 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendBluegillSpawnsIn();
         appendRazorbackSpawnsIn();
         appendOarfishSpawnsIn();
+        appendFishingInColdRiver();
+        appendFishingInSnowyForest();
+        appendFishingInJungle();
+        appendFishingInDesert();
+        appendFishingInBeach();
+        appendFishingInTemperateOcean();
+        appendFishingInColdOcean();
+        appendFishingInFrozenOcean();
+        appendFishingInWarmOcean();
+        appendFishingInMushroomIsland();
+        appendFishingInMountains();
+        appendFishingInLushCaves();
     }
 
     //=====================FISHING=====================
@@ -68,12 +80,105 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_FOREST.location())
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_SWAMP.location())
                 .addOptionalTag(FFTags.BiomeT.FISHING_IN_RIVER.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_COLD_RIVER.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_SNOWY_FOREST.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_JUNGLE.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_DESERT.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_BEACH.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_TEMPERATE_OCEAN.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_COLD_OCEAN.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_FROZEN_OCEAN.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_WARM_OCEAN.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_MUSHROOM_ISLAND.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_MOUNTAINS.location())
+                .addOptionalTag(FFTags.BiomeT.FISHING_IN_LUSH_CAVES.location())
         ;
     }
 
     private void appendHasLavaFishingLoot() {
         tag(FFTags.BiomeT.HAS_LAVA_FISHING_TABLES)
 
+        ;
+    }
+
+    private void appendFishingInLushCaves() {
+        tag(FFTags.BiomeT.FISHING_IN_LUSH_CAVES)
+                .add(Biomes.LUSH_CAVES)
+        ;
+    }
+
+    private void appendFishingInMountains() {
+        tag(FFTags.BiomeT.FISHING_IN_MOUNTAINS)
+                .addOptionalTag(BiomeTags.IS_MOUNTAIN.location())
+        ;
+    }
+
+    private void appendFishingInMushroomIsland() {
+        tag(FFTags.BiomeT.FISHING_IN_MUSHROOM_ISLAND)
+                .add(Biomes.MUSHROOM_FIELDS)
+        ;
+    }
+
+    private void appendFishingInWarmOcean() {
+        tag(FFTags.BiomeT.FISHING_IN_WARM_OCEAN)
+                .add(Biomes.WARM_OCEAN)
+        ;
+    }
+
+    private void appendFishingInFrozenOcean() {
+        tag(FFTags.BiomeT.FISHING_IN_FROZEN_OCEAN)
+                .add(Biomes.FROZEN_OCEAN)
+                .add(Biomes.DEEP_FROZEN_OCEAN)
+        ;
+    }
+
+    private void appendFishingInColdOcean() {
+        tag(FFTags.BiomeT.FISHING_IN_COLD_OCEAN)
+                .add(Biomes.COLD_OCEAN)
+                .add(Biomes.DEEP_COLD_OCEAN)
+        ;
+    }
+
+    private void appendFishingInTemperateOcean() {
+        tag(FFTags.BiomeT.FISHING_IN_TEMPERATE_OCEAN)
+                .add(Biomes.OCEAN)
+                .add(Biomes.LUKEWARM_OCEAN)
+                .add(Biomes.DEEP_LUKEWARM_OCEAN)
+        ;
+    }
+
+    private void appendFishingInBeach() {
+        tag(FFTags.BiomeT.FISHING_IN_BEACH)
+                .addOptionalTag(BiomeTags.IS_BEACH.location())
+                .add(Biomes.STONY_SHORE)
+        ;
+    }
+
+    private void appendFishingInDesert() {
+        tag(FFTags.BiomeT.FISHING_IN_DESERT)
+                .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
+                .addOptionalTag(BiomeTags.HAS_DESERT_PYRAMID.location())
+                .addOptionalTag(BiomeTags.HAS_RUINED_PORTAL_DESERT.location())
+                .addOptionalTag(BiomeTags.IS_BADLANDS.location())
+                .addOptionalTag(BiomeTags.IS_SAVANNA.location())
+        ;
+    }
+
+    private void appendFishingInJungle() {
+        tag(FFTags.BiomeT.FISHING_IN_JUNGLE)
+                .addOptionalTag(BiomeTags.IS_JUNGLE.location())
+        ;
+    }
+
+    private void appendFishingInSnowyForest() {
+        tag(FFTags.BiomeT.FISHING_IN_SNOWY_FOREST)
+                .add(Biomes.SNOWY_TAIGA)
+        ;
+    }
+
+    private void appendFishingInColdRiver() {
+        tag(FFTags.BiomeT.FISHING_IN_COLD_RIVER)
+                .add(Biomes.FROZEN_RIVER)
         ;
     }
 
@@ -121,6 +226,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(BiomeTags.HAS_VILLAGE_DESERT.location())
                 .addOptionalTag(BiomeTags.IS_SAVANNA.location())
                 .addOptionalTag(BiomeTags.IS_BADLANDS.location())
+                .addOptionalTag(BiomeTags.IS_JUNGLE.location())
         ;
     }
 
@@ -200,6 +306,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
     private void appendRainbowTroutSpawnsIn() {
         tag(FFTags.BiomeT.RAINBOW_TROUT_SPAWNS_IN)
                 .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .addOptionalTag(BiomeTags.IS_MOUNTAIN.location())
         ;
     }
 
@@ -222,6 +329,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         tag(FFTags.BiomeT.FUR_BEARING_TROUT_SPAWNS_IN)
                 .add(Biomes.FROZEN_RIVER)
                 .addOptionalTag(BiomeTags.SPAWNS_SNOW_FOXES.location())
+                .addOptionalTag(BiomeTags.IS_MOUNTAIN.location())
         ;
     }
 

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:silver_fish",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:carbonfin",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:amefish",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:slimefish",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:crownfish",
+          "weight": 4
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

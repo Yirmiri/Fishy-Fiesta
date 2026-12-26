@@ -6,8 +6,6 @@ import net.minecraft.util.RandomSource;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
-import java.util.Calendar;
-
 public class FishyFiestaClient {
     public static final boolean EVILbool = RandomSource.create().nextFloat() < 0.001F || FFSeasonalEvents.isAprilFools();
 
@@ -16,7 +14,7 @@ public class FishyFiestaClient {
         RLServices.loadClient().registerBlockRenderType(FFBlocks.HERRING_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.RED_HERRING_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.FUR_BEARING_TROUT_ROE.get(), RenderType.cutout());
-        RLServices.loadClient().registerBlockRenderType(FFBlocks.ILMENITE_SCAFFOLDING.get(), RenderType.cutout());
+        RLServices.loadClient().registerBlockRenderType(FFBlocks.BOLSTERED_SCAFFOLDING.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.STRATUSPAWN_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.CUMULONIMBASS_ROE.get(), RenderType.cutout());
         RLServices.loadClient().registerBlockRenderType(FFBlocks.SLIMEFISH_ROE.get(), RenderType.cutout());

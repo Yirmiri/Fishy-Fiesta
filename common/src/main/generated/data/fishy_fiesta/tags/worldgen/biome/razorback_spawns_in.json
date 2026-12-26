@@ -19,6 +19,10 @@
     {
       "id": "#minecraft:is_badlands",
       "required": false
+    },
+    {
+      "id": "#minecraft:is_jungle",
+      "required": false
     }
   ]
 }

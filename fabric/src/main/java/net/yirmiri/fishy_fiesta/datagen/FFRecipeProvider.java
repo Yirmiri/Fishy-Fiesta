@@ -377,8 +377,8 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ANTIQUE_HOOK.get()) + "_from_ilmenite_nugget"));
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, FFBlocks.BARNACLES.get(), 4)
-                .requires(Blocks.TUFF)
-                .unlockedBy(getHasName(Blocks.TUFF), has(Blocks.TUFF))
+                .requires(FFBlocks.MUCKTUFF.get())
+                .unlockedBy(getHasName(FFBlocks.MUCKTUFF.get()), has(FFBlocks.MUCKTUFF.get()))
                 .save(exporter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, FFBlocks.ILMENITE_BARS.get(), 16)
@@ -465,9 +465,9 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFBlocks.ILMENITE_TILES.get()), has(FFBlocks.ILMENITE_TILES.get())).save(exporter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, FFItems.ILMENITE_BOOTS.get(), 1)
-                .define('#', FFItems.ILMENITE_INGOT.get())
+                .define('#', FFItems.ILMENITE_INGOT.get()).define('@', FFBlocks.ILMENITE_BLOCK.get())
                 .pattern("# #")
-                .pattern("# #")
+                .pattern("@ @")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_BOOTS.get())));
 
@@ -849,13 +849,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFItems.ILMENITE_SHOVEL.get())));
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_SCAFFOLDING.get(), 8)
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, FFBlocks.BOLSTERED_SCAFFOLDING.get(), 8)
                 .define('@', FFItems.ILMENITE_INGOT.get()).define('#', Blocks.SCAFFOLDING)
                 .pattern("###")
                 .pattern("#@#")
                 .pattern("###")
                 .unlockedBy(getHasName(FFItems.ILMENITE_INGOT.get()), has(FFItems.ILMENITE_INGOT.get()))
-                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_SCAFFOLDING.get())));
+                .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.BOLSTERED_SCAFFOLDING.get())));
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, Items.MAGENTA_DYE, 1).group("magenta_dye")
                 .requires(FFBlocks.VIOLA_BELLS.get().asItem())

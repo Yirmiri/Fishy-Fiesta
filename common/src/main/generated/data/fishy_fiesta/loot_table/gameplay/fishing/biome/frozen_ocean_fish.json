@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cod",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:fur_bearing_trout",
+          "weight": 50
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

@@ -13,10 +13,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.*;
 import net.yirmiri.fishy_fiesta.common.block.publics.*;
-import net.yirmiri.fishy_fiesta.common.block.entity.angling_table.AnglingTableBlock;
 import net.yirmiri.fishy_fiesta.common.block.entity.fish_plaque.FishPlaqueBlock;
 import net.yirmiri.fishy_fiesta.common.block.nature.*;
-import net.yirmiri.fishy_fiesta.common.block.publics.PublicSeagrassBlock;
 import net.yirmiri.fishy_fiesta.common.util.FFProperties;
 import net.yirmiri.fishy_fiesta.core.init.FFBlockSets;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
@@ -85,7 +83,7 @@ public class FFBlocks {
     public static final Supplier<Block> ILMENITE_LAMP = register("ilmenite_lamp", () -> new Block(FFProperties.BlockP.ILMENITE_LAMP), true);
     public static final Supplier<Block> ILMENITE_PILLAR = register("ilmenite_pillar", () -> new RotatedPillarBlock(FFProperties.BlockP.ILMENITE), true);
     public static final Supplier<Block> CHISELED_ILMENITE = register("chiseled_ilmenite", () -> new Block(FFProperties.BlockP.ILMENITE), true);
-    public static final Supplier<Block> ILMENITE_SCAFFOLDING = register("ilmenite_scaffolding", () -> new IlmeniteScaffoldingBlock(FFProperties.BlockP.ILMENITE_SCAFFOLDING), false);
+    public static final Supplier<Block> BOLSTERED_SCAFFOLDING = register("bolstered_scaffolding", () -> new BolsteredScaffoldingBlock(FFProperties.BlockP.BOLSTERED_SCAFFOLDING), false);
 
     //PEARL
     public static final Supplier<Block> SILVER_PEARL_LANTERN = register("silver_pearl_lantern", () -> new PearlLanternBlock(FFProperties.BlockP.PEARL_LANTERN), true);
@@ -102,7 +100,7 @@ public class FFBlocks {
     public static final Supplier<Block> NOVAJELLY_TORCH = register("novajelly_torch", () -> new NovajellyTorchBlock(FFProperties.BlockP.NOVAJELLY_TORCH), false);
     public static final Supplier<Block> WALL_NOVAJELLY_TORCH = register("wall_novajelly_torch", () -> new NovajellyWallTorchBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WALL_TORCH).dropsLike(NOVAJELLY_TORCH.get()).lightLevel(s -> 12)), false);
     public static final Supplier<Block> NOVAJELLY_CANDLE = register("novajelly_candle", () -> new NovajellyCandleBlock(FFProperties.BlockP.NOVAJELLY_CANDLE), true);
-    public static final Supplier<Block> SHOCKER = register("shocker", () -> new ShockerBlock(FFProperties.BlockP.SHOCKER), true);
+    //public static final Supplier<Block> SHOCKER = register("shocker", () -> new ShockerBlock(FFProperties.BlockP.SHOCKER), true);
 
     //SOLESTITE
     public static final Supplier<Block> SOLESTITE = register("solestite", () -> new Block(FFProperties.BlockP.SOLESTITE), true);

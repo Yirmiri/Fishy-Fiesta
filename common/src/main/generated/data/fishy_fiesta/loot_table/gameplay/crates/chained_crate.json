@@ -190,7 +190,11 @@
           "function": "minecraft:set_damage"
         }
       ],
-      "rolls": 1.0
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 2.0,
+        "min": 2.0
+      }
     }
   ]
 }

@@ -35,16 +35,23 @@ public class BiomeFishing {
             if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_FOREST)) return FFLootTables.FOREST_FISHING;
             if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_RIVER)) return FFLootTables.RIVER_FISHING;
             if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_SWAMP)) return FFLootTables.SWAMP_FISHING;
-
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_COLD_RIVER)) return FFLootTables.COLD_RIVER_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_SNOWY_FOREST)) return FFLootTables.SNOWY_FOREST_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_JUNGLE)) return FFLootTables.JUNGLE_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_DESERT)) return FFLootTables.DESERT_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_BEACH)) return FFLootTables.BEACH_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_TEMPERATE_OCEAN)) return FFLootTables.TEMPERATE_OCEAN_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_COLD_OCEAN)) return FFLootTables.COLD_OCEAN_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_FROZEN_OCEAN)) return FFLootTables.FROZEN_OCEAN_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_WARM_OCEAN)) return FFLootTables.WARM_OCEAN_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_MUSHROOM_ISLAND)) return FFLootTables.MUSROOM_ISLAND_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_MOUNTAINS)) return FFLootTables.MOUNTAIN_FISHING;
+            if (level.getBiome(pos).is(FFTags.BiomeT.FISHING_IN_LUSH_CAVES)) return FFLootTables.LUSH_CAVES_FISHING;
         } else {
             if (level.dimension() == Level.OVERWORLD) { //make tag maybe?
-                if (skyLayer) {
-                    return FFLootTables.SKY_FISHING;
-                }
-
-                if (cavernLayer || deepslateLayer) {
-                    return FFLootTables.CAVERN_FISHING;
-                }
+                if (skyLayer) return FFLootTables.SKY_FISHING;
+                if (cavernLayer) return FFLootTables.CAVERN_FISHING;
+                if (deepslateLayer) return FFLootTables.DEEPSLATE_FISHING;
             }
         }
         return BuiltInLootTables.FISHING; //Return fallback loot table

@@ -45,7 +45,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(FFItems.SILVER_KEY.get(), 9, 1))
                         .add(item(FFItems.MUSIC_DISC_CHA.get(), 11, 0))
 
-                ).withPool(LootPool.lootPool() //EXTRA POOL
+                ).withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 2.0F)) //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
                             .apply(SetItemCountFunction.setCount(UniformGenerator.between(9F, 13F))))
                         .add(item(FFItems.RAW_ILMENITE.get(), 18, 0)
@@ -76,7 +76,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemDamageFunction.setDamage(UniformGenerator.between(0.88F, 0.99F))))
                         //.add(item(FFItems.MUSIC_DISC_PROPEL.get(), 11, 0))
 
-                ).withPool(LootPool.lootPool() //EXTRA POOL
+                ).withPool(LootPool.lootPool().setRolls(UniformGenerator.between(2.0F, 2.0F)) //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 21F))))
                         .add(item(FFItems.ILMENITE_INGOT.get(), 18, 0)
@@ -110,7 +110,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                         .add(item(Items.EXPERIENCE_BOTTLE, 11, 1)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 33F))))
 
-                ).withPool(LootPool.lootPool() //EXTRA POOL
+                ).withPool(LootPool.lootPool().setRolls(UniformGenerator.between(1.0F, 2.0F)) //EXTRA POOL
                         .add(item(Items.RAW_IRON, 20, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(12F, 21F))))
                         .add(item(Items.RAW_GOLD, 18, 0)
@@ -145,7 +145,7 @@ public class FFCrateLootProvider extends SimpleFabricLootTableProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(2F, 4F))))
                         //.add(item(FFItems.OBSIDIAN_HOOK.get(), 7, 1))
 
-                ).withPool(LootPool.lootPool() //EXTRA POOL
+                ).withPool(LootPool.lootPool().setRolls(UniformGenerator.between(2.0F, 2.0F)) //EXTRA POOL
                         .add(item(Items.IRON_INGOT, 20, 0)
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(11F, 16F))))
                         .add(item(Items.GOLD_INGOT, 16, 0)

@@ -12,7 +12,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
-import net.yirmiri.fishy_fiesta.common.block.IlmeniteScaffoldingBlock;
+import net.yirmiri.fishy_fiesta.common.block.BolsteredScaffoldingBlock;
 
 public class IlmeniteScaffoldingBlockItem extends BlockItem {
     public IlmeniteScaffoldingBlockItem(Block block, Item.Properties properties) {
@@ -26,7 +26,7 @@ public class IlmeniteScaffoldingBlockItem extends BlockItem {
         BlockState blockstate = level.getBlockState(blockpos);
         Block block = this.getBlock();
         if (!blockstate.is(block)) {
-            return IlmeniteScaffoldingBlock.getDistance(level, blockpos) == IlmeniteScaffoldingBlock.STABILITY_MAX_DISTANCE ? null : context;
+            return BolsteredScaffoldingBlock.getDistance(level, blockpos) == BolsteredScaffoldingBlock.STABILITY_MAX_DISTANCE ? null : context;
         } else {
             Direction direction;
             if (context.isSecondaryUseActive()) {
@@ -38,7 +38,7 @@ public class IlmeniteScaffoldingBlockItem extends BlockItem {
             int i = 0;
             BlockPos.MutableBlockPos blockpos$mutableblockpos = blockpos.mutable().move(direction);
 
-            while (i < IlmeniteScaffoldingBlock.STABILITY_MAX_DISTANCE) {
+            while (i < BolsteredScaffoldingBlock.STABILITY_MAX_DISTANCE) {
                 if (!level.isClientSide && !level.isInWorldBounds(blockpos$mutableblockpos)) {
                     Player player = context.getPlayer();
                     int j = level.getMaxBuildHeight();

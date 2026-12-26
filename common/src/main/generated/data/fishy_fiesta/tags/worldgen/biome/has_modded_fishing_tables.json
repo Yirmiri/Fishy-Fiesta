@@ -11,6 +11,54 @@
     {
       "id": "#fishy_fiesta:fishing_in_river",
       "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_cold_river",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_snowy_forest",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_jungle",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_desert",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_beach",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_temperature_ocean",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_cold_ocean",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_frozen_ocean",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_warm_ocean",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_mushroom_island",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_mountain",
+      "required": false
+    },
+    {
+      "id": "#fishy_fiesta:fishing_in_lush_caves",
+      "required": false
     }
   ]
 }

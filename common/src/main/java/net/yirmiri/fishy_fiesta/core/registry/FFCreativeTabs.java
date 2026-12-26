@@ -6,7 +6,6 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.level.block.Blocks;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
@@ -266,7 +265,7 @@ public class FFCreativeTabs {
                         entry.accept(FFBlocks.ILMENITE_PILLAR.get());
                         entry.accept(FFBlocks.ILMENITE_LAMP.get());
                         entry.accept(FFBlocks.ILMENITE_GRATE.get());
-                        entry.accept(FFBlocks.ILMENITE_SCAFFOLDING.get());
+                        entry.accept(FFBlocks.BOLSTERED_SCAFFOLDING.get());
                         entry.accept(FFBlocks.ILMENITE_LADDER.get());
                         entry.accept(FFBlocks.ILMENITE_BARS.get());
                         entry.accept(FFBlocks.ILMENITE_CHAIN.get());

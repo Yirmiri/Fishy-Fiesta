@@ -5,13 +5,11 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.MultifaceBlock;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
@@ -19,7 +17,6 @@ import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
 import net.minecraft.world.level.storage.loot.functions.LimitCount;
@@ -217,7 +214,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         //dropSelf(FFBlocks.ANGLING_TABLE.get());
 
         dropSelf(FFBlocks.NOVAJELLY_TORCH.get());
-        dropSelf(FFBlocks.SHOCKER.get());
+        //dropSelf(FFBlocks.SHOCKER.get());
         dropSelf(FFBlocks.NOVAJELLY_CANDLE.get());
 
         dropSelf(FFBlocks.PRISTINE_PRISMARINE.get());
@@ -294,7 +291,7 @@ public class FFLootTableProvider extends FabricBlockLootTableProvider {
         dropSelf(FFBlocks.CHISELED_SOLESTITE.get());
         dropSelf(FFBlocks.CHISELED_DARK_SOLESTITE.get());
 
-        dropSelf(FFBlocks.ILMENITE_SCAFFOLDING.get());
+        dropSelf(FFBlocks.BOLSTERED_SCAFFOLDING.get());
 
         dropSelf(FFBlocks.MUCKTUFF.get());
 

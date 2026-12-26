@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:bass",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:rainbow_trout",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fishy_fiesta:herring",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish",
+          "weight": 40
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

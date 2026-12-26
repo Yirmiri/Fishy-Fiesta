@@ -11,14 +11,12 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.ScaffoldingBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
-import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -26,7 +24,7 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.yirmiri.fishy_fiesta.core.registry.FFBlocks;
 
-public class IlmeniteScaffoldingBlock extends Block implements SimpleWaterloggedBlock {
+public class BolsteredScaffoldingBlock extends Block implements SimpleWaterloggedBlock {
     public static final int STABILITY_MAX_DISTANCE = 14;
     public static final IntegerProperty DISTANCE = IntegerProperty.create("distance", 0, STABILITY_MAX_DISTANCE);
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
@@ -37,7 +35,7 @@ public class IlmeniteScaffoldingBlock extends Block implements SimpleWaterlogged
     private static final VoxelShape UNSTABLE_SHAPE_BOTTOM = Block.box(0.0F, 0.0F, 0.0F, 16.0F, 2.0F, 16.0F);
     private static final VoxelShape BELOW_BLOCK = Shapes.block().move(0.0F, -1.0F, 0.0F);
 
-    public IlmeniteScaffoldingBlock(Properties properties) {
+    public BolsteredScaffoldingBlock(Properties properties) {
         super(properties);
         registerDefaultState(stateDefinition.any()
                 .setValue(DISTANCE, STABILITY_MAX_DISTANCE)
@@ -122,7 +120,7 @@ public class IlmeniteScaffoldingBlock extends Block implements SimpleWaterlogged
         BlockPos.MutableBlockPos blockpos$mutableblockpos = pos.mutable().move(Direction.DOWN);
         BlockState blockstate = level.getBlockState(blockpos$mutableblockpos);
         int i = STABILITY_MAX_DISTANCE;
-        if (blockstate.is(FFBlocks.ILMENITE_SCAFFOLDING.get())) {
+        if (blockstate.is(FFBlocks.BOLSTERED_SCAFFOLDING.get())) {
             i = blockstate.getValue(DISTANCE);
         } else if (blockstate.isFaceSturdy(level, blockpos$mutableblockpos, Direction.UP)) {
             return 0;
@@ -130,7 +128,7 @@ public class IlmeniteScaffoldingBlock extends Block implements SimpleWaterlogged
 
         for (Direction direction : Direction.Plane.HORIZONTAL) {
             BlockState blockstate1 = level.getBlockState(blockpos$mutableblockpos.setWithOffset(pos, direction));
-            if (blockstate1.is(FFBlocks.ILMENITE_SCAFFOLDING.get())) {
+            if (blockstate1.is(FFBlocks.BOLSTERED_SCAFFOLDING.get())) {
                 i = Math.min(i, blockstate1.getValue(DISTANCE) + 1);
                 if (i == 1) {
                     break;

@@ -2,11 +2,9 @@ package net.yirmiri.fishy_fiesta.core.registry;
 
 import net.azurune.runiclib.core.platform.RLServices;
 import net.minecraft.core.Direction;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.*;
-import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.Fluids;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
@@ -25,7 +23,7 @@ public class FFItems {
     public static final Supplier<Item> RAINY_CLOUD_BLOCK = register("rainy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.RAINY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> STORMY_CLOUD_BLOCK = register("stormy_cloud_block", () -> new AirPlaceBlockItem(FFBlocks.STORMY_CLOUD_BLOCK.get(), FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> NOVAJELLY_TORCH = register("novajelly_torch", () -> new StandingAndWallBlockItem(FFBlocks.NOVAJELLY_TORCH.get(), FFBlocks.WALL_NOVAJELLY_TORCH.get(), FFProperties.ItemP.GENERIC, Direction.DOWN));
-    public static final Supplier<Item> ILMENITE_SCAFFOLDING = register("ilmenite_scaffolding", () -> new IlmeniteScaffoldingBlockItem(FFBlocks.ILMENITE_SCAFFOLDING.get(), FFProperties.ItemP.GENERIC));
+    public static final Supplier<Item> ILMENITE_SCAFFOLDING = register("ilmenite_scaffolding", () -> new IlmeniteScaffoldingBlockItem(FFBlocks.BOLSTERED_SCAFFOLDING.get(), FFProperties.ItemP.GENERIC));
 
     //MISC
     public static final Supplier<Item> ICON_ITEM = register("icon_item", () -> new Item(FFProperties.ItemP.GENERIC));

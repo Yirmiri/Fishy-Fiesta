@@ -265,7 +265,7 @@ public class IlmeniteBucketItem extends Item {
             }
         }
 
-        if (level.dimensionType().ultraWarm()) {
+        if (level.dimensionType().ultraWarm() && content == Fluids.WATER) {
             int i = pos.getX();
             int j = pos.getY();
             int k = pos.getZ();

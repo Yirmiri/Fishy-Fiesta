@@ -34,11 +34,10 @@ public class FishyFiesta {
         return RunicLib.customid(MOD_ID, id);
     }
 }
-//todo v1.0
-//finish biome fishing spawns
 //changelog
+
+//todo v1.0.1
 //make fish not put eyes up the water
-//fix coral names
 //conduit stuff
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
 

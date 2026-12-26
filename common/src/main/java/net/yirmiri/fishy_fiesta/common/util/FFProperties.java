@@ -81,7 +81,7 @@ public class FFProperties {
         public static final BlockBehaviour.Properties ILMENITE_TRAPDOOR = BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_TRAPDOOR).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
         public static final BlockBehaviour.Properties ILMENITE_LAMP = BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(s -> 15).sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
         public static final BlockBehaviour.Properties ILMENITE_LADDER = BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).requiresCorrectToolForDrops().sound(FFSoundTypes.ILMENITE).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
-        public static final BlockBehaviour.Properties ILMENITE_SCAFFOLDING = BlockBehaviour.Properties.ofFullCopy(Blocks.SCAFFOLDING).strength(0, 6).sound(FFSoundTypes.ILMENITE).mapColor(MapColor.METAL).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
+        public static final BlockBehaviour.Properties BOLSTERED_SCAFFOLDING = BlockBehaviour.Properties.ofFullCopy(Blocks.SCAFFOLDING).strength(0, 6).sound(FFSoundTypes.ILMENITE).mapColor(MapColor.METAL).instrument(FFRegistries.NoteBlockInst.FF_GUITAR);
 
         //NOVAJELLY
         public static final BlockBehaviour.Properties NOVAJELLY_TORCH = BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH).lightLevel(s -> 13);
