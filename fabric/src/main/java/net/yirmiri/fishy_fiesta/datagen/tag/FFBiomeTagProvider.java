@@ -30,6 +30,7 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
         appendColdThermalVentGeneratesIn();
         appendExtraBluepetraBoulderGeneratesIn();
         appendDisablesOceanMonuments();
+        appendMessageBottleBiomes();
         appendHasOceanRuinWarm();
         appendProducesCoralsFromBonemeal();
         appendAlgidTetriteGeneratesIn();
@@ -354,6 +355,15 @@ public class FFBiomeTagProvider extends BiomeTagsProvider {
 
     private void appendDisablesOceanMonuments() {
         tag(FFTags.BiomeT.DISABLES_OCEAN_MONUMENTS)
+        ;
+    }
+
+    private void appendMessageBottleBiomes() {
+        tag(FFTags.BiomeT.BOTTLED_MESSAGE_COMPATIBLE)
+                .addOptionalTag(BiomeTags.IS_OCEAN.location())
+                .addOptionalTag(BiomeTags.IS_BEACH.location())
+                .addOptionalTag(BiomeTags.IS_RIVER.location())
+                .add(Biomes.STONY_SHORE)
         ;
     }
 

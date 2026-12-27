@@ -5,6 +5,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.common.data.SoundDefinition;
 import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
@@ -63,6 +64,19 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
 
         //BLOCKS
         add(FFSounds.PINEAPPLE_SMACK, "block/pineapple", "smack");
+
+        //why
+        addSound(
+                FFSounds.MESSAGE_BOTTLE_DEPOSIT,
+                SoundDefinition.definition()
+                        .subtitle("sounds.frontiers.bottled_message.splash")
+                        .with(
+                                SoundDefinition.Sound.sound(
+                                        ResourceLocation.withDefaultNamespace("random/splash"),
+                                        SoundDefinition.SoundType.SOUND
+                                )
+                )
+        );
 
         add(FFSounds.CRATE_OPEN, "block/crate/misc", "open1");
 
@@ -154,6 +168,10 @@ public class FFSoundProvider extends SoundDefinitionsProvider {
             else soundList.addAll(discoverAllSounds(path));
         });
         return soundList;
+    }
+
+    private void addSound(Holder<SoundEvent> soundEvent, SoundDefinition def) {
+        add(soundEvent.value().getLocation(), def);
     }
 
     private void addSound(Holder<SoundEvent> soundEvent, SoundDefinition.Sound... sounds) {

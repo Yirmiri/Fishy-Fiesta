@@ -354,6 +354,8 @@ public class FFModelProvider extends FabricModelProvider {
                 new ModelTemplate(Optional.of(RunicLib.customid("minecraft", "item/template_spawn_egg")), Optional.empty()));
         generator.generateFlatItem(FFItems.CELESTIAL_POTTERY_SHERD.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ICON_ITEM.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.BOTTLED_MESSAGE.get(), ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(FFItems.MESSAGE_IN_A_BOTTLE.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.QUARTZFIN.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.ANIMA_SOLA.get(), ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(FFItems.MAGMAFIN.get(), ModelTemplates.FLAT_ITEM);

@@ -79,6 +79,8 @@ public class FFCreativeTabs {
 
                         entry.accept(FFBlocks.PUFFER_BLOCK.get());
 
+                        entry.accept(FFItems.MESSAGE_IN_A_BOTTLE.get());
+
                         //MISC ENTITIES
                         //entry.accept(FFItems.SEA_OTTER_SPAWN_EGG.get());
 

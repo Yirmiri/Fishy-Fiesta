@@ -64,6 +64,9 @@ public class FFItems {
     public static final Supplier<Item> NOVAJELLY_ARROW = register("novajelly_arrow", () -> new NovajellyArrowItem(FFProperties.ItemP.GENERIC));
     public static final Supplier<Item> STEELTIDE_MATTOCK = register("steeltide_mattock", () -> new SteeltideMattockItem(FFTiers.STEELTIDE, FFProperties.ItemP.STEELTIDE_PICKAXE));
 
+    public static final Supplier<Item> MESSAGE_IN_A_BOTTLE = register("message_in_a_bottle", () -> new BottleMessageItem(FFProperties.ItemP.GENERIC_UNSTACKABLE));
+    public static final Supplier<Item> BOTTLED_MESSAGE = register("bottled_message", () -> new BottleMessageItem(FFProperties.ItemP.BOTTLED_MESSAGE));
+
     //HOOKS
     public static final Supplier<Item> DEBUG_HOOK = register("debug_hook", () -> new HookItem(FFProperties.ItemP.DEBUG_HOOK));
     public static final Supplier<Item> IRON_HOOK = register("iron_hook", () -> new HookItem(FFProperties.ItemP.IRON_HOOK));

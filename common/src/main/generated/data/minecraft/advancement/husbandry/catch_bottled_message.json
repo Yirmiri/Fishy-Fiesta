@@ -1,0 +1,31 @@
+{
+  "parent": "fishy_fiesta:root",
+  "criteria": {
+    "yes_this_is_a_the_police_reference": {
+      "conditions": {
+        "item": {
+          "items": "fishy_fiesta:bottled_message"
+        }
+      },
+      "trigger": "minecraft:fishing_rod_hooked"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.fishy_fiesta.catch_bottled_message.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "fishy_fiesta:bottled_message"
+    },
+    "title": {
+      "translate": "advancement.fishy_fiesta.catch_bottled_message"
+    }
+  },
+  "requirements": [
+    [
+      "yes_this_is_a_the_police_reference"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

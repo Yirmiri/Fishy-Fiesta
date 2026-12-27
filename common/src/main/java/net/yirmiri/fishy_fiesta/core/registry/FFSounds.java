@@ -11,6 +11,8 @@ import net.minecraft.world.item.JukeboxSong;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.util.AutoDiscoverSound;
 
+import java.util.function.Supplier;
+
 public class FFSounds {
     //JUKEBOX MUSIC
     public static final Holder<SoundEvent> CHA = register("cha");
@@ -32,6 +34,7 @@ public class FFSounds {
 
     //MISC
     public static final Holder<SoundEvent> CRATE_OPEN = register("block.crate.open");
+    public static final Holder<SoundEvent> MESSAGE_BOTTLE_DEPOSIT = register("item.bottled_message.deposit");
     public static final Holder<SoundEvent> PINEAPPLE_SMACK = register("block.pineapple.smack");
 
     //PUFFER BLOCK

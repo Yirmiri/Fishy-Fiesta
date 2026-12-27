@@ -448,6 +448,13 @@ public class FFRecipeProvider extends FabricRecipeProvider {
                 .unlockedBy(getHasName(FFBlocks.CUT_ILMENITE.get()), has(FFBlocks.CUT_ILMENITE.get()))
                 .save(exporter, RunicLib.customid(FishyFiesta.MOD_ID, getSimpleRecipeName(FFBlocks.ILMENITE_PILLAR.get())));
 
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, FFItems.MESSAGE_IN_A_BOTTLE.get())
+                .requires(Items.GLASS_BOTTLE)
+                .requires(Items.PAPER)
+                .requires(Items.INK_SAC)
+                .unlockedBy(getHasName(Items.GLASS_BOTTLE), has(Items.GLASS_BOTTLE))
+                .save(exporter);
+
         chiseled(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_ILMENITE.get(), FFBlocks.CUT_ILMENITE_SLAB.get());
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.ILMENITE_PILLAR.get(), FFBlocks.CUT_ILMENITE.get(), 1);
         stonecutterResultFromBase(exporter, RecipeCategory.BUILDING_BLOCKS, FFBlocks.CHISELED_ILMENITE.get(), FFBlocks.CUT_ILMENITE.get(), 1);

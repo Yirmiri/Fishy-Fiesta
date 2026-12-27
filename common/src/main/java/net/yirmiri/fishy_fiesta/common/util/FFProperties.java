@@ -24,6 +24,7 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.common.block.PearlLanternBlock;
+import net.yirmiri.fishy_fiesta.common.component.BottleContentComponent;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.component.MoldTypeComponent;
 import net.yirmiri.fishy_fiesta.common.item.SteeltideMattockItem;
@@ -190,6 +191,11 @@ public class FFProperties {
                         .add(RLAttributes.SWIMMING_SPEED, new AttributeModifier(RunicLib.customid(FishyFiesta.MOD_ID, "ilmenite_feet_swimming_speed"), 0.8F,
                                 AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.FEET)
                         .build());
+
+        public static final Item.Properties BOTTLED_MESSAGE = new Item.Properties()
+                .stacksTo(1)
+                .component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
+                .component(FFComponents.BOTTLE_CONTENT.get(), BottleContentComponent.DEFAULT);
 
         //MISC FOOD
         public static final Item.Properties COOKED_ROE = new Item.Properties().food(FoodP.COOKED_ROE);

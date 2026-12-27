@@ -8,22 +8,32 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.network.Filterable;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.component.BottleContentComponent;
 import net.yirmiri.fishy_fiesta.common.entity.misc.pineapple.PineappleEntity;
+import net.yirmiri.fishy_fiesta.common.networking.BottleMessageWritePayload;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.common.util.FFUtil;
+import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
+import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import net.yirmiri.fishy_fiesta.core.registry.FFSounds;
 
 public class FFPayloads {
+    // CLIENTBOUND
     public static final ResourceLocation PINEAPPLE = FishyFiesta.id("pineapple");
     public static final ResourceLocation ULTRAKILL_REFERENCE = FishyFiesta.id("ultrakill_reference");
+    // SERVERBOUND
+    public static final ResourceLocation MESSAGE_BOTTLE = FishyFiesta.id("message_bottle");
 
     public static class Client {
         public static void sizeOne(UltrakillReferencePayload payload, LocalPlayer player) {
@@ -71,6 +81,18 @@ public class FFPayloads {
 
                 level.playLocalSound(BlockPos.containing(vec), FFSounds.PINEAPPLE_SMACK.value(), SoundSource.NEUTRAL, 0.8F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 0.8F), false);
             }
+        }
+    }
+
+    public static class Server {
+        public static void bottleMessageWrite(BottleMessageWritePayload payload, ServerPlayer player) {
+            int slot = payload.slot();
+            String text = payload.text();
+
+            ItemStack signed = new ItemStack(FFItems.BOTTLED_MESSAGE.get());
+            signed.set(FFComponents.BOTTLE_CONTENT.get(), new BottleContentComponent(Filterable.passThrough(text)));
+
+            player.getInventory().setItem(slot, signed);
         }
     }
 }

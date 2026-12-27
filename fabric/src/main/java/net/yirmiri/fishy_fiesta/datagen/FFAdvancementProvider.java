@@ -3,6 +3,7 @@ package net.yirmiri.fishy_fiesta.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
 import net.minecraft.advancements.*;
+import net.minecraft.advancements.critereon.FishingRodHookedTrigger;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.advancements.critereon.ItemPredicate;
 import net.minecraft.core.HolderLookup;
@@ -258,5 +259,24 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .parent(novajelly)
                 .addCriterion("disturbance_rail", DisturbanceRailAdvancement.TriggerInstance.trigger())
                 .save(consumer, FishyFiesta.MOD_ID + ":disturbance_rail");
+
+        AdvancementHolder catch_bottled_message = Advancement.Builder.advancement()
+                .display(new DisplayInfo(
+                        new ItemStack(FFItems.BOTTLED_MESSAGE.get()),
+                        Component.translatable("advancement.fishy_fiesta.catch_bottled_message"),
+                        Component.translatable("advancement.fishy_fiesta.catch_bottled_message.desc"),
+                        Optional.empty(),
+                        AdvancementType.TASK,
+                        true,
+                        true,
+                        false
+                ))
+                .parent(root)
+                .addCriterion(
+                        "yes_this_is_a_the_police_reference",
+                        FishingRodHookedTrigger.TriggerInstance.fishedItem(Optional.empty(), Optional.empty(), Optional.of(ItemPredicate.Builder.item().of(FFItems.BOTTLED_MESSAGE.get()).build()))
+                )
+                .save(consumer, "minecraft"+ ":husbandry/catch_bottled_message"
+                );
     }
 }

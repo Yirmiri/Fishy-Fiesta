@@ -56,6 +56,7 @@ public class FFTags {
     public static class BiomeT {
         //MISC
         public static final TagKey<Biome> DISABLES_OCEAN_MONUMENTS = create("disables_ocean_monuments");
+        public static final TagKey<Biome> BOTTLED_MESSAGE_COMPATIBLE = create("bottled_message_compatible");
 
         //BIOME FISHING
         public static final TagKey<Biome> HAS_MODDED_FISHING_TABLES = create("has_modded_fishing_tables");

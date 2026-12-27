@@ -255,6 +255,12 @@
       "fishy_fiesta:entity/zeus/inspo"
     ]
   },
+  "item.bottled_message.deposit": {
+    "sounds": [
+      "random/splash"
+    ],
+    "subtitle": "sounds.frontiers.bottled_message.splash"
+  },
   "look": {
     "sounds": [
       "fishy_fiesta:entity/zeus/look"

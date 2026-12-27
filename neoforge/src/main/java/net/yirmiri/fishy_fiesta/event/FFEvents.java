@@ -1,6 +1,7 @@
 package net.yirmiri.fishy_fiesta.event;
 
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -39,6 +40,7 @@ import net.yirmiri.fishy_fiesta.common.entity.fish.tilapia.TilapiaEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.novajelly.NovajellyEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_otter.SeaOtterEntity;
 import net.yirmiri.fishy_fiesta.common.entity.misc.sea_urchin.SeaUrchinEntity;
+import net.yirmiri.fishy_fiesta.common.networking.BottleMessageWritePayload;
 import net.yirmiri.fishy_fiesta.common.networking.PineapplePayload;
 import net.yirmiri.fishy_fiesta.common.networking.UltrakillReferencePayload;
 import net.yirmiri.fishy_fiesta.core.init.FFPayloads;
@@ -76,6 +78,17 @@ public class FFEvents {
                 (payload, ctx) -> {
                     ctx.enqueueWork(() -> {
                         FFPayloads.Client.sizeOne(payload, (LocalPlayer)ctx.player());
+                    });
+                }
+        );
+
+        // CLIENT 2 SERVER
+        reg.playToServer(
+                BottleMessageWritePayload.ID,
+                BottleMessageWritePayload.CODEC,
+                (payload, ctx) -> {
+                    ctx.enqueueWork(() -> {
+                        FFPayloads.Server.bottleMessageWrite(payload, (ServerPlayer) ctx.player());
                     });
                 }
         );

@@ -44,6 +44,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.uses_left", "Contents Left: %s / %s");
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
+        build.add("container.fishy_fiesta.bottled_message.title", "Write Message");
+        build.add("container.fishy_fiesta.bottled_message.write", "Finish");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 
@@ -421,6 +423,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add(FFItems.ROSE_KEY.get(), "Rose Key");
         build.add(FFItems.MOON_DIAL.get(), "Moon Dial");
         build.add(FFItems.ICON_ITEM.get(), "Icon Item");
+        build.add(FFItems.MESSAGE_IN_A_BOTTLE.get(), "Message in a Bottle");
+        build.add(FFItems.BOTTLED_MESSAGE.get(), "Bottled Message");
         build.add(FFItems.EMERALD_HOOK.get(), "Emerald Hook");
         build.add(FFItems.MAGMAFIN.get(), "Magmafin");
         build.add(FFItems.ANIMA_SOLA.get(), "Anima Sola");
@@ -597,6 +601,7 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         //SUBTITLES
         build.add("subtitles.block.puffer_block.burp", "Puffer Block burps");
+        build.add("sounds.frontiers.bottled_message.splash", "Bottled Message deposits");
 
         //ADVANCEMENTS
         build.add("advancement.fishy_fiesta.root", "Fishy Fiesta");
@@ -667,6 +672,9 @@ public class FFLangProvider extends FabricLanguageProvider {
 
         build.add("advancement.fishy_fiesta.red_herring", "It's a Red Herring!");
         build.add("advancement.fishy_fiesta.red_herring.desc", "Open the language file and looked at this language key");
+
+        build.add("advancement.fishy_fiesta.catch_bottled_message", "I'll Send an SOS to the World");
+        build.add("advancement.fishy_fiesta.catch_bottled_message.desc", "Catch a Message in a Bottle, yeah");
 
         //YAPPING TOOLTIPS COMPAT
         for (DyeColor colors : DyeColor.values()) {
@@ -805,6 +813,8 @@ public class FFLangProvider extends FabricLanguageProvider {
         addYT(build, FFItems.ROSE_KEY.get(), "An immensely shimmering key that can open chained rusty crates");
         addYT(build, FFItems.MOON_DIAL.get(), "Displays the moon phase, weather, and current altitude");
         addYT(build, FFItems.ICON_ITEM.get(), "You probably shouldn't have this...");
+        addYT(build, FFItems.BOTTLED_MESSAGE.get(), "An anonymous note in a bottle...I wonder what it says?");
+        addYT(build, FFItems.MESSAGE_IN_A_BOTTLE.get(), "Write some text on it, then throw it into an ocean or river");
         //todo angling table
         //todo nether fish
         //todo ilmenite decorations

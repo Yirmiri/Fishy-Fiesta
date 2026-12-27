@@ -1,9 +1,11 @@
 package net.yirmiri.fishy_fiesta.core.mixin.entity;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
@@ -17,6 +19,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.FishingHook;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.storage.loot.LootParams;
@@ -26,6 +29,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.yirmiri.fishy_fiesta.common.advancement.DoubleFishAdvancement;
 import net.yirmiri.fishy_fiesta.common.component.HookTypeComponent;
 import net.yirmiri.fishy_fiesta.common.util.BiomeFishing;
+import net.yirmiri.fishy_fiesta.common.util.FFSavedData;
 import net.yirmiri.fishy_fiesta.core.init.FFLootTables;
 import net.yirmiri.fishy_fiesta.core.init.FFTags;
 import net.yirmiri.fishy_fiesta.core.registry.FFAdvancements;
@@ -46,6 +50,9 @@ public abstract class FishingHookMixin {
     @Final FishingHook hook = (FishingHook) (Object) this;
     @Shadow public abstract Player getPlayerOwner();
 
+    @Shadow
+    @Final
+    private int luck;
     private boolean fishyFiesta$bonusWindowActive = false;
     private boolean fishyFiesta$bonusTriggeredThisCast = false;
     private long fishyFiesta$bonusWindowEnd = 0;
@@ -160,7 +167,7 @@ public abstract class FishingHookMixin {
     }
 
     @ModifyArgs(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/RandomSource;nextInt(I)I"))
-    private void fishyFiesta$retrieve(Args args) {
+    private void fishyFiesta$retrieveRandomness(Args args) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
         if (material != HookTypeComponent.HookMaterial.COPPER) return;
 
@@ -210,7 +217,7 @@ public abstract class FishingHookMixin {
     }
 
     @ModifyArg(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/storage/loot/LootParams$Builder;withLuck(F)Lnet/minecraft/world/level/storage/loot/LootParams$Builder;"), index = 0)
-    private float fishyFiesta$retrieve(float luck) {
+    private float fishyFiesta$retrieveLuck(float luck) {
         HookTypeComponent.HookMaterial material = getHookMaterial();
         if (material == null) return luck;
 
@@ -237,7 +244,7 @@ public abstract class FishingHookMixin {
     }
 
     @Inject(method = "retrieve", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/Level;addFreshEntity(Lnet/minecraft/world/entity/Entity;)Z", ordinal = 0))
-    private void fishyFiesta$retrieve(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
+    private void fishyFiesta$retrieveMoreLoot(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
         Player player = this.getPlayerOwner();
 
         if (hook.level().isClientSide()) return;
@@ -345,6 +352,39 @@ public abstract class FishingHookMixin {
         if (player.hasEffect(FFEffects.CATCH_BOOST)) {
             player.removeEffect(FFEffects.CATCH_BOOST);
         }
+    }
+
+    // Ported directly from Frontiers with little changes - if there's issues contact Artyrian
+    @ModifyVariable(method = "retrieve", at = @At("STORE"))
+    private List<ItemStack> fishyFiesta$interceptForBottleMessage(List<ItemStack> list) {
+        // Can only attempt to fish up a bottle if the list is 1 & in a valid biome
+        Holder<Biome> biome = hook.level().getBiome(hook.blockPosition());
+        boolean in_valid_area = (biome.is(FFTags.BiomeT.BOTTLED_MESSAGE_COMPATIBLE));
+        if (list.size() == 1 && in_valid_area) {
+            int max = 50;
+            Player playerEntity = this.getPlayerOwner();
+            float comboLuck = Math.clamp((float)this.luck + playerEntity.getLuck(), 0.0F, 3.0F);
+
+            float arbit = (float)hook.level().getRandom().nextIntBetweenInclusive(0, max);
+
+            if (arbit <= comboLuck) {
+                MinecraftServer server = hook.level().getServer();
+                if (server != null) {
+                    FFSavedData serverState = FFSavedData.getServerState(server);
+
+                    List<ItemStack> copy = List.copyOf(serverState.bottleItems);
+                    if (!copy.isEmpty()) {
+                        int listpos = hook.level().getRandom().nextIntBetweenInclusive(0, copy.size() - 1);
+
+                        ItemStack returnable = copy.get(listpos);
+                        serverState.bottleItems.remove(listpos);
+
+                        return List.of(returnable);
+                    }
+                }
+            }
+        }
+        return list;
     }
 
     @Redirect(method = { "tick", "catchingFish", "getOpenWaterTypeForBlock" }, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z"))
