@@ -1,7 +1,7 @@
-// 1.21.1	2026-12-27T01:56:46.37356	Fishy Fiesta/Tags for minecraft:entity_type
-3d0024b1386d7b357f05c6a158b032d297ddc794 data\minecraft\tags\entity_type\arrows.json
-8bda54f4d653b8ff514858caf00619da1b277a52 data\minecraft\tags\entity_type\axolotl_hunt_targets.json
+// 1.21.1	2026-12-27T12:23:54.2155141	Fishy Fiesta/Tags for minecraft:entity_type
+008992acbd6c1742d0621c38d98582b1e1c81b75 data\minecraft\tags\entity_type\aquatic.json
 43f1193f2c84fe310687cce1302b02c13e495ebc data\minecraft\tags\entity_type\not_scary_for_pufferfish.json
 7e74f1a1275bfd2ed79c31527a797c99a49e33e1 data\minecraft\tags\entity_type\frog_food.json
 7faeea650ca523bc8f033ff68856e9259231f303 data\fishy_fiesta\tags\entity_type\fishy_fiesta_fishes.json
-008992acbd6c1742d0621c38d98582b1e1c81b75 data\minecraft\tags\entity_type\aquatic.json
+8bda54f4d653b8ff514858caf00619da1b277a52 data\minecraft\tags\entity_type\axolotl_hunt_targets.json
+3d0024b1386d7b357f05c6a158b032d297ddc794 data\minecraft\tags\entity_type\arrows.json

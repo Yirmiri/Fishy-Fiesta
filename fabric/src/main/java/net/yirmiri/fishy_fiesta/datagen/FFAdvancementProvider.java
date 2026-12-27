@@ -261,22 +261,13 @@ public class FFAdvancementProvider extends FabricAdvancementProvider {
                 .save(consumer, FishyFiesta.MOD_ID + ":disturbance_rail");
 
         AdvancementHolder catch_bottled_message = Advancement.Builder.advancement()
-                .display(new DisplayInfo(
-                        new ItemStack(FFItems.BOTTLED_MESSAGE.get()),
+                .display(new DisplayInfo(new ItemStack(FFItems.BOTTLED_MESSAGE.get()),
                         Component.translatable("advancement.fishy_fiesta.catch_bottled_message"),
                         Component.translatable("advancement.fishy_fiesta.catch_bottled_message.desc"),
-                        Optional.empty(),
-                        AdvancementType.TASK,
-                        true,
-                        true,
-                        false
-                ))
+                        Optional.empty(), AdvancementType.TASK,
+                        true, true, false))
                 .parent(root)
-                .addCriterion(
-                        "yes_this_is_a_the_police_reference",
-                        FishingRodHookedTrigger.TriggerInstance.fishedItem(Optional.empty(), Optional.empty(), Optional.of(ItemPredicate.Builder.item().of(FFItems.BOTTLED_MESSAGE.get()).build()))
-                )
-                .save(consumer, "minecraft"+ ":husbandry/catch_bottled_message"
-                );
+                .addCriterion("yes_this_is_a_the_police_reference", FishingRodHookedTrigger.TriggerInstance.fishedItem(Optional.empty(), Optional.empty(), Optional.of(ItemPredicate.Builder.item().of(FFItems.BOTTLED_MESSAGE.get()).build())))
+                .save(consumer, FishyFiesta.MOD_ID + ":catch_bottled_message");
     }
 }

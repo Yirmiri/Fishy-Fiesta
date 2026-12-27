@@ -54,7 +54,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.hook_type.golden", "Golden Hook");
         build.add("component.fishy_fiesta.hook_type.copper", "Copper Hook");
         build.add("component.fishy_fiesta.hook_type.ilmenite", "Ilmenite Hook");
-        build.add("component.fishy_fiesta.hook_type.corroded", "Corroded Hook");
+        build.add("component.fishy_fiesta.hook_type.antique", "Antique Hook");
         build.add("component.fishy_fiesta.hook_type.prismatic", "Steeltide Hook");
         build.add("component.fishy_fiesta.hook_type.obsidian", "Obsidian Hook");
         build.add("component.fishy_fiesta.hook_type.pearl", "Pearl Hook");
