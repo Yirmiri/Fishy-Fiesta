@@ -14,6 +14,7 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
+import net.yirmiri.fishy_fiesta.common.component.BottleContentComponent;
 import net.yirmiri.fishy_fiesta.common.networking.BottleMessageWritePayload;
 import net.yirmiri.fishy_fiesta.core.registry.FFItems;
 import org.lwjgl.glfw.GLFW;
@@ -23,12 +24,14 @@ import org.lwjgl.glfw.GLFW;
  *
  * @author Artyrian
  */
-public class BottledMessageMenu extends Screen {
+public class BottledMessageScreen extends Screen {
     private static final ResourceLocation PAPER_TEX = FishyFiesta.id("container/bottled_message/paper");
     private static final int[] PAPER_XYS = new int[]{200, 36};
 
     private Button doneButton;
     private Button signButton;
+
+    private int frame;
 
     private final Player player;
     private final ItemStack itemStack;
@@ -36,7 +39,7 @@ public class BottledMessageMenu extends Screen {
     private final boolean is_signed;
     private String message;
 
-    public BottledMessageMenu(Player player, ItemStack itemStack, InteractionHand hand, String message) {
+    public BottledMessageScreen(Player player, ItemStack itemStack, InteractionHand hand, String message) {
         super((itemStack.is(FFItems.BOTTLED_MESSAGE.get())) ? GameNarrator.NO_TITLE : Component.translatable("container.fishy_fiesta.bottled_message.title"));
         this.player = player;
         this.itemStack = itemStack;
@@ -71,6 +74,12 @@ public class BottledMessageMenu extends Screen {
         this.doneButton.visible = this.is_signed;
         this.signButton.visible = !this.is_signed;
         this.signButton.active = !StringUtil.isBlank(this.message);
+    }
+
+    @Override
+    public void tick()
+    {
+        ++this.frame;
     }
 
     @Override
@@ -116,7 +125,7 @@ public class BottledMessageMenu extends Screen {
         super.render(context, mouseX, mouseY, delta);
         this.setFocused(null);
 
-        Component displayed = Component.literal(message);
+        Component displayed = Component.literal(this.message);
 
         int x = ((this.width) / 2) - (font.width(displayed) / 2);
         int y = ((this.height) / 2) - 4;
@@ -126,6 +135,14 @@ public class BottledMessageMenu extends Screen {
         }
 
         context.drawString(this.font, displayed, x, y, 0, false);
+
+        if (this.message.length() < BottleContentComponent.MAX_TEXT && !this.is_signed) {
+            boolean flag = this.frame / 6 % 2 == 0;
+            if (flag) {
+                int l1 = this.font.width(this.message);
+                context.drawString(this.font, "_", x + l1, y, 0, false);
+            }
+        }
     }
 
     @Override

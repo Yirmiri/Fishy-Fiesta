@@ -11,6 +11,8 @@ import net.minecraft.util.Mth;
 import net.yirmiri.fishy_fiesta.FishyFiesta;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
+import java.util.Locale;
+
 public class ParrotfishRenderer extends MobRenderer<ParrotfishEntity, ParrotfishModel<ParrotfishEntity>> {
     public ParrotfishRenderer(EntityRendererProvider.Context context) {
         super(context, new ParrotfishModel<>(context.bakeLayer(FFModelLayers.PARROTFISH)), 0.5F);
@@ -18,7 +20,7 @@ public class ParrotfishRenderer extends MobRenderer<ParrotfishEntity, Parrotfish
 
     @Override
     public ResourceLocation getTextureLocation(ParrotfishEntity entity) {
-        if ("Parrot Fish".equals(ChatFormatting.stripFormatting(entity.getName().getString()))) {
+        if (ParrotfishEntity.isAParrot(ChatFormatting.stripFormatting(entity.getName().getString()).toLowerCase(Locale.ROOT))) {
             return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/parrot_fish.png");
         }
         return RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/parrotfish.png");

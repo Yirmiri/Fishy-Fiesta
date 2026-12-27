@@ -75,6 +75,7 @@ import net.yirmiri.fishy_fiesta.common.util.FFSeasonalEvents;
 import net.yirmiri.fishy_fiesta.core.init.FFModelLayers;
 
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEntity> {
@@ -424,7 +425,11 @@ public class FishPlaqueRenderer implements BlockEntityRenderer<FishPlaqueBlockEn
         map.put(FishPlaqueRenderable.basicNames[24], new FishRenderAction<>(
                 List.of(new ParrotfishModel<>(context.bakeLayer(FFModelLayers.PARROTFISH))),
                 (models, layers, plaque, poseStack, buffer, partialTicks, light, overlay) -> {
-                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, "textures/entity/fish/parrotfish.png")));
+                    String fishID = (ParrotfishEntity.isAParrot(plaque.getTheItem().getHoverName().getString().toLowerCase(Locale.ROOT)))
+                            ? "textures/entity/fish/parrot_fish.png"
+                            : "textures/entity/fish/parrotfish.png";
+
+                    VertexConsumer consumer = buffer.getBuffer(RenderType.entityCutoutNoCull(RunicLib.customid(FishyFiesta.MOD_ID, fishID)));
                     poseStack.translate(-0.01, -0.3F, 0.25);
 
                     ParrotfishModel<ParrotfishEntity> model = models.getFirst();

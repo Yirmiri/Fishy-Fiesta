@@ -5,7 +5,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 import net.yirmiri.fishy_fiesta.common.component.BottleContentComponent;
-import net.yirmiri.fishy_fiesta.common.menu.BottledMessageMenu;
+import net.yirmiri.fishy_fiesta.common.menu.BottledMessageScreen;
 import net.yirmiri.fishy_fiesta.core.mixin_impl.IFFPlayer;
 import net.yirmiri.fishy_fiesta.core.registry.FFComponents;
 import org.spongepowered.asm.mixin.Final;
@@ -23,6 +23,6 @@ public class LocalPlayerMixin implements IFFPlayer
         BottleContentComponent msgC = stack.getComponents().getOrDefault(FFComponents.BOTTLE_CONTENT.get(), BottleContentComponent.DEFAULT);
         String msg = msgC.getText();
 
-        this.minecraft.setScreen(new BottledMessageMenu((LocalPlayer)(Object)this, stack, hand, msg));
+        this.minecraft.setScreen(new BottledMessageScreen((LocalPlayer)(Object)this, stack, hand, msg));
     }
 }

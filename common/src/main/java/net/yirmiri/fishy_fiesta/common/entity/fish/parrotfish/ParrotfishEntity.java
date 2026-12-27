@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.entity.fish.parrotfish;
 
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.sounds.SoundEvent;
@@ -62,4 +63,6 @@ public class ParrotfishEntity extends AbstractCoolerFish {
     protected SoundEvent getFlopSound() {
         return SoundEvents.SALMON_FLOP;
     }
+
+    public static boolean isAParrot(String string) { return "parrot fish".equals(string); }
 }
