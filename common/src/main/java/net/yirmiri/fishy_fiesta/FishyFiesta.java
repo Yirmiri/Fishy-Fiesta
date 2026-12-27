@@ -38,7 +38,7 @@ public class FishyFiesta {
 
 //todo v1.0.1
 //make fish not put eyes up the water
-//conduit stuff
+//conduit stuff for new prismarine blocks
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
 //feed parrotfish coral for sand
 
@@ -53,6 +53,9 @@ public class FishyFiesta {
 //INTEGRATION: citrine fish
 //INTEGRATION: redstone fish
 //INTEGRATION: wolfram hook
+
+//pearl necklace being dynamic light source
+//solestite conduit well thing
 
 //todo v1.1
 //Clam Rework:
