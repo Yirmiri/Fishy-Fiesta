@@ -43,7 +43,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         appendOceanOreReplaceable();
         appendMineableWithMattock();
         appendWaterOverlayBlacklisted();
-        appendUnderwaterSoil();
         appendSmallDripleafPlaceable();
         appendSnifferEggHatchBoost();
         appendDirt();
@@ -399,20 +398,6 @@ public class FFBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 //                .add(FFBlocks.SCARLET_MOSS_BLOCK.get())
 //                .add(FFBlocks.SCARLET_MOSS_CARPET.get())
         ;
-    }
-
-    private void appendUnderwaterSoil() {
-        getOrCreateTagBuilder(FFTags.BlockT.UNDERWATER_SOIL)
-                .addOptionalTag(BlockTags.LUSH_GROUND_REPLACEABLE)
-                .addOptionalTag(BlockTags.SAND)
-                .add(FFBlocks.MUCKTUFF.get())
-                .add(FFBlocks.RIVER_ROCKS.get())
-        ;
-
-        for (DyeColor colors : DyeColor.values()) {
-            getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedRiverRocks(colors.getId()).get());
-            getOrCreateTagBuilder(BlockTags.MINEABLE_WITH_PICKAXE).add(FFBlocks.getDyedMucktuff(colors.getId()).get());
-        }
     }
 
     private void appendMineableWithAxe() {

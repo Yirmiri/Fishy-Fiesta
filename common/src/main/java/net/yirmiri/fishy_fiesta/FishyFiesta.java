@@ -54,7 +54,6 @@ public class FishyFiesta {
 //INTEGRATION: redstone fish
 //INTEGRATION: wolfram hook
 
-//pearl necklace being dynamic light source
 //solestite conduit well thing
 
 //todo v1.1
@@ -75,3 +74,6 @@ public class FishyFiesta {
 //- Add Oarfish cake-like block
 //- Consider sky islands (only if cloud blocks can prevent creating block shadows)
 //- Additional polish, bug fixes, and balance changes
+
+//probably not lol
+//pearl necklace being dynamic light source

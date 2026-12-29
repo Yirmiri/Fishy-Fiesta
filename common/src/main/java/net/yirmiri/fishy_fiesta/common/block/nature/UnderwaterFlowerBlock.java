@@ -31,20 +31,12 @@ public class UnderwaterFlowerBlock extends FlowerBlock {
         );
     }
 
-    public UnderwaterFlowerBlock(SuspiciousStewEffects suspiciousStewEffects, boolean requiresWater, Properties properties) {
-        super(suspiciousStewEffects, properties);
-        this.requiresWater = requiresWater;
-        registerDefaultState(getStateDefinition().any()
-                .setValue(WATERLOGGED, false)
-        );
-    }
-
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         BlockPos pos = ctx.getClickedPos();
         FluidState fluidState = ctx.getLevel().getFluidState(pos);
         if (requiresWater && fluidState.getType() != Fluids.WATER) {
-            return null;
+
         }
         return super.getStateForPlacement(ctx).setValue(WATERLOGGED, fluidState.getType() == Fluids.WATER);
     }
@@ -72,7 +64,7 @@ public class UnderwaterFlowerBlock extends FlowerBlock {
     }
 
     @Override
-    protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos) {
-        return state.is(FFTags.BlockT.UNDERWATER_SOIL) || super.mayPlaceOn(state, level, pos);
+    protected boolean mayPlaceOn(BlockState state, BlockGetter getter, BlockPos pos) {
+        return state.isFaceSturdy(getter, pos, Direction.UP) && !state.is(Blocks.MAGMA_BLOCK);
     }
 }

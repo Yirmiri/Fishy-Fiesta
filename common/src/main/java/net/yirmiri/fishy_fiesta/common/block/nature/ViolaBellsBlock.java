@@ -6,6 +6,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.item.component.SuspiciousStewEffects;
 import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
@@ -21,13 +22,6 @@ public class ViolaBellsBlock extends UnderwaterFlowerBlock {
 
     public ViolaBellsBlock(Holder<MobEffect> effect, float seconds, boolean requiresWater, Properties properties) {
         super(effect, seconds, requiresWater, properties);
-        registerDefaultState(stateDefinition.any()
-                .setValue(GRAVEL, false)
-        );
-    }
-
-    public ViolaBellsBlock(SuspiciousStewEffects suspiciousStewEffects, boolean requiresWater, Properties properties) {
-        super(suspiciousStewEffects, requiresWater, properties);
         registerDefaultState(stateDefinition.any()
                 .setValue(GRAVEL, false)
         );
