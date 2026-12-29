@@ -34,10 +34,8 @@ public class FishyFiesta {
         return RunicLib.customid(MOD_ID, id);
     }
 }
-//changelog
 
-//todo v1.0.1
-//make fish not put eyes up the water
+//todo v1.1
 //conduit stuff for new prismarine blocks
 //tweak ilmenite buckets (tiny buggy iirc), maybe make easier to do innate integration
 //feed parrotfish coral for sand
@@ -56,7 +54,7 @@ public class FishyFiesta {
 
 //solestite conduit well thing
 
-//todo v1.1
+//todo v1.2
 //Clam Rework:
 //- Can now display items inside of them
 //- Now only produces pearls when there is (some sort of junk) item inside and they are closed underwater (converts after some time and it is night, moon phase influences rarity of the pearl produced)
