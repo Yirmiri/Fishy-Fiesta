@@ -237,8 +237,8 @@ public class FabricFishyFiesta implements ModInitializer {
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.SCARLET_ROTALA_GENERATES_IN), GenerationStep.Decoration.VEGETAL_DECORATION,
                 FFFeatureKeys.PlacedFeatures.PATCH_SCARLET_ROTALA);
 
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS), GenerationStep.Decoration.VEGETAL_DECORATION,
-                FFFeatureKeys.PlacedFeatures.PATCH_MYCELIUM_INCLINATA);
+//        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS), GenerationStep.Decoration.VEGETAL_DECORATION,
+//                FFFeatureKeys.PlacedFeatures.PATCH_MYCELIUM_INCLINATA);
 
         BiomeModifications.addFeature(BiomeSelectors.tag(FFTags.BiomeT.COLD_THERMAL_VENT_GENERATES_IN), GenerationStep.Decoration.UNDERGROUND_ORES,
                 FFFeatureKeys.PlacedFeatures.ORE_PITCH_BLOCK);

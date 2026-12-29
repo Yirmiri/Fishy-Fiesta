@@ -1,5 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.entity.fish;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -27,6 +28,12 @@ public class FFSmoothSwimmingMoveControl extends MoveControl {
     public void tick() {
         if (this.applyGravity && this.mob.isInWater()) {
             this.mob.setDeltaMovement(this.mob.getDeltaMovement().add(0.0, 0.005, 0.0));
+            BlockPos pos = this.mob.blockPosition();
+
+            if (this.mob.getEyeY() > pos.getY() + this.mob.level().getFluidState(pos).getHeight(this.mob.level(), pos) - 0.05) {
+                this.mob.setDeltaMovement(this.mob.getDeltaMovement().add(0.0, -0.08, 0.0));
+                this.mob.yya = Math.min(this.mob.yya, -0.08F);
+            }
         }
 
         if (this.mob instanceof AbstractSchoolingFish fish && fish.isFollower()) {
