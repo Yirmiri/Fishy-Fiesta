@@ -45,7 +45,7 @@ public class FFLangProvider extends FabricLanguageProvider {
         build.add("component.fishy_fiesta.rod.upgrade", "Upgrade:");
         build.add("container.fishy_fiesta.angling_table", "Angling Table");
         build.add("container.fishy_fiesta.bottled_message.title", "Write Message");
-        build.add("container.fishy_fiesta.bottled_message.write", "Finish");
+        build.add("container.fishy_fiesta.bottled_message.write", "Done");
         build.add("fishy_fiesta.april_fools.catch", "You caught %s (SIZE: 1)");
         build.add("fishy_fiesta.april_fools.bearer_of_bad_news", "i hate to be the bearer of bad news but this is a useless april fools item");
 

@@ -431,7 +431,7 @@
   "component.fishy_fiesta.uses_left": "Contents Left: %s / %s",
   "container.fishy_fiesta.angling_table": "Angling Table",
   "container.fishy_fiesta.bottled_message.title": "Write Message",
-  "container.fishy_fiesta.bottled_message.write": "Finish",
+  "container.fishy_fiesta.bottled_message.write": "Done",
   "death.attack.fishy_fiesta.clam_bite": "%1$s had their hand bitten off by Clam",
   "death.attack.fishy_fiesta.clam_bite.player": "%2$s watched %1$s get their hand bitten off by Clam",
   "death.attack.fishy_fiesta.pineapple": "%1$s was made into a fruit salad",

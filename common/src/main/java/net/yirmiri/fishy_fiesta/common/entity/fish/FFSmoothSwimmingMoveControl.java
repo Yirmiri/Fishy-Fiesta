@@ -1,6 +1,6 @@
 package net.yirmiri.fishy_fiesta.common.entity.fish;
 
-import net.minecraft.core.BlockPos;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -26,14 +26,8 @@ public class FFSmoothSwimmingMoveControl extends MoveControl {
 
     @Override
     public void tick() {
-        if (this.applyGravity && this.mob.isInWater()) {
+        if (this.applyGravity && this.mob.isEyeInFluid(FluidTags.WATER)) {
             this.mob.setDeltaMovement(this.mob.getDeltaMovement().add(0.0, 0.005, 0.0));
-            BlockPos pos = this.mob.blockPosition();
-
-            if (this.mob.getEyeY() > pos.getY() + this.mob.level().getFluidState(pos).getHeight(this.mob.level(), pos) - 0.05) {
-                this.mob.setDeltaMovement(this.mob.getDeltaMovement().add(0.0, -0.08, 0.0));
-                this.mob.yya = Math.min(this.mob.yya, -0.08F);
-            }
         }
 
         if (this.mob instanceof AbstractSchoolingFish fish && fish.isFollower()) {
@@ -55,7 +49,7 @@ public class FFSmoothSwimmingMoveControl extends MoveControl {
             }
         }
 
-        if (this.operation == Operation.MOVE_TO && !this.mob.getNavigation().isDone()) {
+        if (this.operation == Operation.MOVE_TO && !this.mob.getNavigation().isDone() && this.mob.isEyeInFluid(FluidTags.WATER)) {
             double d0 = this.wantedX - this.mob.getX();
             double d1 = this.wantedY - this.mob.getY();
             double d2 = this.wantedZ - this.mob.getZ();
@@ -63,6 +57,7 @@ public class FFSmoothSwimmingMoveControl extends MoveControl {
 
             if (d3 < 2.5000003E-7F) {
                 this.mob.setZza(0.0F);
+                this.mob.yya = 0.0F;
             } else {
                 float f = (float) (Mth.atan2(d2, d0) * 180.0F / Mth.PI) - 90.0F;
                 float f1 = Math.abs(Mth.wrapDegrees(this.mob.getYRot() - f));
@@ -74,32 +69,28 @@ public class FFSmoothSwimmingMoveControl extends MoveControl {
 
                 float f3 = (float) (this.speedModifier * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED));
 
-                if (this.mob.isInWater()) {
-                    this.mob.setSpeed(f3 * this.inWaterSpeedModifier);
+                this.mob.setSpeed(f3 * this.inWaterSpeedModifier);
 
-                    double d4 = Math.sqrt(d0 * d0 + d2 * d2);
+                double d4 = Math.sqrt(d0 * d0 + d2 * d2);
 
-                    if (Math.abs(d1) > 1.0E-5F || Math.abs(d4) > 1.0E-5F) {
-                        float f4 = -((float) (Mth.atan2(d1, d4) * 180.0F / Mth.PI));
-                        f4 = Mth.clamp(Mth.wrapDegrees(f4), (float) (-this.maxTurnX), (float) this.maxTurnX);
+                if (Math.abs(d1) > 1.0E-5F || Math.abs(d4) > 1.0E-5F) {
+                    float f4 = -((float) (Mth.atan2(d1, d4) * 180.0F / Mth.PI));
+                    f4 = Mth.clamp(Mth.wrapDegrees(f4), (float) (-this.maxTurnX), (float) this.maxTurnX);
 
-                        float f5 = Math.abs(Mth.wrapDegrees(this.mob.getXRot() - f4));
-                        this.mob.setXRot(this.rotlerp(this.mob.getXRot(), f4, Mth.clamp(f5 * 0.08F, 0.5F, 3.0F)));
-                    }
-
-                    float f6 = Mth.cos(this.mob.getXRot() * (Mth.PI / 180.0F));
-                    float f7 = Mth.sin(this.mob.getXRot() * (Mth.PI / 180.0F));
-
-                    this.mob.zza = f6 * f3;
-                    this.mob.yya = -f7 * f3;
-                } else {
-                    this.mob.setSpeed(f3 * this.outsideWaterSpeedModifier * Math.max(0.5F, f2));
-                    this.mob.zza = f3;
+                    float f5 = Math.abs(Mth.wrapDegrees(this.mob.getXRot() - f4));
+                    this.mob.setXRot(this.rotlerp(this.mob.getXRot(), f4, Mth.clamp(f5 * 0.08F, 0.5F, 3.0F)));
                 }
+
+                float f6 = Mth.cos(this.mob.getXRot() * (Mth.PI / 180.0F));
+                float f7 = Mth.sin(this.mob.getXRot() * (Mth.PI / 180.0F));
+
+                this.mob.zza = f6 * f3;
+                this.mob.yya = -f7 * f3;
             }
         } else {
-            this.mob.setSpeed((float) this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED) * this.inWaterSpeedModifier);
-            this.mob.setZza(1.0F);
+            this.mob.setSpeed(0.0F);
+            this.mob.setZza(0.0F);
+            this.mob.yya = 0.0F;
         }
     }
 
